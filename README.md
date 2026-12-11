@@ -23,6 +23,9 @@ Provenance des séries (produites dans `sources-mena`) :
 - `takaful-karama-transferts.csv` ← `egypte-takaful-karama-transferts.csv` (états audités P145699) ;
 - `budget-realise.csv` ← `scripts/budget_realise.py` (valeurs du registre de `sources-mena`, entrée
   « Ministère des Finances — budgets »).
+- `impots-rapport-mensuel.csv` ← `egypte-recettes-detail-rapport-mensuel.csv`, lignes du tableau
+  12-a (`scripts/egypte_rapport_mensuel.py`, rapport financier mensuel de février 2012) ; sert au
+  seul 2009/10, pour les lignes raccordées au البيان (`series_eg.raccord_mensuel`).
 
 ## Rendu
 

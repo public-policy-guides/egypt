@@ -95,9 +95,21 @@
       egypte-budget-realise-rapport-mensuel.csv ; 2008/09 et 2010/11 identiques au بيان) →
       scripts/budget_realise.py (MENSUEL, trous de la plage du بيان seulement), budget.qmd (texte,
       source, réf. mof-rapport-mensuel-2012-02).
-- [ ] Détail des impôts 2009/10 (IR, TGV, douanes par administration) : toujours manquant ; le
-      rapport mensuel ne donne que la nature GFS (non raccordable). Pistes : version arabe du
-      rapport mensuel, البيان 2011/12 hébergé ailleurs.
+- [x] 2026-12-11 (46e session) : 2009/10 partiel, tiré du tableau 12-a du rapport mensuel
+      (instantané data/series/impots-rapport-mensuel.csv ; series_eg.raccord_mensuel / impots_2009_10).
+      Lignes gardées parce qu'elles égalent le البيان en 2008/09 et 2010/11 (écart ≤ 1 M, assertion) :
+      TGV biens locaux/importés, services, tableau (accises locales + importées), douanes (total, ad
+      valorem), IS et ses trois composantes, bons du Trésor (ces deux-là raccordés sur 2010/11 seul :
+      en 2008/09 le 12-a range les bons dans « autres sociétés »), total des impôts. tva.qmd :
+      colonne « 2009/10 (a) » de tbl-vat-revenue, barre de fig-vat-revenue, puces (parts, tableau
+      14,5 → 15,6 → 23,2 Md : la hausse du tabac tombe en 2010/11) ; impot-revenu.qmd : IS et bons
+      du Trésor seuls (graphique vide en 2009/10).
+- [ ] Détail des impôts 2009/10, suite : IR des salaires (le 12-a y inclut le timbre sur salaires),
+      activités (raccord à 2 et 8 M seulement), autres impôts sur le revenu, tableau par produit
+      (tabac, pétrole), services par branche, autres impôts ; IS 2009/10 : composantes 60 200 contre
+      60 215 M publiés (15 M non ventilés). Ligne « Capital Gains Tax » du 12-a égale à l'impôt
+      sur la richesse immobilière du البيان en 2008/09 et 2010/11 (60, 177 M) : non reprise faute
+      de libellé concordant. Pistes : version arabe du rapport mensuel, البيان 2011/12 hébergé ailleurs.
 - [ ] « Autres recettes » 2008/09 (111 299 M) contre 70 928 M en 2010/11 : rupture signalée dans
       budget.qmd ; le rapport mensuel la localise (« Miscellaneous Revenues » 40,6 → 20,4 → 10,8 Md),
       contenu de la ligne non documenté ; dons 2013/14 (95 856 M) : cause non
