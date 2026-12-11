@@ -39,13 +39,21 @@ shape the decade:
   subject of the [next chapter](subventions.qmd)) falls from 25-27 % of expenditure
   (2015/16-2017/18) to 16-21 % thereafter, while its amount triples.
 
-Going back to 2008/09 with the financial statement (and, for 2009/10, the Ministry of Finance's
-monthly report), expenditure doubles from
+Going back to 2008/09 with the financial statement, expenditure doubles from
 352 billion EGP in 2008/09 to 733 billion in 2014/15, and the share of interest in expenditure
 rises from 15 % to 26 %. Chapter 4 weighs 31-36 % of expenditure from 2008/09 to 2013/14, its
 highest level over the whole period. Grants reach 95.9 billion EGP in 2013/14, 21 % of revenue,
-against 2-10 billion in the other years before 2015/16; the financial statement does not explain
-the amount in the table read.
+against 2-10 billion in the other years before 2015/16. They are exceptional aid from the Gulf
+states, in cash and in petroleum products: the financial statement of 2014/15 counts 7.7 billion
+USD of petroleum grants from the Gulf during the year [@bayan2014, p. 136], that of 2015/16
+12.0 billion USD of Gulf grants and aid from July to March 2013/14 [@bayan2015, p. 36]. The IMF
+puts them at 4.7 billion USD in cash and 7.9 billion in petroleum products (Saudi Arabia, United
+Arab Emirates, Kuwait, Qatar), beside 6.0 billion of deposits at the Central Bank, which are debt
+[@imf-cr15-33, box p. 51]. Its own table shows 75.4 billion EGP of grants in 2013/14: the
+authorities also count as grants the transfer to the budget of special deposits received after the
+1991 Gulf war (about 1 % of GDP), which the IMF records as Central Bank financing
+[@imf-cr15-33, p. 11 note 1 and table 4 p. 28]; the gap between the two amounts, 20.5 billion EGP,
+is computed.
 
 
 ## Revenue and expenditure, 2008/09-2024/25
@@ -62,19 +70,30 @@ tableau(s.budget())
 @loi28-2022; @loi32-2023; @loi16-2025; @loi12-2026]; amounts published to the pound have been
 rounded, and the published subtotals (revenue, expenditure) equal the sum of their chapters. Before
 2015/16, Ministry of Finance, البيان المالي, table "المصروفات والإيرادات", actual columns (فعلى), in
-million EGP: 2008/09 from the 2010/11 edition (PDF p. 88), 2010/11 from the 2014/15 edition
+million EGP: 2008/09 from the 2010/11 edition (PDF p. 88), 2009/10 from the 2011/12 edition
+(copy hosted by manshurat.org, p. 142), 2010/11 from the 2014/15 edition
 (p. 64), 2011/12 and 2012/13 from the 2015/16 edition (p. 62), 2013/14 and 2014/15 from the
 2017/18 edition (p. 66), each fiscal year from the latest edition that gives it [@bayan2010;
-@bayan2014; @bayan2015; @bayan2017]; the subtotals equal the sum of their chapters up to rounding
+@bayan2011; @bayan2014; @bayan2015; @bayan2017]; the subtotals equal the sum of their chapters up to rounding
 (±2 million). The 2017/18 edition gives 2015/16 within 4 million EGP of the final account law
-(revenue 491,492 against 491,488 million). 2009/10, whose edition of the financial statement
-(2011/12) is not available, comes from the Financial Monthly Report of February 2012, table 11
-"Budget Sector", actual column, marked as preliminary (PDF p. 32) [@mof-rapport-mensuel-2012-02];
-the same table gives 2008/09 and 2010/11 identical to the financial statement, to the million.
+(revenue 491,492 against 491,488 million). The Financial Monthly Report of February 2012, table
+11 "Budget Sector" (PDF p. 32) [@mof-rapport-mensuel-2012-02], gives 2008/09 to 2010/11
+identical to the financial statement, to the million.
 **Caution**: "other revenue" falls from 111.3 billion EGP in 2008/09 to 93.3 billion in 2009/10
 and 70.9 billion in 2010/11 while taxes keep the same order of magnitude. In the monthly report,
-the line "miscellaneous revenues" accounts for most of the fall (40.6, 20.4 and 10.8 billion);
-neither document says what it covers or why it falls.
+the line "miscellaneous revenues" accounts for most of the fall (40.6, 20.4 and 10.8 billion),
+almost entirely in its current part (31.1 billion in 2008/09, 3.4 billion in 2009/10). The
+financial statement of 2010/11 (table 32, "other revenue") shows in 2008/09 a one-off line of
+24.3 billion, "actuarial surpluses of the insurance funds" (فوائض أكتوارية لصناديق التأمينات),
+which is nil in the following years [@bayan2010]. The financial statement of 2011/12 calls it a
+non-recurrent revenue from a settlement with the pension funds, with no effect on the deficit
+(إيراد غير متكرر نتيجة لتسوية مع صناديق المعاشات من دون أثر على العجز) [@bayan2011, PDF p. 107
+and 110]; the IMF notes that the 2008/09 outturn includes one-off transactions with public
+entities, in revenue and in expenditure (about 3½ % of GDP each), linked to the settlement of
+fuel subsidy and pension arrears [@imf-cr10-94, p. 9 note 3]. The matching expenditure line was
+not found in the documents read. In 2010/11, the monthly report attributes the fall of the capital part to the repayment
+of loans to the New Urban Communities Authority and the end of an exceptional 8 billion of
+self-financing resources for investment booked in 2009/10 [@mof-rapport-mensuel-2012-02].
 *How to read*: in 2024/25, the State collected 2,644 billion EGP in revenue, of which 2,202
 billion in taxes, and spent 3,905 billion, of which 1,919 billion in interest.
 
@@ -95,7 +114,7 @@ Chapter 4 by a fifth (from 818 to 645 billion).
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-budget-constants
-#| tbl-cap: "Actual State budget, by chapter, 2011/12-2024/25 (billion 2024/25 EGP, computed values)"
+#| tbl-cap: "Actual State budget, by chapter, 2008/09-2024/25 (billion 2024/25 EGP, computed values)"
 bc = s.en_constants(s.budget()).dropna(axis=1, how="all")
 ch = s.exercices_chaines()
 bc.columns = [f"{e} (a)" if e in ch else e for e in bc.columns]
@@ -107,7 +126,15 @@ tableau(bc, 0)
 (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
 **Computed values**: current amount × 2024/25 index / index of the fiscal year; they appear in no
 publication. (a) Index back-cast by chaining the published fiscal-year inflation rates (see the
-note to @tbl-chapitre4-constants); no index is available before 2011/12. *How to read*: the expenditure of 2015/16 (818 billion current EGP) is worth 3,328
+note to @tbl-chapitre4-constants); for 2009/10 and 2010/11, the rates (11.7 % and 11.0 %) are
+those of the Financial Monthly Report of February 2012, compiled by the Ministry of Finance
+from CAPMAS (urban consumer price inflation, fiscal-year average, basket of the 2008/09 survey
+since August 2009) [@mof-rapport-mensuel-2012-02], chained to the CAPMAS rate of 2011/12. These
+rates agree to within 0.1 point with the monthly CAPMAS urban index of the 2012 yearbook (table
+9-5, base January 2010 = 100), whose fiscal-year averages give 11.6 % and 11.1 %
+[@capmas-annuaire-2012]; the CAPMAS rate of 2011/12 (8.6 %) is matched by the average of the
+twelve year-on-year rates of the Central Bank's bulletin of July 2012, 8.7 %
+[@cbe-msb-2012-07]. These three averages are computed. *How to read*: the expenditure of 2015/16 (818 billion current EGP) is worth 3,328
 billion 2024/25 EGP.
 
 ## As a share of GDP
@@ -182,15 +209,15 @@ groups: taxes on income and profits, VAT (the general sales tax until 2015/16), 
 and "other taxes". The personal income tax and VAT have their own chapters
 ([income tax](impot-revenu.qmd), [VAT](tva.qmd)); this section gives the whole.
 
-- **Taxes stay close to 12-13.5 % of GDP** from 2011/12, after 15.7 % in 2008/09 and 14.0 % in
+- **Taxes stay close to 12-13.5 % of GDP** from 2011/12, after 15.7 % in 2008/09, 14.1 % in 2009/10 and 14.0 % in
   2010/11: 12.4 % in 2011/12, a peak of 13.5 % in 2012/13 and
   2017/18, 11.7 % in 2023/24 and 12.1 % in 2024/25. In 2024/25 pounds, they grow by 81 %, from
   1,215 to 2,202 billion.
 - **Taxes on income and profits bring in about half** of all taxes (between 48 % and 59 %;
-  55 % in 2008/09 and 2010/11), 8.6 % of GDP in 2008/09, 6.2 % to 7.7 % from 2011/12.
+  54-55 % from 2008/09 to 2010/11), 8.6 % of GDP in 2008/09, 7.6 % in 2009/10, 6.2 % to 7.7 % from 2011/12.
 - **VAT gains ground when it replaces the sales tax**: 30-35 % of taxes from 2008/09 to 2015/16, 40-42 %
   from 2016/17 to 2018/19, 36 % in 2024/25.
-- **Customs duties lose weight**: 9 % of taxes (1.4 % of GDP) in 2008/09, 7 % (0.9 % of GDP) in 2011/12, 5 %
+- **Customs duties lose weight**: 9 % of taxes (1.4 % of GDP) in 2008/09 and 2009/10 (1.2 %), 7 % (0.9 % of GDP) in 2011/12, 5 %
   (0.6 % of GDP) in 2024/25.
 - **Other taxes weigh about 4-5.5 % of taxes** (0.5-0.6 % of GDP from 2011/12). The largest is the resource
   development fee (38 % of the group in 2024/25), ahead of consular fees and the Suez Canal
@@ -205,12 +232,12 @@ tableau(s.impots_grands())
 ```
 :::
 
-*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2012/13, 2014/15, 2015/16, 2017/18
-and 2018/19 to 2026/27, tables of taxes (actual columns) [@bayan2010; @bayan2012; @bayan2014;
+*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2011/12, 2012/13, 2014/15, 2015/16, 2017/18
+and 2018/19 to 2026/27, tables of taxes (actual columns) [@bayan2010; @bayan2011; @bayan2012; @bayan2014;
 @bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020;
 @bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2025; @bayan2026]; each fiscal year from
-the latest edition that gives it (2008/09: 2010/11 edition; 2010/11: 2014/15 edition, and 2012/13
-edition for the detail of other taxes). 2009/10 is missing (only the total, 170.5 billion EGP, is given by the table of the evolution of tax revenue of the 2014/15 edition; the monthly report breaks it down by economic nature, not by these four groups). The
+the latest edition that gives it (2008/09: 2010/11 edition; 2009/10: 2011/12 edition, copy hosted
+by manshurat.org; 2010/11: 2014/15 edition, and 2012/13 edition for the detail of other taxes). The
 four groups add up to the total, up to rounding (±3 million); the total equals that of
 @tbl-budget (final account laws from 2015/16, financial statement before). *How to
 read*: in 2024/25, taxes bring in 2,202 billion EGP, of which 1,208 billion from taxes on income
@@ -219,7 +246,7 @@ and profits.
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-taxes-constants
-#| tbl-cap: "Actual tax revenue by type, 2011/12-2024/25 (billion 2024/25 EGP, computed values)"
+#| tbl-cap: "Actual tax revenue by type, 2008/09-2024/25 (billion 2024/25 EGP, computed values)"
 tc = s.en_constants(s.impots_grands()).dropna(axis=1, how="all")
 ch = s.exercices_chaines()
 tc.columns = [f"{e} (a)" if e in ch else e for e in tc.columns]
@@ -231,7 +258,9 @@ tableau(tc, 0)
 (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
 **Computed values**: current amount × 2024/25 index / index of the fiscal year. (a) Index
 back-cast by chaining the published fiscal-year inflation rates (see the note to
-@tbl-chapitre4-constants); no index is available before 2011/12. *How to read*: the 207 billion current EGP of taxes of 2011/12 are
+@tbl-chapitre4-constants); for 2009/10 and 2010/11, rates of the Financial Monthly Report of
+February 2012 [@mof-rapport-mensuel-2012-02] (see the note to @tbl-budget-constants). *How to
+read*: the 207 billion current EGP of taxes of 2011/12 are
 worth 1,215 billion 2024/25 EGP.
 
 ::: {.column-page-right}

@@ -104,16 +104,31 @@
       colonne « 2009/10 (a) » de tbl-vat-revenue, barre de fig-vat-revenue, puces (parts, tableau
       14,5 → 15,6 → 23,2 Md : la hausse du tabac tombe en 2010/11) ; impot-revenu.qmd : IS et bons
       du Trésor seuls (graphique vide en 2009/10).
-- [ ] Détail des impôts 2009/10, suite : IR des salaires (le 12-a y inclut le timbre sur salaires),
-      activités (raccord à 2 et 8 M seulement), autres impôts sur le revenu, tableau par produit
-      (tabac, pétrole), services par branche, autres impôts ; IS 2009/10 : composantes 60 200 contre
-      60 215 M publiés (15 M non ventilés). Ligne « Capital Gains Tax » du 12-a égale à l'impôt
-      sur la richesse immobilière du البيان en 2008/09 et 2010/11 (60, 177 M) : non reprise faute
-      de libellé concordant. Pistes : version arabe du rapport mensuel, البيان 2011/12 hébergé ailleurs.
-- [ ] « Autres recettes » 2008/09 (111 299 M) contre 70 928 M en 2010/11 : rupture signalée dans
-      budget.qmd ; le rapport mensuel la localise (« Miscellaneous Revenues » 40,6 → 20,4 → 10,8 Md),
-      contenu de la ligne non documenté ; dons 2013/14 (95 856 M) : cause non
-      documentée dans le tableau lu.
+- [x] 2026-12-11 (48e session) : 2009/10 complet : البيان المالي 2011/12 complet trouvé (copie
+      manshurat.org, réf. bayan2011 ; sources-mena : egypte_impots.py et egypte_budget_bayan.py,
+      édition 2011/12) → impots-realise.csv (64 obs. 2009/10) et budget-realise.csv (mêmes valeurs,
+      source changée) ; tva.qmd, impot-revenu.qmd, budget.qmd : 2009/10 tiré du البيان, marques (a)
+      retirées ; ir_capitaux_mobiliers (35 M) rangé dans « autres impôts sur le revenu ». Le raccord
+      au rapport mensuel (series_eg.raccord_mensuel, impots_2009_10, instantané
+      impots-rapport-mensuel.csv) est supprimé. Reste : IS 2009/10 60 200 (البيان) contre 60 215 (12-a),
+      non expliqué ; police non embarquée, pas de sondage image possible.
+- [x] 2026-12-11 (48e session) : « autres recettes » 2008/09 : البيان 2010/11, tableau 32 (p.146),
+      ligne ponctuelle « فوائض أكتوارية لصناديق التأمينات » 24 344 M en 2008/09, nulle ensuite ; 12-b du
+      rapport mensuel : part courante des recettes diverses 31 055 → 3 373 M ; note 5 : baisse du capital
+      en 2010/11 (remboursement de prêts aux communautés urbaines nouvelles, fin des 8 Md exceptionnels
+      de 2009/10) → budget.qmd (mise en garde). Nature de l'opération actuarielle non documentée.
+- [x] 2026-12-11 (52e session) : dons 2013/14 : aides du Golfe en espèces et en pétrole (بيان
+      2014/15 p. 136 : 7,7 Md USD de dons pétroliers ; بيان 2015/16 p. 36 : 12,0 Md USD juil.-mars) ;
+      FMI CR 15/33 (encadré p. 51 : dons 4,7, pétrole 7,9, dépôts CBE 6,0 Md USD ; tableau 4 p. 28 :
+      75,4 Md EGP ; p. 11 note 1 : transfert des dépôts spéciaux de 1991 compté en dons par les
+      autorités, ≈ 1 % du PIB) → budget.qmd, réf. imf-cr15-33. Écart 20,5 Md EGP présenté comme calcul.
+      Excédents actuariels 2008/09 : règlement ponctuel avec les caisses de pension, sans effet sur le
+      déficit (بيان 2011/12, p. PDF 107 et 110 ; FMI CR 10/94 p. 9 note 3) → budget.qmd, réf.
+      imf-cr10-94. IS 2009/10 : 60 215 du 12-a = composantes + résidu « of which » non ventilé (15 M ;
+      155 M en 2006/07, 29 M en 2008/09) → impot-revenu.qmd. Détail :
+      sources-mena/docs/notes/chantiers-egypte-52e.md.
+- [ ] Reste : dons 2013/14 par pays en EGP (absents du البيان) ; contrepartie en dépense des
+      excédents actuariels 2008/09 ; comptes définitifs 2009/10 et 2013/14 (absents du corpus).
 - [x] 2026-12-11 : impot-revenu.qmd (fig/tbl-it-revenue) et tva.qmd (fig/tbl-vat-revenue)
       prolongés à 2008/09 (بيان 2010/11, p. 139-146) et 2010/11 (بيان 2014/15, p. 130-142) ;
       2009/10 laissé vide (place vide dans les graphiques). Codes et libellés identiques à 2011/12
@@ -125,16 +140,27 @@
 - [x] 2026-12-11 : tabac 6,7 → 14,1 Md : loi 73/2010 (budget 2010/11), art. 11, barème des
       cigarettes 40 % du prix + 1,25 EGP/paquet (lu à l'image) → tva.qmd, réf. loi73-2010 ; la
       part taux / prix / volumes n'est pas ventilée.
-- [ ] Tabac, suite : JO et date de la loi 73/2010 ; loi 114/2008 (barème fixe, art. 8 ; laweg,
-      vue par le juriste seulement) et mesure de juin 2011 (« 49/2011 », texte non ouvert) à
-      vérifier avant de les citer.
+- [x] 2026-12-11 (48e session) : loi 73/2010 : JO n° 21 (تابع) du 27/5/2010, p.23-63, promulguée
+      le 24/5/2010, en vigueur le 1/7/2010 ; décret-loi 49/2011 (JO n° 24 مكرر (ب) du 21/6/2011) :
+      cigarettes 50 % + 125 piastres dès le 22/6/2011 (fac-similés manshurat lus à l'image) → tva.qmd,
+      réf. loi73-2010 (complétée) et decret-loi49-2011.
+- [x] 2026-12-11 (52e session) : loi 114/2008 lue sur fac-similé (JO n° 18 مكرر du 5/5/2008,
+      p. 2-12, manshurat.org/node/28786) : art. 8, cigarettes 108-325 piastres par paquet selon le
+      prix d'usine, local = importé ; montants par litre sur les carburants → tva.qmd, réf. loi114-2008.
 - [x] 2026-12-11 : PIB 2008/09 (1 042,2) et 2009/10 (1 206,6) de l'annuaire CAPMAS 2012, tableau
       19-1 (scan, base 2006/07), 2010/11 (1 371,1) de l'annuaire 2021 → pib-prix-marche.csv,
       series_eg.pib() ; tbl-budget-pib et tbl-taxes-pib dès 2008/09 ; textes de budget.qmd,
       impot-revenu.qmd et tva.qmd ; réf. capmas-annuaire-2012. Ratios recettes/dépenses au PIB
       identiques à ceux imprimés par le rapport mensuel.
-- [ ] Monnaie constante avant 2011/12 : aucun indice des prix lu (tbl-budget-constants,
-      tbl-taxes-constants restent à 2011/12).
+- [x] 2026-12-11 (48e session) : monnaie constante dès 2008/09 : taux d'inflation urbaine
+      d'exercice 2008/09-2010/11 (16,2 ; 11,7 ; 11,0) du rapport mensuel de février 2012, p.14
+      (MoF d'après CAPMAS) → ipc-urbain-exercice.csv, tbl-budget-constants et tbl-taxes-constants
+      dès 2008/09 (indice chaîné (a)). Raccord en 2011/12 sans exercice commun entre les deux sources.
+- [x] 2026-12-11 (52e session) : indice des prix recoupé : annuaire CAPMAS 2012, tableau 9-5
+      (p. PDF 231, IPC urbain mensuel, base janv. 2010) → moyennes d'exercice calculées 11,6 % et
+      11,1 % (MoF : 11,7 et 11,0) ; 2011/12 : moyenne des glissements du bulletin CBE de juillet 2012
+      (tab. 41) 8,7 % contre 8,6 % CAPMAS → note de tbl-budget-constants, réf. cbe-msb-2012-07 et
+      capmas-annuaire-2012 (note complétée). Reste : indices publiés janv.-mai 2012 (non lus).
 - [ ] Loi de règlement 2022/23 (introuvable).
 
 ## Subventions (subventions.qmd)

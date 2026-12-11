@@ -9,9 +9,8 @@ import matplotlib.pyplot as plt
 from IPython.display import Markdown
 import series_eg as s
 
-imp = s.impots_postes()  # 2008/09, 2010/11-2024/25 ; 2009/10 manque (édition 2011/12 non lue)
-# graphique : 2009/10 en place vide, pour ne pas rapprocher 2008/09 et 2010/11
-imp_fig = imp.reindex(sorted(set(imp.index) | {"2009/10"}))
+imp = s.impots_postes()  # 2008/09-2024/25 (البيان)
+imp_fig = imp
 REVENU = ["Personal income tax: wages", "Personal income tax: business and professions",
           "Personal income tax: real estate", "Corporate profits tax",
           "Tax on Treasury bills and bonds", "Other income taxes (stamp, capital, other)"]
@@ -78,10 +77,7 @@ The chapter sets out the revenue of the tax (@sec-it-revenue), how it is compute
 The financial statement classes the personal income tax among the "general taxes" (الضرائب
 العامة), renamed "taxes on income" (الضرائب على الدخل) from the 2025/26 edition, with the tax on
 the profits of companies, the tax on Treasury bills and bonds, the stamp duty and smaller taxes
-(@fig-it-revenue). The series covers 2008/09 and 2010/11 to 2024/25. For 2009/10, whose
-edition has not been read, the Ministry's monthly financial report gives only the corporate
-profits tax and the tax on Treasury bills and bonds on the same basis as the financial statement
-(@tbl-it-revenue); its tax on wages includes the stamp duty on salaries.
+(@fig-it-revenue). The series covers 2008/09 to 2024/25.
 
 - **The personal income tax grows faster than taxes as a whole**: 8.2 % of all taxes in
   2008/09, 9.4 % in 2011/12, 11.5 % in 2014/15, 9.5 % in 2017/18, 13.1 % in 2019/20, 17.0 % in 2024/25.
@@ -98,7 +94,7 @@ profits tax and the tax on Treasury bills and bonds on the same basis as the fin
 
 ```{python}
 #| label: fig-it-revenue
-#| fig-cap: "Actual revenue of income taxes, 2008/09 and 2010/11-2024/25 (billion current EGP)"
+#| fig-cap: "Actual revenue of income taxes, 2008/09-2024/25 (billion current EGP)"
 couleurs = ["#01665e", "#5ab4ac", "#c7eae5", "#d8b365", "#8c510a", "#bababa"]
 fig, ax = plt.subplots(figsize=(9, 5))
 bas = None
@@ -113,13 +109,12 @@ plt.tight_layout()
 plt.show()
 ```
 
-*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2014/15, 2015/16, 2017/18 and
+*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2011/12, 2014/15, 2015/16, 2017/18 and
 2018/19 to 2026/27, tables "مكونات الضرائب" and "الضرائب العامة" (actual columns); each fiscal year
 from the latest edition that gives it: 2008/09 from the 2010/11 edition (PDF p. 139 and 141),
+2009/10 from the 2011/12 edition (copy hosted by manshurat.org, p. 193 and 195) [@bayan2011],
 2010/11 from the 2014/15 edition (p. 130 and 132), later years from the 2015/16 and later
-editions. 2009/10 is
-missing: the 2011/12 edition, which would give it, has not been read (see @tbl-it-revenue for the
-two taxes the monthly report gives). *How to read*: in 2024/25, income taxes bring in 1,208 billion EGP, of which 204
+editions. *How to read*: in 2024/25, income taxes bring in 1,208 billion EGP, of which 204
 billion from the tax on wages.
 
 ::: {.column-page-right}
@@ -129,13 +124,6 @@ billion from the tax on wages.
 t = imp[REVENU].copy()
 t["Total income taxes"] = t.sum(axis=1)
 t["Total taxes"] = imp["Total taxes"]
-# 2009/10 : lignes du tableau 12-a du rapport mensuel raccordées au البيان (s.raccord_mensuel)
-m0910 = s.impots_2009_10() / 1000
-t.loc["2009/10"] = {"Corporate profits tax": m0910["is_total"],
-                    "Tax on Treasury bills and bonds": m0910["divers_bons_obligations"],
-                    "Total taxes": m0910["total_impots"]}
-t = t.sort_index()
-t.index = [f"{e} (a)" if e == "2009/10" else e for e in t.index]
 Markdown(t.T.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
 ```
 :::
@@ -144,22 +132,22 @@ Markdown(t.T.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
 activities and non-commercial professions (the tax on real estate disposals, listed in the 2026/27
 edition, has no actual revenue). "Real estate":
 the tax on income from built property (ضريبة الثروة العقارية). "Other income taxes": tax on
-movable capital, stamp duty, social solidarity tax, capital gains tax and other. Sections add up
+movable capital (including, in 2008/09 and 2009/10, the line of natural persons' tax on income
+from movable capital: 35 million EGP in 2009/10), stamp duty, social solidarity tax, capital gains
+tax and other. Sections add up
 to the published totals, up to rounding (±2 million; in 2008/09, 2 million EGP of the line "general income tax" (الضريبة العامة على
 الدخل), counted in the total of natural persons, fall into none of the three sections); total taxes equal those of the final
 account laws from 2015/16 (@sec-budget), and before that those of the table of the evolution of
 tax revenue of the 2017/18 edition for 2011/12 to 2014/15, and those of the table "المصروفات
 والإيرادات" of the same edition as the detail for 2008/09 and 2010/11. Shares of GDP: GDP at market prices of
 @sec-budget (CAPMAS statistical yearbooks; 2008/09 on a 2006/07 base, from the 2012 yearbook).
-(a) Financial Monthly Report of February 2012, table 12-a "Revenues Breakdown (Main Tax
-Revenues)", column marked as actual, preliminary (PDF p. 34) [@mof-rapport-mensuel-2012-02]. The
-table classes taxes by economic nature; only the lines that give, in 2008/09 and 2010/11, the same
-amount as the financial statement are kept (in 2008/09 the report counts the tax on Treasury bills
-and bonds within companies, so these two lines are checked on 2010/11 only). Its tax on income
-from employment includes the stamp duty on salaries, and its other income taxes are grouped
-differently: these cells are left empty. Corporate profits tax 2009/10: 60,215 million EGP
-published, of which petroleum companies 32,181, Suez Canal 9,443 and other companies 18,576
-(15 million unallocated).
+In 2009/10, the Ministry's Financial Monthly Report of February 2012 (table 12-a) gives the
+same amounts, to the million, except the corporate profits tax (60,215 million EGP against
+60,200) [@mof-rapport-mensuel-2012-02]. The report's line "Taxes on Corporate Profits, of which"
+leaves 15 million not split among its components (petroleum, Suez Canal, other companies), which
+are identical in both documents; the report shows such a residue in most years (155 million in
+2006/07, 29 million in 2008/09, computed). The series keeps 60,200, the sum of the components
+[@bayan2011, PDF p. 195].
 
 ## How the tax is computed {#sec-it-calculation}
 

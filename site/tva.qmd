@@ -10,17 +10,10 @@ from IPython.display import Markdown
 import pandas as pd
 import series_eg as s
 
-imp = s.impots_postes()  # 2008/09, 2010/11-2024/25 (البيان) ; 2009/10 : rapport mensuel, ci-dessous
+imp = s.impots_postes()  # 2008/09-2024/25 (البيان)
 TVA = ["VAT on goods", "VAT on services", "Table tax (tobacco, petroleum, other)"]
 det = s.impots_long().pivot(index="annee", columns="code", values="millions_egp") / 1000
-# 2009/10 : lignes du tableau 12-a du rapport mensuel raccordées au البيان (s.raccord_mensuel)
-m0910 = s.impots_2009_10() / 1000
-det.loc["2009/10"] = m0910.reindex(det.columns)
-det = det.sort_index()
-imp_fig = imp.reindex(sorted(set(imp.index) | {"2009/10"}))
-for col, code in zip(TVA, ["tva_biens_total", "services_total", "tableau_total"]):
-    imp_fig.loc["2009/10", col] = m0910[code]
-imp_fig.loc["2009/10", "Total taxes"] = m0910["total_impots"]
+imp_fig = imp
 ```
 
 ::: {.callout-note appearance="simple"}
@@ -83,9 +76,7 @@ the law in force (@sec-vat-state-of-law).
 
 The financial statement gives the revenue of VAT in three parts: the tax on goods, local and
 imported; the tax on the goods of the table, local and imported; the tax on services
-(@fig-vat-revenue). The series covers 2008/09 to 2024/25; 2009/10, whose edition of the
-financial statement has not been read, comes from the Ministry's monthly financial report, whose
-lines for these taxes equal those of the financial statement in 2008/09 and 2010/11. From
+(@fig-vat-revenue). The series covers 2008/09 to 2024/25. From
 2008/09 to 2015/16, the tax shown is the general sales tax (ضرائب المبيعات) of Law No. 11 of 1991
 [@loi11-1991], which VAT replaced in September 2016; the financial statement already divides it
 into goods, goods of the table and services, under the same headings.
@@ -99,11 +90,16 @@ into goods, goods of the table and services, under the same headings.
   2010/11 and 2011/12, 38 % in 2014/15, 40 % in
   2017/18, 21 % in 2024/25. Tobacco brings in 94 billion EGP in 2024/25; petroleum products 26 billion, after a
   peak of 57 billion in 2021/22. Tobacco doubles between 2008/09 and 2010/11, from 6.7 to 14.1
-  billion EGP; the table as a whole brings in 14.5 billion in 2008/09, 15.6 in 2009/10 (not split
-  by product) and 23.2 in 2010/11, so most of the rise falls in 2010/11. The 2010/11 budget law (Law No. 73 of 2010, art. 11) replaced the per-packet
+  billion EGP, almost all of it in 2010/11 (7.0 billion in 2009/10); the table as a whole brings
+  in 14.5 billion in 2008/09, 15.6 in 2009/10 and 23.2 in 2010/11. Since 5 May 2008, Law No. 114
+  of 2008 (art. 8) had set a fixed amount per packet of 20 cigarettes, the same for local and
+  imported ones, from 1.08 EGP (factory price up to 0.65 EGP) to 3.25 EGP (above 4.25 EGP), and
+  fixed amounts per litre on petrol, kerosene and diesel [@loi114-2008]. The 2010/11 budget law (Law No. 73 of 2010, art. 11) replaced the per-packet
   amounts of the table for cigarettes by 40 % of the retail price plus 1.25 EGP per packet of 20
-  (100 % of the value for water-pipe and other tobaccos) [@loi73-2010]; the documents read do not
-  split the increase between this change, prices and volumes.
+  (100 % of the value for water-pipe and other tobaccos), from 1 July 2010 [@loi73-2010]; the
+  documents read do not split the increase between this change, prices and volumes. Decree-Law
+  No. 49 of 2011 raised the rate to 50 % of the retail price, with the same 1.25 EGP per packet,
+  from 22 June 2011 [@decret-loi49-2011].
 - **Imports carry the tax on goods**: in 2024/25, 348 billion EGP of VAT on imported goods, 165
   billion on local goods.
 - **Customs duties** bring in 111 billion EGP in 2024/25, 5 % of all taxes, against 9 % in
@@ -126,19 +122,15 @@ plt.tight_layout()
 plt.show()
 ```
 
-*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2014/15, 2015/16, 2017/18 and
+*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2011/12, 2014/15, 2015/16, 2017/18 and
 2018/19 to 2026/27, tables "الضريبة على القيمة المضافة" ("ضرائب المبيعات" up to the 2015/16 edition)
-and "الضرائب والرسوم الجمركية" (actual columns) [@bayan2010; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019;
+and "الضرائب والرسوم الجمركية" (actual columns) [@bayan2010; @bayan2011; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019;
 @bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2026]; each fiscal year from
 the latest edition that gives it: 2008/09 from the 2010/11 edition (PDF p. 144 and 146), 2010/11
-from the 2014/15 edition (p. 140 and 142). 2009/10: the 2011/12 edition, which would give it, has
-not been read; the year comes from the Financial Monthly Report of February 2012, table 12-a
-"Revenues Breakdown (Main Tax Revenues)", column marked as actual, preliminary (PDF p. 34)
-[@mof-rapport-mensuel-2012-02]. This table classes taxes by economic nature, not by the tables
-of the Tax and Customs administrations of the financial statement; only the lines that give, in
-2008/09 and 2010/11, the same amount as the financial statement (to the million) are kept:
-sales tax on goods (local, imported) and on services, the table (excises on local and imported
-goods) and taxes on international trade (customs). *How to read*: in 2024/25, VAT brings in 794 billion EGP, of
+from the 2014/15 edition (p. 140 and 142), 2009/10 from the 2011/12 edition (copy hosted by
+manshurat.org, p. 198 and 200); in 2009/10 these lines equal those of the Ministry's Financial
+Monthly Report of February 2012, table 12-a, to the million [@mof-rapport-mensuel-2012-02].
+*How to read*: in 2024/25, VAT brings in 794 billion EGP, of
 which 170 billion from the goods of the table.
 
 ::: {.column-page-right}
@@ -156,16 +148,13 @@ t = pd.DataFrame({
     "Customs duties": det["douanes"],
     "Total taxes": imp_fig["Total taxes"],
 })
-t.index = [f"{e} (a)" if e == "2009/10" else e for e in t.index]
 Markdown(t.T.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
 ```
 :::
 
 *Source*: as for @fig-vat-revenue. 2008/09 to 2015/16: general sales tax, whose table gives the
 same lines (local goods, imported goods, services, tobacco, petroleum products, other goods). Parts
-add up to the published totals, up to rounding (±2 million). (a) Financial Monthly Report of
-February 2012, table 12-a (see @fig-vat-revenue): the table is not split by product; total VAT
-is the sum of goods, services and the table.
+add up to the published totals, up to rounding (±2 million).
 
 ## How the tax is computed {#sec-vat-calculation}
 

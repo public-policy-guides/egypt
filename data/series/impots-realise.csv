@@ -63,6 +63,70 @@ annee,tableau,code,millions_egp,edition,page_pdf,lecture,libelle_ar
 2008/09,tva,tva_biens_importes,18063,2010/11,144,couche texte,الضريبة على السلع المستوردة
 2008/09,tva,tva_biens_locaux,9542,2010/11,144,couche texte,الضريبة على السلع المحلية
 2008/09,tva,tva_biens_total,27605,2010/11,144,couche texte,جملة
+2009/10,autres,autres_autres,629,2011/12,203,couche texte,إيرادات ضريبية أخرى
+2009/10,autres,autres_batiments,329,2011/12,203,couche texte,ضريبة المبانى
+2009/10,autres,autres_consulaires,924,2011/12,203,couche texte,رسوم الإجراءات القنصلية
+2009/10,autres,autres_developpement_ressources,3576,2011/12,203,couche texte,رسوم تنمية الموارد
+2009/10,autres,autres_frais_importation,414,2011/12,203,couche texte,المصروفات الإدارية للعمليات الاستيرادية
+2009/10,autres,autres_impots,9164,2011/12,203,couche texte,الإجمالى
+2009/10,autres,autres_permis_travail,130,2011/12,203,couche texte,رسوم تصاريح العمل
+2009/10,autres,autres_ports_phares,713,2011/12,203,couche texte,رسوم الموانى والمنائر
+2009/10,autres,autres_redevance_suez,1354,2011/12,203,couche texte,إتاوة قناة السويس
+2009/10,autres,autres_terrains,189,2011/12,203,couche texte,ضريبة الأراضى
+2009/10,autres,autres_transfert_propriete,607,2011/12,203,couche texte,رسوم نقل الملكية
+2009/10,autres,autres_transit_sumed,300,2011/12,203,couche texte,رسوم العبور سوميد
+2009/10,douanes,commerce_int_total,970,2011/12,200,couche texte,جملة الضرائب على التجارة الدولية
+2009/10,douanes,douanes,14702,2011/12,200,couche texte,إجمالى الضرائب الجمركية
+2009/10,douanes,douanes_ad_valorem_hors_petrole,12079,2011/12,200,couche texte,الضرائب الجمركية القيمية بخلاف البترول
+2009/10,douanes,douanes_ad_valorem_total,13242,2011/12,200,couche texte,جملة
+2009/10,douanes,douanes_amendes,49,2011/12,200,couche texte,إيرادات الغرامات
+2009/10,douanes,douanes_exportations,819,2011/12,200,couche texte,الضرائب على الصادر
+2009/10,douanes,douanes_petrole,1163,2011/12,200,couche texte,رسوم جمركية على المنتجات البترول
+2009/10,douanes,douanes_saisies,0,2011/12,200,couche texte,إيرادات المضبوطات
+2009/10,douanes,douanes_tabac,491,2011/12,200,couche texte,ضريبة الوارد على السجائر والتبغ والدخان
+2009/10,douanes,douanes_transport_maritime,102,2011/12,200,couche texte,الضرائب الجمركية المخصصة لدعم النقل البحرى
+2009/10,douanes,importations_total,13733,2011/12,200,couche texte,جملة الضرائب على الواردات
+2009/10,revenu,divers_autres,201,2011/12,195,couche texte,أخرى
+2009/10,revenu,divers_bons_obligations,5808,2011/12,195,couche texte,الضرائب على الأذون والسندات
+2009/10,revenu,divers_solidarite,214,2011/12,195,couche texte,ضريبة التضامن الإجتماعى
+2009/10,revenu,divers_total,6223,2011/12,195,couche texte,جملة
+2009/10,revenu,impots_generaux,91198,2011/12,195,couche texte,إجمالى الضرائب العامة
+2009/10,revenu,ir_capitaux_mobiliers,35,2011/12,195,couche texte,ضريبة إيرادات رؤوس الأموال المنقولة
+2009/10,revenu,ir_commercial_industriel,4570,2011/12,195,couche texte,ضريبة النشاط التجارى والصناعى
+2009/10,revenu,ir_fonciere,84,2011/12,195,couche texte,ضريبة الثروة العقارية
+2009/10,revenu,ir_impot_general,0,2011/12,195,couche texte,ضريبة العامة على الدخل
+2009/10,revenu,ir_pp_total,14626,2011/12,195,couche texte,جملة
+2009/10,revenu,ir_professions,314,2011/12,195,couche texte,ضريبة النشاط المهنى غير التجارى
+2009/10,revenu,ir_salaires,9623,2011/12,195,couche texte,ضريبة المرتبات وما فى حكمها
+2009/10,revenu,is_autres_societes,18576,2011/12,195,couche texte,ضرائب باقى الشركات
+2009/10,revenu,is_banque_centrale,0,2011/12,195,couche texte,ضرائب البنك المركزى
+2009/10,revenu,is_petrole,32181,2011/12,195,couche texte,ضرائب البترول
+2009/10,revenu,is_suez,9443,2011/12,195,couche texte,ضرائب قناة السويس
+2009/10,revenu,is_total,60200,2011/12,195,couche texte,جملة
+2009/10,revenu,rcm_banque_centrale,3243,2011/12,195,couche texte,من البنك المركزى
+2009/10,revenu,rcm_banques_commerciales,66,2011/12,195,couche texte,من البنوك التجارية
+2009/10,revenu,rcm_total,3309,2011/12,195,couche texte,جملة
+2009/10,revenu,timbre_salaires,1778,2011/12,195,couche texte,الدمغة على المرتبات
+2009/10,revenu,timbre_specifique,5062,2011/12,195,couche texte,الدمغة النوعية
+2009/10,revenu,timbre_total,6840,2011/12,195,couche texte,جملة
+2009/10,synthese,autres_impots,9164,2011/12,193,couche texte,باقى الإيرادات الضريبية
+2009/10,synthese,douanes,14702,2011/12,193,couche texte,الضرائب الجمركية
+2009/10,synthese,impots_generaux,91198,2011/12,193,couche texte,الضرائب العامة
+2009/10,synthese,total_impots,170494,2011/12,193,couche texte,الإجمالى
+2009/10,synthese,tva,55430,2011/12,193,couche texte,ضرائب المبيعات
+2009/10,tva,services_autres,345,2011/12,198,couche texte,خدمات أخرى
+2009/10,tva,services_hotels,2172,2011/12,198,couche texte,الخدمات المقدمة فى الفنادق والمطاعم السياحية
+2009/10,tva,services_sous_traitance,2936,2011/12,198,couche texte,خدمات التشغيل للغير
+2009/10,tva,services_telecom,3700,2011/12,198,couche texte,خدمات الاتصالات الدولية والمحلية
+2009/10,tva,services_total,9152,2011/12,198,couche texte,جملة
+2009/10,tva,tableau_autres,1006,2011/12,198,couche texte,أخـرى
+2009/10,tva,tableau_petrole,7563,2011/12,198,couche texte,المنتجات البترولية
+2009/10,tva,tableau_tabac,6997,2011/12,198,couche texte,السجائر والتبغ
+2009/10,tva,tableau_total,15567,2011/12,198,couche texte,جملة
+2009/10,tva,tva,55430,2011/12,198,couche texte,إجمالى ضرائب المبيعات
+2009/10,tva,tva_biens_importes,18977,2011/12,198,couche texte,الضريبة على السلع المستوردة
+2009/10,tva,tva_biens_locaux,11735,2011/12,198,couche texte,الضريبة على السلع المحلية
+2009/10,tva,tva_biens_total,30712,2011/12,198,couche texte,جملة
 2010/11,autres,autres_autres,566,2012/13,102,couche texte,إيرادات ضريبية أخرى
 2010/11,autres,autres_batiments,139,2012/13,102,couche texte,ضريبة المبانى
 2010/11,autres,autres_consulaires,732,2012/13,102,couche texte,رسوم الإجراءات القنصلية

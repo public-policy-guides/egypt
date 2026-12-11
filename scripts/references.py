@@ -74,11 +74,28 @@ REFS = [
     loi("cd2018-19", "Final account law of the State budget, fiscal year 2018/19",
         (2020, 6, 24), "الجريدة الرسمية No. 25 bis (هـ) of 24 June 2020; table 1.",
         "https://mof.gov.eg/ar/financial-data/final-account"),
-    loi("loi73-2010", "Law No. 73 of 2010 on the State budget for fiscal year 2010/11", (2010,),
-        "Art. 11: replaces item 3 of section 5/b of table 1 annexed to the general sales tax law "
+    loi("loi73-2010", "Law No. 73 of 2010 on the State budget for fiscal year 2010/11", (2010, 5, 24),
+        "الجريدة الرسمية No. 21 (تابع) of 27 May 2010, p. 23-63; in force on 1 July 2010 (art. 19). "
+        "Art. 11 (p. 28): replaces item 3 of section 5/b of table 1 annexed to the general sales tax law "
         "(Law No. 11 of 1991): cigarettes, 40 % of the retail price plus 125 piastres per packet of 20; "
-        "water-pipe and other tobaccos, 100 % of the value. Scanned copy on the Ministry of Finance website.",
+        "water-pipe and other tobaccos, 100 % of the value. Read on the facsimile of the Gazette "
+        "reproduced by manshurat.org and on the scanned copy of the Ministry of Finance.",
         "https://media.mof.gov.eg/mof-prd/qanwn_rbt_almwaznt_aleamt_lldwlt_lleam_almala_2010_2011_fa53000a6a.pdf"),
+    loi("loi114-2008", "Law No. 114 of 2008 opening two additional appropriations in the State budget for fiscal "
+        "year 2007/08, granting a special bonus to State employees, raising pensions and amending certain "
+        "laws, including the table annexed to the general sales tax law", (2008, 5, 5),
+        "الجريدة الرسمية No. 18 bis of 5 May 2008, p. 2-12; in force on publication (art. 14). Art. 8 "
+        "(p. 10): replaces items 5/3, 6/a, 6/c and 6/d of table 1 annexed to the general sales tax law "
+        "(Law No. 11 of 1991): cigarettes, fixed amount per packet of 20 by factory price band, from 108 "
+        "to 325 piastres, the same for local and imported cigarettes; petrol, kerosene and diesel, fixed "
+        "amounts per litre. Read on the facsimile of the Gazette reproduced by manshurat.org.",
+        "https://manshurat.org/node/28786"),
+    loi("decret-loi49-2011", "Decree-Law No. 49 of 2011 amending the general sales tax law (Law No. 11 of 1991)",
+        (2011, 6, 21),
+        "الجريدة الرسمية No. 24 bis (ب) of 21 June 2011, p. 2-3; in force on 22 June 2011 (art. 2). "
+        "Art. 1: cigarettes, 50 % of the retail price plus 125 piastres per packet of 20. Read on the "
+        "facsimile of the Gazette reproduced by manshurat.org.",
+        "https://manshurat.org/node/10759"),
     loi("loi12-2021", "Law No. 12 of 2021 approving the final account of the State budget, fiscal year 2019/20",
         (2021, 5, 31), "الجريدة الرسمية No. 21 bis (أ) of 31 May 2021; art. 1-2 and table 1."),
     loi("loi28-2022", "Law No. 28 of 2022 approving the final account of the State budget, fiscal year 2020/21",
@@ -417,7 +434,9 @@ for annee, tab in [(2012, "19-1"), (2021, "18-2"), (2024, "17-2")]:
                  "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[annee]]},
                  "language": "ar",
                  "note": f"National accounts chapter, table {tab} \"الموارد والاستخدامات الكلية للاقتصاد المصري\" "
-                         "(GDP at market prices, current prices), based on the Ministry of Planning.",
+                         "(GDP at market prices, current prices), based on the Ministry of Planning."
+                         + (" Prices chapter, table 9-5 (PDF p. 231): monthly urban consumer price index, "
+                            "July 2009-December 2011, base January 2010 = 100." if annee == 2012 else ""),
                  "URL": f"https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=166&Year={annee}"})
 for ex, page, url in [
         ("2023/24", 10, "https://mped.gov.eg/adminpanel/sharedFiles/GDP__Note_Eng-2_0ef.pdf"),
@@ -445,6 +464,11 @@ for debut, stamp, chemin in [
                     debut, "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of "
                     "tax revenue. Internet Archive copy of the Ministry of Finance website.",
                     f"https://web.archive.org/web/{stamp}/http://www.mof.gov.eg/MOFGallerySource/Arabic/{chemin}"))
+REFS.append(mof("bayan2011", "البيان المالي عن مشروع الموازنة العامة للدولة 2011/12 (budget financial statement 2011/12)",
+                2011, "Actual column (فعلى) 2009/10: table 21 \"المصروفات والإيرادات\" (PDF p. 142), "
+                "tables 38-42 of tax revenue (PDF p. 193-203). Copy hosted by manshurat.org; not found on "
+                "the Ministry of Finance website or its archives.",
+                "https://manshurat.org/node/11050"))
 REFS.append({"id": "mof-rapport-mensuel-2012-02", "type": "report",
              "title": "The Financial Monthly Report, February 2012",
              "author": [{"literal": "Ministry of Finance (Egypt)"}], "issued": {"date-parts": [[2012, 2]]},
@@ -452,6 +476,23 @@ REFS.append({"id": "mof-rapport-mensuel-2012-02", "type": "report",
              "note": "Table 11 \"Budget Sector: Summary of Main Budget Operations\", actual columns 2006/07-2010/11 "
                      "(2009/10 preliminary) (PDF p. 32). Internet Archive copy of the Ministry of Finance website.",
              "URL": "https://web.archive.org/web/20120416235344/http://www.mof.gov.eg/MOFGallerySource/English/Reports/monthly/2012/Feb2012/full%20version.pdf"})
+for id_, num, annee, mois, note, url in [
+        ("imf-cr10-94", "10/94", 2010, 4,
+         "Article IV consultation 2010. P. 9, note 3: one-off transactions of the 2008/09 budget outturn.",
+         "https://www.imf.org/external/pubs/ft/scr/2010/cr1094.pdf"),
+        ("imf-cr15-33", "15/33", 2015, 2,
+         "Article IV consultation 2014. Box \"GCC Assistance FY13/14\" (p. 51); table 4 \"Budget Sector "
+         "Operations\" (p. 28); p. 11, note 1 (special deposits of 1991 counted as grants by the authorities).",
+         "https://www.imf.org/external/pubs/ft/scr/2015/cr1533.pdf")]:
+    REFS.append({"id": id_, "type": "report", "title": f"Arab Republic of Egypt: Staff Report for the Article IV Consultation (Country Report No. {num})",
+                 "author": [{"literal": "International Monetary Fund"}],
+                 "issued": {"date-parts": [[annee, mois]]}, "language": "en", "note": note, "URL": url})
+REFS.append({"id": "cbe-msb-2012-07", "type": "report", "title": "Monthly Statistical Bulletin, July 2012",
+             "author": [{"literal": "Central Bank of Egypt"}], "issued": {"date-parts": [[2012, 7]]},
+             "language": "en",
+             "note": "Table 41 \"Domestic Price Indicators\" (PDF p. 70): monthly and year-on-year changes of the "
+                     "urban consumer price index, July 2011-June 2012. Internet Archive copy (15 June 2023).",
+             "URL": "https://www.cbe.org.eg/-/media/project/cbe/listing/monthly-statistical-bulletin/bulletin/july/july-2012_472.pdf"})
 
 SORTIE.write_text(json.dumps(REFS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(REFS), "références →", SORTIE.relative_to(SORTIE.parent.parent))

@@ -5,16 +5,15 @@ budgets », tableau 1 « الصورة الإجمالية » ou articles 1-4 des 
 vérifie les sommes publiées et écrit data/series/budget-realise.csv. Aucune valeur calculée
 n'est écrite, sauf les contrôles affichés.
 
-Avant 2015/16 (pas de compte définitif lu au JO), les exercices 2008/09 et 2010/11-2014/15
+Avant 2015/16 (pas de compte définitif lu au JO), les exercices 2008/09-2014/15
 viennent du البيان المالي, tableau « المصروفات والإيرادات », colonnes « فعلى » (réalisé), en
 millions d'EGP : instantané sources-mena/sources/series/egypte-budget-realise-bayan.csv
 (scripts/egypte_budget_bayan.py de sources-mena), dernière édition qui donne l'exercice. Les
 millions sont convertis en EGP (× 10⁶) ; les sommes sont contrôlées à l'arrondi de la
-publication (0,5 million par valeur en jeu). 2009/10, absent du بيان lu (édition 2011/12 archivée
-en fragments), vient du rapport financier mensuel de février 2012 (tableau 11, « Actuals »,
-préliminaire ; même définition, 2008/09 et 2010/11 identiques au بيان) : instantané
-sources-mena/sources/series/egypte-budget-realise-rapport-mensuel.csv
-(scripts/egypte_rapport_mensuel.py de sources-mena).
+publication (0,5 million par valeur en jeu). 2009/10 vient de l'édition 2011/12 (copie hébergée
+par manshurat.org), identique au tableau 11 du rapport financier mensuel de février 2012 ; ce
+rapport (instantané sources-mena/sources/series/egypte-budget-realise-rapport-mensuel.csv) ne
+sert plus que pour un exercice absent de toutes les éditions du بيان (aucun aujourd'hui).
 
     uv run python scripts/budget_realise.py
 """

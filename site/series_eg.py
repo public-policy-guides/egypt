@@ -148,6 +148,9 @@ def ipc() -> pd.DataFrame:
     que le taux d'inflation d'exercice dans la base actuelle : l'indice est rétropolé en chaînant
     ces taux (I[n-1] = I[n] / (1 + taux[n]/100)) ; colonne `chaine` = True. Contrôle : sur
     2015/16-2024/25, le chaînage des taux publiés reproduit les indices publiés à 0,15 point près.
+    Taux 2008/09-2010/11 : rapport financier mensuel du MoF de février 2012, p.14 (« Consumer Price
+    Inflation in urban areas », d'après CAPMAS) ; seuls 2009/10 et 2010/11 servent au chaînage, sans
+    exercice commun avec les bulletins CAPMAS (raccord en 2011/12).
     """
     d = pd.read_csv(DATA / "ipc-urbain-exercice.csv").set_index("exercice")
     idx = d["indice_2018_19"].copy()
@@ -235,7 +238,8 @@ def impots_postes() -> pd.DataFrame:
     Regroupements (sommes de lignes publiées) : activités = commerciales et industrielles +
     professions + cessions immobilières ; autres impôts sur le revenu = impôts généraux moins
     personnes physiques, sociétés et bons du Trésor (capitaux mobiliers, timbre, solidarité,
-    plus-values, autres).
+    plus-values, autres), plus l'impôt des personnes physiques sur les revenus des capitaux
+    mobiliers (ligne des éditions 2010/11 et 2011/12 : 0 en 2008/09, 35 M en 2009/10).
     """
     p = impots_long().pivot(index="annee", columns="code", values="millions_egp").fillna(0)
     out = pd.DataFrame(index=p.index)
@@ -246,7 +250,7 @@ def impots_postes() -> pd.DataFrame:
     out["is_total"] = p["is_total"]
     out["divers_bons_obligations"] = p["divers_bons_obligations"]
     out["autres_revenu"] = (p["impots_generaux"] - p["ir_pp_total"] - p["is_total"]
-                            - p["divers_bons_obligations"])
+                            - p["divers_bons_obligations"] + p["ir_capitaux_mobiliers"])
     for c in ("tva_biens_total", "services_total", "tableau_total", "douanes", "autres_impots"):
         out[c] = p[c]
     ecart = (out.sum(axis=1) - p["total_impots"]).abs()
@@ -255,62 +259,6 @@ def impots_postes() -> pd.DataFrame:
     out["Total taxes"] = p["total_impots"]
     out.index.name = None
     return out / 1000
-
-
-# 2009/10 : tableau 12-a du rapport financier mensuel de février 2012 (nature GFS), pour les seules
-# lignes qui donnent, en 2008/09 et 2010/11, la même valeur que le tableau du البيان (code البيان :
-# postes du 12-a additionnés). Contrôlé à l'appel par raccord_mensuel().
-RACCORD_MENSUEL = {
-    "tva_biens_locaux": ["tgv_biens_locaux"],
-    "tva_biens_importes": ["tgv_biens_importes"],
-    "tva_biens_total": ["tgv_biens"],
-    "services_total": ["tgv_services"],
-    "tableau_total": ["accises_locales", "accises_importees"],
-    "douanes": ["gfs_impots_commerce_exterieur"],
-    "douanes_ad_valorem_total": ["droits_douane_ad_valorem"],
-    "is_total": ["is_total"],
-    "is_petrole": ["is_egpc"],
-    "is_suez": ["is_canal_suez"],
-    "is_autres_societes": ["is_autres_societes"],
-    "divers_bons_obligations": ["impot_interets_titres_publics"],
-    "total_impots": ["recettes_fiscales"],
-}
-# 2008/09 : le 12-a n'a pas de ligne « bons du Trésor » et range cet impôt (1 053 M) dans « autres
-# sociétés » ; en 2009/10 et 2010/11 il le sépare, comme le البيان. Raccord des sociétés sur 2010/11.
-RACCORD_2010_11_SEULEMENT = {"is_total", "is_autres_societes", "divers_bons_obligations"}
-
-
-def raccord_mensuel() -> pd.DataFrame:
-    """Écarts (millions d'EGP) entre le 12-a du rapport mensuel et le البيان, pour 2008/09 et
-    2010/11 ; échoue au-delà de 2 millions (arrondis)."""
-    m = pd.read_csv(DATA / "impots-rapport-mensuel.csv").pivot(
-        index="annee", columns="poste", values="millions_egp")
-    b = impots_long().pivot(index="annee", columns="code", values="millions_egp")
-    lignes = []
-    for code, postes in RACCORD_MENSUEL.items():
-        for annee in ("2008/09", "2010/11"):
-            if annee == "2008/09" and code in RACCORD_2010_11_SEULEMENT:
-                continue
-            lignes.append({"code": code, "annee": annee, "bayan": b.loc[annee, code],
-                           "mensuel": m.loc[annee, postes].sum()})
-    r = pd.DataFrame(lignes)
-    r["ecart"] = r["mensuel"] - r["bayan"]
-    assert (r["ecart"].abs() <= 2).all(), r[r["ecart"].abs() > 2]
-    return r
-
-
-def impots_2009_10() -> pd.Series:
-    """Recettes fiscales 2009/10 (millions d'EGP) aux codes du البيان, lues au tableau 12-a du
-    rapport financier mensuel de février 2012 (p. 34, colonne « actual, preliminary ») pour les
-    seules lignes raccordées (RACCORD_MENSUEL). Manquent : l'IR des salaires (le 12-a y inclut le
-    timbre sur les salaires), les autres impôts sur le revenu, le détail du tableau (tabac,
-    produits pétroliers) et des services, les autres impôts."""
-    raccord_mensuel()
-    m = pd.read_csv(DATA / "impots-rapport-mensuel.csv")
-    m = m[m["annee"] == "2009/10"].set_index("poste")["millions_egp"]
-    out = pd.Series({code: m[postes].sum() for code, postes in RACCORD_MENSUEL.items()})
-    out["tva"] = out["tva_biens_total"] + out["services_total"] + out["tableau_total"]
-    return out
 
 
 GRANDS_IMPOTS = {
