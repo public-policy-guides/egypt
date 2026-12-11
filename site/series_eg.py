@@ -179,11 +179,13 @@ def exercices_chaines() -> list[str]:
 
 # --- PIB aux prix du marché (CAPMAS, annuaire statistique, d'après le ministère de la Planification)
 def pib() -> pd.Series:
-    """PIB aux prix du marché, milliards d'EGP courants, par exercice (2011/12-2024/25).
+    """PIB aux prix du marché, milliards d'EGP courants, par exercice (2008/09-2024/25).
 
     Valeurs lues : annuaire 2024, tableau 17-2 (2012/13-2022/23) ; annuaire 2021, tableau 18-2
-    (2011/12) ; notes PIB T4 du ministère de la Planification, tableau 3 (2023/24 : 13 903,
-    préliminaire ; 2024/25 : 18 136,3, préliminaire). 2022/23-2024/25 en base 2021/22, les autres
+    (2010/11-2011/12) ; annuaire 2012, tableau 19-1, p.447 du PDF (scan lu à l'image ; 2008/09 :
+    1 042,2, 2009/10 : 1 206,6, base 2006/07 ; 2010/11 y vaut 1 371,8 contre 1 371,1 en base
+    2016/17) ; notes PIB T4 du ministère de la Planification, tableau 3 (2023/24 : 13 903,
+    préliminaire ; 2024/25 : 18 136,3, préliminaire). 2022/23-2024/25 en base 2021/22, 2008/09-2009/10 en base 2006/07, les autres
     en base 2016/17.
     """
     return pd.read_csv(DATA / "pib-prix-marche.csv").set_index("exercice")["pib_md_egp"]

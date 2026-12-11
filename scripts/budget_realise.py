@@ -10,7 +10,11 @@ viennent du البيان المالي, tableau « المصروفات والإي�
 millions d'EGP : instantané sources-mena/sources/series/egypte-budget-realise-bayan.csv
 (scripts/egypte_budget_bayan.py de sources-mena), dernière édition qui donne l'exercice. Les
 millions sont convertis en EGP (× 10⁶) ; les sommes sont contrôlées à l'arrondi de la
-publication (0,5 million par valeur en jeu). 2009/10 manque (édition 2011/12 non lue).
+publication (0,5 million par valeur en jeu). 2009/10, absent du بيان lu (édition 2011/12 archivée
+en fragments), vient du rapport financier mensuel de février 2012 (tableau 11, « Actuals »,
+préliminaire ; même définition, 2008/09 et 2010/11 identiques au بيان) : instantané
+sources-mena/sources/series/egypte-budget-realise-rapport-mensuel.csv
+(scripts/egypte_rapport_mensuel.py de sources-mena).
 
     uv run python scripts/budget_realise.py
 """
@@ -21,6 +25,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 SORTIE = RACINE / "data" / "series" / "budget-realise.csv"
 BAYAN = RACINE.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
+MENSUEL = RACINE.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-rapport-mensuel.csv"
 # poste du بيان → poste de la série
 POSTES_BAYAN = {"recettes_totales": "recettes", "recettes_fiscales": "impots",
                 "depenses_totales": "depenses"}
@@ -79,13 +84,15 @@ POSTES = ["recettes", "impots", "dons", "autres_recettes", "depenses", "salaires
 ECARTS_PUBLIES: dict[str, int] = {}
 
 
-def bayan(premier_jo: str) -> list[dict]:
-    """Exercices antérieurs au premier compte définitif : dernière édition du بيان."""
+def bayan(premier_jo: str, fichier: Path = BAYAN, exclus: frozenset = frozenset()) -> list[dict]:
+    """Exercices antérieurs au premier compte définitif : dernière édition du بيان (ou, pour les
+    exercices absents du بيان, le rapport financier mensuel : fichier=MENSUEL)."""
     obs = {}
-    with BAYAN.open(encoding="utf-8") as f:
+    with fichier.open(encoding="utf-8") as f:
         for r in csv.DictReader(f):
             poste = POSTES_BAYAN.get(r["poste"], r["poste"])
-            if r["annee"] >= premier_jo or poste not in POSTES:
+            r.setdefault("edition", "")
+            if r["annee"] >= premier_jo or r["annee"] in exclus or poste not in POSTES:
                 continue
             cle = (r["annee"], poste)
             if cle not in obs or r["edition"] > obs[cle]["edition"]:
@@ -99,14 +106,23 @@ def bayan(premier_jo: str) -> list[dict]:
         assert abs(m["impots"] + m["dons"] + m["autres_recettes"] - m["recettes"]) <= 2, (ex, "recettes")
         assert abs(sum(m[p] for p in POSTES[5:]) - m["depenses"]) <= 3.5, (ex, "dépenses")
         for p, x in v.items():
-            lignes.append({"exercice": ex, "poste": p, "egp": m[p] * 1_000_000,
-                           "source": f"البيان المالي {x['edition']}, tableau « المصروفات والإيرادات », "
-                                     f"colonne « فعلى », p. {x['page_pdf']} du PDF (millions d'EGP)"})
+            if fichier == MENSUEL:
+                source = (f"ministère des Finances, rapport financier mensuel de février 2012, tableau 11 "
+                          f"(Budget Sector), colonne « Actuals » ({x['statut']}), p. {x['page_pdf']} du PDF "
+                          f"(millions d'EGP)")
+            else:
+                source = (f"البيان المالي {x['edition']}, tableau « المصروفات والإيرادات », "
+                          f"colonne « فعلى », p. {x['page_pdf']} du PDF (millions d'EGP)")
+            lignes.append({"exercice": ex, "poste": p, "egp": m[p] * 1_000_000, "source": source})
     return lignes
 
 
 def main():
     lignes = bayan(min(DONNEES))
+    deja = frozenset(l["exercice"] for l in lignes)
+    # rapport mensuel : seulement les trous dans la plage du بيان (2009/10), pas 2006/07-2007/08
+    lignes += [l for l in bayan(min(DONNEES), MENSUEL, deja) if l["exercice"] > min(deja)]
+    lignes.sort(key=lambda l: l["exercice"])
     for ex, v in DONNEES.items():
         *nombres, source = v
         r, *rec = nombres[:4]

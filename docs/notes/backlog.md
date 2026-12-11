@@ -90,12 +90,17 @@
       prolongés à 2008/09 et 2010/11 (instantané impots-realise.csv recopié de sources-mena ;
       2011/12+ inchangés, écart nul). Références bayan2010, 2012, 2013, 2014 (Wayback). Recoupement
       2015/16 بيان 2017/18 / JO : 0 à 4 M.
-- [ ] Réalisé 2009/10 : manque ; seul le total des impôts (170 494 M) est connu. Fragments
-      archivés de l'édition 2011/12 ouverts le 2026-12-11 (registre sources-mena) : les parties
-      utiles (M-P1-2 à 9) ne sont pas archivées en PDF. Pistes restantes : autres chemins ou
-      domaines du MoF, rapports financiers mensuels, édition 2011/12 hébergée ailleurs.
+- [x] 2026-12-11 (42e session) : réalisé 2009/10 lu dans le rapport financier mensuel de février
+      2012, tableau 11 (sources-mena : scripts/egypte_rapport_mensuel.py, série
+      egypte-budget-realise-rapport-mensuel.csv ; 2008/09 et 2010/11 identiques au بيان) →
+      scripts/budget_realise.py (MENSUEL, trous de la plage du بيان seulement), budget.qmd (texte,
+      source, réf. mof-rapport-mensuel-2012-02).
+- [ ] Détail des impôts 2009/10 (IR, TGV, douanes par administration) : toujours manquant ; le
+      rapport mensuel ne donne que la nature GFS (non raccordable). Pistes : version arabe du
+      rapport mensuel, البيان 2011/12 hébergé ailleurs.
 - [ ] « Autres recettes » 2008/09 (111 299 M) contre 70 928 M en 2010/11 : rupture signalée dans
-      budget.qmd, cause non établie (périmètre ou classement) ; dons 2013/14 (95 856 M) : cause non
+      budget.qmd ; le rapport mensuel la localise (« Miscellaneous Revenues » 40,6 → 20,4 → 10,8 Md),
+      contenu de la ligne non documenté ; dons 2013/14 (95 856 M) : cause non
       documentée dans le tableau lu.
 - [x] 2026-12-11 : impot-revenu.qmd (fig/tbl-it-revenue) et tva.qmd (fig/tbl-vat-revenue)
       prolongés à 2008/09 (بيان 2010/11, p. 139-146) et 2010/11 (بيان 2014/15, p. 130-142) ;
@@ -105,9 +110,19 @@
       (signalé). Texte relu : TGV (loi 11/1991) jusqu'en 2015/16 ; « VAT is the largest tax »
       corrigé (l'IS la dépasse en 2008/09, 2010/11, 2012/13, 2013/14). Ratios au PIB inchangés
       (aucun PIB lu avant 2011/12).
-- [ ] Tabac (tableau de la TGV) : 6,7 Md en 2008/09 → 14,1 Md en 2010/11 ; cause non
-      sourcée, à documenter (juriste) avant de l'expliquer dans tva.qmd.
-- [ ] PIB 2008/09 et 2010/11 (annuaire CAPMAS antérieur) : à lire pour étendre les parts du PIB.
+- [x] 2026-12-11 : tabac 6,7 → 14,1 Md : loi 73/2010 (budget 2010/11), art. 11, barème des
+      cigarettes 40 % du prix + 1,25 EGP/paquet (lu à l'image) → tva.qmd, réf. loi73-2010 ; la
+      part taux / prix / volumes n'est pas ventilée.
+- [ ] Tabac, suite : JO et date de la loi 73/2010 ; loi 114/2008 (barème fixe, art. 8 ; laweg,
+      vue par le juriste seulement) et mesure de juin 2011 (« 49/2011 », texte non ouvert) à
+      vérifier avant de les citer.
+- [x] 2026-12-11 : PIB 2008/09 (1 042,2) et 2009/10 (1 206,6) de l'annuaire CAPMAS 2012, tableau
+      19-1 (scan, base 2006/07), 2010/11 (1 371,1) de l'annuaire 2021 → pib-prix-marche.csv,
+      series_eg.pib() ; tbl-budget-pib et tbl-taxes-pib dès 2008/09 ; textes de budget.qmd,
+      impot-revenu.qmd et tva.qmd ; réf. capmas-annuaire-2012. Ratios recettes/dépenses au PIB
+      identiques à ceux imprimés par le rapport mensuel.
+- [ ] Monnaie constante avant 2011/12 : aucun indice des prix lu (tbl-budget-constants,
+      tbl-taxes-constants restent à 2011/12).
 - [ ] Loi de règlement 2022/23 (introuvable).
 
 ## Subventions (subventions.qmd)

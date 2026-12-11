@@ -74,6 +74,11 @@ REFS = [
     loi("cd2018-19", "Final account law of the State budget, fiscal year 2018/19",
         (2020, 6, 24), "الجريدة الرسمية No. 25 bis (هـ) of 24 June 2020; table 1.",
         "https://mof.gov.eg/ar/financial-data/final-account"),
+    loi("loi73-2010", "Law No. 73 of 2010 on the State budget for fiscal year 2010/11", (2010,),
+        "Art. 11: replaces item 3 of section 5/b of table 1 annexed to the general sales tax law "
+        "(Law No. 11 of 1991): cigarettes, 40 % of the retail price plus 125 piastres per packet of 20; "
+        "water-pipe and other tobaccos, 100 % of the value. Scanned copy on the Ministry of Finance website.",
+        "https://media.mof.gov.eg/mof-prd/qanwn_rbt_almwaznt_aleamt_lldwlt_lleam_almala_2010_2011_fa53000a6a.pdf"),
     loi("loi12-2021", "Law No. 12 of 2021 approving the final account of the State budget, fiscal year 2019/20",
         (2021, 5, 31), "الجريدة الرسمية No. 21 bis (أ) of 31 May 2021; art. 1-2 and table 1."),
     loi("loi28-2022", "Law No. 28 of 2022 approving the final account of the State budget, fiscal year 2020/21",
@@ -406,7 +411,7 @@ for mois, num, url in [
                  "note": "Table \"Urban Egypt (Fiscal years)\", fiscal-year indices and inflation rates (base 2018/19 = 100)"
                          + ("; annex 5 \"Inflation Rates Series\"." if mois == "2025-12" else "."),
                  "URL": url})
-for annee, tab in [(2021, "18-2"), (2024, "17-2")]:
+for annee, tab in [(2012, "19-1"), (2021, "18-2"), (2024, "17-2")]:
     REFS.append({"id": f"capmas-annuaire-{annee}", "type": "report",
                  "title": f"الكتاب الإحصائي السنوي {annee} (statistical yearbook {annee})",
                  "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[annee]]},
@@ -440,6 +445,13 @@ for debut, stamp, chemin in [
                     debut, "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of "
                     "tax revenue. Internet Archive copy of the Ministry of Finance website.",
                     f"https://web.archive.org/web/{stamp}/http://www.mof.gov.eg/MOFGallerySource/Arabic/{chemin}"))
+REFS.append({"id": "mof-rapport-mensuel-2012-02", "type": "report",
+             "title": "The Financial Monthly Report, February 2012",
+             "author": [{"literal": "Ministry of Finance (Egypt)"}], "issued": {"date-parts": [[2012, 2]]},
+             "language": "en",
+             "note": "Table 11 \"Budget Sector: Summary of Main Budget Operations\", actual columns 2006/07-2010/11 "
+                     "(2009/10 preliminary) (PDF p. 32). Internet Archive copy of the Ministry of Finance website.",
+             "URL": "https://web.archive.org/web/20120416235344/http://www.mof.gov.eg/MOFGallerySource/English/Reports/monthly/2012/Feb2012/full%20version.pdf"})
 
 SORTIE.write_text(json.dumps(REFS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(REFS), "références →", SORTIE.relative_to(SORTIE.parent.parent))

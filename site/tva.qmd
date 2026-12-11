@@ -85,13 +85,16 @@ into goods, goods of the table and services, under the same headings.
 - **VAT is the largest tax**: 36 % of all taxes in 2024/25, after a peak of 42 % in 2017/18 and
   2018/19, the first two years at 14 %. The sales tax weighed 30-35 % from 2008/09 to 2015/16,
   less than the corporate profits tax in 2008/09, 2010/11, 2012/13 and 2013/14 (40 % of all
-  taxes in 2008/09, against 31 %); it has come first every year since 2014/15. 4.3 % of GDP in 2011/12 and 2014/15, 4.4 % in 2024/25 (no GDP is read before
-  2011/12).
+  taxes in 2008/09, against 31 %); it has come first every year since 2014/15. 4.9 % of GDP in 2008/09, 4.7 % in 2010/11, 4.3 % in 2011/12 and 2014/15, 4.4 % in
+  2024/25.
 - **The table weighs less and less since 2017/18**: 28 % of the sales tax in 2008/09, 36 % in
   2010/11 and 2011/12, 38 % in 2014/15, 40 % in
   2017/18, 21 % in 2024/25. Tobacco brings in 94 billion EGP in 2024/25; petroleum products 26 billion, after a
   peak of 57 billion in 2021/22. Tobacco doubles between 2008/09 and 2010/11, from 6.7 to 14.1
-  billion EGP.
+  billion EGP. The 2010/11 budget law (Law No. 73 of 2010, art. 11) replaced the per-packet
+  amounts of the table for cigarettes by 40 % of the retail price plus 1.25 EGP per packet of 20
+  (100 % of the value for water-pipe and other tobaccos) [@loi73-2010]; the documents read do not
+  split the increase between this change, prices and volumes.
 - **Imports carry the tax on goods**: in 2024/25, 348 billion EGP of VAT on imported goods, 165
   billion on local goods.
 - **Customs duties** bring in 111 billion EGP in 2024/25, 5 % of all taxes, against 9 % in

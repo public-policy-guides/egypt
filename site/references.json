@@ -49,6 +49,21 @@
   "URL": "https://mof.gov.eg/ar/financial-data/final-account"
  },
  {
+  "id": "loi73-2010",
+  "type": "legislation",
+  "title": "Law No. 73 of 2010 on the State budget for fiscal year 2010/11",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "note": "Art. 11: replaces item 3 of section 5/b of table 1 annexed to the general sales tax law (Law No. 11 of 1991): cigarettes, 40 % of the retail price plus 125 piastres per packet of 20; water-pipe and other tobaccos, 100 % of the value. Scanned copy on the Ministry of Finance website.",
+  "URL": "https://media.mof.gov.eg/mof-prd/qanwn_rbt_almwaznt_aleamt_lldwlt_lleam_almala_2010_2011_fa53000a6a.pdf"
+ },
+ {
   "id": "loi12-2021",
   "type": "legislation",
   "title": "Law No. 12 of 2021 approving the final account of the State budget, fiscal year 2019/20",
@@ -2083,6 +2098,26 @@
   "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2025"
  },
  {
+  "id": "capmas-annuaire-2012",
+  "type": "report",
+  "title": "الكتاب الإحصائي السنوي 2012 (statistical yearbook 2012)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "National accounts chapter, table 19-1 \"الموارد والاستخدامات الكلية للاقتصاد المصري\" (GDP at market prices, current prices), based on the Ministry of Planning.",
+  "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=166&Year=2012"
+ },
+ {
   "id": "capmas-annuaire-2021",
   "type": "report",
   "title": "الكتاب الإحصائي السنوي 2021 (statistical yearbook 2021)",
@@ -2481,5 +2516,26 @@
   "language": "ar",
   "note": "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of tax revenue. Internet Archive copy of the Ministry of Finance website.",
   "URL": "https://web.archive.org/web/20140801084215/http://www.mof.gov.eg/MOFGallerySource/Arabic/budget2014-2015/Financial_statement14-15.pdf"
+ },
+ {
+  "id": "mof-rapport-mensuel-2012-02",
+  "type": "report",
+  "title": "The Financial Monthly Report, February 2012",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     2
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Table 11 \"Budget Sector: Summary of Main Budget Operations\", actual columns 2006/07-2010/11 (2009/10 preliminary) (PDF p. 32). Internet Archive copy of the Ministry of Finance website.",
+  "URL": "https://web.archive.org/web/20120416235344/http://www.mof.gov.eg/MOFGallerySource/English/Reports/monthly/2012/Feb2012/full%20version.pdf"
  }
 ]
