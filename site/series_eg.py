@@ -213,7 +213,10 @@ POSTES_IMPOTS = {
 
 def impots_long() -> pd.DataFrame:
     """Recettes fiscales réalisées, millions d'EGP : pour chaque exercice et chaque poste, la
-    dernière édition qui le donne (l'édition 2025/26 n'a ni TVA ni douanes lisibles)."""
+    dernière édition qui le donne. L'édition 2025/26 (exercices 2021/22 à 2023/24) donne tous les
+    tableaux, TVA et douanes compris, certaines pages transcrites depuis l'image (colonne
+    « lecture ») ; les postes qu'elle omet (ligne fusionnée terrains + bâtiments, total ad valorem
+    des douanes) restent pris dans l'édition antérieure."""
     d = pd.read_csv(DATA / "impots-realise.csv")
     d = d[(d["tableau"] != "synthese") | d["code"].isin(["autres_impots", "total_impots"])]
     # « autres impôts » : le tableau détaillé prime sur la synthèse pour les exercices qu'il couvre

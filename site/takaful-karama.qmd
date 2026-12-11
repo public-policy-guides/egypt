@@ -74,8 +74,35 @@ facsimile) [@dec540-2015]; 2022/23 to 2024/25: البيان المالي [@bayan
 The supplement per pupil applies to three children at most (2015, 2022/23); Karāma is paid to
 three persons at most per household.
 
-<!-- TODO (juriste) : décisions de revalorisation 2016-2024, aucune lue au journal ; la
-modification d'août 2023 (Takāful 406,25, Karāma 562,50 EGP) n'est qu'annoncée par la presse. -->
+The legal acts behind these increases are poorly documented. Only one has been identified: a
+Prime Minister's decision amending decision No. 540, published in the *Gazette* of 3 August 2023,
+whose number has not been found. According to the press, it set the Takāful basic amount at
+406.25 EGP per household, Karāma at 562.50 EGP for persons aged 65 or over and persons with a
+disability unable to work, and 437.50 EGP for orphans and for divorced, widowed or abandoned women
+without children. It also set the supplements at 75 EGP per child under 6, 100, 125 and 175 EGP per
+primary, preparatory and secondary school pupil, and 200 EGP per university student
+[@alsolta-tk-2023-08]. This is the 25 % increase decided in March 2023 by the President. The
+programme's completion report gives the same amounts (406, 562, 437) for March 2023
+[@worldbank-icr2024, p. 84].
+
+Three further increases followed, each announced as a presidential directive without a published
+act being found:
+
+- +15 % from October 2023 (the ministry put the cumulative increase for the year at 40 %)
+  [@youm7-tk-2023-10];
+- +15 % from March 2024 [@dostor-tk-2024-03];
+- +25 % from April 2025, announced by the Minister of Finance as permanent [@amay-tk-2025-04].
+
+For October 2023, the completion report gives 450 EGP for Takāful and 615 EGP for Karāma, which
+is less than 15 %. The press gives 646.88 EGP for Karāma, that is 562.50 × 1.15, then 743.91 EGP
+from March 2024. The amounts in the financial statement (530 in 2023/24, 736 in 2024/25 for
+Takāful) match neither series: they seem to start from a basic amount of 425 EGP that appears in
+no legal text that has been read.
+
+<!-- TODO (juriste) : numéro et n° de JO de la décision PM du 3/8/2023 ; hausse de 2016 (conseil
+des ministres n° 75, cabinet.gov.eg/News/Details/5961, annoncée) et origine du 425 du بيان ;
+actes d'octobre 2023, mars 2024 et avril 2025 introuvables ; écart ICR (450/615) / presse
+(646,88). -->
 
 Since April 2025, the schedule has been broken down into components that add up per household
 (financial statement 2025/26, repeated in 2026/27 [@bayan2025; @bayan2026]):
@@ -94,9 +121,19 @@ likely corresponds to the preservation of acquired rights (2025 law, art. 4 of t
 law) alongside the two-child ceiling of the new law; it remains to be confirmed by the
 implementing regulations.
 
-<!-- TODO (juriste) : règlement d'application de la loi 12/2025 (décision du ministre de la
-Solidarité n° 522 de 2026, الوقائع المصرية n° 138 تابع (ب) du 28/6/2026, annoncé par la presse),
-décret des montants (art. 14), base juridique de la hausse d'avril 2025. -->
+The implementing regulations of the 2025 law were issued by decision No. 522 of 2026 of the
+Ministry of Social Solidarity (*Waqā'i'* No. 138 تابع (ب) of 28 June 2026), in force the day after
+its publication. They repeal the regulations of the 2010 law (decision No. 451 of 2010)
+[@amay-reglement-2026; @veto-reglement-2026]. According to the press reproductions, they set no
+amount in EGP and no poverty line in figures. Eligibility is measured by a proxy-means test
+(المعادلة الاختبارية) built with the statistical office (CAPMAS), whose details are set by
+ministerial decision. No decree of the Prime Minister setting the amounts under art. 14 has been
+found.
+
+<!-- TODO (juriste) : texte intégral du règlement 522/2026 (fac-similé, ou vetogate 5685189
+« النص الكامل », non ouvert) : sens de « أيهما أصغر », barème 584/648 ; décret PM des
+montants (art. 14) ; décision ministérielle de la formule d'éligibilité ; numérotation des
+articles de la loi 12/2025 (art. 8-9 au JO, 9-10 dans la presse de 2026). -->
 
 ## The 2025 social security law
 

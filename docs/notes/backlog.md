@@ -45,7 +45,7 @@
       texte) ; الشريحة الأولى « معفاة من الضريبة » et خصم من الضريبة المستحقة (loi 82/2017, JO 24
       مكرر (ج), p. 12, image). Les « classes » n'ont pas de nom dans 26/2020 (en-têtes de colonnes
       « صافى الدخل الذى يتجاوز … ») : pas de synonyme arabe.
-- [x] 2026-12-11 ter : 3 termes des cotisations (pension complémentaire, assurance santé
+- [x] 2026-12-10 ter : 3 termes des cotisations (pension complémentaire, assurance santé
       universelle, ticket modérateur ; 15 entrées), liés dans cotisations.qmd. Synonymes arabes :
       seulement ceux lus dans la page (pas de terme arabe relevé pour le ticket modérateur, tableau 3
       de 2/2018 à relire).
@@ -94,6 +94,8 @@
       تابع du 4/7/2019), 1553/2019 (butane) : lus en transcription laweg.net seulement (prix au
       registre, non publiés) ; 1558/2019 (extension du mécanisme) : reproduction mohamah.net
       douteuse ; hausses postérieures à 2019 (comité de tarification) non relevées.
+      **Lacune (2026-12-11)** : navigateur de l'humain indisponible ; fac-similés hors de portée.
+      Garder les transcriptions laweg.net, signalées comme telles.
 - [x] 2026-12-08 : `tbl-carburants` prolongé à 2026 : décisions du ministre du Pétrole lues sur
       fac-similé des Waqa'i (dépôt SIS) 315/2023, 282/2024, 1595/2024, 1760/2024, 244/2026 ;
       communiqués du comité du 13/7/2022 et du 1/3/2023 ; 7 références (`decp*`, `mop-comite-*`) ;
@@ -102,9 +104,30 @@
       (5/7/2019, 10/4/2020, 23/7/2021, 8/10/2021, 4/2/2022, 15/4/2022, 3/11/2023, 11/4/2025,
       17/10/2025) et la chronologie « ذاكرة البترول » (baisse d'octobre 2019) ; 10 références
       `mop-*` ; texte « Fuels, 2014-2026 » ; registre sources-mena.
-- [ ] Carburants, suite : décisions 505/2019, 139, 339 et 581/2022, 140 et 1269/2023, 166 et
-      2047/2025 (visas de 1760/2024 et 244/2026 ; absentes du dépôt SIS) : fac-similés à ouvrir au
-      navigateur (aussi 2807/2016, 1552/2019, 1558/2019) ; 1595/2024 : le JO imprime « صدر فى 2023/7/24 » (coquille).
+- [x] 2026-12-10 : 2047/2025 lue en texte officiel sur alamiria.com (Imprimerie nationale, page
+      TashTxt publique) : essence 80 = 1775 → ligne d'octobre 2025 de `tbl-carburants` passée au
+      numéro de décision, note (f) réécrite, référence `decp2047-2025`.
+- [x] 2026-12-11 : 139, 339, 581/2022, 140, 1269/2023, 166/2025 trouvées en reproduction de presse
+      (texte officiel non ouvert ; pages alamiria non trouvées par moteur) : prix identiques à
+      `tbl-carburants` ; note (g) et 6 références de presse (`youm7-decp*`, `amay-decp*`,
+      `almasdar-decp*`). 505/2019 = membres du comité (pas de prix ; texte non trouvé).
+- [ ] Carburants, reste : textes officiels (pages alamiria TashTxt) de 139, 339, 581/2022, 140/2023
+      (dates des Waqa'i 2022 : presse 4/2 et 15/4, DSpace 3/2 et 14/4) — Wayback épuisé le
+      2026-12-11 (pas d'instantané de l'accueil le jour de parution) ; reste : recherche dans le
+      navigateur de l'humain (alamiria, manshurat), liste dans en-attente « 34e session, suite ».
+      **Lacune (2026-12-11)** : l'humain ne peut pas faire cette recherche ; piste navigateur close.
+      139, 339, 581/2022 et 140/2023 restent sourcées par la presse seulement (note (g)).
+      Fait le 2026-12-11 : 1269/2023 et 166/2025 lues sur alamiria (Wayback), prix identiques ;
+      note (g) et texte « Fuels » citent désormais le texte officiel (`decp1269-2023`,
+      `decp166-2025`, URL Wayback), références de presse `amay-decp1269-2023` et
+      `almasdar-decp166-2025` retirées ; 1483 et 1680/2021 : articles manshurat capturés
+      (presse, 675/800/900 et 700/825/925). 2807/2016, 1552/2019, 1558/2019 (transcriptions laweg
+      seulement ; 1558 : « annuelle » contre trimestrielle ; hors de portée de Wayback) ; décision de la baisse d'octobre 2019 (absente
+      du tableau) ; 1595/2024 : le JO imprime « صدر فى 2023/7/24 » (coquille).
+- [x] 2026-12-11 : recettes : instantané `data/series/impots-realise.csv` régénéré depuis
+      sources-mena (+93 lignes de l'édition 2025/26 pour 2021/22, aucune valeur existante
+      modifiée ; contrôles d'`impots_postes`, `impots_grands`, `impots_autres` passés) ; docstring
+      d'`impots_long` corrigée ; budget, impot-revenu, tva recalculés (chiffres inchangés).
 - [x] 2026-12-08 : électricité : rupture « Électricité, 2014-2024 » et tableau `tbl-electricite`
       (grilles domestiques 2014/15-2021/22 lues sur fac-similés diffusés par EgyptERA : décret PM
       1257/2014 « graduelle sur cinq ans », 2259/2015, décision du 8/8/2016, 312/2017, 157/2018,
@@ -117,6 +140,9 @@
       doute la décision 217/2024 (sommaire des Waqa'i n° 194 du 4/9/2024, catalogue MELES ; texte
       non lu, à confirmer). Janvier 2024 et 2026 : rien d'électrique au sommaire des Waqa'i
       correspondantes (n° 17 du 21/1/2024, n° 168 du 4/8/2026) — non trouvé, pas « absent ».
+- [x] 2026-12-10 : piste 217/2024 réfutée (texte lu sur alamiria.com, Wayback du 4/9/2024 :
+      nomination à la Société holding d'électricité, pas une grille). EgyptERA, au 10/12/2026,
+      présente encore la grille d'avril 2026 comme en vigueur, sans page pour août 2026.
 - [ ] Électricité, suite : numéros des décisions de janvier 2024, août 2024, avril et août 2026
       (introuvables sur EgyptERA le 2026-12-08 ; absentes aussi des Waqa'i de 2024 indexées par le
       dépôt SIS mediadr.sis.gov.eg, fouillé le 2026-12-08 ; communiqués officiels du 17/8/2023, du
@@ -125,6 +151,33 @@
       24/1/2023), connus par la presse seulement ; grilles 2026 (presse) non publiées ; dates d'effet
       2017/18-2019/20 (articles à relire) ; art. 4 de la loi 87/2015 (lu par OCR) ; grilles
       commerciales et industrielles non reprises.
+      2026-12-10 : dépôt SIS relevé en entier (Waqa'i de 2022 à mai 2026) : aucune décision tarifaire
+      ministérielle en janvier 2024, août 2024 ni avril 2026 ; août 2026 hors couverture. Suite :
+      navigateur de l'humain (laalaws/eastlaws, MELES) ou Brave rechargé (voir sources-mena,
+      registre « Second constat du 2026-12-10 »).
+      2026-12-10 (29e session) : page EgyptERA d'avril 2026 relue (Wayback 31/5/2026) ; ligne « from
+      April 2026 » ajoutée à `tbl-electricite` (réf. `egyptera-tarif-2026-04`). Écart à lever : la
+      page applique 258 pt au-delà de 1000 kWh, le communiqué du 4/4/2026 dit « inchangé jusqu'à
+      2000 kWh » (note (f) du tableau).
+      2026-12-11 (30e session, suite) : [x] numéros 2024 trouvés : 342/2023 (31/12/2023, grille
+      du 1/1/2024 au 30/6/2024, prolongée en juillet) et 146/2024 (18/8/2024, à partir d'août 2024),
+      d'après le rapport annuel 2023/24 de l'EEHC (réf. `eehc-ra-2024`, p. 93) ; reportés dans
+      `tbl-electricite` (note (g)), rendu OK. Restent : textes de 342/2023 et 146/2024 (numéro de
+      Waqa'i inconnu), numéros d'avril et d'août 2026, écart de seuil 1000/2000 kWh.
+      2026-12-11 (31e session) : seuil — Youm7 (4/4/2026) décrit 8 tranches (223 jusqu'à 2000 kWh,
+      258 au-delà) mais Youm7 et Al-Masry Al-Youm d'août 2026 donnent « plus de 1000 kWh : 289 au lieu
+      de 258 » : la grille appliquée suit EgyptERA (1000 kWh) ; à dire dans la note (f) si l'humain
+      l'accepte (presse, source secondaire). Grille d'août 2026 (presse concordante, captures dans
+      sources-mena/corpus/egypte) : 68 / 87 / 100 / 173 / 218 / 235 / 289. [x] Sur accord de l'humain :
+      ligne « from August 2026 » (note (h), réf. `youm7-elec-2026-08`, `amay-elec-2026-08`), note (f)
+      précisée (la presse d'août confirme 1000 kWh), paragraphe ajusté ; rendu OK. Pas d'accès MELES
+      (humain, 2026-12-11) : piste close. Numéros de 2026 toujours introuvables.
+      2026-12-11 (30e session) : titres des textes alamiria.com archivés par Wayback (accueils de
+      déc. 2023-fév. 2024, juil.-sept. 2024, fin mars 2026 ; 371 pages TashTxt de mars-mai et
+      juil.-sept. 2026) : aucune décision tarifaire du ministre (registre sources-mena, « Constat du
+      2026-12-11 »). Pistes automatiques épuisées : il faut le navigateur de l'humain ou Brave.
+      **Lacune (2026-12-11)** : navigateur de l'humain indisponible ; 342/2023 et 146/2024 et les
+      grilles 2026 restent non lues en texte officiel.
 - [ ] Décomposition de la ligne « contributions aux caisses de retraite » vs versement de
       l'art. 111.
 - [x] 2026-12-08 : EGP constants (voir Budget).
@@ -132,11 +185,26 @@
 ## Takāful et Karāma (takaful-karama.qmd)
 - [x] 2026-12-08 : décision 540/2015 lue sur fac-similé (الجريدة الرسمية n° 10 مكرر (د) du
       11/3/2015, et non الوقائع المصرية) : montants 2015 confirmés, page et référence corrigées.
-- [ ] Revalorisations 2016-2024 : textes non lus ; modification d'août 2023 (Takāful 406,25,
-      Karāma 562,50 EGP) annoncée par la presse, numéro à relever ; pistes : moss.gov.eg, laweg.net.
-- [ ] Règlement d'application de la loi 12/2025 (décision 522/2026, n° 138 تابع (ب) du 28/6/2026),
-      décret des montants (art. 14), base juridique de la hausse d'avril 2025 ; sens de
-      « أيهما أصغر ».
+- [x] 2026-12-11 : revalorisations 2023-2025 décrites dans takaful-karama.qmd (après tbl-montants) :
+      décision PM publiée au JO du 3/8/2023 (406,25 / 562,50 / 437,50 ; suppléments 75, 100, 125,
+      175, 200), lue sur alsolta.net/261782, et confirmée par l'ICR BM (p. 84 imprimée = p. 88 du PDF, tableau 2 :
+      325→406→450 ; 450→562→615) ; +15 % oct. 2023 (youm7 6350913), +15 % mars 2024 (dostor
+      4645428), +25 % avril 2025 (almasryalyoum 3424336). Références ajoutées à references.py.
+- [ ] Revalorisations, reste : numéro et n° de JO de la décision PM du 3/8/2023 (pistes : laweg.net,
+      manshurat.org, alamiria TashTxt) ; hausse de 2016 (conseil des ministres n° 75,
+      cabinet.gov.eg/News/Details/5961, annoncée, inaccessible par curl) ; origine de la base 425 du
+      بيان (530, 736 incohérents avec 406,25/450) ; écart ICR 615 / presse 646,88 ; actes
+      d'oct. 2023, mars 2024, avril 2025 et hausse de 2022 introuvables ; pension ضمان sans acte.
+      **Lacune (2026-12-11)** : numéro de la décision du 3/8/2023 non fourni par l'humain (ne peut
+      pas répondre) ; recherche web : presse seulement. Laisser « number not found » dans le texte.
+- [x] 2026-12-11 : règlement 522/2026 décrit (abroge 451/2010, en vigueur le lendemain de la
+      publication, formule d'éligibilité sans seuil chiffré) d'après almasryalyoum 4303568 et
+      vetogate 5683238 (ouverts).
+- [ ] Règlement 522/2026, reste : texte intégral (fac-similé ; vetogate 5685189 « النص الكامل »
+      non ouvert) ; sens de « أيهما أصغر » et barème 584/648 ; décret PM des montants (art. 14),
+      introuvable ; base juridique de la hausse d'avril 2025 (annonce seule) ; décision ministérielle
+      de la formule d'éligibilité ; numérotation de la loi 12/2025 (art. 8-9 au JO n° 14, 9-10
+      dans vetogate 5685707 de 2026 : loi modificative ?).
 - [ ] Ligne Takāful-Karāma propre dans le budget (compte définitif détaillé, budget-programme) ;
       écarts versements CAPMAS / transferts audités (0,5 à 2,6 Md).
 - [ ] Colonnes CAPMAS 2016/17-2018/19 : exercice présumé (bulletins 2017-2019 à relire).
@@ -179,7 +247,7 @@
 - [ ] Fac-similés à trouver (publiés sur copie, voir `introuvables.md`) : IR 7/2024,
       8/2024 (barème d'origine de 91/2005 : trouvé le 2026-12-10, voir ci-dessous). Pistes : pages 20+
       de la liste des lois du MF, cc.gov.eg, laweg.net, numéro 7 مكرر (أ) de 2024 auprès d'Amiriya.
-- [x] 2026-12-11 : rendement par impôt — série `data/series/impots-realise.csv` (instantané de
+- [x] 2026-12-10 : rendement par impôt — série `data/series/impots-realise.csv` (instantané de
       sources-mena `egypte-impots-realise.csv`, script `egypte_impots.py`, registre « Égypte —
       recettes fiscales réalisées par impôt », `verifie`) : tableaux d'impôts du البيان المالي,
       éditions 2018/19-2026/27, réalisé 2014/15-2024/25 ; total = lois de règlement au million.
@@ -188,9 +256,9 @@
       `cotisations.qmd` : contribution du Trésor au chapitre 4 (réalisé) et décomposition de
       l'annuité de l'art. 111 publiée pour le projet 2026/27 (169 211 M au ch. 4 sur 254 232 M).
 - [ ] Recettes de cotisations de la NOSI (comptes de l'Autorité, hors budget) et de l'assurance
-      santé universelle : aucune source au corpus ; recherche web impossible le 2026-12-11
+      santé universelle : aucune source au corpus ; recherche web impossible le 2026-12-10
       (crédit Brave épuisé). Part de l'annuité art. 111 réglée en obligations, par exercice.
-      2026-12-11 (DuckDuckGo) : comptes de la NOSI non publiés, seulement la presse (voir
+      2026-12-10 (DuckDuckGo) : comptes de la NOSI non publiés, seulement la presse (voir
       `introuvables.md`) ; rien de publiable.
 - [x] Impôts : réalisé 2011/12-2013/14 (éditions 2015/16 et 2017/18 du البيان المالي) : fait le
       2026-12-10 (série sources-mena 1 539 obs., registre verifie) ; figures, tableaux et prose de
@@ -198,8 +266,8 @@
 - [x] Impôts : tableau « الضرائب الأخرى » au détail, % du PIB et monnaie constante : fait le
       2026-12-10 — budget.qmd § sec-budget-taxes (tbl-taxes, tbl-taxes-constants, tbl-taxes-pib,
       tbl-other-taxes), series_eg.impots_grands / impots_autres.
-- [ ] Impôts : TVA, douanes et autres impôts de l'édition 2025/26 (glyphes vectoriels, non lus —
-      années couvertes par 2024/25 et 2026/27) ; lois de règlement 2011/12-2014/15 pour recouper
+- [ ] Impôts : (TVA, douanes et autres impôts de l'édition 2025/26 : transcrits depuis l'image
+      dans sources-mena, versés le 2026-12-11) ; lois de règlement 2011/12-2014/15 pour recouper
       les totaux (aujourd'hui recoupés par le tableau d'évolution de l'édition 2017/18).
 - [ ] Socle : `socle-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
       `site/*.qmd`) — à corriger dans le socle.
@@ -259,7 +327,7 @@
       500 000 ; règlement 66/2017 (capturé le 2026-12-15, non lu : déduction, remboursement) et ses
       modifications : arrêtés 329/2017 (délais de déclaration, capturé), 24/2023, 417/2025 (lu le
       2026-12-15) ; arrêtés 418 et 420/2025 (contrats de construction, procédures).
-- [x] 2026-12-11 (point 5) : règlement 2437/2021 art. 57, 59-60, 132-133 lus (couche texte) :
+- [x] 2026-12-10 (point 5) : règlement 2437/2021 art. 57, 59-60, 132-133 lus (couche texte) :
       accidents du travail 0,5-1 % selon le risque **sans barème publié**, taux réduit de moitié
       (secteur public, employeurs autorisés) ; hausse d'un point « tous les sept ans à compter du
       1/1/2020 » ; pension complémentaire facultative 10 %. Loi 2/2018 : loi d'émission art. 1, 3, 5

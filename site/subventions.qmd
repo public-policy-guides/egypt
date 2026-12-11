@@ -67,8 +67,10 @@ Three of these breaks have a dated legal text:
   piastres in October 2019 and again in April 2020 [@mop-chronologie; @mop-comite-2020-04], stay
   unchanged through 2020 and early 2021, rise by 50 piastres in July 2021, then by 25 piastres at
   each quarterly revision up to April 2022 [@mop-comite-2022-04]. A further increase follows on 3 November 2023 [@mop-comite-2023-11]. The
-  two decisions of 2025 (No. 166 and No. 2047), cited in the preambles of that of March 2026, are
-  known from the statements announcing them [@mop-comite-2025-04; @mop-2025-10]. A litre of gasoline 92 goes from 6.75 EGP in June 2018 to 22.25 EGP in March
+  two decisions of 2025 (No. 166 and No. 2047) are cited in the preambles of that of March 2026.
+  The first is known from the statement announcing it [@mop-comite-2025-04] and from its text
+  published by the Government Printing Office [@decp166-2025]; the text of the
+  second is published by the Government Printing Office [@decp2047-2025]. A litre of gasoline 92 goes from 6.75 EGP in June 2018 to 22.25 EGP in March
   2026.
 - **Electricity, 2014-2026**: Prime Minister's decision No. 1257 of 2014 (*Gazette* No. 29 تابع
   of 17 July 2014) raises electricity selling prices "gradually, over five years", on 1 July of
@@ -85,8 +87,10 @@ Three of these breaks have a dated legal text:
   then in August 2024; the regulator publishes them on its website without giving the number of
   the corresponding decisions [@egyptera-tarif-2024]. In 2026, the ministry announces two
   increases without publishing the schedule: in April, prices are kept unchanged up to 2000 kWh
-  a month and raised by 16 % on average above that [@moere-2026-04]; in August, the first bracket
-  is kept unchanged and the other residential brackets rise by 12 % on average [@moere-2026-08].
+  a month and raised by 16 % on average above that [@moere-2026-04] (the regulator's schedule,
+  however, raises the bracket above 1000 kWh, as the press confirms in August, @tbl-electricite);
+  in August, the first bracket is kept unchanged and the other residential brackets rise by 12 %
+  on average [@moere-2026-08]; the schedule is known only from the press.
   According to this last statement, users pay 25 % of the cost of their bill at 50 kWh a month,
   42 % at 200 kWh and the whole of it at 2000 kWh; the State bears 100 billion EGP of it a year.
   The electricity subsidy in the budget is zero from 2019/20 to 2021/22.
@@ -107,31 +111,39 @@ Three of these breaks have a dated legal text:
 | committee statement of 10/4/2020 (b) [@mop-comite-2020-04] | 11/4/2020 | 625 | 750 | 850 | 675 (c) | 675 (c) |
 | committee statement of 23/7/2021 (b) [@mop-comite-2021-07] | 23/7/2021 | 675 | 800 | 900 | – | 675 (c) |
 | committee statement of 8/10/2021 (b) [@mop-comite-2021-10] | 8/10/2021 | 700 | 825 | 925 | – | 675 (c) |
-| committee statement of 4/2/2022 (b) [@mop-comite-2022-02] | 4/2/2022 | 725 | 850 | 950 | – | 675 (c) |
-| committee statement of 15/4/2022 (b) [@mop-comite-2022-04] | 15/4/2022 | 750 | 875 | 975 | – | 675 (c) |
-| committee statement of 13/7/2022 (b) [@mop-comite-2022-07] | 13/7/2022 | 800 | 925 | 1075 | 725 | 725 |
-| committee statement of 1/3/2023 (b) [@mop-comite-2023-03] | 2/3/2023 | 875 | 1025 | 1150 | – | 725 (c) |
+| committee statement of 4/2/2022 (b, g) [@mop-comite-2022-02] | 4/2/2022 | 725 | 850 | 950 | – | 675 (c) |
+| committee statement of 15/4/2022 (b, g) [@mop-comite-2022-04] | 15/4/2022 | 750 | 875 | 975 | – | 675 (c) |
+| committee statement of 13/7/2022 (b, g) [@mop-comite-2022-07] | 13/7/2022 | 800 | 925 | 1075 | 725 | 725 |
+| committee statement of 1/3/2023 (b, g) [@mop-comite-2023-03] | 2/3/2023 | 875 | 1025 | 1150 | – | 725 (c) |
 | No. 315 of 2023 (*Waqā'i'* No. 98 تابع (د) of 3/5/2023) [@decp315-2023] | 4/5/2023 | (d) | (d) | (d) | 825 | 825 |
-| committee statement of 3/11/2023 (b) [@mop-comite-2023-11] | 3/11/2023 | 1000 | 1150 | 1250 | – | 825 (c) |
+| committee statement of 3/11/2023 (b, g) [@mop-comite-2023-11] | 3/11/2023 | 1000 | 1150 | 1250 | – | 825 (c) |
 | No. 282 of 2024 (*Waqā'i'* No. 68 تابع (أ) of 21/3/2024) [@decp282-2024] | 22/3/2024 | 1100 | 1250 | 1350 | 1000 | 1000 |
 | No. 1595 of 2024 (*Waqā'i'* No. 159 تابع (أ) of 24/7/2024) [@decp1595-2024] | 25/7/2024 | 1225 | 1375 | 1500 | 1150 | 1150 |
 | No. 1760 of 2024 (*Waqā'i'* No. 229 تابع of 17/10/2024) [@decp1760-2024] | 18/10/2024 | 1375 | 1525 | 1700 | 1350 | 1350 |
-| committee statement of 11/4/2025 (b) [@mop-comite-2025-04] | 11/4/2025 | 1575 | 1725 | 1900 | 1550 | 1550 |
-| ministry statement of 17/10/2025 (b) [@mop-2025-10] | 17/10/2025 | (f) | 1925 | 2100 | – | 1750 |
+| committee statement of 11/4/2025 (b, g) [@mop-comite-2025-04] | 11/4/2025 | 1575 | 1725 | 1900 | 1550 | 1550 |
+| No. 2047 of 2025 (signed 16/10/2025) (f) [@decp2047-2025] | 17/10/2025 | 1775 | 1925 | 2100 | 1750 | 1750 |
 | No. 244 of 2026 (*Waqā'i'* No. 57 تابع of 10/3/2026) [@decp244-2026] | 10/3/2026 | 2075 | 2225 | 2400 | 2050 | 2050 |
 
 Decisions of the Prime Minister until 2018, of the Minister of Petroleum thereafter. – : price
 not given by the statement. (a) The 2017 decision does not
 set the price of gasoline 95. (b) Prices announced by the automatic pricing committee (Ministry of
-Petroleum), without a decision number. The statement of 22/10/2022 keeps these prices unchanged.
+Petroleum); the statement gives no decision number. The statement of 22/10/2022 keeps these prices unchanged.
 (c) Price kept unchanged by the committee (April 2020: "other prices unchanged"). (d) Gasoline prices
 unchanged, according to the committee statement of 4/5/2023. Diesel: same price for power plants,
 filling stations and other users. Prices include taxes (sales tax in 2014, VAT thereafter),
 except gasoline 80, for which the texts do not say. (e) Increase approved by the Council of
-Ministers (Prime Minister's decision No. 1552 of 2019). (f) The statement gives "17.7" EGP, a
-probable misprint.
+Ministers (Prime Minister's decision No. 1552 of 2019). (f) Text published by the Government
+Printing Office, without the issue number of the *Waqā'i'*; the ministry statement of the same
+day prints "17.7" EGP for gasoline 80 [@mop-2025-10]. (g) The press reproduces the corresponding
+decision of the Minister of Petroleum, published in the *Waqā'i'*, with the same prices: No. 139 of
+2022 (February 2022) [@youm7-decp139-2022], No. 339 of 2022 (No. 88, April 2022) [@youm7-decp339-2022],
+No. 581 of 2022 (July 2022) [@amay-decp581-2022], No. 140 of 2023 (No. 50 تابع (أ) of 1/3/2023;
+gasoline 80 only) [@almasdar-decp140-2023]; the official text of these decisions has not been
+consulted. The text published by the Government Printing Office (page archived by the Internet
+Archive) gives the same prices for No. 1269 of 2023 (No. 244 تابع (أ), signed 2/11/2023; gasoline
+only) [@decp1269-2023] and No. 166 of 2025 (No. 81 تابع of 10/4/2025) [@decp166-2025].
 
-: Electricity prices for residential use, 2014/15-2024/25 (piastres per kWh; monthly consumption brackets in kWh) {#tbl-electricite}
+: Electricity prices for residential use, 2014/15-2026 (piastres per kWh; monthly consumption brackets in kWh) {#tbl-electricite}
 
 | Fiscal year | Text (a) | 0-50 | 51-100 | 0-200 (b) | 201-350 | 351-650 | 651-1000 | Over 1000 |
 |---|---|--:|--:|--:|--:|--:|--:|--:|
@@ -143,12 +155,14 @@ probable misprint.
 | 2019/20 | No. 111 of 2019 [@decelec111-2019] | 30 | 40 | 50 | 82 | 100 | 140 | 145 |
 | 2020/21 | No. 100 of 2020 [@decelec100-2020] | 38 | 48 | 65 | 96 | 118 | 118 (d) | 145 |
 | 2021/22 to Dec. 2023 (e) | No. 100 of 2020 [@decelec100-2020] | 48 | 58 | 77 | 106 | 128 | 128 (d) | 145 |
-| Jan.-July 2024 | EgyptERA page [@egyptera-tarif-2024] | 58 | 68 | 83 | 125 | 140 | 150 (d) | 165 |
-| from August 2024 | EgyptERA page [@egyptera-tarif-2024] | 68 | 78 | 95 | 155 | 195 | 210 (d) | 223 |
+| Jan.-July 2024 | No. 342 of 2023 (g); EgyptERA page [@egyptera-tarif-2024] | 58 | 68 | 83 | 125 | 140 | 150 (d) | 165 |
+| Aug. 2024-March 2026 | No. 146 of 2024 (g); EgyptERA page [@egyptera-tarif-2024] | 68 | 78 | 95 | 155 | 195 | 210 (d) | 223 |
+| April-July 2026 (f) | EgyptERA page [@egyptera-tarif-2026-04] | 68 | 78 | 95 | 155 | 195 | 210 (d) | 258 |
+| from August 2026 (h) | press [@youm7-elec-2026-08; @amay-elec-2026-08] | 68 | 87 | 100 | 173 | 218 | 235 (d) | 289 |
 
 (a) The texts from 2014/15 to 2021/22 are read from the facsimiles of the *Official Gazette* or
-of the *Waqā'i' Miṣriyya* distributed by the regulator (signed original for 2016); the last two
-rows come from the pages of its website. (b) A consumer who exceeds 100 kWh a month loses the
+of the *Waqā'i' Miṣriyya* distributed by the regulator (signed original for 2016); the next three
+rows come from the pages of its website, the last one from the press. (b) A consumer who exceeds 100 kWh a month loses the
 first two brackets: their consumption is billed at the price of the "0-200" bracket, then at the
 following brackets. (c) Price of the bracket above 1000 kWh. From 2016/17, a consumer of more than
 1000 kWh pays this price on all their consumption, from the first kWh. (d) From 2020/21, a
@@ -156,20 +170,44 @@ consumer of more than 650 kWh pays this price on all their consumption, from the
 (e) The 2021/22 schedule remains in force in 2022/23, then until 31 December 2023
 [@decelec207-2023]. Since 2019/20, a monthly customer service charge (مقابل خدمة العملاء) has
 been added, which rises with the bracket [@decelec111-2019].
+(f) The regulator's page applies the new price to consumers of more than 1000 kWh a month; the
+ministry statement of 4 April 2026 announces prices unchanged up to 2000 kWh [@moere-2026-04].
+The press reports of August 2026 confirm the 1000 kWh threshold: they give 289 piastres "instead
+of 258" above 1000 kWh, with no bracket at 223 [@youm7-elec-2026-08; @amay-elec-2026-08].
+(h) The ministry statement announces a 12 % average increase, the first bracket unchanged, from
+the August 2026 bill (July consumption) [@moere-2026-08], without a schedule; the regulator has
+published none. The prices are those reported by two newspapers, which agree; the number of the
+decision has not been found.
+(g) Number and date of the minister's decision as given by the annual report of the Egyptian
+Electricity Holding Company [@eehc-ra-2024]: No. 342 of 31 December 2023, applied from 1 January
+to 30 June 2024 and extended through July 2024; No. 146 of 18 August 2024, applied from August 2024
+consumption. The texts themselves have not been found; the prices are those of the regulator's pages.
 
-<!-- TODO (juriste) : électricité — décisions de janvier et d'août 2024, d'avril et d'août 2026
+<!-- TODO (juriste) : électricité — textes de 342/2023 et 146/2024 (numéros connus par le rapport
+annuel de l'EEHC 2023/24, p. 93, et 2024/25, p. 100 ; textes non lus) ; décisions d'avril et d'août 2026
 (numéros non retrouvés ; pages EgyptERA et communiqués seulement ; absentes des Waqa'i 2024 du
-dépôt SIS) ; la grille d'août 2024 est sans doute la décision 217/2024 (sommaire des Waqa'i
-n° 194 du 4/9/2024, catalogue DSpace MELES ; texte non lu) : voir le registre sources-mena ; décisions 160/2022 et 8/2023 (visées par 207/2023,
+dépôt SIS ; EgyptERA n'a toujours pas de page pour août 2026 au 10/12/2026) ; avril 2026 :
+seuil de la tranche à 258 = 1000 kWh (page EgyptERA) contre 2000 kWh (communiqué) — écart à
+lever ; la piste 217/2024
+(Waqa'i n° 194) est réfutée : nomination à la Société holding, pas une grille (registre
+sources-mena) ; décisions 160/2022 et 8/2023 (visées par 207/2023,
 non ouvertes) ; dates d'effet 2017/18-2019/20
 (1er juillet présumé, articles non relus) ; loi 87/2015, art. 4 sur la tarification lu par OCR
 seulement. -->
 
 <!-- TODO (juriste) : carburants — décisions du ministre du Pétrole 505/2019, 139, 339 et
-581/2022, 140 et 1269/2023, 166 et 2047/2025 (numéros lus dans les visas de 1760/2024 et
-244/2026, textes absents du dépôt SIS ou non trouvés). 166/2025, 1269/2023, 2047/2025 et les
+581/2022, 140/2023 (numéros lus dans les visas de 1760/2024 et
+244/2026, textes absents du dépôt SIS ou non trouvés ; chercher sur alamiria.com, pages TashTxt
+publiques, comme pour 2047/2025). 1269/2023 et 166/2025 : texte officiel alamiria lu par
+Wayback (2026-12-11, note g). Les
 Waqa'i de 2021-2022 sont au dépôt DSpace de la Middle East Library for Economic Services
 (dspace.id.com.eg), réservé aux abonnés : voir le registre sources-mena. -->
+
+<!-- 2026-12-11 : 139, 339, 581/2022, 140/2023 reproduites par la presse (note g,
+prix identiques aux communiqués) ; 505/2019 n'est pas une décision de prix (membres du comité,
+selon les visas de 1558/2019). Pistes : 1483/2021 et 1680/2021 (manshurat node/73114, 74431,
+prix = communiqués de juillet et octobre 2021) : pages capturées, articles de presse sans
+fac-similé. -->
 
 <!-- TODO (juriste) : fac-similés de 2807/2016 (n° 44 مكرر du 4/11/2016) et de 1552/2019
 (prix du 5/7/2019, n° 27 تابع du 4/7/2019) : lus seulement en transcription laweg.net, prix au
