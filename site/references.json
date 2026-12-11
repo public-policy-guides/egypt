@@ -165,6 +165,38 @@
   "URL": "https://manshurat.org/node/9318"
  },
  {
+  "id": "almal-cigarettes-2025-11",
+  "type": "article-newspaper",
+  "title": "مصلحة الجمارك توضح الضريبة الجديدة المفروضة على عبوات السجائر (Customs explain the new tax on cigarette packets)",
+  "author": [
+   {
+    "literal": "El-Sayed Fouad"
+   }
+  ],
+  "container-title": "Al-Mal (جريدة المال)",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     22
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     11
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Reports Customs tariff circular No. 58 of 2025, issued on a letter of the Egyptian Tax Authority.",
+  "URL": "https://almalnews.com/2086108/"
+ },
+ {
   "id": "alsolta-tk-2023-08",
   "type": "article-newspaper",
   "title": "المبلغ الذى يحصل عليه مستحق تكافل وكرامة شهريًا بعد تعديل المعايير (monthly Takāful and Karāma amounts after the amendment of the criteria)",
@@ -2369,5 +2401,85 @@
   "language": "ar",
   "note": "Table \"الدعم والمنح والمزايا الاجتماعية\"; section \"مخصصات الأمان الاجتماعي\".",
   "URL": "https://mof.gov.eg/ar/financial-data/citizens-budget"
+ },
+ {
+  "id": "bayan2010",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2010/11 (budget financial statement 2010/11)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of tax revenue. Internet Archive copy of the Ministry of Finance website.",
+  "URL": "https://web.archive.org/web/20110409140809/http://www.mof.gov.eg/MOFGallerySource/Arabic/Mwazna2010-2011/Financial_statement10-11.pdf"
+ },
+ {
+  "id": "bayan2012",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2012/13 (budget financial statement 2012/13)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of tax revenue. Internet Archive copy of the Ministry of Finance website.",
+  "URL": "https://web.archive.org/web/20120812225854/http://www.mof.gov.eg/MOFGallerySource/Arabic/budget2012-2013/Financial_statement12-13.pdf"
+ },
+ {
+  "id": "bayan2013",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2013/14 (budget financial statement 2013/14)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of tax revenue. Internet Archive copy of the Ministry of Finance website.",
+  "URL": "https://web.archive.org/web/20130512022645/http://www.mof.gov.eg/MOFGallerySource/Arabic/budget2013-2014/Financial_statement13-14.pdf"
+ },
+ {
+  "id": "bayan2014",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة 2014/15 (budget financial statement 2014/15)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of tax revenue. Internet Archive copy of the Ministry of Finance website.",
+  "URL": "https://web.archive.org/web/20140801084215/http://www.mof.gov.eg/MOFGallerySource/Arabic/budget2014-2015/Financial_statement14-15.pdf"
  }
 ]

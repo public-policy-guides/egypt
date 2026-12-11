@@ -9,7 +9,9 @@ import matplotlib.pyplot as plt
 from IPython.display import Markdown
 import series_eg as s
 
-imp = s.impots_postes()
+imp = s.impots_postes()  # 2008/09, 2010/11-2024/25 ; 2009/10 manque (édition 2011/12 non lue)
+# graphique : 2009/10 en place vide, pour ne pas rapprocher 2008/09 et 2010/11
+imp_fig = imp.reindex(sorted(set(imp.index) | {"2009/10"}))
 REVENU = ["Personal income tax: wages", "Personal income tax: business and professions",
           "Personal income tax: real estate", "Corporate profits tax",
           "Tax on Treasury bills and bonds", "Other income taxes (stamp, capital, other)"]
@@ -27,8 +29,8 @@ No. 82 of 2017 [@loi82-2017], Law No. 97 of 2018 [@loi97-2018], Law No. 26 of 20
 No. 7 of 2024 [@loi7-2024] is read in the copy published by the Egyptian Tax Authority, a retyped
 text with the pagination of the *Gazette*; no image of the *Gazette* was found. Amounts in current
 Egyptian pounds (EGP) per year. Revenue: tables of taxes of the
-[financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2015/16,
-2017/18 and 2018/19 to 2026/27 [@bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024;
+[financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2010/11,
+2014/15, 2015/16, 2017/18 and 2018/19 to 2026/27 [@bayan2010; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024;
 @bayan2025; @bayan2026].
 :::
 
@@ -64,7 +66,8 @@ beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-
 
 All taxes together brought in 2,202 billion EGP in 2024/25, 83 % of State revenue
 (@sec-budget). The personal income tax yields 375 billion of this, 17 % of all taxes and 2.1 % of
-GDP, against 19 billion, 9.4 % and 1.2 % in 2011/12 (@sec-it-revenue).
+GDP, against 19 billion, 9.4 % and 1.2 % in 2011/12, and 13 billion and 8.2 % of all taxes in
+2008/09 (@sec-it-revenue).
 
 The chapter sets out the revenue of the tax (@sec-it-revenue), how it is computed
 (@sec-it-calculation), then the reforms of the schedule (@sec-it-reforms), the law in force
@@ -75,26 +78,29 @@ The chapter sets out the revenue of the tax (@sec-it-revenue), how it is compute
 The financial statement classes the personal income tax among the "general taxes" (الضرائب
 العامة), renamed "taxes on income" (الضرائب على الدخل) from the 2025/26 edition, with the tax on
 the profits of companies, the tax on Treasury bills and bonds, the stamp duty and smaller taxes
-(@fig-it-revenue).
+(@fig-it-revenue). The series covers 2008/09 and 2010/11 to 2024/25; 2009/10 is missing.
 
-- **The personal income tax grows faster than taxes as a whole**: 9.4 % of all taxes in
-  2011/12, 11.5 % in 2014/15, 9.5 % in 2017/18, 13.1 % in 2019/20, 17.0 % in 2024/25.
-- **Wages bring in a shrinking share of it**: 71 % in 2011/12, 68 % in 2014/15, 54 % in 2024/25.
-  The tax on commercial, industrial and professional activities rises from 6 to 168 billion EGP.
+- **The personal income tax grows faster than taxes as a whole**: 8.2 % of all taxes in
+  2008/09, 9.4 % in 2011/12, 11.5 % in 2014/15, 9.5 % in 2017/18, 13.1 % in 2019/20, 17.0 % in 2024/25.
+- **Wages bring in a shrinking share of it since 2011/12**: 62 % in 2008/09, 71 % in 2011/12,
+  68 % in 2014/15, 54 % in 2024/25. The tax on commercial, industrial and professional activities
+  rises from 5 billion EGP in 2008/09 to 168 billion in 2024/25.
 - **The corporate profits tax remains the largest income tax** (454 billion in 2024/25, 21 % of
-  all taxes), of which 92 billion from the Suez Canal and 54 billion from petroleum companies.
-- **The tax on Treasury bills and bonds** goes from 10 billion (4.8 % of taxes) in 2011/12 to
-  292 billion (13.3 %) in 2024/25.
+  all taxes), of which 92 billion from the Suez Canal and 54 billion from petroleum companies;
+  in 2008/09 it brought in 65 billion, 40 % of all taxes, of which 34 billion from petroleum
+  companies.
+- **The tax on Treasury bills and bonds** goes from 1 billion (0.6 % of taxes) in 2008/09 and
+  10 billion (4.8 %) in 2011/12 to 292 billion (13.3 %) in 2024/25.
 
 ```{python}
 #| label: fig-it-revenue
-#| fig-cap: "Actual revenue of income taxes, 2011/12-2024/25 (billion current EGP)"
+#| fig-cap: "Actual revenue of income taxes, 2008/09 and 2010/11-2024/25 (billion current EGP)"
 couleurs = ["#01665e", "#5ab4ac", "#c7eae5", "#d8b365", "#8c510a", "#bababa"]
 fig, ax = plt.subplots(figsize=(9, 5))
 bas = None
 for col, c in zip(REVENU, couleurs):
-    ax.bar(imp.index, imp[col], bottom=bas, label=col, color=c, width=0.75)
-    bas = imp[col] if bas is None else bas + imp[col]
+    ax.bar(imp_fig.index, imp_fig[col], bottom=bas, label=col, color=c, width=0.75)
+    bas = imp_fig[col] if bas is None else bas + imp_fig[col]
 ax.set_ylabel("billion current EGP")
 ax.tick_params(axis="x", rotation=45)
 ax.legend(fontsize=8, loc="upper left", frameon=False)
@@ -103,15 +109,18 @@ plt.tight_layout()
 plt.show()
 ```
 
-*Source*: Ministry of Finance, البيان المالي, editions 2015/16, 2017/18 and 2018/19 to 2026/27,
-tables "مكونات الضرائب" and "الضرائب العامة" (actual columns); each fiscal year from the latest
-edition that gives it. *How to read*: in 2024/25, income taxes bring in 1,208 billion EGP, of which 204
+*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2014/15, 2015/16, 2017/18 and
+2018/19 to 2026/27, tables "مكونات الضرائب" and "الضرائب العامة" (actual columns); each fiscal year
+from the latest edition that gives it: 2008/09 from the 2010/11 edition (PDF p. 139 and 141),
+2010/11 from the 2014/15 edition (p. 130 and 132), later years from the 2015/16 and later
+editions. 2009/10 is
+missing: the 2011/12 edition, which would give it, has not been read. *How to read*: in 2024/25, income taxes bring in 1,208 billion EGP, of which 204
 billion from the tax on wages.
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-it-revenue
-#| tbl-cap: "Actual revenue of income taxes, 2011/12-2024/25 (billion current EGP)"
+#| tbl-cap: "Actual revenue of income taxes, 2008/09 and 2010/11-2024/25 (billion current EGP)"
 t = imp[REVENU].copy()
 t["Total income taxes"] = t.sum(axis=1)
 t["Total taxes"] = imp["Total taxes"]
@@ -124,9 +133,12 @@ activities and non-commercial professions (the tax on real estate disposals, lis
 edition, has no actual revenue). "Real estate":
 the tax on income from built property (ضريبة الثروة العقارية). "Other income taxes": tax on
 movable capital, stamp duty, social solidarity tax, capital gains tax and other. Sections add up
-to the published totals, up to rounding (±2 million); total taxes equal those of the final
+to the published totals, up to rounding (±2 million; in 2008/09, 2 million EGP of the line "general income tax" (الضريبة العامة على
+الدخل), counted in the total of natural persons, fall into none of the three sections); total taxes equal those of the final
 account laws from 2015/16 (@sec-budget), and before that those of the table of the evolution of
-tax revenue of the 2017/18 edition.
+tax revenue of the 2017/18 edition for 2011/12 to 2014/15, and those of the table "المصروفات
+والإيرادات" of the same edition as the detail for 2008/09 and 2010/11. No GDP series is read before 2011/12: the shares of GDP quoted
+in this chapter start in that year.
 
 ## How the tax is computed {#sec-it-calculation}
 

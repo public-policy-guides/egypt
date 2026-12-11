@@ -93,6 +93,13 @@ REFS = [
     loi("dec540-2015", "Prime Minister's decision No. 540 of 2015 (Takāful and Karāma programme)",
         (2015, 3, 11), "الجريدة الرسمية No. 10 مكرر (د) of 11 March 2015, p. 8-12; in force the day after its publication.",
         "https://manshurat.org/node/9318"),
+    # TVA : bornes des cigarettes au 5/11/2025 (circulaire des douanes 58/2025, connue par la presse)
+    {"id": "almal-cigarettes-2025-11", "type": "article-newspaper",
+     "title": "مصلحة الجمارك توضح الضريبة الجديدة المفروضة على عبوات السجائر (Customs explain the new tax on cigarette packets)",
+     "author": [{"literal": "El-Sayed Fouad"}], "container-title": "Al-Mal (جريدة المال)",
+     "issued": {"date-parts": [[2025, 11, 22]]}, "accessed": {"date-parts": [[2026, 12, 11]]}, "language": "ar",
+     "note": "Reports Customs tariff circular No. 58 of 2025, issued on a letter of the Egyptian Tax Authority.",
+     "URL": "https://almalnews.com/2086108/"},
     # Takāful et Karāma : revalorisations 2023-2025 connues par la presse (actes non lus, numéros
     # introuvables ; décision PM publiée au JO du 3/8/2023)
     {"id": "alsolta-tk-2023-08", "type": "article-newspaper",
@@ -422,6 +429,17 @@ for debut in range(2015, 2027):
     REFS.append(mof(f"bayan{debut}", f"البيان المالي عن مشروع الموازنة العامة للدولة {ex} (budget financial statement {ex})",
                     debut, "Table \"الدعم والمنح والمزايا الاجتماعية\"; section \"مخصصات الأمان الاجتماعي\".",
                     "https://mof.gov.eg/ar/financial-data/citizens-budget"))
+# éditions anciennes (archives Wayback de mof.gov.eg) : réalisé 2008/09, 2010/11-2012/13
+for debut, stamp, chemin in [
+        (2010, "20110409140809", "Mwazna2010-2011/Financial_statement10-11.pdf"),
+        (2012, "20120812225854", "budget2012-2013/Financial_statement12-13.pdf"),
+        (2013, "20130512022645", "budget2013-2014/Financial_statement13-14.pdf"),
+        (2014, "20140801084215", "budget2014-2015/Financial_statement14-15.pdf")]:
+    ex = f"{debut}/{str(debut + 1)[2:]}"
+    REFS.append(mof(f"bayan{debut}", f"البيان المالي عن مشروع الموازنة العامة للدولة {ex} (budget financial statement {ex})",
+                    debut, "Table \"المصروفات والإيرادات\" (actual columns, فعلى); table of the evolution of "
+                    "tax revenue. Internet Archive copy of the Ministry of Finance website.",
+                    f"https://web.archive.org/web/{stamp}/http://www.mof.gov.eg/MOFGallerySource/Arabic/{chemin}"))
 
 SORTIE.write_text(json.dumps(REFS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(REFS), "références →", SORTIE.relative_to(SORTIE.parent.parent))

@@ -10,7 +10,9 @@ from IPython.display import Markdown
 import pandas as pd
 import series_eg as s
 
-imp = s.impots_postes()
+imp = s.impots_postes()  # 2008/09, 2010/11-2024/25 ; 2009/10 manque (édition 2011/12 non lue)
+# graphique : 2009/10 en place vide, pour ne pas rapprocher 2008/09 et 2010/11
+imp_fig = imp.reindex(sorted(set(imp.index) | {"2009/10"}))
 TVA = ["VAT on goods", "VAT on services", "Table tax (tobacco, petroleum, other)"]
 det = s.impots_long().pivot(index="annee", columns="code", values="millions_egp") / 1000
 ```
@@ -27,8 +29,8 @@ is read on the signed copy published by the Authority [@arr417-2025]. The
 general sales tax law it replaced, Law No. 11 of 1991, has been read only in an official
 compilation of 2009 [@loi11-1991]. Rates in % of the taxable value; specific amounts in current
 Egyptian pounds (EGP) or piastres (100 piastres = 1 EGP). Revenue: tables of taxes of the
-[financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2015/16,
-2017/18 and 2018/19 to 2026/27; billion current EGP, fiscal years from July to June.
+[financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2010/11,
+2014/15, 2015/16, 2017/18 and 2018/19 to 2026/27; billion current EGP, fiscal years from July to June.
 :::
 
 This chapter covers the value added tax (الضريبة على القيمة المضافة), levied on the supply of
@@ -75,28 +77,35 @@ the law in force (@sec-vat-state-of-law).
 
 The financial statement gives the revenue of VAT in three parts: the tax on goods, local and
 imported; the tax on the goods of the table, local and imported; the tax on services
-(@fig-vat-revenue). From 2011/12 to 2015/16, its "VAT" column is the general sales tax that VAT
-replaced in September 2016.
+(@fig-vat-revenue). The series covers 2008/09 and 2010/11 to 2024/25; 2009/10 is missing. From
+2008/09 to 2015/16, the tax shown is the general sales tax (ضرائب المبيعات) of Law No. 11 of 1991
+[@loi11-1991], which VAT replaced in September 2016; the financial statement already divides it
+into goods, goods of the table and services, under the same headings.
 
 - **VAT is the largest tax**: 36 % of all taxes in 2024/25, after a peak of 42 % in 2017/18 and
-  2018/19, the first two years at 14 %; 4.3 % of GDP in 2011/12 and 2014/15, 4.4 % in 2024/25.
-- **The table weighs less and less**: 36 % of VAT revenue in 2011/12, 38 % in 2014/15, 40 % in
+  2018/19, the first two years at 14 %. The sales tax weighed 30-35 % from 2008/09 to 2015/16,
+  less than the corporate profits tax in 2008/09, 2010/11, 2012/13 and 2013/14 (40 % of all
+  taxes in 2008/09, against 31 %); it has come first every year since 2014/15. 4.3 % of GDP in 2011/12 and 2014/15, 4.4 % in 2024/25 (no GDP is read before
+  2011/12).
+- **The table weighs less and less since 2017/18**: 28 % of the sales tax in 2008/09, 36 % in
+  2010/11 and 2011/12, 38 % in 2014/15, 40 % in
   2017/18, 21 % in 2024/25. Tobacco brings in 94 billion EGP in 2024/25; petroleum products 26 billion, after a
-  peak of 57 billion in 2021/22.
+  peak of 57 billion in 2021/22. Tobacco doubles between 2008/09 and 2010/11, from 6.7 to 14.1
+  billion EGP.
 - **Imports carry the tax on goods**: in 2024/25, 348 billion EGP of VAT on imported goods, 165
   billion on local goods.
-- **Customs duties** bring in 111 billion EGP in 2024/25, 5 % of all taxes, against 7 % in
-  2011/12 and 2014/15 (@tbl-vat-revenue).
+- **Customs duties** bring in 111 billion EGP in 2024/25, 5 % of all taxes, against 9 % in
+  2008/09 and 7 % in 2010/11 to 2014/15 (@tbl-vat-revenue).
 
 ```{python}
 #| label: fig-vat-revenue
-#| fig-cap: "Actual revenue of VAT and the table tax, 2011/12-2024/25 (billion current EGP)"
+#| fig-cap: "Actual revenue of VAT and the table tax (general sales tax until 2015/16), 2008/09 and 2010/11-2024/25 (billion current EGP)"
 couleurs = ["#01665e", "#5ab4ac", "#d8b365"]
 fig, ax = plt.subplots(figsize=(9, 5))
 bas = None
 for col, c in zip(TVA, couleurs):
-    ax.bar(imp.index, imp[col], bottom=bas, label=col, color=c, width=0.75)
-    bas = imp[col] if bas is None else bas + imp[col]
+    ax.bar(imp_fig.index, imp_fig[col], bottom=bas, label=col, color=c, width=0.75)
+    bas = imp_fig[col] if bas is None else bas + imp_fig[col]
 ax.set_ylabel("billion current EGP")
 ax.tick_params(axis="x", rotation=45)
 ax.legend(fontsize=8, loc="upper left", frameon=False)
@@ -105,17 +114,19 @@ plt.tight_layout()
 plt.show()
 ```
 
-*Source*: Ministry of Finance, البيان المالي, editions 2015/16, 2017/18 and 2018/19 to 2026/27,
-tables "الضريبة على القيمة المضافة" ("ضرائب المبيعات" in 2015/16) and "الضرائب والرسوم الجمركية"
-(actual columns) [@bayan2015; @bayan2017; @bayan2018; @bayan2019;
+*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2014/15, 2015/16, 2017/18 and
+2018/19 to 2026/27, tables "الضريبة على القيمة المضافة" ("ضرائب المبيعات" up to the 2015/16 edition)
+and "الضرائب والرسوم الجمركية" (actual columns) [@bayan2010; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019;
 @bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2026]; each fiscal year from
-the latest edition that gives it. *How to read*: in 2024/25, VAT brings in 794 billion EGP, of
+the latest edition that gives it: 2008/09 from the 2010/11 edition (PDF p. 144 and 146), 2010/11
+from the 2014/15 edition (p. 140 and 142). 2009/10 is missing: the 2011/12 edition, which would
+give it, has not been read. *How to read*: in 2024/25, VAT brings in 794 billion EGP, of
 which 170 billion from the goods of the table.
 
 ::: {.column-page-right}
 ```{python}
 #| label: tbl-vat-revenue
-#| tbl-cap: "Actual revenue of VAT, the table tax and customs duties, 2011/12-2024/25 (billion current EGP)"
+#| tbl-cap: "Actual revenue of VAT (general sales tax until 2015/16), the table tax and customs duties, 2008/09 and 2010/11-2024/25 (billion current EGP)"
 t = pd.DataFrame({
     "VAT on local goods": det["tva_biens_locaux"],
     "VAT on imported goods": det["tva_biens_importes"],
@@ -132,8 +143,9 @@ Markdown(t.T.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
 ```
 :::
 
-*Source*: as for @fig-vat-revenue. 2011/12 to 2015/16: general sales tax. Parts add up to the
-published totals, up to rounding (±2 million).
+*Source*: as for @fig-vat-revenue. 2008/09 to 2015/16: general sales tax, whose table gives the
+same lines (local goods, imported goods, services, tobacco, petroleum products, other goods). Parts
+add up to the published totals, up to rounding (±2 million).
 
 ## How the tax is computed {#sec-vat-calculation}
 
@@ -239,7 +251,11 @@ of that price and a price set by decision of the Minister of Finance.
 
 Law No. 177 of 2023 also provides that the limits of the price bands rise by 12 % a year for five
 years. Law No. 157 of 2025 replaces that rule: the limits rise by 12 % a year for three years
-from 5 November 2025, and the Council of Ministers may lower the rate.
+from 5 November 2025, and the Council of Ministers may lower the rate. The first rise brought the
+limits from 48 and 69 EGP to 53.76 and 77.28 EGP from 5 November 2025, as Customs applied them in
+tariff circular No. 58 of 2025, on a letter of the Tax Authority [@almal-cigarettes-2025-11]; the
+fixed amounts (5.00, 7.50 and 8.00 EGP) are unchanged. No decision of the Council of Ministers
+lowering the rate was found.
 
 Water-pipe tobacco (*mu'assel*) was taxed at 150 % of its value in 2016. Law No. 208 of 2017
 splits the rate into 175 % when imported and 150 % when locally produced; Law No. 13 of 2020

@@ -75,9 +75,40 @@
 - [ ] PIB : remplacer les valeurs préliminaires 2023/24-2024/25 quand une version révisée paraîtra
       (annuaire CAPMAS 2025, notes MPED suivantes). Révision de 2016/17-2019/20 (+5 % entre
       annuaires 2021 et 2024) non expliquée ; raccord 2015/16-2016/17 douteux.
-- [ ] Sourcer l'origine des « autres recettes » de 2023/24 (902,8 Md) et la hausse des intérêts.
-- [ ] Réalisé 2008/09-2014/15 (البيان المالي 2012/13-2014/15, Wayback Machine) ; loi de
-      règlement 2022/23 (introuvable) ; ventilation des recettes fiscales par impôt.
+- [x] 2026-12-11 (38e session) : origine des « autres recettes » de 2023/24 et hausse des
+      intérêts écrites dans budget.qmd (بيان 2024/25 p. 42, 44, 98 imprimée ; بيان 2026/27
+      tableau 19, p. 167 PDF : « إيرادات أخرى مختلفة » 40,1 → 554,9 Md ; Ras El-Hekma,
+      12 Md USD au Trésor). Reste : rattachement explicite de Ras El-Hekma à la ligne « divers »
+      (compte définitif 2023/24 détaillé, FMI CR 24/98 non ouvert) ; décomposition des intérêts
+      (devises, BCE) ; total du tableau 19 pour 2022/23 (298 384 M) ≠ tableau 1 du بيان تحليلي
+      (299 907,3 M), non réconcilié.
+- [x] 2026-12-11 (41e session) : tbl-budget et tbl-parts prolongés à 2008/09 et 2010/11-2014/15
+      (tableau mixte, source par exercice : comptes définitifs du JO dès 2015/16, البيان المالي
+      avant ; scripts/budget_realise.py lit sources-mena/sources/series/egypte-budget-realise-bayan.csv,
+      dernière édition par exercice, sommes contrôlées à ±2 M) ; tbl-budget-constants et
+      tbl-budget-pib étendus à 2011/12 (indice chaîné marqué (a)) ; tbl-taxes et tbl-other-taxes
+      prolongés à 2008/09 et 2010/11 (instantané impots-realise.csv recopié de sources-mena ;
+      2011/12+ inchangés, écart nul). Références bayan2010, 2012, 2013, 2014 (Wayback). Recoupement
+      2015/16 بيان 2017/18 / JO : 0 à 4 M.
+- [ ] Réalisé 2009/10 : manque ; seul le total des impôts (170 494 M) est connu. Fragments
+      archivés de l'édition 2011/12 ouverts le 2026-12-11 (registre sources-mena) : les parties
+      utiles (M-P1-2 à 9) ne sont pas archivées en PDF. Pistes restantes : autres chemins ou
+      domaines du MoF, rapports financiers mensuels, édition 2011/12 hébergée ailleurs.
+- [ ] « Autres recettes » 2008/09 (111 299 M) contre 70 928 M en 2010/11 : rupture signalée dans
+      budget.qmd, cause non établie (périmètre ou classement) ; dons 2013/14 (95 856 M) : cause non
+      documentée dans le tableau lu.
+- [x] 2026-12-11 : impot-revenu.qmd (fig/tbl-it-revenue) et tva.qmd (fig/tbl-vat-revenue)
+      prolongés à 2008/09 (بيان 2010/11, p. 139-146) et 2010/11 (بيان 2014/15, p. 130-142) ;
+      2009/10 laissé vide (place vide dans les graphiques). Codes et libellés identiques à 2011/12
+      (tableau TVA = « ضرائب المبيعات », mêmes lignes) ; seule différence : ligne « الضريبة العامة
+      على الدخل » (2 M en 2008/09) dans le total personnes physiques, hors des trois rubriques
+      (signalé). Texte relu : TGV (loi 11/1991) jusqu'en 2015/16 ; « VAT is the largest tax »
+      corrigé (l'IS la dépasse en 2008/09, 2010/11, 2012/13, 2013/14). Ratios au PIB inchangés
+      (aucun PIB lu avant 2011/12).
+- [ ] Tabac (tableau de la TGV) : 6,7 Md en 2008/09 → 14,1 Md en 2010/11 ; cause non
+      sourcée, à documenter (juriste) avant de l'expliquer dans tva.qmd.
+- [ ] PIB 2008/09 et 2010/11 (annuaire CAPMAS antérieur) : à lire pour étendre les parts du PIB.
+- [ ] Loi de règlement 2022/23 (introuvable).
 
 ## Subventions (subventions.qmd)
 - [x] 2026-12-08 : ruptures datées dans la page : mécanisme d'indexation des carburants (avril 2019,
@@ -164,6 +195,13 @@
       d'après le rapport annuel 2023/24 de l'EEHC (réf. `eehc-ra-2024`, p. 93) ; reportés dans
       `tbl-electricite` (note (g)), rendu OK. Restent : textes de 342/2023 et 146/2024 (numéro de
       Waqa'i inconnu), numéros d'avril et d'août 2026, écart de seuil 1000/2000 kWh.
+      2026-12-11 (38e session, recherche déléguée) : aucun numéro trouvé pour avril et août 2026
+      (presse : « قرار الوزارة » sans numéro). Fausses pistes écartées : décision 142/2024
+      (11/8/2024, Waqa'i n° 185 تابع du 25/8/2024) = compteurs codés, pas la grille ; 66/2026
+      (Waqa'i du 24/8/2026) = règles d'approvisionnement. Youm7 du 4/4/2026 (non ouvert) dit aussi
+      « تثبيت … حتى شريحة 2000 ». Août 2026 : +12 % hors tranche 1, tranche 2 de 78 à 87 pt
+      (youm7 1/8/2026, lu). Pistes non suivies : asa.gov.eg (Page.aspx?id=5_534), eastlaws,
+      alamiria, archive d'egyptera.org/ar/Tarrif2024N.aspx.
       2026-12-11 (31e session) : seuil — Youm7 (4/4/2026) décrit 8 tranches (223 jusqu'à 2000 kWh,
       258 au-delà) mais Youm7 et Al-Masry Al-Youm d'août 2026 donnent « plus de 1000 kWh : 289 au lieu
       de 258 » : la grille appliquée suit EgyptERA (1000 kWh) ; à dire dans la note (f) si l'humain
@@ -208,6 +246,11 @@
 - [ ] Ligne Takāful-Karāma propre dans le budget (compte définitif détaillé, budget-programme) ;
       écarts versements CAPMAS / transferts audités (0,5 à 2,6 Md).
 - [ ] Colonnes CAPMAS 2016/17-2018/19 : exercice présumé (bulletins 2017-2019 à relire).
+      2026-12-11 (38e session) : bulletins 2017 (p. 28), 2018 (p. 40), 2019 (p. 38) relus à
+      l'image : le tableau T&K est titré « عن عام 2017/2018/2019 », alors que les pensions du
+      même bulletin sont en exercice (2017/2018) ; aucune définition. Ne tranche pas. Pistes :
+      rapport du ministère de la Solidarité cité en note (1) ; méthodologie CAPMAS ; demande à
+      CAPMAS.
 
 ## Impôts et cotisations (impot-revenu.qmd, tva.qmd, cotisations.qmd)
 - [x] 2026-12-09 : textes réunis et reportés au registre sources-mena (entrées « Impôt sur le
@@ -318,8 +361,13 @@
       Rectificatif des lois 149-151/2026 relu : déjà intégré. Capturés au corpus : règlement
       66/2017 (ETA, 120 p., non lu), arrêté 450/2026 (fin des litiges fiscaux, loi 152/2026, hors
       champ pour l'instant).
-- [ ] TVA, reste : bornes des cigarettes au 29/7/2026 (première hausse au 5/11/2025 ou 2026 ?
-      arrêté du Conseil des ministres ?) ; texte des postes d'exonération réécrits (2022, 2025,
+- [x] 2026-12-11 (38e session) : bornes des cigarettes au 5/11/2025 = 53,76 / 77,28 EGP (loi
+      157/2025, hausse de 12 % dès le 5/11/2025 ; circulaire des douanes 58/2025 d'après Al-Mal
+      du 22/11/2025, lu ; réf. `almal-cigarettes-2025-11`) : phrase ajoutée dans tva.qmd. Restent :
+      originaux de la circulaire et de la lettre de l'ETA ; bornes au 5/11/2026 (presse
+      contradictoire : Al-Mal 5/11/2026, Al-Borsa 22/11/2026) ; effet de la loi 149/2026 sur le
+      poste (1/ب/3).
+- [ ] TVA, reste : texte des postes d'exonération réécrits (2022, 2025,
       2026) ; loi 3/2017 (art. 2 al. 2, JO n° 2 مكرر (ب) du 15/1/2017 ; absente de la page ETA,
       manshurat injoignable le 2026-12-12) ; prélèvement de la loi 2/2018 sur les cigarettes
       (75 piastres + 25 tous les trois ans jusqu'à 150, art. 40, cité en note par la version
@@ -336,6 +384,10 @@
       909/2018 capturé (manshurat, fac-similé JO n° 18 مكرر (أ)) et lu (art. 4-7 du décret, art. 38,
       46 du règlement) ; gouvernorats en service et cotisations des démunis (البيان المالي 2026/27 p. 127,
       133). Référence `dec909-2018` ajoutée. Registre sources-mena mis à jour.
+- [ ] 2026-12-11 (38e session, recherche déléguée) : rien de neuf pour la page (bornes
+      2020-2026 et règle des sept ans déjà écrites) ; aucun arrêté des classes de risque ni texte
+      disant « 1/1/2027 » trouvés. Pistes : décisions du président de l'Autorité sur les « فئات
+      المخاطر », bibliothèque NOSI, fac-similé JO de 2437/2021 (annexe ?).
 - [ ] Cotisations, reste : barème des classes de risque (arrêté de l'Autorité ?) ; date effective
       de la première hausse d'un point (1/1/2027 ?) ; bornes 2021-2026 dans un texte publié ; dates
       de démarrage par gouvernorat (décisions) ; modifications de la loi 2/2018 ; prélèvements

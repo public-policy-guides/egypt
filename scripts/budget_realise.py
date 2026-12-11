@@ -5,13 +5,25 @@ budgets », tableau 1 « الصورة الإجمالية » ou articles 1-4 des 
 vérifie les sommes publiées et écrit data/series/budget-realise.csv. Aucune valeur calculée
 n'est écrite, sauf les contrôles affichés.
 
+Avant 2015/16 (pas de compte définitif lu au JO), les exercices 2008/09 et 2010/11-2014/15
+viennent du البيان المالي, tableau « المصروفات والإيرادات », colonnes « فعلى » (réalisé), en
+millions d'EGP : instantané sources-mena/sources/series/egypte-budget-realise-bayan.csv
+(scripts/egypte_budget_bayan.py de sources-mena), dernière édition qui donne l'exercice. Les
+millions sont convertis en EGP (× 10⁶) ; les sommes sont contrôlées à l'arrondi de la
+publication (0,5 million par valeur en jeu). 2009/10 manque (édition 2011/12 non lue).
+
     uv run python scripts/budget_realise.py
 """
 
 import csv
 from pathlib import Path
 
-SORTIE = Path(__file__).resolve().parent.parent / "data" / "series" / "budget-realise.csv"
+RACINE = Path(__file__).resolve().parent.parent
+SORTIE = RACINE / "data" / "series" / "budget-realise.csv"
+BAYAN = RACINE.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
+# poste du بيان → poste de la série
+POSTES_BAYAN = {"recettes_totales": "recettes", "recettes_fiscales": "impots",
+                "depenses_totales": "depenses"}
 
 # exercice : (recettes, impôts, dons, autres recettes,
 #             dépenses, salaires, biens et services, intérêts, chapitre 4, autres, investissements,
@@ -67,8 +79,34 @@ POSTES = ["recettes", "impots", "dons", "autres_recettes", "depenses", "salaires
 ECARTS_PUBLIES: dict[str, int] = {}
 
 
-def main():
+def bayan(premier_jo: str) -> list[dict]:
+    """Exercices antérieurs au premier compte définitif : dernière édition du بيان."""
+    obs = {}
+    with BAYAN.open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            poste = POSTES_BAYAN.get(r["poste"], r["poste"])
+            if r["annee"] >= premier_jo or poste not in POSTES:
+                continue
+            cle = (r["annee"], poste)
+            if cle not in obs or r["edition"] > obs[cle]["edition"]:
+                obs[cle] = r
     lignes = []
+    for ex in sorted({a for a, _ in obs}):
+        v = {p: obs.get((ex, p)) for p in POSTES}
+        if any(x is None for x in v.values()):
+            continue  # exercice incomplet (2009/10 : recettes fiscales seules)
+        m = {p: int(x["millions_egp"]) for p, x in v.items()}
+        assert abs(m["impots"] + m["dons"] + m["autres_recettes"] - m["recettes"]) <= 2, (ex, "recettes")
+        assert abs(sum(m[p] for p in POSTES[5:]) - m["depenses"]) <= 3.5, (ex, "dépenses")
+        for p, x in v.items():
+            lignes.append({"exercice": ex, "poste": p, "egp": m[p] * 1_000_000,
+                           "source": f"البيان المالي {x['edition']}, tableau « المصروفات والإيرادات », "
+                                     f"colonne « فعلى », p. {x['page_pdf']} du PDF (millions d'EGP)"})
+    return lignes
+
+
+def main():
+    lignes = bayan(min(DONNEES))
     for ex, v in DONNEES.items():
         *nombres, source = v
         r, *rec = nombres[:4]
