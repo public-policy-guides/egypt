@@ -146,8 +146,11 @@ same amounts, to the million, except the corporate profits tax (60,215 million E
 60,200) [@mof-rapport-mensuel-2012-02]. The report's line "Taxes on Corporate Profits, of which"
 leaves 15 million not split among its components (petroleum, Suez Canal, other companies), which
 are identical in both documents; the report shows such a residue in most years (155 million in
-2006/07, 29 million in 2008/09, computed). The series keeps 60,200, the sum of the components
-[@bayan2011, PDF p. 195].
+2006/07, 29 million in 2008/09, computed). In 2009/10 this residue is the development duty on the
+net profits of the entities listed in article 111 of law 157 of 1981 (رسم تنمية), 15.1 million EGP,
+which the closing account of 2010/11 shows in its restated 2009/10 column beside the three
+components, for a total of 60,214.6 million [@mof-hisab-2010-11, PDF p. 55]. The series keeps
+60,200, the sum of the components [@bayan2011, PDF p. 195].
 
 ## How the tax is computed {#sec-it-calculation}
 

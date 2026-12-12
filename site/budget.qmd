@@ -53,7 +53,15 @@ Arab Emirates, Kuwait, Qatar), beside 6.0 billion of deposits at the Central Ban
 authorities also count as grants the transfer to the budget of special deposits received after the
 1991 Gulf war (about 1 % of GDP), which the IMF records as Central Bank financing
 [@imf-cr15-33, p. 11 note 1 and table 4 p. 28]; the gap between the two amounts, 20.5 billion EGP,
-is computed.
+is computed. The closing account of 2013/14 records 95,856 million EGP of grants, of which 95,497
+million from foreign governments (81,703 million current, 13,794 million capital), 149 million from
+international organisations and 210 million from government entities, without any breakdown by
+country [@mof-hisab-2013-14, PDF p. 7 and 49]. As reported in the press from the closing account, the
+total of about 96 billion EGP comprises about 21 billion in cash (3 billion USD) from the United Arab
+Emirates and Saudi Arabia, about 53 billion in kind as petroleum products from Gulf states, and about
+20 billion drawn from the government deposit received from the Gulf states in the early 1990s, under
+presidential decree-law 105 of 2013 [@ahram-2013-14]. This last amount matches the gap computed
+above.
 
 
 ## Revenue and expenditure, 2008/09-2024/25
@@ -76,7 +84,9 @@ million EGP: 2008/09 from the 2010/11 edition (PDF p. 88), 2009/10 from the 2011
 2017/18 edition (p. 66), each fiscal year from the latest edition that gives it [@bayan2010;
 @bayan2011; @bayan2014; @bayan2015; @bayan2017]; the subtotals equal the sum of their chapters up to rounding
 (±2 million). The 2017/18 edition gives 2015/16 within 4 million EGP of the final account law
-(revenue 491,492 against 491,488 million). The Financial Monthly Report of February 2012, table
+(revenue 491,492 against 491,488 million). The 2011/12 edition gives 2009/10, and the 2015/16 edition 2011/12 and 2012/13, identical,
+chapter by chapter and to the million, to the closing-account decree-laws (No. 137 of 2011, No. 99 of 2012 and No. 108
+of 2013, art. 2-4) [@loi137-2011; @mof-hisab-2011-12; @mof-hisab-2012-13]. The Financial Monthly Report of February 2012, table
 11 "Budget Sector" (PDF p. 32) [@mof-rapport-mensuel-2012-02], gives 2008/09 to 2010/11
 identical to the financial statement, to the million.
 **Caution**: "other revenue" falls from 111.3 billion EGP in 2008/09 to 93.3 billion in 2009/10
@@ -90,8 +100,24 @@ non-recurrent revenue from a settlement with the pension funds, with no effect o
 (إيراد غير متكرر نتيجة لتسوية مع صناديق المعاشات من دون أثر على العجز) [@bayan2011, PDF p. 107
 and 110]; the IMF notes that the 2008/09 outturn includes one-off transactions with public
 entities, in revenue and in expenditure (about 3½ % of GDP each), linked to the settlement of
-fuel subsidy and pension arrears [@imf-cr10-94, p. 9 note 3]. The matching expenditure line was
-not found in the documents read. In 2010/11, the monthly report attributes the fall of the capital part to the repayment
+fuel subsidy and pension arrears [@imf-cr10-94, p. 9 note 3]. On the expenditure side, the
+Treasury contribution to the pension funds (مساهمة الخزانة فى صناديق المعاشات, social benefits in
+chapter 4) reaches 26,805 million EGP in 2008/09, against 5,000 million budgeted and 2,400 million
+spent in 2009/10 [@bayan2011, table 25, PDF p. 113]; the difference between this contribution and
+the actuarial surpluses (2,461 million) is the order of magnitude of an ordinary year (computed).
+The fuel part of the settlement mentioned by the IMF has no line of its own in the documents read.
+The IMF writes that the 2008/09 budget spending on fuel subsidies "also reflects the repayment of
+debt due to the deficits of EGPC from the previous years" [@imf-cr10-94, box III, PDF p. 23]. The
+petroleum subsidy of 2008/09 (62,703 million EGP) exceeds the sum of its product lines (LPG, diesel,
+fuel oil, gasoline, natural gas: 52,460 million) by 10,243 million, against 3,703 million in 2009/10
+[@bayan2011, table 10, PDF p. 65], and the subsidy cost reported by EGPC for 2008/09 (50,646
+million, against 71,183 million in 2007/08) by 12,057 million [@mof-monitor-2010-06, PDF p. 48]
+(differences computed): an order of magnitude of the repayment, not a published figure. The
+year before, the Treasury paid EGPC less than this cost: 60,249 million EGP in 2007/08 against
+71,183 million [@mof-rapport-mensuel-2012-02, table 14, PDF p. 38], a shortfall of 10,934 million
+(computed) of the same order as the 2008/09 excess; the same EGPC figures were already published
+in September 2009 [@mof-monitor-2009-09, table I.4.1, PDF p. 48]. No one-off
+revenue from EGPC is identified on the revenue side. In 2010/11, the monthly report attributes the fall of the capital part to the repayment
 of loans to the New Urban Communities Authority and the end of an exceptional 8 billion of
 self-financing resources for investment booked in 2009/10 [@mof-rapport-mensuel-2012-02].
 *How to read*: in 2024/25, the State collected 2,644 billion EGP in revenue, of which 2,202
@@ -125,16 +151,21 @@ tableau(bc, 0)
 *Source*: @tbl-budget, deflated by the CAPMAS urban consumer price index as a fiscal-year average
 (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
 **Computed values**: current amount × 2024/25 index / index of the fiscal year; they appear in no
-publication. (a) Index back-cast by chaining the published fiscal-year inflation rates (see the
-note to @tbl-chapitre4-constants); for 2009/10 and 2010/11, the rates (11.7 % and 11.0 %) are
-those of the Financial Monthly Report of February 2012, compiled by the Ministry of Finance
-from CAPMAS (urban consumer price inflation, fiscal-year average, basket of the 2008/09 survey
-since August 2009) [@mof-rapport-mensuel-2012-02], chained to the CAPMAS rate of 2011/12. These
+publication. (a) Index not published on base 2018/19 (see the note to
+@tbl-chapitre4-constants): fiscal-year indices published by CAPMAS on base January 2010 = 100
+(89.4 in 2008/09, 99.9 in 2009/10, 110.9 in 2010/11), linked in 2015/16
+[@capmas-ipc-2013-06; @capmas-ipc-2015-06; @capmas-ipc-2016-07]. The corresponding inflation
+rates (11.7 % in 2009/10, 11.0 % in 2010/11) are also those of the Financial Monthly Report of
+February 2012, compiled by the Ministry of Finance from CAPMAS (urban consumer price inflation,
+fiscal-year average, basket of the 2008/09 survey since August 2009)
+[@mof-rapport-mensuel-2012-02]. These
 rates agree to within 0.1 point with the monthly CAPMAS urban index of the 2012 yearbook (table
 9-5, base January 2010 = 100), whose fiscal-year averages give 11.6 % and 11.1 %
 [@capmas-annuaire-2012]; the CAPMAS rate of 2011/12 (8.6 %) is matched by the average of the
-twelve year-on-year rates of the Central Bank's bulletin of July 2012, 8.7 %
-[@cbe-msb-2012-07]. These three averages are computed. *How to read*: the expenditure of 2015/16 (818 billion current EGP) is worth 3,328
+monthly indices, 8.65 % (July-December 2011 from the 2012 yearbook, January-June 2012 from the
+CAPMAS monthly bulletins [@capmas-ipc-2012]; June 2012 = 122.8, the value also given by the Central Bank) and by the
+average of the twelve year-on-year rates of the Central Bank's bulletin of July 2012, 8.7 %
+[@cbe-msb-2012-07]. These averages are computed. *How to read*: the expenditure of 2015/16 (818 billion current EGP) is worth 3,328
 billion 2024/25 EGP.
 
 ## As a share of GDP
@@ -257,9 +288,8 @@ tableau(tc, 0)
 *Source*: @tbl-taxes, deflated by the CAPMAS urban consumer price index as a fiscal-year average
 (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
 **Computed values**: current amount × 2024/25 index / index of the fiscal year. (a) Index
-back-cast by chaining the published fiscal-year inflation rates (see the note to
-@tbl-chapitre4-constants); for 2009/10 and 2010/11, rates of the Financial Monthly Report of
-February 2012 [@mof-rapport-mensuel-2012-02] (see the note to @tbl-budget-constants). *How to
+not published on base 2018/19: fiscal-year indices published on base January 2010, linked in
+2015/16 [@capmas-ipc-2013-06; @capmas-ipc-2016-07] (see the note to @tbl-budget-constants). *How to
 read*: the 207 billion current EGP of taxes of 2011/12 are
 worth 1,215 billion 2024/25 EGP.
 

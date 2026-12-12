@@ -61,8 +61,16 @@
       `tbl-chapitre4-constants` (2011/12-2014/15 rétropolés par chaînage des taux d'exercice
       publiés, marqués « (a) » ; contrôle : le chaînage reproduit les indices publiés à 0,15 pt) ;
       références `capmas-ipc-2019-12`, `-2020-07`, `-2025-12`.
-- [ ] Remplacer le chaînage 2011/12-2014/15 par les indices d'exercice d'un bulletin en base
-      janvier 2010 (bulletins 2015-2019, catalogue metadata.capmas.gov.eg) s'ils sont publiés.
+- [x] 2026-12-11 (58e session) : plus aucun chaînage de taux. Indices d'exercice urbains publiés en
+      base janv. 2010 (bulletins CAPMAS, annexe 4/4 : juin 2013 p. PDF 61, 2008/09 89,4 et 2009/10 99,9,
+      lus à l'image ; juin 2015 p. PDF 61, 2010/11 110,9 ; juil. 2016 p. PDF 59, 2011/12-2015/16, lus
+      à l'image), raccordés à la base 2018/19 en 2015/16 (173,5 / 58,8) → colonnes `indice_jan2010`… de
+      ipc-urbain-exercice.csv, `series_eg.ipc()` (contrôle taux/indices dans les deux bases), notes de
+      tbl-budget-constants, tbl-taxes-constants, tbl-chapitre4-constants ; réf. capmas-ipc-2013-06,
+      -2015-06, -2016-07. Écart avec l'ancien chaînage < 0,1 % (tableaux inchangés à l'arrondi).
+      Relevés : bulletins de juin et juil. 2015, 2014/15 imprimé 160,8 (13,4 %) = moyenne de janv.-juin
+      2015 seulement (juil. 2016 : 157,4, 11,0 %) ; 2009/10 publié 99,9 alors que la moyenne des indices
+      mensuels du bulletin de juin 2015 donne 99,77 (révision ou arrondi, non tranché, sans effet).
 - [x] 2026-12-08 : part du PIB (valeurs calculées) : PIB aux prix du marché de l'annuaire
       statistique CAPMAS (2024, tab. 17-2 ; 2021, tab. 18-2 pour 2011/12), vérifié (registre
       sources-mena, entrée « CAPMAS — annuaire statistique ») → `data/series/pib-prix-marche.csv`,
@@ -127,8 +135,39 @@
       imf-cr10-94. IS 2009/10 : 60 215 du 12-a = composantes + résidu « of which » non ventilé (15 M ;
       155 M en 2006/07, 29 M en 2008/09) → impot-revenu.qmd. Détail :
       sources-mena/docs/notes/chantiers-egypte-52e.md.
-- [ ] Reste : dons 2013/14 par pays en EGP (absents du البيان) ; contrepartie en dépense des
-      excédents actuariels 2008/09 ; comptes définitifs 2009/10 et 2013/14 (absents du corpus).
+- [x] 2026-12-11 (54e session) : compte définitif 2013/14 (JO n° 47 مكرر (أ) du 23/11/2014,
+      manshurat node 11058) : dons 95 856 281 487 EGP, dont gouvernements étrangers 95 497 M, sans
+      ventilation par pays ; Ahram (d'après le compte) : ≈ 21 Md espèces (Émirats + Arabie saoudite),
+      ≈ 53 Md pétrole, ≈ 20 Md dépôt des années 1990 (décret-loi 105/2013) → budget.qmd, réf.
+      mof-hisab-2013-14, ahram-2013-14. Contrepartie des excédents actuariels 2008/09 : contribution du
+      Trésor aux caisses de pension 26 805 M (بيان 2011/12 tab. 25 p. PDF 113) → budget.qmd. IS 2009/10 :
+      résidu 15 M = رسم تنمية (art. 111 loi 157/1981), compte définitif 2010/11 colonne 2009/10 p. PDF 55
+      → impot-revenu.qmd, réf. mof-hisab-2010-11. Détail : sources-mena/docs/notes/chantiers-egypte-54e.md.
+- [x] 2026-12-11 (55e session) : réalisé 2009/10, 2011/12 et 2012/13 recoupé aux décrets-lois de
+      compte définitif 137/2011 (JO n° 49 تابع du 8/12/2011, manshurat node 10874), 99/2012 (node
+      11056) et 108/2013 (node 11057, numéro manuscrit) : identiques au million, chapitre par chapitre
+      (art. 2-4, EGP) → phrase dans budget.qmd, réf. loi137-2011, mof-hisab-2011-12, mof-hisab-2012-13.
+      Chiffres au registre sources-mena.
+- [x] 2026-12-12 (56e session) : part carburants du règlement 2008/09, ordre de grandeur : FMI CR
+      10/94 encadré III (p. PDF 23, note 1 : la dépense 2008/09 inclut le remboursement des déficits
+      antérieurs de la EGPC) ; subvention pétrolière 62 703 M = lignes par produit 52 460 + reste 10 243
+      (3 703 en 2009/10) (بيان 2011/12 tab. 10, p. PDF 65) ; coût EGPC 50 646 M (71 183 en 2007/08)
+      (Monitor juin 2010, p. PDF 48) → écart 12 057 (calculé) → budget.qmd, réf. mof-monitor-2010-06.
+      Aucune recette EGPC ponctuelle identifiée. Montant exact non publié dans les documents lus.
+- [x] 2026-12-12 (56e session) : dons 2013/14 par pays en EGP : acté non publié (ni البيان, ni compte
+      définitif, presse : Ahram seul lu ; le FMI ventile en USD). Lacune close.
+- [x] 2026-12-12 (57e session) : subvention pétrolière 2007/08 en chiffres MoF : subvention à la
+      EGPC 60 249 M (40 130 en 2006/07, 62 703 en 2008/09) (rapport mensuel févr. 2012, tab. 14, p. PDF
+      38) contre coût EGPC 71 183 → versement inférieur de 10 934 (calculé), même ordre que l'excédent
+      2008/09 ; Monitor sept. 2009 (tab. I.4.1, p. PDF 48, mêmes chiffres EGPC) et Monthly déc. 2009 t11
+      capturés (sources-mena) → budget.qmd, réf. mof-monitor-2009-09.
+- [ ] Reste : part carburants exacte 2008/09 (compte définitif 2008/09 = loi 8/2010, `annonce`,
+      introuvable ; 2026-12-11, 59e session : JO n° 15 (تابع) de 2010, seule copie lawyers-blog.online
+      injoignable et non archivée ; extraits du moteur : dépenses 351 499 844 659, recettes
+      282 504 448 544 EGP, identiques au million à la série (registre sources-mena) ; la loi ne
+      donne que les chapitres, pas la part carburants → reste à ouvrir à la main) ; tableaux détaillés
+      du compte 2009/10 (le JO donne les totaux par chapitre ; IS 2009/10 reste lu dans la colonne
+      retraitée du compte 2010/11).
 - [x] 2026-12-11 : impot-revenu.qmd (fig/tbl-it-revenue) et tva.qmd (fig/tbl-vat-revenue)
       prolongés à 2008/09 (بيان 2010/11, p. 139-146) et 2010/11 (بيان 2014/15, p. 130-142) ;
       2009/10 laissé vide (place vide dans les graphiques). Codes et libellés identiques à 2011/12
@@ -160,8 +199,22 @@
       (p. PDF 231, IPC urbain mensuel, base janv. 2010) → moyennes d'exercice calculées 11,6 % et
       11,1 % (MoF : 11,7 et 11,0) ; 2011/12 : moyenne des glissements du bulletin CBE de juillet 2012
       (tab. 41) 8,7 % contre 8,6 % CAPMAS → note de tbl-budget-constants, réf. cbe-msb-2012-07 et
-      capmas-annuaire-2012 (note complétée). Reste : indices publiés janv.-mai 2012 (non lus).
-- [ ] Loi de règlement 2022/23 (introuvable).
+      capmas-annuaire-2012 (note complétée).
+- [x] 2026-12-11 (54e session) : indices publiés janv.-mai 2012 lus (bulletins mensuels CAPMAS, p. PDF 7) :
+      120,3 121,1 122,6 123,8 123,5 ; moyenne 2011/12 calculée 8,65 % → note de tbl-budget-constants,
+      réf. capmas-ipc-2012. Bulletin de juin 2012 capturé et lu (55e session) : 122,8, confirme le CBE.
+- [ ] Loi de règlement 2022/23 (introuvable ; 2026-12-11 : manshurat répond mais n'indexe aucune loi
+      de 2023-2024, recherche par numéro vide même pour 32/2023). 2026-12-12 : rapport de la commission
+      adopté le 8/5/2024, vote des projets de loi reporté (elwatannews 7315840) ; les lois des comptes
+      des organismes 2022/23 sont au JO n° 23 مكرر (ز à ل) du 10/6/2024, n° 26-84/2024 (almasdar.com).
+      Hypothèse non vérifiée : la loi du budget de l'État est au même JO (مكرر antérieur, n° < 26).
+      2026-12-11 (59e session) : JO 23 مكرر (هـ) = loi 24/2024, crédit supplémentaire 2023/24 (dépôt SIS
+      63327, lu) ; (ز) = lois 26-36 (SIS 63282, lu) ; n° 25/2024 et JO (و) absents du dépôt SIS et de
+      la base du MoF (mof.gov.eg/ar/legislation/laws?q=, comptes de l'État 2004/05, 2014/15, 2020/21
+      seulement). Hypothèse : loi 25/2024 au JO 23 مكرر (و), non lue. Pistes : al-Araby (vote du
+      8/5/2024, montants), almasdar juin 2024 sur le JO (و), Internet Archive youm7/Ahram juin 2024.
+      60e session : recherche web « القانون رقم 25 لسنة 2024 » et « ربط الحساب الختامي للموازنة العامة
+      للدولة 2022-2023 » : vide (almasdar ne relaie que les lois des organismes, n° 46-84/2024).
 
 ## Subventions (subventions.qmd)
 - [x] 2026-12-08 : ruptures datées dans la page : mécanisme d'indexation des carburants (avril 2019,

@@ -100,6 +100,23 @@
   "URL": "https://manshurat.org/node/10759"
  },
  {
+  "id": "loi137-2011",
+  "type": "legislation",
+  "title": "Decree-law No. 137 of 2011 approving the final account of the State budget, fiscal year 2009/10",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     12,
+     6
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 49 (تابع) of 8 December 2011, p. 3-8; art. 2-5 (expenditure and revenue by chapter, to the pound). Issued by the Supreme Council of the Armed Forces. Read on the facsimile of the Gazette reproduced by manshurat.org.",
+  "URL": "https://manshurat.org/node/10874"
+ },
+ {
   "id": "loi12-2021",
   "type": "legislation",
   "title": "Law No. 12 of 2021 approving the final account of the State budget, fiscal year 2019/20",
@@ -2574,6 +2591,48 @@
   "URL": "https://manshurat.org/node/11050"
  },
  {
+  "id": "mof-monitor-2010-06",
+  "type": "report",
+  "title": "The Financial Monitor, June 2010",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     6
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Table of the cost of petroleum subsidies by product, 2007/08 and 2008/09, from the EGPC annual reports (PDF p. 48). Internet Archive copy of the Ministry of Finance website.",
+  "URL": "https://web.archive.org/web/20160826175622/http://mof.gov.eg/MOFGallerySource/English/PDF/Monitor%20June%202010.pdf"
+ },
+ {
+  "id": "mof-monitor-2009-09",
+  "type": "report",
+  "title": "The Financial Monitor, September 2009",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     9
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Table I.4.1 \"Actual Petroleum Products Subsidies\", 2007/08 and 2008/09, from the EGPC annual reports (PDF p. 48). Internet Archive copy of the Ministry of Finance website.",
+  "URL": "https://web.archive.org/web/20160822093754/http://mof.gov.eg/MOFGallerySource/English/Reports/September2009/Sep%202009%20Monitor.pdf"
+ },
+ {
   "id": "mof-rapport-mensuel-2012-02",
   "type": "report",
   "title": "The Financial Monthly Report, February 2012",
@@ -2591,7 +2650,7 @@
    ]
   },
   "language": "en",
-  "note": "Table 11 \"Budget Sector: Summary of Main Budget Operations\", actual columns 2006/07-2010/11 (2009/10 preliminary) (PDF p. 32). Internet Archive copy of the Ministry of Finance website.",
+  "note": "Table 11 \"Budget Sector: Summary of Main Budget Operations\", actual columns 2006/07-2010/11 (2009/10 preliminary) (PDF p. 32); table 14 \"Expenditures Breakdown\", subsidies to EGPC and GASC (PDF p. 38). Internet Archive copy of the Ministry of Finance website.",
   "URL": "https://web.archive.org/web/20120416235344/http://www.mof.gov.eg/MOFGallerySource/English/Reports/monthly/2012/Feb2012/full%20version.pdf"
  },
  {
@@ -2612,7 +2671,7 @@
    ]
   },
   "language": "en",
-  "note": "Article IV consultation 2010. P. 9, note 3: one-off transactions of the 2008/09 budget outturn.",
+  "note": "Article IV consultation 2010. P. 9, note 3: one-off transactions of the 2008/09 budget outturn; box III \"Energy subsidies in Egypt\" (PDF p. 23).",
   "URL": "https://www.imf.org/external/pubs/ft/scr/2010/cr1094.pdf"
  },
  {
@@ -2656,5 +2715,177 @@
   "language": "en",
   "note": "Table 41 \"Domestic Price Indicators\" (PDF p. 70): monthly and year-on-year changes of the urban consumer price index, July 2011-June 2012. Internet Archive copy (15 June 2023).",
   "URL": "https://www.cbe.org.eg/-/media/project/cbe/listing/monthly-statistical-bulletin/bulletin/july/july-2012_472.pdf"
+ },
+ {
+  "id": "capmas-ipc-2012",
+  "type": "report",
+  "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), January-June 2012",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Six monthly bulletins, PDF p. 7, table \"الرقم العام\", urban Egypt (حضر الجمهورية), base January 2010 = 100 (scans).",
+  "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2012"
+ },
+ {
+  "id": "capmas-ipc-2016-07",
+  "type": "report",
+  "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), July 2016",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     8
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Annex 4/4, PDF p. 59: index and inflation rate by fiscal year 2011/12-2015/16, urban Egypt (حضر الجمهورية ; the English heading wrongly says « Rural »), base January 2010 = 100 (scan, read on the image).",
+  "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2016&Month=7"
+ },
+ {
+  "id": "capmas-ipc-2013-06",
+  "type": "report",
+  "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), June 2013",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Annex 4/4, PDF p. 61: index and inflation rate by fiscal year 2008/09-2012/13, urban Egypt, base January 2010 = 100 (scan, read on the image).",
+  "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2013&Month=6"
+ },
+ {
+  "id": "capmas-ipc-2015-06",
+  "type": "report",
+  "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), June 2015",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Annex 4/4, PDF p. 61: index by fiscal year 2010/11-2014/15, urban Egypt, base January 2010 = 100; annex 1/3, PDF p. 51: monthly index. The 2014/15 column (160.8, 13.4 %) is the average of January-June 2015 only; the July 2016 bulletin gives 157.4 and 11.0 %.",
+  "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2015&Month=6"
+ },
+ {
+  "id": "mof-hisab-2010-11",
+  "type": "report",
+  "title": "الحساب الختامي للموازنة العامة للدولة 2010/2011 (closing account of the state budget 2010/11)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Economic classification of revenue (PDF p. 55, printed p. 26), with the restated comparative column 2009/10. Copy hosted by manshurat.org.",
+  "URL": "https://manshurat.org/node/11055"
+ },
+ {
+  "id": "mof-hisab-2011-12",
+  "type": "report",
+  "title": "الحساب الختامي للموازنة العامة للدولة 2011/2012 (closing account of the state budget 2011/12)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Presidential decree-law No. 99 of 2012 approving the closing account, signed on 6 December 2012; art. 2-4 (expenditure and revenue by chapter, to the pound) (scan). Copy hosted by manshurat.org.",
+  "URL": "https://manshurat.org/node/11056"
+ },
+ {
+  "id": "mof-hisab-2012-13",
+  "type": "report",
+  "title": "الحساب الختامي للموازنة العامة للدولة 2012/2013 (closing account of the state budget 2012/13)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Presidential decree-law No. 108 of 2013 (handwritten number, read on the image) approving the closing account, signed on 28 November 2013; art. 2-4 (expenditure and revenue by chapter, to the pound) (scan). Copy hosted by manshurat.org.",
+  "URL": "https://manshurat.org/node/11057"
+ },
+ {
+  "id": "mof-hisab-2013-14",
+  "type": "report",
+  "title": "الحساب الختامي للموازنة العامة للدولة 2013/2014 (closing account of the state budget 2013/14)",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Published in the Official Gazette no. 47 bis (a) of 23 November 2014. Table 1 (PDF p. 7); economic classification of revenue, grants (PDF p. 49, printed p. 32). Copy hosted by manshurat.org.",
+  "URL": "https://manshurat.org/node/11058"
+ },
+ {
+  "id": "ahram-2013-14",
+  "type": "article-newspaper",
+  "title": "701.5 مليار مصروفات و456.8 إيرادات.. ننشر تفاصيل الحساب الختامي لعام 2013/2014",
+  "container-title": "بوابة الأهرام (Ahram Gate)",
+  "language": "ar",
+  "note": "Breakdown of the grants of 2013/14 from the closing account. Internet Archive copy (2015).",
+  "URL": "https://gate.ahram.org.eg/News/557693.aspx"
  }
 ]

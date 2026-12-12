@@ -145,23 +145,26 @@ def ipc() -> pd.DataFrame:
     """IPC urbain (CAPMAS), moyenne d'exercice, rebasé BASE_CONSTANTS = 100.
 
     Indices publiés (base 2018/19 = 100) de 2015/16 à 2024/25. Avant 2015/16, CAPMAS ne publie
-    que le taux d'inflation d'exercice dans la base actuelle : l'indice est rétropolé en chaînant
-    ces taux (I[n-1] = I[n] / (1 + taux[n]/100)) ; colonne `chaine` = True. Contrôle : sur
-    2015/16-2024/25, le chaînage des taux publiés reproduit les indices publiés à 0,15 point près.
-    Taux 2008/09-2010/11 : rapport financier mensuel du MoF de février 2012, p.14 (« Consumer Price
-    Inflation in urban areas », d'après CAPMAS) ; seuls 2009/10 et 2010/11 servent au chaînage, sans
-    exercice commun avec les bulletins CAPMAS (raccord en 2011/12).
+    pas d'indice d'exercice dans cette base ; colonne `chaine` = True (indice raccordé, calculé) :
+    indices d'exercice publiés en base janvier 2010 = 100, raccordés à la base 2018/19 en
+    2015/16, exercice publié dans les deux bases. Bulletins CAPMAS, annexe 4/4 : juin 2013, p. PDF
+    61 (2008/09-2009/10, lu à l'image) ; juin 2015, p. PDF 61 (2010/11) ; juillet 2016, p. PDF 59
+    (2011/12-2015/16, lu à l'image). Taux 2008/09-2010/11 : rapport financier mensuel du MoF de
+    février 2012, p.14 (d'après CAPMAS), identiques à ceux des bulletins.
+    Contrôles : dans chaque base, indices publiés et taux publiés concordent à 0,15 point près.
     """
     d = pd.read_csv(DATA / "ipc-urbain-exercice.csv").set_index("exercice")
     idx = d["indice_2018_19"].copy()
     chaine = idx.isna()
-    ex = list(d.index)
-    for i in range(len(ex) - 1, 0, -1):  # du plus récent au plus ancien
-        if pd.isna(idx[ex[i - 1]]):
-            idx[ex[i - 1]] = idx[ex[i]] / (1 + d.loc[ex[i], "taux_pct"] / 100)
-    publie = d["indice_2018_19"].dropna()
-    for a, b in zip(publie.index[:-1], publie.index[1:]):
-        assert abs(publie[a] * (1 + d.loc[b, "taux_pct"] / 100) - publie[b]) <= 0.15, (a, b)
+    for col in ("indice_2018_19", "indice_jan2010"):
+        publie = d[col].dropna()
+        for a, b in zip(publie.index[:-1], publie.index[1:]):
+            assert abs(publie[a] * (1 + d.loc[b, "taux_pct"] / 100) - publie[b]) <= 0.15, (col, a, b)
+    b10 = d["indice_jan2010"]
+    commun = d.index[b10.notna() & d["indice_2018_19"].notna()][0]  # 2015/16
+    raccord = b10 * d.loc[commun, "indice_2018_19"] / b10[commun]
+    idx = idx.fillna(raccord)
+    assert idx.notna().all(), list(idx.index[idx.isna()])
     return pd.DataFrame({"indice": idx / idx[BASE_CONSTANTS] * 100, "chaine": chaine})
 
 

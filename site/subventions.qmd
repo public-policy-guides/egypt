@@ -280,10 +280,13 @@ Markdown(t.to_markdown(disable_numparse=True))
 *Source*: @tbl-chapitre4, deflated by the CAPMAS urban consumer price index as a fiscal-year
 average (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
 **Computed values**: current amount × 2024/25 index / index of the fiscal year. (a) CAPMAS does
-not publish a fiscal-year index on base 2018/19 before 2015/16: the index for 2011/12 to 2014/15
-is back-cast by chaining the published fiscal-year inflation rates (bulletin of December 2025,
-annex 5); this chaining reproduces the published indices for 2015/16 to 2024/25 to within 0.15
-point. *How to read*: the 150 billion current EGP of 2011/12 are worth 880 billion 2024/25 EGP.
+not publish a fiscal-year index on base 2018/19 before 2015/16: for 2011/12 to 2014/15, the
+fiscal-year indices it published on base January 2010 = 100 (bulletin of July 2016, annex 4/4)
+are linked to base 2018/19 in 2015/16, the year published in both bases (173.5 and 58.8)
+[@capmas-ipc-2016-07]. In each base, published indices and published fiscal-year inflation rates
+agree to within 0.15 point. The bulletin of June 2015 prints 160.8 (13.4 %) for 2014/15: that is
+the average of January-June 2015 only; the average of its twelve monthly indices, July 2014 to
+June 2015, gives 157.4 (11.0 %), the value of the July 2016 bulletin [@capmas-ipc-2015-06]. *How to read*: the 150 billion current EGP of 2011/12 are worth 880 billion 2024/25 EGP.
 
 ## As a share of GDP
 

@@ -96,6 +96,11 @@ REFS = [
         "Art. 1: cigarettes, 50 % of the retail price plus 125 piastres per packet of 20. Read on the "
         "facsimile of the Gazette reproduced by manshurat.org.",
         "https://manshurat.org/node/10759"),
+    loi("loi137-2011", "Decree-law No. 137 of 2011 approving the final account of the State budget, fiscal year 2009/10",
+        (2011, 12, 6), "الجريدة الرسمية No. 49 (تابع) of 8 December 2011, p. 3-8; art. 2-5 (expenditure and "
+        "revenue by chapter, to the pound). Issued by the Supreme Council of the Armed Forces. Read on the "
+        "facsimile of the Gazette reproduced by manshurat.org.",
+        "https://manshurat.org/node/10874"),
     loi("loi12-2021", "Law No. 12 of 2021 approving the final account of the State budget, fiscal year 2019/20",
         (2021, 5, 31), "الجريدة الرسمية No. 21 bis (أ) of 31 May 2021; art. 1-2 and table 1."),
     loi("loi28-2022", "Law No. 28 of 2022 approving the final account of the State budget, fiscal year 2020/21",
@@ -469,16 +474,30 @@ REFS.append(mof("bayan2011", "البيان المالي عن مشروع المو
                 "tables 38-42 of tax revenue (PDF p. 193-203). Copy hosted by manshurat.org; not found on "
                 "the Ministry of Finance website or its archives.",
                 "https://manshurat.org/node/11050"))
+REFS.append({"id": "mof-monitor-2010-06", "type": "report",
+             "title": "The Financial Monitor, June 2010",
+             "author": [{"literal": "Ministry of Finance (Egypt)"}], "issued": {"date-parts": [[2010, 6]]},
+             "language": "en",
+             "note": "Table of the cost of petroleum subsidies by product, 2007/08 and 2008/09, from the EGPC "
+                     "annual reports (PDF p. 48). Internet Archive copy of the Ministry of Finance website.",
+             "URL": "https://web.archive.org/web/20160826175622/http://mof.gov.eg/MOFGallerySource/English/PDF/Monitor%20June%202010.pdf"})
+REFS.append({"id": "mof-monitor-2009-09", "type": "report",
+             "title": "The Financial Monitor, September 2009",
+             "author": [{"literal": "Ministry of Finance (Egypt)"}], "issued": {"date-parts": [[2009, 9]]},
+             "language": "en",
+             "note": "Table I.4.1 \"Actual Petroleum Products Subsidies\", 2007/08 and 2008/09, from the EGPC "
+                     "annual reports (PDF p. 48). Internet Archive copy of the Ministry of Finance website.",
+             "URL": "https://web.archive.org/web/20160822093754/http://mof.gov.eg/MOFGallerySource/English/Reports/September2009/Sep%202009%20Monitor.pdf"})
 REFS.append({"id": "mof-rapport-mensuel-2012-02", "type": "report",
              "title": "The Financial Monthly Report, February 2012",
              "author": [{"literal": "Ministry of Finance (Egypt)"}], "issued": {"date-parts": [[2012, 2]]},
              "language": "en",
              "note": "Table 11 \"Budget Sector: Summary of Main Budget Operations\", actual columns 2006/07-2010/11 "
-                     "(2009/10 preliminary) (PDF p. 32). Internet Archive copy of the Ministry of Finance website.",
+                     "(2009/10 preliminary) (PDF p. 32); table 14 \"Expenditures Breakdown\", subsidies to EGPC and GASC (PDF p. 38). Internet Archive copy of the Ministry of Finance website.",
              "URL": "https://web.archive.org/web/20120416235344/http://www.mof.gov.eg/MOFGallerySource/English/Reports/monthly/2012/Feb2012/full%20version.pdf"})
 for id_, num, annee, mois, note, url in [
         ("imf-cr10-94", "10/94", 2010, 4,
-         "Article IV consultation 2010. P. 9, note 3: one-off transactions of the 2008/09 budget outturn.",
+         "Article IV consultation 2010. P. 9, note 3: one-off transactions of the 2008/09 budget outturn; box III \"Energy subsidies in Egypt\" (PDF p. 23).",
          "https://www.imf.org/external/pubs/ft/scr/2010/cr1094.pdf"),
         ("imf-cr15-33", "15/33", 2015, 2,
          "Article IV consultation 2014. Box \"GCC Assistance FY13/14\" (p. 51); table 4 \"Budget Sector "
@@ -493,6 +512,53 @@ REFS.append({"id": "cbe-msb-2012-07", "type": "report", "title": "Monthly Statis
              "note": "Table 41 \"Domestic Price Indicators\" (PDF p. 70): monthly and year-on-year changes of the "
                      "urban consumer price index, July 2011-June 2012. Internet Archive copy (15 June 2023).",
              "URL": "https://www.cbe.org.eg/-/media/project/cbe/listing/monthly-statistical-bulletin/bulletin/july/july-2012_472.pdf"})
+REFS.append({"id": "capmas-ipc-2012", "type": "report",
+             "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), January-June 2012",
+             "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[2012]]}, "language": "ar",
+             "note": "Six monthly bulletins, PDF p. 7, table \"الرقم العام\", urban Egypt (حضر الجمهورية), "
+                     "base January 2010 = 100 (scans).",
+             "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2012"})
+REFS.append({"id": "capmas-ipc-2016-07", "type": "report",
+             "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), July 2016",
+             "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[2016, 8]]}, "language": "ar",
+             "note": "Annex 4/4, PDF p. 59: index and inflation rate by fiscal year 2011/12-2015/16, urban Egypt "
+                     "(حضر الجمهورية ; the English heading wrongly says « Rural »), base January 2010 = 100 "
+                     "(scan, read on the image).",
+             "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2016&Month=7"})
+REFS.append({"id": "capmas-ipc-2013-06", "type": "report",
+             "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), June 2013",
+             "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[2013, 7]]}, "language": "ar",
+             "note": "Annex 4/4, PDF p. 61: index and inflation rate by fiscal year 2008/09-2012/13, urban Egypt, "
+                     "base January 2010 = 100 (scan, read on the image).",
+             "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2013&Month=6"})
+REFS.append({"id": "capmas-ipc-2015-06", "type": "report",
+             "title": "النشرة الشهرية للأرقام القياسية لأسعار المستهلكين (monthly bulletin of the consumer price index), June 2015",
+             "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[2015, 7]]}, "language": "ar",
+             "note": "Annex 4/4, PDF p. 61: index by fiscal year 2010/11-2014/15, urban Egypt, base January 2010 = 100; "
+                     "annex 1/3, PDF p. 51: monthly index. The 2014/15 column (160.8, 13.4 %) is the average of "
+                     "January-June 2015 only; the July 2016 bulletin gives 157.4 and 11.0 %.",
+             "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2015&Month=6"})
+for ex, node, note, url in [
+        ("2010-11", "11055", "Economic classification of revenue (PDF p. 55, printed p. 26), with the restated "
+         "comparative column 2009/10.", "https://manshurat.org/node/11055"),
+        ("2011-12", "11056", "Presidential decree-law No. 99 of 2012 approving the closing account, signed on "
+         "6 December 2012; art. 2-4 (expenditure and revenue by chapter, to the pound) (scan).",
+         "https://manshurat.org/node/11056"),
+        ("2012-13", "11057", "Presidential decree-law No. 108 of 2013 (handwritten number, read on the image) "
+         "approving the closing account, signed on 28 November 2013; art. 2-4 (expenditure and revenue by "
+         "chapter, to the pound) (scan).", "https://manshurat.org/node/11057"),
+        ("2013-14", "11058", "Published in the Official Gazette no. 47 bis (a) of 23 November 2014. Table 1 (PDF p. 7); "
+         "economic classification of revenue, grants (PDF p. 49, printed p. 32).", "https://manshurat.org/node/11058")]:
+    a = int(ex[:4])
+    REFS.append({"id": f"mof-hisab-{ex}", "type": "report",
+                 "title": f"الحساب الختامي للموازنة العامة للدولة {a}/{a + 1} (closing account of the state budget {a}/{str(a + 1)[2:]})",
+                 "author": [{"literal": "Ministry of Finance (Egypt)"}], "issued": {"date-parts": [[a + 1]]},
+                 "language": "ar", "note": note + " Copy hosted by manshurat.org.", "URL": url})
+REFS.append({"id": "ahram-2013-14", "type": "article-newspaper",
+             "title": "701.5 مليار مصروفات و456.8 إيرادات.. ننشر تفاصيل الحساب الختامي لعام 2013/2014",
+             "container-title": "بوابة الأهرام (Ahram Gate)", "language": "ar",
+             "note": "Breakdown of the grants of 2013/14 from the closing account. Internet Archive copy (2015).",
+             "URL": "https://gate.ahram.org.eg/News/557693.aspx"})
 
 SORTIE.write_text(json.dumps(REFS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(REFS), "références →", SORTIE.relative_to(SORTIE.parent.parent))
