@@ -11,7 +11,7 @@ Karāma programme — and flags what remains to be reconstructed. The other sche
 This guide sets out, for each scheme, its **history**, the **laws** that govern it — each tied to
 its publication in the *Official Gazette* (الجريدة الرسمية) or in the *Waqā'i' Miṣriyya*
 (الوقائع المصرية) —, and the **figures** where series exist. It follows the method of the
-[tax-benefit benchmarks of Tunisia](https://benjello.github.io/reperes-socio-fiscaux-tunisie/)
+[tax-benefit benchmarks of Tunisia](https://public-policy-guides.github.io/tunisia/)
 (in French).
 
 ## What this guide covers
