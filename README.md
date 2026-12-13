@@ -1,11 +1,29 @@
-# reperes-socio-fiscaux-egypte
+# Egypt — tax and benefit guide
+
+**Site: <https://public-policy-guides.github.io/egypt/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
+
+An open, sourced guide to the tax and social benefit legislation of Egypt: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
+
+- **Status**: draft.
+- **Read**: [English](https://public-policy-guides.github.io/egypt/).
+- **Feedback**: corrections and comments are welcome as [issues](https://github.com/public-policy-guides/egypt/issues).
+
+## العربية
+
+<div dir="rtl">
+
+دليل مفتوح وموثَّق للتشريع الجبائي والاجتماعي في مصر: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كلّ قاعدة، مع الإحالة إلى النصوص الرسمية. الحالة: مسودة. الموقع: <https://public-policy-guides.github.io/egypt/>. نرحّب بالتصويبات والملاحظات عبر الـ *issues*.
+
+</div>
+
+## For maintainers (notes in French)
 
 Repères socio-fiscaux de l'**Égypte** (ébauche) : budget de l'État réalisé (lois de règlement),
 subventions, dons et prestations sociales (chapitre 4 du budget), transferts monétaires Takāful et
-Karāma. Bâti sur le cœur [`socle-socio-fiscal`](https://github.com/benjello/socle-socio-fiscal) ;
+Karāma. Bâti sur le cœur `socle-socio-fiscal` (shared core, private) ;
 les sources sont inventoriées et capturées dans le dépôt `sources-mena` (registre, corpus).
 
-## Contenu
+### Contenu
 
 | Élément | Rôle |
 |---|---|
@@ -26,7 +44,7 @@ Provenance des séries (produites dans `sources-mena`) :
 - `impots-realise.csv` ← `egypte-impots-realise.csv` (البيان المالي ; 2009/10 tiré du البيان
   2011/12 depuis la 48e session, en remplacement du rapport financier mensuel de février 2012).
 
-## Rendu
+### Rendu
 
 ```bash
 uv sync --extra site
