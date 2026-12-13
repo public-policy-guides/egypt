@@ -24,7 +24,7 @@
       MENA, trop peu de fiscalité commune) : `precis-en.csl` empaquetée et `en` dans
       `CSL_PAR_LANGUE` ; `[rendu] langue = "en"` dans `socle.toml`, lu par `socle-rendre` ;
       `site/precis.csl` retiré ; `socle.chiffres_arabes` (٠-٩ → 0-9). Socle non commité : le
-      `pyproject.toml` pointe vers `../socle-socio-fiscal` (path) — revenir au git après push.
+      `pyproject.toml` pointe vers `../../socle-socio-fiscal` (path) — revenir au git après push.
 - [ ] À remonter au socle (traduction anglaise) : `glossaire.rendre_qmd` écrit en dur « Glossaire »,
       « Synonymes : », « Voir aussi : » (restent en français dans l'annexe ; glossaire.py en cours
       de modification par une autre session le 2026-12-09) ;

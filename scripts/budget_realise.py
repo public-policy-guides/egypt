@@ -23,8 +23,8 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 SORTIE = RACINE / "data" / "series" / "budget-realise.csv"
-BAYAN = RACINE.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
-MENSUEL = RACINE.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-rapport-mensuel.csv"
+BAYAN = RACINE.parent.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
+MENSUEL = RACINE.parent.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-rapport-mensuel.csv"
 # poste du بيان → poste de la série
 POSTES_BAYAN = {"recettes_totales": "recettes", "recettes_fiscales": "impots",
                 "depenses_totales": "depenses"}
