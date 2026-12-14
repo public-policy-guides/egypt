@@ -120,6 +120,9 @@ REFS = [
     loi("dec540-2015", "Prime Minister's decision No. 540 of 2015 (Takāful and Karāma programme)",
         (2015, 3, 11), "الجريدة الرسمية No. 10 مكرر (د) of 11 March 2015, p. 8-12; in force the day after its publication.",
         "https://manshurat.org/node/9318"),
+    loi("dec2703-2023", "Prime Minister's decision No. 2703 of 2023 amending decision No. 540 of 2015 (Takāful and Karāma)",
+        (2023, 7, 13), "Signed 13 July 2023; الجريدة الرسمية No. 28 (تابع), released on 3 August 2023. Full text reproduced by mksegypt.org.",
+        "https://mksegypt.org/ar/decisions/2657"),
     # TVA : bornes des cigarettes au 5/11/2025 (circulaire des douanes 58/2025, connue par la presse)
     {"id": "almal-cigarettes-2025-11", "type": "article-newspaper",
      "title": "مصلحة الجمارك توضح الضريبة الجديدة المفروضة على عبوات السجائر (Customs explain the new tax on cigarette packets)",

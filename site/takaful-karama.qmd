@@ -74,14 +74,16 @@ facsimile) [@dec540-2015]; 2022/23 to 2024/25: البيان المالي [@bayan
 The supplement per pupil applies to three children at most (2015, 2022/23); Karāma is paid to
 three persons at most per household.
 
-The legal acts behind these increases are poorly documented. Only one has been identified: a
-Prime Minister's decision amending decision No. 540, published in the *Gazette* of 3 August 2023,
-whose number has not been found. According to the press, it set the Takāful basic amount at
-406.25 EGP per household, Karāma at 562.50 EGP for persons aged 65 or over and persons with a
-disability unable to work, and 437.50 EGP for orphans and for divorced, widowed or abandoned women
-without children. It also set the supplements at 75 EGP per child under 6, 100, 125 and 175 EGP per
-primary, preparatory and secondary school pupil, and 200 EGP per university student
-[@alsolta-tk-2023-08]. This is the 25 % increase decided in March 2023 by the President. The
+The legal acts behind these increases are poorly documented. Only one has been identified:
+Prime Minister's decision No. 2703 of 2023, signed on 13 July 2023 and released in the *Gazette*
+(No. 28 تابع) on 3 August 2023, which replaces articles 1 to 3 of decision No. 540 (text read
+on a reproduction, not on the *Gazette* facsimile) [@dec2703-2023; @alsolta-tk-2023-08]. It sets the Takāful basic amount at 406.25 EGP per
+household, Karāma at 562.50 EGP for persons aged 65 or over and persons with a disability unable
+to work, and 437.50 EGP for orphans and for divorced, widowed or abandoned women without children.
+It also sets the supplements at 75 EGP per child under 6, 100, 125 and 175 EGP per primary,
+preparatory and secondary school pupil, and 200 EGP per university student. Under Takāful,
+cash support now covers two children at most per household (three in 2015). This is the 25 %
+increase decided in March 2023 by the President. The
 programme's completion report gives the same amounts (406, 562, 437) for March 2023
 [@worldbank-icr2024, p. 84].
 
@@ -99,7 +101,7 @@ from March 2024. The amounts in the financial statement (530 in 2023/24, 736 in 
 Takāful) match neither series: they seem to start from a basic amount of 425 EGP that appears in
 no legal text that has been read.
 
-<!-- TODO (juriste) : numéro et n° de JO de la décision PM du 3/8/2023 ; hausse de 2016 (conseil
+<!-- TODO (juriste) : PDF du JO n° 28 (تابع) 2023 à lire (dspace, authentification) ; hausse de 2016 (conseil
 des ministres n° 75, cabinet.gov.eg/News/Details/5961, annoncée) et origine du 425 du بيان ;
 actes d'octobre 2023, mars 2024 et avril 2025 introuvables ; écart ICR (450/615) / presse
 (646,88). -->

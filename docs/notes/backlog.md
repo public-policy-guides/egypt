@@ -4,6 +4,8 @@
 (`<!-- TODO … -->`) sont repris ici.
 
 ## Publication
+
+- [ ] Socle (2026-12-16) : `socle-check-jargon` sans argument contrôle 0 fichier ; passer `site/*.qmd` en attendant. À signaler au développeur du socle.
 - [x] 2026-12-08 : dépôt GitHub public `benjello/reperes-socio-fiscaux-egypte`, commit 1b37b0c,
       Pages « workflow », clé « CI repère Égypte (lecture) » (id 172491428) sur `socle-socio-fiscal`,
       secret `SOCLE_DEPLOY_KEY` ; action verte, https://benjello.github.io/reperes-socio-fiscaux-egypte/
@@ -334,13 +336,14 @@
       175, 200), lue sur alsolta.net/261782, et confirmée par l'ICR BM (p. 84 imprimée = p. 88 du PDF, tableau 2 :
       325→406→450 ; 450→562→615) ; +15 % oct. 2023 (youm7 6350913), +15 % mars 2024 (dostor
       4645428), +25 % avril 2025 (almasryalyoum 3424336). Références ajoutées à references.py.
-- [ ] Revalorisations, reste : numéro et n° de JO de la décision PM du 3/8/2023 (pistes : laweg.net,
-      manshurat.org, alamiria TashTxt) ; hausse de 2016 (conseil des ministres n° 75,
+- [x] 2026-12-12 : décision du 3/8/2023 = **décision PM 2703/2023** (signée 13/7/2023, JO n° 28 تابع),
+      texte intégral lu sur mksegypt.org/ar/decisions/2657 (capturé dans sources-mena) ; page et
+      references.py (`dec2703-2023`) mis à jour ; plafond de deux enfants sous Takāful ajouté.
+- [ ] Revalorisations, reste : PDF du JO n° 28 (تابع) 2023 (dspace, authentification) ; hausse de 2016 (conseil des ministres n° 75,
       cabinet.gov.eg/News/Details/5961, annoncée, inaccessible par curl) ; origine de la base 425 du
       بيان (530, 736 incohérents avec 406,25/450) ; écart ICR 615 / presse 646,88 ; actes
       d'oct. 2023, mars 2024, avril 2025 et hausse de 2022 introuvables ; pension ضمان sans acte.
-      **Lacune (2026-12-11)** : numéro de la décision du 3/8/2023 non fourni par l'humain (ne peut
-      pas répondre) ; recherche web : presse seulement. Laisser « number not found » dans le texte.
+      (Lacune du 2026-12-11 sur le numéro : levée le 2026-12-12.)
 - [x] 2026-12-11 : règlement 522/2026 décrit (abroge 451/2010, en vigueur le lendemain de la
       publication, formule d'éligibilité sans seuil chiffré) d'après almasryalyoum 4303568 et
       vetogate 5683238 (ouverts).
