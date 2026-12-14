@@ -1,59 +1,59 @@
 {
  "#resultats": {
-  "budget.qmd": "2161877a1597809020a135e0e48fbe462e1e0c02",
-  "impot-revenu.qmd": "e9034f84113eb7a5ec37a17741f71d1e5e118c85",
-  "subventions.qmd": "a57a5fc398575e3d90726b5de20a4e8f2fa61824",
+  "budget.qmd": "2d6f1e8ffd1c9adabf6ac83c5e1dbe93431e8906",
+  "impot-revenu.qmd": "37e683490cfebb6f295762376cb4b48e0f7a5b52",
+  "subventions.qmd": "ade80a83662b5ab4238f1758f0fa503b19eb0254",
   "takaful-karama.qmd": "e03ef4dee2c8accb33d55f3c985ae1c3907328a1",
-  "tva.qmd": "96bb14fbdf25e758736b057dbf0820f4f63cc128"
+  "tva.qmd": "32c79b0e41356dcf35e6ef46ec3073f869c20873"
  },
  "budget.qmd": {
-  "data/series/budget-realise.csv": "fe87d346add3f78d0ac4386fae1c2eff56bc1213",
+  "data/series/budget-realise.csv": "655e40d02c07c994f94c87ce091eed7b1f468365",
   "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
-  "data/series/impots-realise.csv": "16d1b0f182875eaf01fd7de8deff5d08e157d763",
-  "data/series/ipc-urbain-exercice.csv": "da0b795754607949cb7e95bd232c3daf82707e98",
+  "data/series/impots-realise.csv": "62cd4b369d051de25da894030f78d82853ff7bef",
+  "data/series/ipc-urbain-exercice.csv": "a5df36a010517055e88d42dfdde45fe0c62b542f",
   "data/series/pib-prix-marche.csv": "75a618d4ba29989a2550b20b37ffbc5a3e8e3410",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "80fe736907f594186e55b6b0f2e73d0ee27e3e1d"
+  "site/series_eg.py": "34344b94bc855f3c72cb9d309ef2c9fbf6689182"
  },
  "impot-revenu.qmd": {
-  "data/series/budget-realise.csv": "fe87d346add3f78d0ac4386fae1c2eff56bc1213",
+  "data/series/budget-realise.csv": "655e40d02c07c994f94c87ce091eed7b1f468365",
   "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
-  "data/series/impots-realise.csv": "16d1b0f182875eaf01fd7de8deff5d08e157d763",
-  "data/series/ipc-urbain-exercice.csv": "da0b795754607949cb7e95bd232c3daf82707e98",
+  "data/series/impots-realise.csv": "62cd4b369d051de25da894030f78d82853ff7bef",
+  "data/series/ipc-urbain-exercice.csv": "a5df36a010517055e88d42dfdde45fe0c62b542f",
   "data/series/pib-prix-marche.csv": "75a618d4ba29989a2550b20b37ffbc5a3e8e3410",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "80fe736907f594186e55b6b0f2e73d0ee27e3e1d"
+  "site/series_eg.py": "34344b94bc855f3c72cb9d309ef2c9fbf6689182"
  },
  "subventions.qmd": {
-  "data/series/budget-realise.csv": "fe87d346add3f78d0ac4386fae1c2eff56bc1213",
+  "data/series/budget-realise.csv": "655e40d02c07c994f94c87ce091eed7b1f468365",
   "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
-  "data/series/impots-realise.csv": "16d1b0f182875eaf01fd7de8deff5d08e157d763",
-  "data/series/ipc-urbain-exercice.csv": "da0b795754607949cb7e95bd232c3daf82707e98",
+  "data/series/impots-realise.csv": "62cd4b369d051de25da894030f78d82853ff7bef",
+  "data/series/ipc-urbain-exercice.csv": "a5df36a010517055e88d42dfdde45fe0c62b542f",
   "data/series/pib-prix-marche.csv": "75a618d4ba29989a2550b20b37ffbc5a3e8e3410",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "80fe736907f594186e55b6b0f2e73d0ee27e3e1d"
+  "site/series_eg.py": "34344b94bc855f3c72cb9d309ef2c9fbf6689182"
  },
  "takaful-karama.qmd": {
-  "data/series/budget-realise.csv": "fe87d346add3f78d0ac4386fae1c2eff56bc1213",
+  "data/series/budget-realise.csv": "655e40d02c07c994f94c87ce091eed7b1f468365",
   "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
-  "data/series/impots-realise.csv": "16d1b0f182875eaf01fd7de8deff5d08e157d763",
-  "data/series/ipc-urbain-exercice.csv": "da0b795754607949cb7e95bd232c3daf82707e98",
+  "data/series/impots-realise.csv": "62cd4b369d051de25da894030f78d82853ff7bef",
+  "data/series/ipc-urbain-exercice.csv": "a5df36a010517055e88d42dfdde45fe0c62b542f",
   "data/series/pib-prix-marche.csv": "75a618d4ba29989a2550b20b37ffbc5a3e8e3410",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "80fe736907f594186e55b6b0f2e73d0ee27e3e1d"
+  "site/series_eg.py": "34344b94bc855f3c72cb9d309ef2c9fbf6689182"
  },
  "tva.qmd": {
-  "data/series/budget-realise.csv": "fe87d346add3f78d0ac4386fae1c2eff56bc1213",
+  "data/series/budget-realise.csv": "655e40d02c07c994f94c87ce091eed7b1f468365",
   "data/series/chapitre4-realise.csv": "810c3b3bc31cf610a9d085b0e7a93a06cf3d5ae7",
-  "data/series/impots-realise.csv": "16d1b0f182875eaf01fd7de8deff5d08e157d763",
-  "data/series/ipc-urbain-exercice.csv": "da0b795754607949cb7e95bd232c3daf82707e98",
+  "data/series/impots-realise.csv": "62cd4b369d051de25da894030f78d82853ff7bef",
+  "data/series/ipc-urbain-exercice.csv": "a5df36a010517055e88d42dfdde45fe0c62b542f",
   "data/series/pib-prix-marche.csv": "75a618d4ba29989a2550b20b37ffbc5a3e8e3410",
   "data/series/solidarite-versements.csv": "f8b06110241173edd369bba9d2fec92600de9ae7",
   "data/series/takaful-karama-transferts.csv": "5174cec149e1bdde1448e32fa43bd29bc26c4ef3",
-  "site/series_eg.py": "80fe736907f594186e55b6b0f2e73d0ee27e3e1d"
+  "site/series_eg.py": "34344b94bc855f3c72cb9d309ef2c9fbf6689182"
  }
 }

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" default-locale="en-GB">
   <info>
-    <title>Précis socio-fiscal (English locale)</title>
-    <id>https://github.com/benjello/precis-socio-fiscal-tunisie/precis.csl</id>
+    <title>Public Policy Guides (socle, English locale)</title>
+    <id>https://github.com/public-policy-guides/socle/guide-en.csl</id>
     <category citation-format="author-date"/>
     <updated>2026-10-08T00:00:00+00:00</updated>
   </info>
@@ -32,7 +32,7 @@
       </else>
     </choose>
   </macro>
-  <citation disambiguate-add-year-suffix="false" disambiguate-add-names="false">
+  <citation disambiguate-add-year-suffix="true" disambiguate-add-names="false">
     <layout prefix="(" suffix=")" delimiter="&#160;; ">
       <group delimiter=", ">
         <text macro="designation"/>

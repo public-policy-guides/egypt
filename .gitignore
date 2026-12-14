@@ -7,3 +7,6 @@ site/.quarto/
 .quarto/
 site/figures/
 __pycache__/
+
+# habillage déposé par socle-rendre (thème, script des infobulles)
+**/_socle_*
