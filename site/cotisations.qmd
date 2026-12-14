@@ -28,7 +28,7 @@ laws have rebuilt the system since 2018 (@tbl-sc-breaks).
 
 | Date and text | Before → after | What it creates |
 |:--------------|:---------------|:----------------|
-| [January 2018](#r-sc-2018), Law No. 2 of 2018 | Health insurance under the social insurance laws → a comprehensive health insurance, extended governorate by governorate | Contributions of employees (1 %, more for dependants), employers (4 %), the self-employed (5 %) and pensioners (2 %); a contribution of 0.25 % of firms' turnover; levies on tobacco |
+| [July 2018](#r-sc-2018), Law No. 2 of 2018 | Health insurance under the social insurance laws → a comprehensive health insurance, extended governorate by governorate | Contributions of employees (1 %, more for dependants), employers (4 %), the self-employed (5 %) and pensioners (2 %); a contribution of 0.25 % of firms' turnover; levies on tobacco |
 | [1 January 2020](#r-sc-2020), Law No. 148 of 2019 | Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980 → one law | Old-age contribution of 21 % rising by one point every seven years up to 26 %; contribution wage between a floor and a ceiling raised each year; an annual payment of the Treasury for fifty years |
 
 : The two breaks of social contributions, 2018-2020 {#tbl-sc-breaks}
@@ -135,9 +135,11 @@ d'un point (« كل سبع سنوات اعتبارا من 2020/1/1 », soit le 1
 | July 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, issuing law art. 3 and 5, art. 40 and tables 1-5 [@loi2-2018] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
 | 20 August 2019 []{#r-sc-2019} | step | Law No. 148 of 2019, art. 111-114 [@loi148-2019] | Annual payment of the Treasury: 160.5 billion EGP, +5.7 % a year for fifty years |
 | 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
+| 26 February 2020 []{#r-sc-2020-uhi} | adjustment | Law No. 151 of 2019, issuing law art. 5 [@loi151-2019] | Comprehensive health insurance: purchases of medicines and supplies by the Unified Procurement Authority |
 | 28 September 2021 []{#r-sc-2021} | step | Decree No. 2437 of 2021, art. 53 [@dec2437-2021] | Contribution wage between 1,000 and 7,000 EGP on 1 January 2020, +15 % a year |
 | 2021-2026 []{#r-sc-limits} | adjustment | Notices of the Authority [@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026] | Limits raised each 1 January (@tbl-sc-limits) |
 | February 2024 []{#r-sc-2024} | adjustment | Law No. 8 of 2024, art. 112 [@loi8-2024] | Review of the Treasury payment every fifteen years instead of twenty |
+| August 2026 []{#r-sc-2026} | adjustment | Law No. 155 of 2026, art. 1-2 [@loi155-2026] | Solidarity contribution of 0.25 %: collected by the Ministry of Finance, not deductible → tax revenue collected by the Tax Authority, paid over by the Treasury; non-deductibility clause deleted |
 
 : Texts on social contributions, 2018-2026 {#tbl-sc-registre}
 
@@ -174,7 +176,14 @@ published on 11 January 2018 and came into force the day after six months had pa
 2018 (issuing law, art. 5). It is compulsory for all citizens living in Egypt. It applies
 gradually, governorate by governorate, following six phases listed in table 5 of the law (issuing
 law, art. 3). Until the system starts in their governorate, insured persons keep the health
-insurance of the former laws.
+insurance of the former laws. From that date, the former laws are suspended for them, not
+repealed: Law No. 10 of 1967 (medicines of the Health Insurance Organization), Law No. 126 of 1981
+(Higher Council for Insurance Medical Care), Law No. 99 of 1992 (pupils and students), Law No. 23
+of 2012 (women heads of household), Law No. 86 of 2012 (children below school age), Law No. 127
+of 2014 (farmers and agricultural workers), Law No. 3 of 2017 and Presidential Decree No. 1209 of
+1964 (Health Insurance Organization), together with any provision of the Social Insurance Law
+(Law No. 79 of 1975) or of any other law that conflicts with the new law (issuing law, art. 3)
+[@loi2-2018, p. 4-5].
 
 | Phase | Governorates |
 |:------|:-------------|
@@ -199,9 +208,13 @@ first phase, is not among the six.
 Its contributions are set by art. 40 and tables 1-2. They are due on all the income of the
 worker, from one job or more. The social insurance fund collects them and pays them over to the
 health insurance authority each month, by the middle of the second month at the latest
-(regulations, art. 38). The Ministry of Finance collects the contribution of 0.25 % of the annual
+(regulations, art. 38). The Ministry of Finance collected the contribution of 0.25 % of the annual
 revenue of firms and public economic bodies, assessed on the financial report filed with the
-Tax Authority (art. 46).
+Tax Authority (art. 46). Since Law No. 155 of 2026, in force the day after its publication in the
+*Gazette* of 2 August 2026, the contribution counts as tax revenue: the Tax Authority audits,
+assesses and collects it, by the deadline for the income tax return at the latest; the yield goes
+to the Treasury, which must pay an equal amount over to the health insurance authority, with no
+deduction [@loi155-2026, art. 1, *Gazette* p. 2].
 
 | Contributor | Rate | Base |
 |:------------|-----:|:-----|
@@ -231,10 +244,48 @@ The Treasury pays the contributions of persons unable to pay, at 5 % of the nati
 2024/25 (actual), 4,979 million in the budget for 2025/26 and 15,725 million in the draft budget
 for 2026/27 [@bayan2026].
 
-The law also allocates to the insurance a levy of 75 piastres on each packet of cigarettes, raised
-by 25 piastres every three years up to 1.50 EGP. The solidarity contribution of firms was not
-deductible from income tax; Law No. 151 of 2026 makes it deductible (@sec-it-2026).
+Besides contributions, investment returns, the payments of the Treasury, fees for other services,
+grants, loans and donations, art. 40 allocates to the system a list of levies ("other sources"),
+as enacted in 2018 [@loi2-2018, art. 40, *Gazette* p. 35-36]:
 
-<!-- TODO (documentaliste) : dates de démarrage par gouvernorat (décisions du ministre de la Santé
-ou du Premier ministre) ; modifications de la loi 2/2018 ; recettes de cotisations de l'Autorité
+- 75 piastres on each packet of cigarettes sold on the local market, locally made or imported,
+  raised by 25 piastres every three years up to 1.50 EGP; 10 % of the value of each unit sold of
+  other tobacco products;
+- 1 EGP for each vehicle passing on the tolled highways;
+- 20 EGP a year on issuing or renewing a driving licence; on issuing or renewing a vehicle
+  licence, 50 EGP a year for engines below 1.6 litres, 150 EGP from 1.6 to under 2 litres and
+  300 EGP for 2 litres or more;
+- 1,000 to 15,000 EGP when clinics, treatment centres, pharmacies and pharmaceutical companies
+  contract with the system, and 1,000 EGP per bed on licensing hospitals and medical centres;
+- the solidarity contribution of 0.25 % of the annual revenue of individual firms, companies of
+  any form and public economic bodies;
+- 50 % of the revenue raised by hospitals under the self-financing rules of the Minister of
+  Health's decisions No. 239 of 1997 and No. 200 of 2002;
+- a stamp of 5 EGP in the name of the system on applications to the health insurance authority,
+  the healthcare authority and the accreditation and oversight authority, save those the
+  regulations exempt.
+
+The solidarity contribution of firms was not deductible from income tax. In 2026, Law No. 151
+makes it deductible (@sec-it-2026) and Law No. 155 deletes from art. 40 the sentence that excluded
+it, together with the reference to collection rules set by the regulations [@loi155-2026, art. 2,
+*Gazette* p. 2]. The 2018 *Gazette* prints the rate of that contribution as "0.0025 %", next to
+the words "two and a half per thousand", which give the 0.25 % used here [@loi2-2018, art. 40,
+*Gazette* p. 35].
+
+The other amendment of Law No. 2 of 2018 found so far does not touch its financing. Law No. 151 of
+2019, which set up the Unified Procurement Authority and the Egyptian Drug Authority, rewrote the
+last paragraph of art. 23 from 26 February 2020. The healthcare authority still supplies the
+medicines and supplies its services need, but the Unified Procurement Authority does the buying;
+the healthcare authority may set up pharmacies in its hospitals and contract with public and
+private pharmacies [@loi151-2019, issuing law art. 5-6, *Gazette* p. 5].
+
+<!-- TODO (juriste) : art. 40 de la loi 2/2018 : un استدراك (JO n° 38 تابع du 20/9/2018) corrigerait
+« (٠,٠٠٢٥٪) » en « (٠,٠٠٢٥) » — lu seulement sur copie retapée (Lexporta) : trouver le fac-similé.
+Aucune autre loi modificative de 2/2018 entre 2018 et 2026 que 151/2019 et 155/2026 n'est signalée
+par la version consolidée d'un cabinet (alhasswalawfirm) ; à confirmer au JO. -->
+
+<!-- TODO (documentaliste) : dates de démarrage par gouvernorat : aucun acte publié trouvé (le
+démarrage passe, selon la presse, par une approbation du Conseil des ministres) ; décisions du PM de
+transfert d'actifs à lire au JO : 3954/2023 (JO n° 44 du 2/11/2023), 4874/2025 (JO n° 52 تابع (ب) du
+25/12/2025), 1437/2026 (JO n° 18 مكرر (د)), 1449/2026 (Minya) ; modifications de la loi 2/2018 ; recettes de cotisations de l'Autorité
 du système (comptes hors budget). -->

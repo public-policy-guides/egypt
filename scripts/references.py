@@ -88,7 +88,8 @@ REFS = [
         "(p. 10): replaces items 5/3, 6/a, 6/c and 6/d of table 1 annexed to the general sales tax law "
         "(Law No. 11 of 1991): cigarettes, fixed amount per packet of 20 by factory price band, from 108 "
         "to 325 piastres, the same for local and imported cigarettes; petrol, kerosene and diesel, fixed "
-        "amounts per litre. Read on the facsimile of the Gazette reproduced by manshurat.org.",
+        "amounts per litre. Art. 12 (p. 12): repeals art. 36, point 1, and art. 50, point 2, of the Income Tax "
+        "Law (Law No. 91 of 2005). Read on the facsimile of the Gazette reproduced by manshurat.org.",
         "https://manshurat.org/node/28786"),
     loi("decret-loi49-2011", "Decree-Law No. 49 of 2011 amending the general sales tax law (Law No. 11 of 1991)",
         (2011, 6, 21),
@@ -313,38 +314,94 @@ REFS = [
     loi("loi12-2025", "Law No. 12 of 2025 on social security (الضمان الاجتماعي)",
         (2025, 4, 3), "الجريدة الرسمية No. 14 (تابع) of 3 April 2025; repeals Law No. 137 of 2010."),
     loi("loi91-2005", "Law No. 91 of 2005 on income tax",
-        (2005,), "Implementing regulations: decree No. 991 of 2005.",
+        (2005, 6, 9), "الجريدة الرسمية No. 23 تابع of 9 June 2005. "
+        "Implementing regulations: decree No. 991 of 2005.",
         "https://www.wipo.int/wipolex/en/legislation/details/19870"),
     loi("loi151-2026", "Law No. 151 of 2026 amending certain provisions of the Income Tax Law",
         (2026, 7, 28), "In force the day after its publication.", "https://lawhub.info/eg/?p=19390"),
+    loi("loi153-2026", "Law No. 153 of 2026 amending certain provisions of the Stamp Duty Law issued by "
+        "Law No. 111 of 1980",
+        (2026, 7, 28), "الجريدة الرسمية No. 30 مكرر (أ) of 28 July 2026, p. 21-22; in force on 29 July 2026, "
+        "the day after its publication. Text published by the Egyptian Tax Authority (ETA).",
+        "https://www.eta.gov.eg/sites/default/files/2026-08/law.no_.153.of_.2026.pdf"),
+    loi("loi155-2026", "Law No. 155 of 2026 amending certain provisions of the Comprehensive Health "
+        "Insurance System Law issued by Law No. 2 of 2018",
+        (2026, 8, 2), "الجريدة الرسمية No. 31 مكرر (أ) of 2 August 2026, p. 2-3; in force the day after "
+        "its publication. Gazette pages as reproduced by Law Hub.",
+        "https://lawhub.info/eg/wp-content/uploads/2026/08/lawhub.info-eg-law-155-2026.pdf"),
+    loi("loi151-2019", "Law No. 151 of 2019 issuing the law establishing the Egyptian Authority for "
+        "Unified Procurement, Medical Supply and Medical Technology Management and the Egyptian Drug Authority",
+        (2019, 8, 25), "الجريدة الرسمية No. 34 مكرر (أ) of 25 August 2019, p. 3-5 (issuing law); in force the "
+        "day after six months from its publication. Gazette scan published by the Egyptian Drug Authority.",
+        "https://www.edaegypt.gov.eg/media/52vavp5k/2019-151.pdf"),
+    loi("loi6-2025", "Law No. 6 of 2025 on certain tax incentives and facilities for projects whose "
+        "annual turnover does not exceed twenty million pounds",
+        (2025, 2, 12), "الجريدة الرسمية No. 6 مكرر (و) of 12 February 2025, p. 8-12; in force on 1 March 2025. "
+        "Text published by the Egyptian Tax Authority (ETA).",
+        "https://www.eta.gov.eg/sites/default/files/2025-02/law_no.6.of_.2025.pdf"),
     loi("loi67-2016", "Law No. 67 of 2016 on value added tax",
         (2016, 9, 7), "الجريدة الرسمية No. 35 مكرر (ج) of 7 September 2016; in force on 8 September 2016. "
         "Text published by the Egyptian Tax Authority (ETA).",
         "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.67-2016.pdf"),
     # Impôt sur le revenu : textes modifiant l'art. 8 de la loi 91/2005 (registre sources-mena)
+    loi("loi196-2008", "Law No. 196 of 2008 issuing the Law on the Tax on Built Real Estate",
+        (2008, 6, 23), "الجريدة الرسمية No. 25 مكرر (ج) of 23 June 2008, p. 2-19.",
+        "https://www.eta.gov.eg/sites/default/files/2026-03/law.no_.196.of_.2008.pdf"),
+    loi("dl117-2014", "Decree-law No. 117 of 2014 amending the Law on the Tax on Built Real Estate issued by Law No. 196 of 2008",
+        (2014, 8, 17), "الجريدة الرسمية No. 33 مكرر (أ) of 17 August 2014, p. 3-7; in force on 18 August 2014.",
+        "https://michaelnabil.com/wp-content/uploads/2026/09/law117-2014.pdf"),
     loi("dl51-2011", "Decree-law No. 51 of 2011 (State budget 2011/12), art. 12 amending the Income Tax Law",
         (2011, 6, 28), "الجريدة الرسمية No. 25 مكرر (ب) of 28 June 2011, p. 29-30.",
         "https://manshurat.org/node/10800"),
     loi("dl101-2012", "Decree-law No. 101 of 2012 amending the Income Tax Law",
-        (2012, 12, 6), "الجريدة الرسمية No. 49 تابع (أ) of 6 December 2012, p. 4-5.",
+        (2012, 12, 6), "الجريدة الرسمية No. 49 تابع (أ) of 6 December 2012, p. 3-13; brought into force on 19 May 2013 by Law No. 11 of 2013, art. 1.",
         "https://manshurat.org/node/8114"),
     loi("loi11-2013", "Law No. 11 of 2013 amending the Income Tax Law",
-        (2013, 5, 18), "الجريدة الرسمية No. 20 مكرر of 18 May 2013, p. 2-3.",
+        (2013, 5, 18), "الجريدة الرسمية No. 20 مكرر of 18 May 2013, p. 2-8; in force on 19 May 2013, the day after "
+        "its publication, the schedule applying to wages from 1 June 2013.",
         "https://manshurat.org/node/9134"),
     loi("dl44-2014", "Decree-law No. 44 of 2014 imposing a temporary additional income tax",
         (2014, 6, 4), "الجريدة الرسمية No. 22 مكرر (ج) of 4 June 2014, p. 2.",
         "https://manshurat.org/node/10316"),
+    loi("dl53-2014", "Decree-law No. 53 of 2014 amending the Income Tax Law No. 91 of 2005 and the "
+        "Stamp Duty Law No. 111 of 1980",
+        (2014, 6, 30), "الجريدة الرسمية No. 26 مكرر (أ) of 30 June 2014, p. 2-15.",
+        "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.53-2014.pdf"),
+    loi("dl17-2015", "Decree-law No. 17 of 2015 amending some provisions of the Companies Law, "
+        "the General Sales Tax Law, the Investment Guarantees and Incentives Law and the Income Tax Law",
+        (2015, 3, 12), "الجريدة الرسمية No. 11 (تابع) of 12 March 2015, p. 6-33.",
+        "https://eta.gov.eg/sites/default/files/2026-03/law.no_.17.of_.2015.pdf"),
+    loi("dl96-2015", "Decree-law No. 96 of 2015 amending the Income Tax Law No. 91 of 2005 and "
+        "Decree-law No. 44 of 2014 imposing a temporary additional income tax",
+        (2015, 8, 20), "الجريدة الرسمية No. 34 (تابع) of 20 August 2015, p. 3-6.",
+        "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.96-2015.pdf"),
+    loi("loi76-2017", "Law No. 76 of 2017 amending the Income Tax Law and the Stamp Duty Law",
+        (2017, 6, 19), "الجريدة الرسمية No. 24 مكرر (ب) of 19 June 2017, p. 2-5; in force on 20 June 2017, the day "
+        "after its publication.",
+        "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.76-2017.pdf"),
     loi("loi82-2017", "Law No. 82 of 2017 amending the Income Tax Law",
         (2017, 6, 21), "الجريدة الرسمية No. 24 مكرر (ج) of 21 June 2017, p. 12-13.",
         "https://manshurat.org/node/20864"),
     loi("loi97-2018", "Law No. 97 of 2018 amending the Income Tax Law",
         (2018, 6, 23), "الجريدة الرسمية No. 25 مكرر of 23 June 2018, p. 5-6.",
         "https://manshurat.org/node/31519"),
+    loi("loi158-2018", "Law No. 158 of 2018 amending some provisions of the Income Tax Law "
+        "issued by Law No. 91 of 2005",
+        (2018, 7, 25), "الجريدة الرسمية No. 29 مكرر (هـ) of 25 July 2018, p. 3-4.",
+        "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.158-2018.pdf"),
     loi("loi26-2020", "Law No. 26 of 2020 amending the Income Tax Law",
         (2020, 5, 7), "الجريدة الرسمية No. 19 تابع of 7 May 2020, p. 10-12.",
         "https://manshurat.org/node/66856"),
+    loi("loi199-2020", "Law No. 199 of 2020 amending the Stamp Duty Law and the Income Tax Law",
+        (2020, 9, 30), "الجريدة الرسمية No. 39 مكرر (ز) of 30 September 2020, p. 5-11; in force on 1 October 2020, "
+        "the day after its publication.",
+        "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.199-2020.pdf"),
+    loi("loi206-2020", "Law No. 206 of 2020 issuing the Unified Tax Procedures Law",
+        (2020, 10, 19), "الجريدة الرسمية No. 42 مكرر (ج) of 19 October 2020, p. 2-3 (articles of issue) and 31-39 (objections and appeals, art. 55-67); in force on "
+        "20 October 2020, the day after its publication. Electronic version published by the Egyptian Tax Authority.",
+        "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.206-2020.pdf"),
     loi("loi30-2023", "Law No. 30 of 2023 amending the Income Tax Law",
-        (2023, 6, 15), "الجريدة الرسمية No. 24 تابع of 15 June 2023, p. 6-7 and 21. Official electronic version published by the Egyptian Tax Authority.",
+        (2023, 6, 15), "الجريدة الرسمية No. 24 تابع of 15 June 2023, p. 6-11, 16-17 and 19-21; in force on 16 June 2023, the day after its publication. Official electronic version published by the Egyptian Tax Authority.",
         "https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf"),
     loi("loi175-2023", "Law No. 175 of 2023 amending the Income Tax Law",
         (2023, 10, 30), "الجريدة الرسمية No. 43 مكرر (ج) of 30 October 2023, p. 2-3.",
@@ -355,6 +412,10 @@ REFS = [
     # TVA : impôt général sur les ventes et modifications de la loi 67/2016
     loi("loi11-1991", "Law No. 11 of 1991 on the general sales tax",
         (1991, 5, 2), "الجريدة الرسمية No. 18 تابع (أ) of 2 May 1991. Read in the Amiriya compilation of 2009."),
+    loi("loi3-2017", "Law No. 3 of 2017 amending the social insurance, health insurance and value added tax laws",
+        (2017, 1, 15), "الجريدة الرسمية No. 2 مكرر (ب) of 15 January 2017, p. 4-5; in force the next day. "
+        "Facsimile published by the Ministry of Finance.",
+        "https://media.mof.gov.eg/mof-prd/qanwn_rqm_3_lsnt_2017_btedyl_bed_ahkam_qanwn_aldrybt_ela_alqymt_almdaft_1fd764a06f.pdf"),
     loi("loi208-2017", "Law No. 208 of 2017 amending the value added tax law",
         (2017, 11, 23), "الجريدة الرسمية No. 47 تابع of 23 November 2017, p. 2-3; in force the next day. "
         "Facsimile published by the Egyptian Tax Authority.",
@@ -367,8 +428,9 @@ REFS = [
         (2022, 1, 26), "الجريدة الرسمية No. 3 مكرر (هـ) of 26 January 2022; in force the next day.",
         "https://manshurat.org/content/tdyl-bd-hkm-qnwny-ldryb-l-lqym-lmdf-wdryb-ldmg-blqnwn-rqm-3-lsn-2022"),
     loi("loi177-2023", "Law No. 177 of 2023 amending the value added tax law",
-        (2023, 11, 4), "الجريدة الرسمية No. 44 مكرر (أ) of 4 November 2023; in force on 5 November 2023.",
-        "https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-lqym-lmdf-blqnwn-177-lsn-2023"),
+        (2023, 11, 4), "الجريدة الرسمية No. 44 مكرر (أ) of 4 November 2023, p. 2-5; in force on 5 November 2023. "
+        "Facsimile published by the Egyptian Tax Authority.",
+        "https://www.eta.gov.eg/sites/default/files/2024-03/vat-law_no.177-2023.pdf"),
     loi("loi157-2025", "Law No. 157 of 2025 amending the value added tax law",
         (2025, 7, 17), "الجريدة الرسمية No. 29 تابع of 17 July 2025; in force the next day.",
         "https://eta.gov.eg/sites/default/files/2025-07/vat-law_no.157.of_.2025.pdf"),
@@ -376,12 +438,91 @@ REFS = [
         (2026, 7, 28), "الجريدة الرسمية No. 30 مكرر (أ) of 28 July 2026; in force the next day; "
         "corrigendum in No. 32 مكرر of 8 August 2026.",
         "https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf"),
+    loi("arr66-2017", "Minister of Finance decision No. 66 of 2017 issuing the implementing regulations of "
+        "the value added tax law", (2017, 3, 7),
+        "الوقائع المصرية No. 55 تابع (أ) of 7 March 2017. Gazette pages published by the Egyptian "
+        "Tax Authority.",
+        "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.66-2017.pdf"),
+    loi("arr329-2017", "Minister of Finance decision No. 329 of 2017 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2017, 11, 12),
+        "الوقائع المصرية No. 255 تابع (ب) of 12 November 2017, p. 2-3; in force the next day. Gazette "
+        "pages published by the Egyptian Tax Authority.",
+        "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.329-2017.pdf"),
+    loi("arr24-2023", "Minister of Finance decision No. 24 of 2023 amending the implementing regulations "
+        "of the value added tax law", (2023, 1, 11),
+        "الوقائع المصرية No. 9 تابع (ب) of 11 January 2023. Gazette pages published by the Egyptian "
+        "Tax Authority.",
+        "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.24-2023.pdf"),
     loi("arr417-2025", "Minister of Finance decision No. 417 of 2025 amending the implementing regulations "
         "of the value added tax law (decision No. 66 of 2017)", (2025, 10, 23),
         "الوقائع المصرية No. 237 تابع (ج) of 23 October 2025; in force the next day. Signed copy "
         "published by the Egyptian Tax Authority.",
         "https://eta.gov.eg/sites/default/files/2025-12/mof.decision.no_.417.of_.2025.pdf"),
-    loi("loi206-2020", "Law No. 206 of 2020 on unified tax procedures", (2020,), ""),
+    loi("arr190-2025", "Minister of Finance decision No. 190 of 2025 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2025, 5, 20),
+        "الوقائع المصرية No. 112 تابع of 20 May 2025, p. 2-4; in force the next day. Pages of the "
+        "Waqai' as reproduced by Law Hub.",
+        "https://lawhub.info/eg/?p=13428"),
+    loi("arr93-2025", "Minister of Finance decision No. 93 of 2025 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2025, 3, 24),
+        "الوقائع المصرية No. 69 تابع of 24 March 2025, p. 3; in force the next day. Page of the "
+        "Waqai' as reproduced by a tax adviser's website.",
+        "https://michaelnabil.com/wp-content/uploads/2025/04/image-9.jpg"),
+    loi("arr337-2019", "Minister of Finance decision No. 337 of 2019 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2019, 5, 19),
+        "الوقائع المصرية No. 114 تابع of 19 May 2019, p. 2. Page of the Waqai' published by the "
+        "Ministry of Finance.",
+        "https://mof.gov.eg/ar/legislation/legislation-5fe868af7bfc600007cbec34"),
+    loi("arr780-2019", "Minister of Finance decision No. 780 of 2019 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2019, 11, 27),
+        "الوقائع المصرية No. 266 تابع (أ) of 27 November 2019, p. 2-4; in force the next day. Pages "
+        "of the Waqai' published by the Ministry of Finance.",
+        "https://mof.gov.eg/ar/legislation/legislation-5fe868c77bfc600007cbecbf"),
+    loi("arr197-2020", "Minister of Finance decision No. 197 of 2020 replacing item 5 of art. 38 bis of the "
+        "implementing regulations of the value added tax law", (2020, 4, 7),
+        "الوقائع المصرية No. 82 تابع (أ) of 7 April 2020, p. 2-3; in force the next day. Pages of "
+        "the Waqai' published by the Ministry of Finance.",
+        "https://mof.gov.eg/ar/legislation/legislation-5fe868af7bfc600007cbec36"),
+    loi("arr160-2020", "Minister of Finance decision No. 160 of 2020 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2020, 3, 11),
+        "الوقائع المصرية No. 59 تابع (أ) of 11 March 2020, p. 2; in force the next day. Page of the "
+        "Waqai' published by the Ministry of Finance.",
+        "https://mof.gov.eg/ar/legislation/legislation-5fe868a97bfc600007cbeb76"),
+    loi("arr343-2020", "Minister of Finance decision No. 343 of 2020 adding an item to art. 62 of the "
+        "implementing regulations of the value added tax law", (2020, 7, 19),
+        "الوقائع المصرية No. 163 تابع of 19 July 2020, p. 2; in force the next day. Page of the "
+        "Waqai' published by the Ministry of Finance.",
+        "https://mof.gov.eg/ar/legislation/legislation-5fe868ab7bfc600007cbebd3"),
+    loi("arr594-2020", "Minister of Finance decision No. 594 of 2020 replacing the first paragraph of "
+        "art. 75 of the implementing regulations of the value added tax law", (2020, 12, 5),
+        "الوقائع المصرية No. 274 تابع (أ) of 5 December 2020, p. 2-3; in force the next day. Pages of "
+        "the Waqai' published by the Ministry of Finance.",
+        "https://mof.gov.eg/ar/legislation/legislation-57"),
+    loi("arr125-2021", "Minister of Finance decision No. 125 of 2021 adding a paragraph to art. 38 of the "
+        "implementing regulations of the value added tax law", (2021, 3, 8),
+        "الوقائع المصرية No. 55 تابع (هـ) of 8 March 2021, p. 2-3; in force the next day. "
+        "Typesetting file of the Waqai' as posted by a law firm.",
+        "https://alliedforlegalandtaxadvice.com/wp-content/uploads/2021/01/قرار-رقم-125-لسنة-2021-بعدم-الاعتداد-في-خصم-أو-رد-الضريبة-بالفواتير-الورقية.pdf"),
+    loi("arr181-2022", "Minister of Finance decision No. 181 of 2022 replacing art. 38 of the implementing "
+        "regulations of the value added tax law", (2022, 4, 20),
+        "الوقائع المصرية No. 93 تابع of 20 April 2022, p. 2-3; in force the next day. Typesetting "
+        "file of the Waqai' published by the Ministry of Finance.",
+        "https://mof.gov.eg/ar/legislation/legislation-45"),
+    loi("arr249-2023", "Minister of Finance decision No. 249 of 2023 amending the implementing regulations "
+        "of the value added tax law", (2023, 5, 17),
+        "الوقائع المصرية No. 109 تابع (ب) of 17 May 2023, p. 2; in force the next day. Page of the "
+        "Waqai' as reproduced by Manshurat.",
+        "https://manshurat.org/sites/default/files/45-alamiria_2023_249.pdf"),
+    loi("arr639-2026", "Minister of Finance decision No. 639 of 2026 amending the implementing regulations "
+        "of the value added tax law (decision No. 66 of 2017)", (2026, 11, 5),
+        "الوقائع المصرية No. 246 تابع (ب) of 5 November 2026, p. 2-6; in force the next day. Pages of "
+        "the Waqai' as reproduced by Law Hub.",
+        "https://lawhub.info/eg/?p=20365"),
+    loi("arr418-2025", "Minister of Finance decision No. 418 of 2025 on the basis of the value added tax on "
+        "construction contracts concluded before Law No. 157 of 2025", (2025, 10, 23),
+        "الوقائع المصرية No. 237 تابع (ج) of 23 October 2025. Signed copy published by the Egyptian "
+        "Tax Authority.",
+        "https://eta.gov.eg/sites/default/files/2025-12/mof.decision.no_.418.of_.2025.pdf"),
     loi("loi148-2019", "Law No. 148 of 2019 on social insurance and pensions",
         (2019, 8, 19), "الجريدة الرسمية No. 33 bis (أ) of 19 August 2019.",
         "https://manshurat.org/node/61247"),

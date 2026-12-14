@@ -49,16 +49,16 @@ beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-
 | Date and text | Before → after | What it creates |
 |:--------------|:---------------|:----------------|
 | [July 2005](#r-ir-2005), Law No. 91 of 2005 | Earlier law, not covered here → three rates, 10 % to 20 %, above 5,000 EGP | The present law: progressive schedule (art. 8), personal exemption for wage earners (art. 13) |
-| [July 2017](#r-ir-2017), Law No. 82 of 2017 | Four rates, 10 % to 25 % → four rates, 10 % to 22.5 %, above a zero-rate band of 7,200 EGP | A *tax reduction* that falls as income rises: 80 %, 40 % or 5 % of the tax according to the highest bracket reached, none in the top bracket |
+| [July 2017](#r-ir-2017), Law No. 82 of 2017 | Four rates, 10 % to 22.5 %, above a zero-rate band of 6,500 EGP (since August 2015) → same rates above a zero-rate band of 7,200 EGP | A *tax reduction* that falls as income rises: 80 %, 40 % or 5 % of the tax according to the highest bracket reached, none in the top bracket |
 | [July 2020](#r-ir-2020), Law No. 26 of 2020 | One schedule with reductions → six rates, 2.5 % to 25 %, above a zero-rate band of 15,000 EGP | *Classes* of total income: above 600,000 EGP, the lower brackets are withdrawn step by step |
 
 : The three breaks of the personal income tax, 2005-2020 {#tbl-it-breaks}
 
 - **The top rate has moved between 20 % and 27.5 %.** A rate of 25 % appears in 2011 above
-  10 million EGP; its threshold falls to 250,000 EGP in 2013; the top rate is 22.5 % from 2017,
+  10 million EGP; its threshold falls to 250,000 EGP in 2013; the top rate is 22.5 % above 200,000 EGP from August 2015,
   25 % above 400,000 EGP from 2020, and 27.5 % above 1,200,000 EGP of income from 2023.
-- **The [zero-rate band](#g-tranche-taux-zero) has been raised at almost every reform**, from 5,000 EGP (2005-2015) to
-  7,200 EGP (2017), 8,000 EGP (2018), 15,000 EGP (2020), 21,000 EGP (July 2023), 30,000 EGP (October 2023) and 40,000 EGP
+- **The [zero-rate band](#g-tranche-taux-zero) has been raised at almost every reform**, from 5,000 EGP (2005) to
+  6,500 EGP (August 2015), 7,200 EGP (2017), 8,000 EGP (2018), 15,000 EGP (2020), 21,000 EGP (July 2023), 30,000 EGP (October 2023) and 40,000 EGP
   (March 2024).
 - **Since 2017, the advantages of the lower brackets are reserved for modest incomes**, first
   through the [tax reduction](#g-reduction-impot), then, from 2020, through the classes of total income.
@@ -70,7 +70,8 @@ GDP, against 19 billion, 9.4 % and 1.2 % in 2011/12, and 13 billion, 8.2 % and 1
 
 The chapter sets out the revenue of the tax (@sec-it-revenue), how it is computed
 (@sec-it-calculation), then the reforms of the schedule (@sec-it-reforms), the law in force
-(@sec-it-state-of-law) and the provisions outside the schedule amended in 2026 (@sec-it-2026).
+(@sec-it-state-of-law), the turnover regime of small firms (@sec-it-small-firms) and the provisions
+outside the schedule amended in 2026 (@sec-it-2026).
 
 ## Revenue {#sec-it-revenue}
 
@@ -186,17 +187,36 @@ The text of 2005 sets these rules as follows [@loi91-2005, *Gazette* p. 10-13]:
   benefits in cash or in kind (art. 9). Pensions and end-of-service awards are not taxed
   (art. 12).
 - **Amounts earned by residents outside their main employer** are taxed at a flat 10 %, with no
-  deduction, and so are amounts paid to non-residents for services (art. 11).
+  deduction, and so are amounts paid to non-residents for services (art. 11). Law No. 11 of 2013
+  rewrote art. 11: it now covers only the amounts residents earn from entities other than their
+  main employer, still at 10 % with no deduction for costs or any other deduction, and the tax is
+  withheld and paid to the competent tax office within the first fifteen days of each month
+  [@loi11-2013, art. 2, *Gazette* p. 3]. Law No. 30 of 2023 repealed art. 11 from 1 January
+  2024 and replaced the final 10 % tax with a 10 % withholding on account: employers other than
+  the main employer withhold it from what they pay to residents, pay it to the tax office within
+  the first fifteen days of each month and inform the main employer and the Tax Authority, and the
+  main employer then computes the tax on the whole wage at the rates of art. 8 and settles it
+  (art. 72 bis) [@loi30-2023, art. 2, 8 and 10, *Gazette* p. 19 and 21]. The same law adds an
+  incentive for individuals of up to 5 % of the tax due each year when they issue electronic
+  invoices and receipts, on rules set by the Minister of Finance (art. 149) [@loi30-2023, art. 2,
+  *Gazette* p. 19].
 - **Besides the personal exemption**, art. 13 exempts the wage earner's social insurance
   contributions, contributions to private insurance funds (Law No. 54 of 1975), life, health and
   pension insurance premiums for the taxpayer, spouse and minor children, collective benefits in
   kind (meals, transport, health care, work tools and clothing, housing provided for the work),
   and the workers' share of distributed profits. Private insurance contributions and premiums
-  together are exempt up to 15 % of net income or 3,000 EGP, whichever is greater. Decree-law
-  No. 53 of 2014 amended this last paragraph; its text has not been read here.
+  together are exempt up to 15 % of net income or 3,000 EGP, whichever is greater. From
+  [1 July 2014](#r-ir-2014b), Decree-law No. 53 of 2014 rewrote this last paragraph: the ceiling
+  becomes 15 % of net income or 10,000 EGP, *whichever is less*, and the same contributions and
+  premiums may not be exempted again under another category of income [@dl53-2014, *Gazette*
+  p. 3].
 
-For **commercial and industrial activities**, net profit is gross profit less all the costs and
-expenses needed to earn it (art. 22) [@loi91-2005, *Gazette* p. 17-19]:
+For **commercial and industrial activities**, the law of 2005 taxed the profits of all
+commercial and industrial operations (art. 17) [@loi91-2005, *Gazette* p. 15]; Decree-law No. 53 of
+2014 rewrote that paragraph to cover the operations carried out in Egypt and the income earned
+abroad when Egypt is the centre of the taxpayer's activity [@dl53-2014, art. 1, *Gazette* p. 3]. Net
+profit is gross profit less all the costs and expenses needed to earn it (art. 22)
+[@loi91-2005, *Gazette* p. 17-19]:
 
 - **Conditions** (art. 22): the charge must be linked to the activity and needed for it, and be
   real and backed by documents, except charges that custom does not document. Since Law No. 30 of
@@ -213,7 +233,9 @@ expenses needed to earn it (art. 22) [@loi91-2005, *Gazette* p. 17-19]:
 - **Not deductible** (art. 24): provisions and reserves; fines and damages for a felony or an
   intentional offence; the income tax itself; interest above twice the Central Bank's discount
   and credit rate at the start of the calendar year; and interest paid to individuals who are not
-  taxed or are exempt.
+  taxed or are exempt. Law No. 11 of 2013 adds the financing and investment costs that relate to
+  income exempt by law, computed as the implementing regulations provide (art. 24, item 6)
+  [@loi11-2013, art. 3, *Gazette* p. 8].
 - **Depreciation** (art. 25-26): 5 % a year of the cost of buildings, plant, ships and aircraft;
   10 % of intangible assets, goodwill included; computers and software 50 % and all other assets
   25 % a year of a pooled *depreciation basis* (book value, plus purchases, less depreciation and
@@ -234,10 +256,11 @@ expenses needed to earn it (art. 22) [@loi91-2005, *Gazette* p. 17-19]:
 - **Related parties** (art. 30): when their terms differ from those between unrelated parties and
   reduce the tax, the Authority sets the taxable profit at the *arm's length price*.
 
-These are the rules of 2005, with the 2023 wording of art. 22. In the consolidated text of 2019
-(WIPO Lex, a retyped text, not the *Gazette*), art. 27 has been amended by Law No. 17 of 2015: the
-30 % is deducted only at the taxpayer's request, and the ordinary rates of art. 25-26 apply
-otherwise. Other amendments to art. 23-30 have not been checked here.
+These are the rules of 2005, with the 2023 wording of art. 22. Decree-law No. 17 of 2015, in
+force from 13 March 2015, rewrote art. 27: the 30 % is deducted only at the taxpayer's request,
+and the ordinary rates of art. 25-26 apply otherwise; regular books and accounts are still
+required [@dl17-2015, art. 6, *Gazette* p. 32-33]. Other amendments to art. 23-30 have not been
+checked here.
 
 The law of 2005 exempted from tax (art. 31) [@loi91-2005, *Gazette* p. 21-22]: the profits of land
 reclamation and of poultry, bee, livestock, fish farming and fishing projects, for ten years from
@@ -246,23 +269,131 @@ Exchange (whose losses may be neither deducted nor carried forward), the interes
 and the distributions of companies and investment funds, and the interest on deposits, savings
 accounts and certificates of banks registered in Egypt, of the postal savings funds and of the
 Central Bank; and the profits of new projects financed by the Social Fund for Development, within
-the share of this financing, for five years. In the consolidated text of 2019 (last amendment:
-Decree-law No. 53 of 2014), the exemptions of listed gains and of distributions are repealed, and
-the Social Fund exemption is capped at 50 % of the annual profit and 50,000 EGP, with regular books
-required. The exemption of listed gains returned in 2026 (@sec-it-2026).
+the share of this financing, for five years. Decree-law No. 53 of 2014 repealed the exemptions of
+listed gains and of distributions (art. 31, points 3 and 4) [@dl53-2014, art. 4, *Gazette*
+p. 15]. Law No. 11 of 2013 caps the Social Fund exemption at 50 % of the annual profit and 50,000 EGP
+a year, for five years from the start of the activity or of production, with regular books
+required [@loi11-2013, art. 2, *Gazette* p. 3]. The
+exemption of listed gains returned in 2026 (@sec-it-2026).
+
+In their place, the decree-law of 2014 added two chapters to the law, in force from 1 July 2014
+[@dl53-2014, art. 3 and 7, *Gazette* p. 8-12 and 15]:
+
+- **Distributions of profits** received by a resident individual from an Egyptian source are taxed
+  at 10 %, with no deduction, or 5 % when the holding exceeds 25 % of the capital or voting rights
+  and is kept for at least two years (art. 46 bis 2). For a resident who carries on no taxable
+  commercial or industrial activity, only the amount above 10,000 EGP a year is taxed; for one who
+  does, the whole of the distributions is (art. 46 bis 1). Distributions in the form of bonus shares are not taxed (art. 46
+  bis).
+- **Capital gains** on securities and company shares are taxed on the net gain of the portfolio at
+  the end of the tax year (sale price less acquisition cost, after brokerage), at 10 % with no
+  deduction for gains on securities listed on the Egyptian Exchange (art. 46 bis 3 to 46 bis 5).
+  Capital losses on securities are deducted only from capital gains of the same year, and the
+  excess is carried forward up to the third year (art. 29 bis). For listed securities held before
+  the decree-law, the acquisition cost is the closing price of the day before it came into force,
+  or the actual cost if higher (art. 5).
+- **Legal persons**: notwithstanding the corporate rate of art. 49, their gains from an Egyptian
+  source on securities listed on the Egyptian Exchange are taxed at 10 % of the net gain, with no
+  deduction of costs (art. 49 bis) [@dl53-2014, art. 3, *Gazette* p. 12].
+
+Decree-law No. 96 of 2015 suspended the tax on capital gains from listed securities for two
+years from 17 May 2015 (@sec-it-reforms). It also
+rewrote art. 56 bis, which applies these rules to non-residents and to legal persons. Distributions by partnerships and capital companies, including those in
+special economic zones, to non-resident individuals and to resident or non-resident legal persons
+are taxed at 10 % with no deduction of costs, or 5 % when the holding exceeds 25 % of the capital
+or voting rights and is kept for at least two years; bonus shares are excluded. The profits that a
+non-resident legal person earns through a permanent establishment in Egypt count as distributed
+sixty days after the close of its financial year. Distributions received by a resident legal
+person from another are left out of its taxable profit, together with the costs they bear. The
+payer withholds the tax. Capital gains of non-residents, individuals or legal persons, are taxed
+like those of residents: 10 % with no deduction of costs on listed securities, on the net gain of
+the portfolio at the end of the tax year, the entity that executes the transactions reporting the gains
+to the Tax Authority and settling the tax due at the end of the year [@dl96-2015, art. 1, *Gazette* p. 4-5].
+
+[Law No. 76 of 2017](#r-ir-2017cg) extended the suspension by three years: the tax could not be
+collected before 17 May 2020, and the State's claim to the tax for the period before that date lapsed. The same law added to the Stamp Duty Law a duty on
+the total of purchases and sales of securities, Egyptian or foreign, listed or not, with no
+deduction of costs, borne by buyer and seller alike: 1.25 per thousand each until 31 May 2018,
+1.5 per thousand until 31 May 2019 and 1.75 per thousand from 1 June 2019; acquisitions or
+transfers of 33 % or more of the shares or voting rights of a resident company, or of its assets
+or liabilities against shares of the acquiring company, bear 3 per thousand on each side instead. The duty is not deductible
+for the income tax [@loi76-2017, art. 1 and 3, *Gazette* p. 2-4].
+
+Law No. 76 of 2017 also rewrote art. 53 on changes in the legal form of legal persons. Revaluation gains arising from such a change are taxable, but the
+legal person may defer the tax, provided that its assets and liabilities are carried at their book
+value at the date of the change, that depreciation is computed and provisions and reserves are
+carried over under the rules in force before it. Changes of legal form include in particular the
+merger of two or more resident companies, the division of a resident company into two or more
+resident companies, the conversion of a partnership into a capital company or of one capital company
+into another, and the conversion of any legal person into a capital company. The deferral
+requires that the shares or stakes resulting from the change are not disposed of for three years;
+the deferred tax falls due if the legal form changes again or the legal person is wound up for
+any reason [@loi76-2017, art. 2, *Gazette* p. 2-3].
+
+Law No. 199 of 2020 recast these rules from [1 October 2020](#r-ir-2020cg). Dividends are taxed at
+10 % with no deduction of costs, or 5 % on securities listed on the Egyptian Exchange, both for
+resident individuals (art. 46 bis 2) and, under art. 56 bis, for non-resident individuals and for
+resident or non-resident legal persons; the 25 % holding condition disappears. Capital gains of
+resident individuals and legal persons on listed securities are taxed at 10 % with no deduction of
+costs, on the net gain of the portfolio at the end of the tax year (art. 46 bis 5 and 56 bis),
+while those of non-residents on listed securities and on Treasury bills are no longer taxed
+(art. 46 bis 3) [@loi199-2020, art. 2-3, *Gazette* p. 6-9]. The tax on residents' gains on listed
+securities was nonetheless deferred until the end of 2021, except for gains on government bonds,
+and the tax on gains of residents and non-residents on listed securities from 17 May 2020 to the
+entry into force of the law was waived [@loi199-2020, art. 4 and 7, *Gazette* p. 10]. The same law
+narrowed the stamp duty of 2017 to sales of securities, at 1.25 per thousand on each side for
+non-resident sellers and buyers and 0.5 per thousand for residents, purchases and sales made the
+same day being exempt; residents cease to pay it from the day after the deferral ends
+[@loi199-2020, art. 1 and 5, *Gazette* p. 5-6 and 10], until Law No. 153 of 2026 brought them
+back into it from 29 July 2026 (@sec-it-2026). Law No. 199 of 2020 also exempted the capital gains arising from
+settlements of the debts that public business sector companies, and companies in which the State
+holds at least 51 % of the capital, owe to banks and other creditors, against the transfer of all
+or part of their land; the exemption is limited to the State's share of their capital
+(art. 50, item 13), and waived the tax due on such gains before it came into force, with no refund
+[@loi199-2020, art. 3 and 6, *Gazette* p. 9-10].
+
+The tax on residents' gains thus fell due from January 2022, but Law No. 30 of 2023, in force from
+[16 June 2023](#r-ir-2023cg), waived the unpaid tax due on disposals of shares listed on the
+Egyptian Exchange from January 2022 to its entry into force [@loi30-2023, art. 4,
+*Gazette* p. 20], and rewrote the rules from that date. Residents, individuals and legal persons,
+are taxed at 10 % on their gains on listed securities, with no deduction of costs (art. 46 bis 5);
+the entities that settle the trades compute, collect and remit the tax. The net gain of the
+portfolio at the end of the tax year is the difference between the disposal price and the
+acquisition cost, after brokerage commission (art. 46 bis 4). For listed shares, the
+implementing regulations fix the acquisition cost within three rules: a notional cost of at most
+5 per thousand of the value of each purchase and sale; 25 % of the realised gain added to the
+cost of shares sold in an initial public offering or in a later offering approved by the Financial
+Regulatory Authority; and, for individuals, a deduction equal to the Central Bank's credit and
+discount rate of 1 January over the holding period, capped at the cost of the shares sold times
+that rate and at the gain on each share [@loi30-2023, art. 1, *Gazette* p. 9-10]. For two years,
+the share added to the cost of shares sold in an initial offering was raised to 50 % (art. 7 of
+the law, *Gazette* p. 20). Exchanges of shares between a listed and an unlisted company are not
+taxable disposals, and the gain of a shareholder who sells shares in an offering made to raise
+the capital of the company is taxed only when the new shares are sold (art. 46 bis 3, first
+paragraph, and 46 bis 7) [@loi30-2023, art. 1-2, *Gazette* p. 9 and 19]. Law No. 151 of 2026
+later exempted gains on listed securities, waived the tax unpaid since 16 June 2023 and repealed
+art. 46 bis 5 and 46 bis 7, together with art. 7 of Law No. 30 of 2023 (@sec-it-2026).
 
 For **non-commercial professions**, the tax falls on the net income of liberal and other
 professions practised independently where work is the main element, on income from intellectual
 property, and on any income outside the categories of art. 6 (art. 32) [@loi91-2005, *Gazette*
-p. 22-25]:
+p. 22-25]. In 2005 the first of these covered only professions practised in Egypt; Decree-law
+No. 53 of 2014 added income earned abroad when Egypt is the centre of the profession or activity
+(points 1 and 3) and income from intellectual property rights in Egypt or abroad (point 2)
+[@dl53-2014, art. 1, *Gazette* p. 3]:
 
-- **Net income** (art. 33): page 23 of the *Gazette*, which carries the text of 2005, is missing
-  from the scan used here. In the consolidated text of 2019, net income includes the proceeds of
-  professional assets and goodwill; registration fees and subscriptions, taxes other than income
-  tax, contributions to the professional association's pension scheme, and life and health
-  insurance premiums for the taxpayer, spouse and minor children are deducted, the last two items
-  together up to 3,000 EGP a year. Since Law No. 30 of 2023, this ceiling is 15 % of net taxable
-  income or 10,000 EGP a year, whichever is *less* [@loi30-2023, *Gazette* p. 8].
+- **Net income** (art. 33): the net income of the previous year. It includes the proceeds of
+  disposing of any professional asset, of transferring know-how or giving up the practice in
+  whole or in part, and any sum received for closing the office. All costs and expenses needed to
+  practise, depreciation included, are deducted, under simplified accounting rules set by decree
+  of the Minister. The following are deductible: registration fees, annual subscriptions and
+  practising fees; taxes paid because of the practice, other than income tax; contributions to the
+  professional association's pension scheme; and life and health insurance premiums for the
+  taxpayer, spouse and minor children. The last two items together may not exceed 3,000 EGP a
+  year, and nothing deducted here may be deducted again from another category of art. 6
+  [@loi91-2005, *Gazette* p. 23]. The consolidated text of 2019 keeps the 3,000 EGP ceiling.
+  Since Law No. 30 of 2023, it is 15 % of net taxable income or 10,000 EGP a year, whichever is
+  *less* [@loi30-2023, *Gazette* p. 8].
 - **Donations** (art. 34): to the State, local units and public bodies, up to net annual income;
   to registered associations, schools, hospitals and research bodies, up to 10 % of net annual
   income.
@@ -274,8 +405,15 @@ p. 22-25]:
   books written by university teachers for their students; works of members of the plastic
   artists' association; and new members of a professional association, for three years from the
   start of practice (one year for graduates of more than fifteen years), if they practise alone.
-  In the consolidated text of 2019 (last amendment: Law No. 11 of 2013), the first exemption is
-  repealed and that of new professionals is capped at 50,000 EGP of net income a year.
+  Law No. 11 of 2013 caps the exemption of new professionals at 50,000 EGP of net income a year;
+  the new wording no longer requires them to practise alone, and adds to the three years the
+  training period required to practise and any public or military service that follows the start
+  of practice [@loi11-2013, art. 2, *Gazette* p. 4]. The first exemption no longer applies: from 5 May
+  2008, Law No. 114 of 2008 repealed it, together with the matching exemption of the corporate
+  tax for educational establishments under State supervision that do not mainly seek profit
+  (art. 50, point 2) [@loi114-2008, art. 12 and 14, *Gazette* p. 12; @loi91-2005, *Gazette*
+  p. 31]. The same article added to art. 50 that deducting an exemption granted by this or any
+  other law may not create a loss to carry forward.
 
 For **real estate**, the law of 2005 taxed the income of agricultural land, built property and
 furnished units (art. 37) [@loi91-2005, *Gazette* p. 25-29]:
@@ -296,16 +434,124 @@ furnished units (art. 37) [@loi91-2005, *Gazette* p. 25-29]:
   the date it becomes productive. The real estate taxes paid are deducted from the tax due on this
   income (art. 45).
 
-In the consolidated text of 2019, art. 38 and 40 are repealed by Law No. 196 of 2008 on the real
-estate tax: only built property let under the Civil Code and furnished units remain, at actual
-rent less 50 % (art. 37, 39 and 41). Art. 42, as amended by Law No. 158 of 2018, excludes villages
-and requires payment within thirty days; Law No. 151 of 2026 rewrote it again (@sec-it-2026).
+Law No. 196 of 2008, which issued the tax on built real estate, repealed art. 38, 40, 43 and 44 and
+rewrote art. 37, 39, 45 and 46. Taxable real estate income is now only that of built property let
+under the Civil Code and of furnished units (art. 37); income from letting built property is the
+actual rent less 50 % for all costs (art. 39); furnished units keep actual rent less 50 %
+(art. 41). The tax on built real estate paid is deducted from the income tax due, up to that tax
+(art. 45), and art. 39 does not apply to buildings among the assets of an enterprise or company
+(art. 46). These changes apply from the date on which the new tax on built real estate falls due,
+which the 2008 law set at 1 January of the year after its assessment begins [@loi196-2008, art. 2-3
+and 9, *Gazette* p. 2-3 and 6]. Decree-law No. 117 of 2014, in force from 18 August 2014, fixed that
+date retroactively at 1 July 2013, the tax then falling due on 1 January of each year, and kept the
+first assessment in use until the end of December 2018 [@dl117-2014, art. 1 and 5, *Gazette* p. 3
+and 7]. Law No. 11 of 2013 rewrote art. 42: the 2.5 % tax applies, with no deduction, to the total value
+of the disposal of built property and building land outside villages, whether the property is sold
+as it stands or after building, in whole or in part, and whether or not the contract is registered;
+the seller pays it within thirty days of the disposal, failing which the late charge of art. 110
+runs; when the disposal is registered, the real estate registry offices collect the tax and pay it
+to the Tax Authority within thirty days. An heir's disposal of inherited property as it stands and
+a contribution in kind to the capital of a joint-stock company, provided the shares are kept five
+years, are excluded. A bequest, a gift to anyone other than ascendants, spouses or descendants, the
+grant of a usufruct and a lease of more than fifty years are taxed as disposals; forced sales,
+expropriation for public use and gifts to the State, local units, public bodies or public-interest
+projects are not. Where point 7 of art. 19 applies, the tax paid is credited against the taxpayer's
+total tax due [@loi11-2013, art. 2, *Gazette* p. 4-5]. Law No. 158 of 2018, in force from 26 July
+2018, replaced art. 42 again, with three changes: the exclusion for an heir's disposal of inherited
+property disappears; instead of collecting the tax, the real estate registry, the electricity and
+water companies and the local administration units may not register or connect the property
+without proof of payment; and a registration lawsuit is inadmissible without that proof
+[@loi158-2018, art. 1-2, *Gazette* p. 3-4]. Law No. 151 of 2026 rewrote art. 42 once more
+(@sec-it-2026).
 
-<!-- TODO (juriste) : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (plafond des
-primes d'assurance) ; art. 24 point 6 (coûts de financement des revenus exonérés, texte
-modificatif non trouvé) ; textes au JO des lois 17/2015 (art. 27), 53/2014 (art. 31, 33),
-11/2013 (art. 36), 196/2008 et 158/2018 (art. 37-42), lus ici dans la consolidation WIPO 2019
-seulement ; texte de 2005 de l'art. 33 (JO p. 23 absente du scan ETA). -->
+**Withholding and collection on account.** Decree-law No. 101 of 2012 added to the withholding of
+art. 59 an "addition" system (art. 59 bis to 59 bis (3)): the entities listed in art. 59 (1)
+that sell or distribute goods, industrial products or agricultural crops to
+private-sector persons for trade or manufacture, and the entities of art. 59 (1) and (2) that let
+premises for trade, manufacture or services, add a percentage to the amounts they receive, on
+account of the tax due by those persons; a decision of the Minister sets the goods, activities and
+rents concerned and the percentage, at most 5 % of the amounts paid, and the amounts collected are
+paid to the Tax Authority quarterly [@dl101-2012, art. 3, *Gazette* p. 10-11]. Law No. 11 of 2013
+put the decree-law into force on 19 May 2013 and this system from 1 June 2013 [@loi11-2013, art.
+1, *Gazette* p. 2], and rewrote the duties of the entities that withhold, add or collect (art. 72,
+73 and 86) [@loi11-2013, art. 2, *Gazette* p. 6]. Decree-law No. 53 of 2014 turned the addition
+system into a duty to notify: the same entities send the Authority, by the end of April, July,
+October and January, a statement of the transactions, amounts and rents received from each
+taxpayer over the previous three months; art. 59 bis (3) was repealed [@dl53-2014, art. 1 and 4,
+*Gazette* p. 5 and 15]. In the 2014 text, the entities of art. 66 to 71 pay what they have
+collected on account of the tax to the Authority under the procedures and deadlines of the
+executive regulations; if they fail to withhold or pay, they owe these amounts themselves, on top
+of the late charge (art. 72). Withholding and collection do not apply to a taxpayer during an
+exemption period or who is not subject to the tax, except for the notification duties of art. 59
+to 59 bis (2) (art. 73). The entities that apply withholding pay the amounts collected by the end
+of April, July, October and January at the latest, and keep, for each tax period, records of all
+the transactions and persons dealt with under the system and of the amounts collected, a copy of
+which they send to the Authority (art. 86) [@dl53-2014, art. 1, *Gazette* p. 5-6]. Law No. 206 of 2020, which moved the
+assessment and collection procedures of the income tax, value added tax and stamp duty into a
+single Unified Tax Procedures Law from 20 October 2020, left these three articles in place; among
+many others, it repealed art. 82 on who must file a return and art. 135 on fines except
+its third paragraph [@loi206-2020, art. 4, *Gazette* p. 3]. In the text of 2014, that paragraph
+imposes a fine of 25 % of the unpaid amounts on anyone who fails to apply the system of
+withholding, deduction, collection and payment of the tax within the legal deadlines
+[@dl53-2014, art. 1, *Gazette* p. 6]; the other paragraphs of art. 135 referred to the return, the notice of start of
+activity, the invoice and articles that the 2020 law also repealed (art. 78, 83, 96). The 2020
+law did not list art. 135 bis, added by Decree-law No. 53 of 2014: anyone who fails to notify the
+Authority of the values of goods, industrial products, agricultural crops, transactions, amounts
+and rents required under art. 59, 59 bis, 59 bis (1) and 59 bis (2) is liable to a fine of
+10,000 to 50,000 EGP, both limits halved if the information is given before the Authority's
+claim to the tax is time-barred [@dl53-2014, art. 3, *Gazette* p. 14].
+
+**Additional amount on under-declared tax.** Art. 87 bis was added by Decree-law No. 101 of 2012
+(10 %, 20 % or 30 % of the tax left out of the return, by the same bands as below)
+[@dl101-2012, art. 3, *Gazette* p. 12], but Law No. 11 of 2013 replaced it with effect from the
+day the decree-law came into force. In the text of Law No. 11 of 2013, art. 87 bis
+provides that when the tax
+entered in the return is lower than the tax finally assessed, by agreement with the taxpayer or
+after the ordinary appeal procedures are exhausted, the taxpayer pays an additional amount equal
+to 5 % of the tax left out of the return if the shortfall is 10 % to 20 % of the final tax, 15 % if
+it is above 20 % and up to 50 %, and 40 % if it exceeds 50 %; the article did not apply to cases
+outside the sample audit system of art. 94 [@loi11-2013, art. 2, *Gazette* p. 7]. Law No. 26 of
+2020 rewrote it from 8 May 2020: the additional amount is 20 % of the difference between the final
+tax and the tax in the return when that difference is less than 50 % of the final tax, 40 % of the
+difference when it is 50 % or more, and 40 % of the final tax when no return was filed. It is due
+when the final tax is set after the ordinary appeal procedures are exhausted, and the rates are
+halved when the taxpayer and the Authority agree before referral or recourse to the appeal
+committee [@loi26-2020, art. 1 and 3, *Gazette* p. 11-12]. Law No. 206 of 2020 repealed art. 87
+(amended returns) but not art. 87 bis [@loi206-2020, art. 4, *Gazette* p. 3].
+
+**Anti-avoidance rule.** Decree-law No. 53 of 2014 also added art. 92 bis: in assessing the tax, no account
+is taken of the tax effect of a transaction whose main purpose, or one of whose main purposes, is
+to avoid or defer the tax, whatever its form (deal, agreement, promise or other) and whether it
+takes place in one step or several; the tax is assessed on the real economic substance of the
+transaction. Avoidance is a main purpose in particular when the expected profit before tax is
+small compared with the expected tax advantage, when the transaction yields tax exemptions that do
+not reflect the risks borne by the taxpayer or its cash flows, or when it contains elements that
+have opposite effects or cancel each other out. The Authority bears the burden of proving that
+purpose, and the taxpayer may show that there are no tax reasons behind the choice or completion
+of the transaction. A committee chaired by the head of the Authority or a deputy, formed by
+ministerial decision, examines the cases, and the taxpayer may not be notified of an avoidance case
+without its approval [@dl53-2014, art. 3, *Gazette* p. 13-14]. Law No. 206 of 2020 did not list
+art. 92 bis among the articles it repealed [@loi206-2020, art. 4, *Gazette* p. 3].
+
+**Higher Council of Taxes.** The final provisions of the 2005 law (Book 8) set up a Higher Council
+of Taxes, attached to the Prime Minister and seated in Cairo, to protect the rights of taxpayers of
+all taxes, to see that the tax administrations apply the law and that assessment and collection
+rest on cooperation and good faith (art. 139-140); art. 141 listed its functions, among them a
+charter of taxpayers' rights and the review of draft tax laws, of administrative instructions and
+of audit manuals [@loi91-2005, *Gazette* p. 68-69]. Law No. 30 of 2023 rewrote art. 139: the
+Council is now chaired by the Prime Minister and its functions are listed in the article itself,
+from the charter of taxpayers' rights, opinions on draft tax laws and the handling of taxpayers'
+complaints to legal and technical aid for taxpayers who cannot afford it and proposals on tax
+arrears; its composition and working rules are set by presidential decree. The same law repealed
+art. 140 to 146 [@loi30-2023, art. 1 and 8, *Gazette* p. 16-17 and 21].
+
+<!-- TODO (juriste) : art. 59 bis à 59 bis (3) ajoutés par 101/2012 art. 3 (JO p. 10-11) ; art. 59 bis à 59 bis (2), 72, 73, 86, 135 réécrits par 53/2014 art. 1 (JO p. 5-6, lus sur image le 2026-12-16 ; publiés dans leur version 2014) ; 87 bis ajouté par 101/2012 art. 3 (JO p. 12). Art. 72, 73, 86 lus au JO de 11/2013 (p. 6) et non abrogés par 206/2020 (art. 4 lu au JO p. 3, 2026-12-16) ; 30/2023 ne les touche pas. Non publiés : art. 82/2-3 (abrogé en 2020), 133/4 ; art. 135 al. 3 (25 %) publié le 2026-12-16 : alinéas comptés hors points de la liste, lecture confirmée par la consolidation Andersen (135 = seule l'amende de 25 %) ; art. 135 bis et 92 bis (ajoutés par 53/2014, art. 3, JO p. 13-14, lus sur image) publiés le 2026-12-16 ; origine des art. 59 bis à 59 bis (2) (obligations de déclaration) non identifiée ; art. 87 bis (versions 2013 et 2020, loi 26/2020 JO p. 11-12 lue sur image) publié le 2026-12-16. -->
+
+<!-- TODO (juriste) : art. 24/6, 31/6, 36/5 et 42 lus au JO de 11/2013 (2026-12-16) ; art. 42 lu au JO de 158/2018 (2026-12-16) ; texte
+abrogeant l'art. 36/1 (53/2014 ne le touche pas, lu au JO) ; art. 33 : version WIPO 2019 identique au JO de 2005 (relu le 2026-12-16), rien à chercher ; art. 17/1 et 32 réécrits par 53/2014 (lu au JO, publié) ; suite de la
+suspension des plus-values cotées (96/2015, deux ans dès le 17/5/2015) et autres modifications
+ultérieures des art. 46 bis ; art. 27 lu au JO de 17/2015 (2026-12-16) ; art. 37-46 lus au JO de 196/2008
+(2026-12-16) ; exigibilité de l'impôt sur les immeubles bâtis au 1/7/2013 lue au JO de 117/2014 (2026-12-16). -->
 
 ## The reforms of the schedule {#sec-it-reforms}
 
@@ -331,35 +577,37 @@ From [5 June 2014](#r-ir-2014), Decree-law No. 44 of 2014 adds, for three years 
 financial year, a temporary tax of 5 % on the part of income above 1 million EGP, due by natural
 and legal persons.
 
-| Bracket of net income (EGP) | 2005<br>(Law 91/2005) | 2011<br>(Decree-law 51/2011) | 2013<br>(Law 11/2013) |
-|:-----------------------------|----:|----:|----:|
-| up to 5,000 | 0 % | 0 % | 0 % |
-| 5,000 to 20,000 | 10 % | 10 % | 10 % |
-| 20,000 to 30,000 | 15 % | 15 % | 10 % |
-| 30,000 to 40,000 | 15 % | 15 % | 15 % |
-| 40,000 to 45,000 | 20 % | 20 % | 15 % |
-| 45,000 to 250,000 | 20 % | 20 % | 20 % |
-| 250,000 to 10,000,000 | 20 % | 20 % | 25 % |
-| above 10,000,000 | 20 % | 25 % | 25 % |
+From [21 August 2015](#r-ir-2015), Decree-law No. 96 of 2015 rewrites art. 8 again: the first
+6,500 EGP are exempt, then 10 % to 30,000 EGP, 15 % to 45,000 EGP, 20 % to 200,000 EGP and 22.5 %
+above; total net income is rounded down to the nearest ten pounds. The rate on companies (art. 49)
+becomes 22.5 % of annual net profit. The same text limits the temporary tax of 2014 to one year
+from the current tax year, and suspends for two years from 17 May 2015 the tax of 2014 on capital
+gains from dealings in listed securities [@dl96-2015, art. 1-4, *Gazette* p. 3-4 and 6].
 
-: Schedule of art. 8, 2005, 2011 and 2013 (marginal rate by bracket) {#tbl-it-2011-2013}
+| Bracket of net income (EGP) | 2005<br>(Law 91/2005) | 2011<br>(Decree-law 51/2011) | 2013<br>(Law 11/2013) | 2015<br>(Decree-law 96/2015) |
+|:-----------------------------|----:|----:|----:|----:|
+| up to 5,000 | 0 % | 0 % | 0 % | 0 % |
+| 5,000 to 6,500 | 10 % | 10 % | 10 % | 0 % |
+| 6,500 to 20,000 | 10 % | 10 % | 10 % | 10 % |
+| 20,000 to 30,000 | 15 % | 15 % | 10 % | 10 % |
+| 30,000 to 40,000 | 15 % | 15 % | 15 % | 15 % |
+| 40,000 to 45,000 | 20 % | 20 % | 15 % | 15 % |
+| 45,000 to 200,000 | 20 % | 20 % | 20 % | 20 % |
+| 200,000 to 250,000 | 20 % | 20 % | 20 % | 22.5 % |
+| 250,000 to 10,000,000 | 20 % | 20 % | 25 % | 22.5 % |
+| above 10,000,000 | 20 % | 25 % | 25 % | 22.5 % |
+
+: Schedule of art. 8, 2005, 2011, 2013 and 2015 (marginal rate by bracket) {#tbl-it-2011-2013}
 
 Source: Law No. 91 of 2005, art. 7-8 (*Gazette* p. 11) [@loi91-2005]; Decree-law No. 51 of
 2011, art. 12 [@dl51-2011]; Law No. 11 of 2013, art. 1-2
-[@loi11-2013].
-
-A decree-law of August 2015 (No. 96 of 2015) amended the schedule again; the schedule applied
-between August 2015 and June 2017 is not given here.
-
-<!-- TODO (documentaliste) : décret-loi 96/2015 (JO n° 34 تابع du 20/8/2015) introuvable ; le
-recueil de l'administration fiscale donne une tranche exonérée de 6 500 EGP (source secondaire,
-non publiée). Fin de l'impôt temporaire de 44/2014 à dater. -->
+[@loi11-2013]; Decree-law No. 96 of 2015, art. 1 (*Gazette* p. 3-4) [@dl96-2015].
 
 ### July 2017: a tax reduction that falls with income {#sec-it-reform-2017}
 
-Law No. 82 of 2017 applies to wages from [1 July 2017](#r-ir-2017). It keeps the 10 % and 15 %
-brackets of 2013, raises the zero-rate band to 7,200 EGP, ends the 20 % bracket at 200,000 EGP
-and replaces the 25 % rate with a rate of 22.5 % above. Its novelty is a *tax reduction* whose rate
+Law No. 82 of 2017 applies to wages from [1 July 2017](#r-ir-2017). It keeps the brackets and rates of
+2015 (10 % to 30,000 EGP, 15 % to 45,000 EGP, 20 % to 200,000 EGP, 22.5 % above) and raises the
+zero-rate band from 6,500 to 7,200 EGP. Its novelty is a *tax reduction* whose rate
 depends on the highest bracket the income reaches: 80 % of the tax when it stops in the 10 %
 bracket, 40 % in the 15 % bracket, 5 % in the 20 % bracket, and none in the top bracket.
 Law No. 97 of 2018 raises the zero-rate band to 8,000 EGP and the reductions to 85 %, 45 % and
@@ -428,14 +676,19 @@ Source: Law No. 30 of 2023, art. 8 and 13 as replaced (*Gazette* p. 6-7) [@loi30
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
 | 1 July 2005 (wages) []{#r-ir-2005} | break | Law No. 91 of 2005, art. 7, 8 and 13 [@loi91-2005] | Exempt up to 5,000 EGP; 10 % to 20,000; 15 % to 40,000; 20 % above; personal exemption 4,000 EGP |
+| 5 May 2008 []{#r-ir-2008} | adjustment | Law No. 114 of 2008, art. 12 [@loi114-2008] | Exemptions of educational establishments under State supervision repealed (art. 36, point 1, and art. 50, point 2) |
 | 1 July 2011 []{#r-ir-2011} | step | Decree-law No. 51 of 2011, art. 12 [@dl51-2011] | 10 %, 15 %, 20 % → adds 25 % above 10,000,000 EGP |
 | (never applied) []{#r-ir-2012} | – | Decree-law No. 101 of 2012, art. 2 [@dl101-2012] | 0 to 5,000; 10 % to 30,000; 15 % to 45,000; 20 % to 1,000,000; 25 % above; postponed by Law No. 11 of 2013 |
 | 1 June 2013 (wages) []{#r-ir-2013} | step | Law No. 11 of 2013, art. 1-2 [@loi11-2013] | 25 % above 250,000 EGP; personal exemption 7,000 EGP from 1 September 2013 |
 | 5 June 2014 []{#r-ir-2014} | adjustment | Decree-law No. 44 of 2014 [@dl44-2014] | Temporary tax of 5 % on income above 1,000,000 EGP, for three years |
-| 21 August 2015 []{#r-ir-2015} | adjustment | Decree-law No. 96 of 2015 | Not read |
-| 1 July 2017 (wages) []{#r-ir-2017} | break | Law No. 82 of 2017 [@loi82-2017] | Zero-rate band 7,200 EGP; top rate 22.5 % above 200,000 EGP; tax reduction 80 / 40 / 5 % |
+| 1 July 2014 []{#r-ir-2014b} | adjustment | Decree-law No. 53 of 2014, art. 1 [@dl53-2014] | Ceiling on exempt insurance contributions and premiums (art. 13): 15 % of net income or 3,000 EGP, whichever is greater → 15 % or 10,000 EGP, whichever is less |
+| 21 August 2015 []{#r-ir-2015} | adjustment | Decree-law No. 96 of 2015, art. 1 and 3 [@dl96-2015] | Zero-rate band 6,500 EGP; 10 % to 30,000; 15 % to 45,000; 20 % to 200,000; 22.5 % above (25 % removed); temporary tax of 2014 limited to one year |
+| 20 June 2017 []{#r-ir-2017cg} | adjustment | Law No. 76 of 2017, art. 1 [@loi76-2017] | Tax on capital gains from listed securities, suspended since 17 May 2015, not collected before 17 May 2020 |
+| 1 July 2017 (wages) []{#r-ir-2017} | break | Law No. 82 of 2017 [@loi82-2017] | Zero-rate band 7,200 EGP; rates of 2015 unchanged; tax reduction 80 / 40 / 5 % |
 | 1 July 2018 (wages) []{#r-ir-2018} | adjustment | Law No. 97 of 2018 [@loi97-2018] | Zero-rate band 8,000 EGP; reductions 85 / 45 / 7.5 % |
 | 1 July 2020 (wages) []{#r-ir-2020} | break | Law No. 26 of 2020 [@loi26-2020] | Classes of total income; six rates 2.5 % to 25 %; zero-rate band 15,000 EGP; personal exemption 9,000 EGP from 8 May 2020 |
+| 1 October 2020 []{#r-ir-2020cg} | adjustment | Law No. 199 of 2020, art. 2-4 [@loi199-2020] | Dividends 10 %, 5 % on listed securities; capital gains of residents on listed securities 10 %, deferred to the end of 2021; non-residents' gains on listed securities exempt |
+| 16 June 2023 []{#r-ir-2023cg} | adjustment | Law No. 30 of 2023, art. 1, 4 [@loi30-2023] | Capital gains of residents on listed securities taxed at 10 % with rules for the acquisition cost; tax unpaid since January 2022 waived |
 | 1 July 2023 (wages) []{#r-ir-2023a} | adjustment | Law No. 30 of 2023 [@loi30-2023] | Zero-rate band 21,000 EGP; classes up to 1,200,000 EGP; 27.5 % above 1,200,000 EGP; personal exemption 15,000 EGP |
 | 31 October 2023 []{#r-ir-2023} | adjustment | Law No. 175 of 2023 [@loi175-2023] | 2.5 % bracket removed; zero-rate band 30,000 EGP |
 | 1 March 2024 (wages) []{#r-ir-2024} | adjustment | Law No. 7 of 2024 [@loi7-2024] | Zero-rate band 40,000 EGP; 10 % to 55,000; 15 % to 70,000; personal exemption 20,000 EGP |
@@ -514,6 +767,44 @@ pounds.
 
 <!-- TODO (donnees) : population couverte (contribuables salariés, part exonérée) : source à trouver. -->
 
+## Firms with a turnover up to 20 million EGP {#sec-it-small-firms}
+
+Law No. 6 of 2025, published in the Official Gazette on 12 February 2025 and in force from
+1 March 2025, the first day of the following month, sets an optional regime for firms, professional
+activities included, whose annual turnover does not exceed 20 million EGP, whether or not they were
+registered with the Tax Authority [@loi6-2025]. Turnover is taken from the last final assessment,
+the last return, or the electronic invoice and receipt systems (art. 2). The regime requires returns
+filed on time and joining the electronic invoice or receipt (art. 3). It excludes consultancies
+that earn at least 90 % of their turnover from one or two clients, and firms split up to enter it
+without economic reason (art. 4). A firm that opts in may not leave before five years (art. 5).
+
+Income tax is then a share of turnover, with no account of costs (art. 10):
+
+| Annual turnover (EGP) | Tax, % of turnover |
+|:----------------------|-------------------:|
+| Below 500,000 | 0.4 |
+| 500,000 to under 2 million | 0.5 |
+| 2 million to under 3 million | 0.75 |
+| 3 million to under 10 million | 1 |
+| 10 million to 20 million | 1.5 |
+
+: Income tax of the turnover regime, from March 2025 {#tbl-it-small-firms}
+
+Source: Law No. 6 of 2025, art. 10 (*Gazette* p. 10-11) [@loi6-2025].
+
+A firm whose turnover exceeds 20 million EGP by no more than 20 %, once in the five years after it
+opted in, stays in the regime at the 1.5 % rate; a larger or repeated excess ends the regime from
+the following year. The law also exempts these firms from the resource development fee
+(رسم تنمية الموارد المالية للدولة), stamp tax and registration fees on company, credit and mortgage contracts
+(art. 7), from the tax on capital gains on fixed assets and production equipment (art. 8), and
+their distributed profits from the tax on dividends (art. 9). They are outside withholding and
+advance payments (art. 11). They file a separate annual income tax return, a quarterly value added
+tax return with payment in the month after the quarter, and, for wages, only the annual
+settlement; their returns are examined after five years (art. 12). They keep simplified books set
+by the Minister of Finance (art. 13). The law repeals art. 85-87 and 93-99 of Law No. 152 of 2020
+on the development of medium, small and micro enterprises (art. 15). The periods before
+March 2025 were settled by Law No. 151 of 2026 (@sec-it-2026).
+
 ## Provisions outside the schedule amended in 2026 {#sec-it-2026}
 
 Law No. 151 of 2026, published in the Official Gazette on 28 July 2026 and in force the next day,
@@ -530,6 +821,27 @@ corrigendum of 8 August 2026:
   art. 31, and their losses may be neither deducted nor carried forward (art. 31, item 7), except
   when the disposal delists the company. Tax not paid on such gains since 16 June 2023 is waived
   (art. 5 of the law).
+- **Stamp duty on stock exchange trades**: Law No. 153 of 2026, published the same day and in
+  force the next day, rewrites art. 83 bis of the Stamp Duty Law. Each sale of securities listed
+  on the Egyptian Exchange, other than listed investment fund certificates, bears a duty of
+  0.5 per thousand of its total value paid by the buyer and 0.5 per thousand paid by the seller,
+  resident or not, with no deduction of costs; purchases and sales made the same day bear
+  0.25 per thousand on each side. Trades of licensed market makers are excluded. The entity that
+  settles the trades withholds the duty and remits it within five days of the start of the
+  following month. The law repeals art. 5 of Law No. 199 of 2020, which exempted residents
+  [@loi153-2026, art. 1-2, *Gazette* p. 21-22].
+- **Interest paid by legal persons** (art. 52, item 1): interest on loans and advances exceeding
+  a multiple of average equity, as shown in financial statements prepared under Egyptian
+  accounting standards, is not deductible; banks, insurance companies and the finance companies
+  designated by the minister are outside the rule. The multiple was four in 2005 [@loi91-2005,
+  *Gazette* p. 32]. Law No. 30 of 2023 lowered it to two, while allowing the deduction above
+  twice and up to four times average equity at ratios of 4:1 for the tax year 2023, 3:1 for 2024
+  to 2027 and 2:1 for 2028 [@loi30-2023, art. 1 and 5, *Gazette* p. 14 and 20]. Law No. 151 of
+  2026 keeps twice average equity, but sets the limit at four times for legal persons carrying
+  out national infrastructure projects designated by decision of the Prime Minister, provided
+  the loans come from unrelated parties and their stake in such projects is at least 25 % of
+  their total investments; the benefit ends when the term of the loans for carrying out the main
+  works of the project expires [@loi151-2026, art. 1, *Gazette* p. 13-14].
 - **Deduction of the solidarity contribution** to universal health insurance from taxable income
   (art. 23, item 10, and art. 33, item 5; @sec-sc-uhi).
 - **Listings**: a company that lists its shares on the Egyptian Exchange, with a market value of
@@ -540,4 +852,8 @@ corrigendum of 8 August 2026:
   3 to 10 million EGP), or at a flat 1,000, 2,500 or 5,000 EGP a year below 1 million EGP
   (art. 4 of the law).
 
-The law also repeals art. 18, whose rules remain applicable to the tax period 2027 and earlier.
+The law also repeals art. 18, whose rules remain applicable to the tax period 2027 and earlier,
+as well as art. 29 bis (offset of capital losses on securities), 46 bis 5 (rate on listed gains of
+residents), 46 bis 7 (deferral for shareholders selling in a capital increase) and 49 bis (rate on
+listed gains of legal persons), and art. 7 of Law No. 30 of 2023
+[@loi151-2026, art. 6, *Gazette* p. 18].

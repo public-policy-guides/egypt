@@ -442,14 +442,115 @@
       15 % ou 10 000 EGP, le moindre). Publié dans impot-revenu.qmd § sec-it-calculation
       (amortissement accéléré, créances, pertes, prix de pleine concurrence, exonérations art. 31,
       professions art. 32-36, foncier art. 37-45). Registre mis à jour.
-- [ ] IR, reste : dernier alinéa de l'art. 13 après le décret-loi 53/2014 (texte à trouver) ;
-      art. 24 point 6 (coûts de financement des revenus exonérés : version anglaise Andersen 2025,
-      texte modificatif introuvable au corpus) ; texte de 2005 de l'art. 33 (JO p. 23 absente du
-      scan ETA : essayer le scan nib.gov.eg ou le recueil ETA 2018) ; JO des lois 17/2015
-      (art. 27), 53/2014 (art. 31, 33), 11/2013 (art. 36), 196/2008 et 158/2018 (art. 37-42), lues
-      seulement dans la consolidation WIPO ; autres modifications des art. 23-30 ; art. 29 bis
+- [x] 2026-12-16 : IR — art. 33 de 91/2005 lu en image (JO p. 23) sur un second fac-similé du
+      n° 23 تابع (manshurat.org fichier 21947, 71 images, PDF p. 22 = JO 23 ; capturé :
+      corpus/egypte/manshurat-jo-loi-91-2005-ir-ar.pdf). Publié : impot-revenu.qmd § sec-it-calculation
+      (puce « Net income » sur le texte de 2005) ; réf. loi91-2005 : numéro du JO ajouté. Registre mis à jour.
+- [x] 2026-12-16 : IR — décret-loi 53/2014 lu en image (JO n° 26 مكرر (أ) du 30/6/2014, p. 2-15 ;
+      scan ETA law_no.53-2014.pdf capturé : corpus/egypte/eta-dl-53-2014-ir-ar.pdf). Publié :
+      impot-revenu.qmd (art. 13 dernier alinéa : 15 % ou 10 000 EGP « le moindre » ; art. 31/3-4
+      abrogés ; dividendes 10 %/5 % et plus-values 10 % (art. 29 bis, 46 bis à 46 bis 5) ; ligne
+      de chronologie r-ir-2014b) ; réf. dl53-2014. Constat : 53/2014 ne touche ni l'art. 33 ni
+      l'art. 31/6 (contrairement à la consolidation WIPO) ; registre corrigé.
+- [x] 2026-12-16 : IR — décret-loi 96/2015 lu en image (JO n° 34 (تابع) du 20/8/2015, p. 3-6 ;
+      PDF de composition ETA à filigrane, capturé corpus/egypte/eta-dl-96-2015-ir-ar.pdf ; même
+      nature que 66/2017 → statut à confirmer avec les autres). Publié : barème 2015 (colonne ajoutée
+      à tbl-it-2011-2013), sociétés 22,5 %, impôt temporaire ramené à un an, suspension des
+      plus-values cotées ; chronologie r-ir-2015 renseignée ; description de 2017 CORRIGÉE (82/2017
+      garde les taux de 2015, seule la tranche exonérée passe de 6 500 à 7 200) ; réf. dl96-2015.
+- [x] 2026-12-16 : IR — loi 6/2025 (régime des entreprises ≤ 20 M EGP) lue en couche texte NFKC
+      (JO n° 6 مكرر (و) du 12/2/2025, p. 8-12 ; PDF ETA doPDF comme 149/151/2026, capturé
+      corpus/egypte/eta-loi-6-2025-regime-simplifie-ar.pdf ; en vigueur le 1/3/2025). Publié :
+      impot-revenu.qmd § sec-it-small-firms (conditions, exclusions, tbl-it-small-firms 0,4-1,5 %,
+      dépassement de 20 %, exonérations art. 7-9, facilités art. 11-13, abrogation d'art. de
+      152/2020) ; réf. loi6-2025. TVA (art. 12 : déclaration trimestrielle) reliée dans tva.qmd (après art. 30). Reste : contenu des art.
+      abrogés de 152/2020 non lu ; arrêté 420/2025 (formulaires) non cité.
+- [x] 2026-12-16 : IR — loi 11/2013, art. 2-6, lus en image (JO n° 20 مكرر du 18/5/2013, p. 3, 4,
+      7, 8 ; PDF de composition ETA, capturé corpus/egypte/eta-loi-11-2013-ir-ar.pdf ; statut à
+      confirmer avec 66/2017 et 96/2015). Publié impot-revenu.qmd : art. 24/6 ajouté (coûts de
+      financement des revenus exonérés), art. 31/6 plafonné (50 %, 50 000 EGP), art. 36/5 réécrit
+      (50 000 EGP, plus de condition d'exercice seul), art. 42 réécrit en 2013 (hors villages,
+      trente jours) — CORRECTION : la page attribuait ces deux points de l'art. 42 à 158/2018.
+      Reste : 11/2013 réécrit aussi les art. 11 (FAIT 2026-12-16, publié : 10 % sur les sommes reçues
+      par les RÉSIDENTS hors employeur principal, retenue versée dans les 15 premiers jours du mois ;
+      les non-résidents n'y figurent plus — la note « non-résidents » était erronée),
+      72, 73, 86 (FAIT 2026-12-16 : JO p. 6 lue sur image, non touchés par 30/2023 ; publiés,
+      paragraphe « Withholding and collection on account » ; vérifier leur maintien au JO de
+      206/2020 : FAIT, art. 4 lu au JO n° 42 مكرر (ج) du 19/10/2020 p. 3, PDF de composition ETA
+      capturé corpus/egypte/eta-loi-206-2020-procedures-ar.pdf : 72, 73, 86 maintenus ; 82 abrogé ;
+      135 abrogé sauf al. 3 ; publié, réf. loi206-2020) ; 82/2-3, 87 bis, 133/4, 135 lus (JO p. 6-7)
+      non publiés — al. 3 de 135 : FAIT le 2026-12-16 (amende de 25 % ; alinéas comptés hors points de
+      la liste ; consolidation Andersen concordante ; publié) ; art. 135 bis et 92 bis : ajoutés par le décret-loi 53/2014, art. 3 (JO p. 13-14, lus sur image), non abrogés par 206/2020 (art. 4, JO p. 3 relue ; 92 bis est dans la partie 3 du livre 6, pas dans le chapitre 6 abrogé), publiés le 2026-12-16 ; origine des art. 59 bis à 59 bis (3) : FAIT 2026-12-16 — ajoutés par le décret-loi 101/2012, art. 3 (JO n° 49 تابع (أ) du 6/12/2012, p. 10-11, système d'ajout ≤ 5 %), en vigueur le 1/6/2013 (loi 11/2013, art. 1, JO p. 2), réécrits en obligation de notification par 53/2014, art. 1 (JO p. 5), 59 bis (3) abrogé (art. 4) ; 53/2014, art. 1 réécrit aussi 72, 73, 86, 135 et 138/1/a (JO p. 5-7, lus sur image) : le paragraphe « Withholding » cite désormais les versions 2014 (les versions 2013 citées auparavant étaient périmées) ; 87 bis ajouté par 101/2012, art. 3 (JO p. 12 : 10/20/30 %), remplacé par 11/2013 dès l'entrée en vigueur du décret-loi ; publiés ; art. 87 bis : versions 11/2013 (5/15/40 %) et 26/2020 (20/40 %, JO p. 11-12 lue) publiées le 2026-12-16 ; 87 bis existait-il avant 2013 (11/2013 « remplace ») — décret-loi 101/2012 ? ; 87 bis non cité par 206/2020 ; 53 (fusions,
+      hors champ de la page) et 94 al. 2 non publiés ; texte abrogeant
+      l'art. 36/1 inconnu (11/2013 ne le touche pas).
+- [x] 2026-12-16 : IR décret-loi 17/2015 (JO n° 11 (تابع) du 12/3/2015, p. 6-33, scan ETA
+      https://eta.gov.eg/sites/default/files/2026-03/law.no_.17.of_.2015.pdf trouvé via drhisham.org,
+      capturé corpus/egypte/eta-loi-17-2015-ir-ar.pdf, sha 4e7f94db) : art. 6 (art. 27, 30 % sur
+      demande, livres réguliers) lu sur image JO p. 32-33 et publié (impot-revenu.qmd, réf. dl17-2015) ;
+      en vigueur 13/3/2015. Non publié : art. 7 (art. 53 al. 2 points 4-5, restructurations par
+      acquisition ≥ 33 % contre actions ; points abrogés par 53/2014 puis réintroduits), art. 8
+      (abrogations dans la loi 8/1997 sur l'investissement).
+- [x] 2026-12-16 : IR loi 158/2018 (JO n° 29 مكرر (هـ) du 25/7/2018, p. 3-4, scan ETA
+      https://www.eta.gov.eg/sites/default/files/2024-03/law_no.158-2018.pdf trouvé via drhisham.org,
+      capturé corpus/egypte/eta-loi-158-2018-ir-ar.pdf, sha f83460f3) : art. 42 réécrit en entier,
+      lu sur image et publié (impot-revenu.qmd, revenus fonciers ; réf. loi158-2018) ; comparé au
+      texte de 11/2013 (JO p. 4-5 relue) : trois changements seulement (exclusion de l'héritier
+      supprimée, refus d'enregistrement et de raccordement au lieu de la perception par la
+      publicité foncière, action en enregistrement irrecevable) ; en vigueur 26/7/2018.
+      Registre : entrée loi 158/2018 ajoutée ; note WIPO de 91/2005 corrigée (art. 42 « hors villages,
+      30 jours » dès 11/2013).
+- [x] 2026-12-16 : IR loi 196/2008 (JO n° 25 مكرر (ج) du 23/6/2008, scan ETA
+      https://www.eta.gov.eg/sites/default/files/2026-03/law.no_.196.of_.2008.pdf, capturé
+      corpus/egypte/eta-loi-196-2008-impot-foncier-ar.pdf) : art. 2 (abroge art. 38, 40, 43, 44 de
+      91/2005), art. 3 (réécrit 37, 39, 45, 46), art. 9 (applicables dès l'exigibilité du nouvel impôt)
+      lus sur image et publiés (impot-revenu.qmd, réf. loi196-2008).
+- [x] 2026-12-16 : décret-loi 117/2014 (JO n° 33 مكرر (أ) du 17/8/2014, p. 3-7, PDF de composition
+      https://michaelnabil.com/wp-content/uploads/2026/09/law117-2014.pdf, capturé
+      corpus/egypte/jo-dl-117-2014-impot-foncier-ar.pdf, sha c97cb4bc) : art. 1 (art. 9/1 de 196/2008 :
+      impôt exigible dès le 1/7/2013, puis chaque 1er janvier ; première évaluation jusqu'à fin 2018),
+      art. 5 (en vigueur le 18/8/2014) lus sur image ; publié (impot-revenu.qmd, réf. dl117-2014, 156 réf.) ;
+      registre : entrée après 196/2008. Statut « verifie » sur PDF de composition : même question que 66/2017.
+      Non lus/publiés : art. 2 (art. 5, 13, 15/2, 17, 18/1 de la loi sur les immeubles bâtis), hors IR.
+- [ ] IR, reste : JO p. 4-5 de 96/2015 (art. 56 bis : non-résidents et personnes morales) : FAIT le 2026-12-16, publié ; 96/2015 art. 1 ne touche pas l'art. 36/1 ; fin de la suspension des
+      plus-values (après mai 2017 ?) : loi 76/2017 FAITE le 2026-12-16 (JO n° 24 مكرر (ب) du 19/6/2017, p. 2-5, PDF de composition ETA capturé corpus/egypte/eta-loi-76-2017-ir-ar.pdf, lu sur image : suspension prolongée de trois ans, pas de perception avant le 17/5/2020 ; droit de timbre des art. 83 bis et 83 bis (1) ; publié, réf. loi76-2017, ligne r-ir-2017cg) ; loi 199/2020 FAITE le 2026-12-16 (JO n° 39 مكرر (ز) du 30/9/2020, p. 5-11, PDF de composition ETA capturé corpus/egypte/eta-loi-199-2020-ir-timbre-ar.pdf, lu sur image : dividendes 10 %/5 % cotés, plus-values des résidents 10 % reportées à fin 2021, non-résidents exonérés, remise 17/5-30/9/2020, timbre 1,25 ‰/0,5 ‰ ; publié, réf. loi199-2020, ligne r-ir-2020cg) ; sort de l'impôt sur les plus-values des résidents après fin 2021 FAIT le 2026-12-16 (loi 30/2023, JO p. 9-10, 19-20 lues sur image : aucun report légal trouvé, remise de l'impôt dû de janvier 2022 au 16/6/2023 (art. 4), art. 46 bis 3 al. 1, 46 bis 4, 46 bis 5, 46 bis 7 réécrits, 50 % en introduction pendant deux ans (art. 7) ; publié, ligne r-ir-2023cg ; renvoi à 151/2026 ; RESTE : art. 5 de 30/2023 (intérêts, art. 52/1, ratios 4:1 à 2:1) non publié ; timbre des résidents après 2022 non vérifié) ; RESTE : art. 50/13 de 199/2020 non publié ; doublons de références.py corrigés le 2026-12-16 (loi206-2020 et loi114-2008 en double : entrée réduite et entrée TVA fusionnées) ; art. 53 réécrit par 76/2017 non publié ; statut verifie de 76/2017 (PDF de composition) à trancher avec 66/2017 ; art. 33 : FAIT (version WIPO 2019 = JO de 2005, aucun texte
+      modificatif ; art. 31/6 : 11/2013 ; art. 17/1 et 32 réécrits par 53/2014, publiés le 2026-12-16) ; suspension ultérieure des plus-values de 2014 (96/2015 ?,
+      non lu) ; art. 24 point 6 : FAIT (11/2013, art. 3) ; art. 36/1 (exonération des établissements d'enseignement publics) : texte abrogatif inconnu — ni
+      101/2012 (art. 4 : abroge 136, 50/3-4, 138/ب), ni 11/2013 (art. 1-6), ni 53/2014, relus au JO le 2026-12-16 ;
+      26/2020 (art. 8, 13/1 seuls) et 30/2023 (art. 8 lu le 2026-12-16 : abroge 11 et 140-146) non plus ;
+      consolidation kanonmisr « 19/10/2020 » garde l'art. 36/1 mais n'intègre pas 11/2013 au point 5
+      (peu fiable) ; WIPO 2019 le dit abrogé : INDÉCIDABLE en l'état (prose : « no repealing text
+      has been found ») ; 17/2015 relu au JO le 2026-12-16 (art. 1-5 : sociétés, ventes, investissement ; art. 8 n'abroge nommément que des articles de 8/1997) : ne le touche pas ; 82/2017 et 97/2018 : art. 8 seul ; FAIT le 2026-12-16 : abrogé par la loi 114/2008, art. 12 (JO n° 18 مكرر du 5/5/2008, p. 12, scan manshurat lu sur image ; abroge aussi 50/2, même exonération pour les personnes morales ; alinéa ajouté à l'art. 50 : pas de perte reportable née d'une exonération), en vigueur le 5/5/2008 ; publié (puce Exemptions, chronologie r-ir-2008), réf. loi114-2008 ;
+      FAIT le 2026-12-16 : 30/2023 art. 8 (abrogation de l'art. 11 au 1/1/2024), art. 72 bis
+      (retenue de 10 % à titre d'acompte) et 149 (incitation ≤ 5 %, factures électroniques),
+      JO p. 19 et 21 lues sur image, publiés (puce Wages) ; art. 140-146 abrogés : FAIT le 2026-12-16 (Conseil supérieur des impôts, livre 8 ; JO 2005 p. 68-69 ; art. 139 réécrit par 30/2023 art. 1, JO p. 16-17 ; publié, paragraphe « Higher Council of Taxes ») ; autres modifications des art. 23-30 ; art. 29 bis
       (pertes sur titres, abrogé en 2026) ; impôt des sociétés (art. 49 : 20 % en 2005 ; 40 % et
       40,55 % pour Canal, EGPC, BCE, pétrole) : page à créer ? ; population couverte.
+- [x] Timbre sur les opérations de bourse après 2021 (2026-12-16) : ni 30/2023 ni 151/2026 ne touchent
+      la loi 111/1980 (couche texte relue) ; résidents exonérés dès le 1/1/2022 (art. 5 de 199/2020 ;
+      presse CNN arabe du 4/1/2022 concordante) ; loi 153/2026 (JO n° 30 مكرر (أ) du 28/7/2026, p. 21-22,
+      PDF ETA doPDF capturé corpus/egypte/eta-loi-153-2026-timbre-ar.pdf, couche texte NFKC) : art. 83 bis
+      réécrit (0,5 ‰ acheteur et vendeur, résidents ou non ; 0,25 ‰ le même jour ; teneurs de marché
+      exclus), art. 5 de 199/2020 abrogé ; en vigueur le 29/7/2026. Publié (impot-revenu.qmd § sec-it-2026,
+      renvoi depuis 199/2020) ; réf. loi153-2026 (159 réf.) ; registre : entrée après 7/2024.
+      Reste : art. 83 bis (1) (exonérations ?) après 2020 ; recettes du droit de timbre (845 M EGP
+      visés, presse decypha) non sourcées.
+- [x] Sous-capitalisation, art. 52/1 (2026-12-16) : 2005 quatre fois les fonds propres (JO 2005 p. 32,
+      image) ; 30/2023 art. 1 deux fois (JO p. 14, image) et art. 5 transition 4:1 (2023), 3:1 (2024-2027),
+      2:1 (2028) (JO p. 20, image) ; 151/2026 : deux fois, quatre fois pour les projets nationaux
+      d'infrastructure (JO p. 13-14, p. 14 sur image). Publié (§ sec-it-2026, puce « Interest paid by
+      legal persons »). Reste : 52/1 de 151/2026 — exercice d'application non précisé dans le texte lu.
+- [x] 151/2026 art. 6 (2026-12-16, JO p. 18 et rectificatif p. 8 sur image) : abroge 29 bis (le JO
+      imprime 39 bis), 46 bis 5, 46 bis 7, 49 bis et l'art. 7 de 30/2023 ; publié. Objets décrits
+      (2026-12-16) : 29 bis = imputation des pertes sur titres (déjà publié, 53/2014) ; 49 bis =
+      sociétés, 10 % du gain net sur titres cotés (53/2014 JO p. 12 lu sur image ; puce « Legal
+      persons » ajoutée) ; objets rappelés dans la phrase d'abrogation de § sec-it-2026.
+- [x] 199/2020 art. 3 (art. 50/13) et art. 6 (2026-12-16, JO p. 9-10, relu sur image) : exonération
+      des plus-values des règlements de dettes des sociétés du secteur des affaires publiques ou
+      détenues à ≥ 51 % par l'État, contre cession de terrains, à proportion de la part de l'État ;
+      remise antérieure sans restitution ; publié (fin du paragraphe 199/2020). Art. 53 (76/2017 art. 2, JO
+      p. 2-3 relu sur image) : report de l'impôt sur les plus-values de réévaluation en cas de
+      changement de forme juridique (fusion, scission, transformation), conditions, publié après
+      le paragraphe 76/2017 ; non touché par 30/2023 ni 151/2026 (couche texte).
 - [x] TVA (2026-12-10) : art. 2, 22, 30, 36, 38 de 67/2016 lus sur image ; art. 22/30 modifiés par
       3/2022 et 149/2026 (crédit remboursé après quatre périodes) ; sections I (tableau seul) et II
       (tableau + TVA) du tableau ; note 3 des cigarettes de 157/2025 (12 %/an pendant trois ans dès
@@ -460,6 +561,14 @@
       18 et 30 EGP) puis 400/650/700 (24 et 35) ; mu'assel 150 % (2016) → 175/150 → 200/165 ;
       tabac chauffé 1 400 EGP/kg et liquides 2 EGP/ml dès 2020 ; tabac brut minimum 16 → 20 → 30
       EGP/kg. Publié dans tva.qmd (étapes, `tbl-vat-cigarettes` à cinq colonnes, prose, chronologie).
+- [x] 2026-12-16 : TVA — règlement 66/2017 (الوقائع المصرية n° 55 تابع (أ) du 7/3/2017, PDF de
+      composition publié par ETA, couche texte non décodable, lu sur image JO p. 29-33, 36-41) et
+      arrêté 24/2023 (n° 9 تابع (ب) du 11/1/2023, en vigueur le 12/1/2023, lu sur image p. 2, 6-13,
+      19) : déduction (art. 26-28, 30), remboursements (art. 35-38 dans leur version 2023 : export,
+      crédit, visiteurs étrangers 1 500 EGP, certificat du comptable levé si paiement au système
+      électronique). Publié dans tva.qmd (§ calculation, chronologie) ; références arr66-2017,
+      arr24-2023 ; registre sources-mena (lignée TVA). NB : rendu = `uv sync --extra site` requis
+      (jupyter absent du venv le 2026-12-16).
 - [x] 2026-12-15 : TVA — arrêté 417/2025 (scan signé ETA ; الوقائع المصرية n° 237 تابع (ج) du
       23/10/2025 d'après la notice dspace, fichier en 401) lu sur image : art. 1 (intrants
       indirects), 29 (taxe sur le stock à l'enregistrement), 34 bis/4 (lignes de production en
@@ -476,14 +585,123 @@
       originaux de la circulaire et de la lettre de l'ETA ; bornes au 5/11/2026 (presse
       contradictoire : Al-Mal 5/11/2026, Al-Borsa 22/11/2026) ; effet de la loi 149/2026 sur le
       poste (1/ب/3).
-- [ ] TVA, reste : texte des postes d'exonération réécrits (2022, 2025,
-      2026) ; loi 3/2017 (art. 2 al. 2, JO n° 2 مكرر (ب) du 15/1/2017 ; absente de la page ETA,
+- [x] Loi 3/2017 FAIT le 2026-12-16 : scan du JO (n° 2 مكرر (ب) du 15/1/2017, p. 4-5) publié par le MoF
+      (media.mof.gov.eg, capturé corpus/egypte/mof-jo-loi-3-2017-tva-ar.pdf) ; art. 2/2 (40 piastres de
+      l'impôt sur les cigarettes affectées à la HIO) publié tva.qmd + ligne r-vat-2017-hi ; réf. loi3-2017.
+      Sort après 2/2018 FAIT le 2026-12-16 : loi d'émission de 2/2018 art. 3 (JO p. 5, image) suspend
+      3/2017 (et 10/1967, 126/1981, 99/1992, 23/2012, 86/2012, 127/2014, décret 1209/1964) pour les
+      assurés à mesure que le nouveau régime s'applique ; publié tva.qmd et cotisations.qmd.
+      Reste : portée de cette suspension sur l'affectation des 40 piastres ; unité des 40 piastres ; arrêté du ministre ; art. 1
+      (cotisations d'assurance maladie des élèves et enfants : 12 EGP + 15 EGP Trésor) non publié —
+      cotisations.qmd ne traite pas l'assurance des élèves (lois 99/1992, 86/2012) : section à créer ?
+- [x] Loi 149/2026 relue le 2026-12-16 (couche texte ; rectificatif sur image) : art. 28 bis (appareils
+      médicaux, prorogation ≤ 3 ans ; version 2022 relue JO p. 12-13 : ≤ 1 an, cession interdite 5 ans,
+      impôt dû si non utilisé), art. 22 al. 2 point 3 (déduction sur ventes de ces machines ; al. 2 de
+      2016 relu JO p. 18), textes des postes 19, 20, 28, 32, 35, 36 : publiés tva.qmd.
+      Textes des postes réécrits en 2022 (3/2022 art. 3, JO p. 14-16) et 2025 (157/2025 art. 4, JO p. 5),
+      relus sur image le 2026-12-16 : publiés tva.qmd (postes non retouchés depuis ; 57 version 2022
+      puis 2025 ; 20 version 2025). Texte de 2016 de ces postes (67/2016 JO p. 47-50, image) : FAIT le 2026-12-16, comparaison publiée tva.qmd (poste 41 : « الداخلى » retiré par 3/2022, JO p. 16 relue sur image, publié ; même page : sérums, vaccins, sang et planning familial du poste 32 ajoutés dès 2022 — la prose les attribuait à tort à 149/2026, corrigé : 149/2026 n'ajoute que les intrants de production des appareils et de la dialyse) ;
+      tableau I postes 3, 4, 9 et II poste 7 réécrits par 3/2022 : FAIT le 2026-12-16 (JO 2022 p. 14-15
+      et 2016 p. 39, 43, 45 relus sur image ; huiles mélangées et notification, « alimentaires » au
+      poste 4, lieux de culte exclus du poste 9, rafraîchisseurs d'air au II-7, titre du tableau, « صنف
+      مستحدث » retiré du I-13 ; publié tva.qmd § tableau). FAIT le 2026-12-16 :
+      art. 5 al. 4 (transit : 2026 ajoute les services, JO 2016 p. 10) ; 3/2022 art. 1-2 (art. 6, 7, 14, 17,
+      27, 31, 32, 50, 67 bis : non-résidents, autoliquidation, zones franches, 20 % versés par les
+      administrations, amende) publiés tva.qmd § calcul. FAIT le 2026-12-16 : texte de 2016 des art. 7, 14,
+      17, 27, 31, 32, 50 (JO p. 10-27, image) comparé et publié (représentant obligatoire des non-résidents
+      en 2016 ; autoliquidation conditionnelle ; art. 14, 31 al. 1 et 50 abrogés par 206/2020 art. 4 puis
+      rétablis par 3/2022). Art. 7 de 2022 (JO p. 8) comparé à 2016 (JO p. 11), images : alinéa des biens
+      et services fabriqués dans les zones et renvoi au règlement (art. 6 et 7) maintenus, zones économiques
+      spéciales ajoutées ; FAIT le 2026-12-16, publié tva.qmd.
+- [x] Loi 177/2023 relue sur image le 2026-12-16 (PDF ETA = fichier du corpus, sha 044568b2 ; JO p. 2-5) :
+      tranche basse des cigarettes réservée aux usines locales (2023 et 157/2025), importées ≤ borne
+      médiane au montant médian ; tabac brut minimum 60 EGP/kg ; notes 1-2 du tabac brut. Publié
+      tva.qmd ; réf. loi177-2023 → ETA, p. 2-5.
+- [ ] TVA, pistes du 2026-12-16 : loi 177/2023 (tableau : postes 1/أ/2, 1/ب/4, 1/ب/7, 14)
+      https://www.eta.gov.eg/sites/default/files/2024-03/vat-law_no.177-2023.pdf ; lawhub.info donne
+      des PDF de composition du JO pour les lois récentes (155/2026 : utile pour d'autres textes).
+- [ ] TVA, reste : texte des postes d'exonération réécrits (2022, 2025, 2026 : FAIT le
+      2026-12-16) ; loi 3/2017 (art. 2 al. 2, JO n° 2 مكرر (ب) du 15/1/2017 ; absente de la page ETA,
       manshurat injoignable le 2026-12-12) ; prélèvement de la loi 2/2018 sur les cigarettes
       (75 piastres + 25 tous les trois ans jusqu'à 150, art. 40, cité en note par la version
       anglaise ETA) ; art. 37 (imputation sur l'impôt du tableau) ; arrêtés sur le seuil de
-      500 000 ; règlement 66/2017 (capturé le 2026-12-15, non lu : déduction, remboursement) et ses
-      modifications : arrêtés 329/2017 (délais de déclaration, capturé), 24/2023, 417/2025 (lu le
-      2026-12-15) ; arrêtés 418 et 420/2025 (contrats de construction, procédures).
+      500 000 ; règlement 66/2017, art. 26-28 : vérifier qu'aucun arrêté postérieur à 24/2023 ne
+      les modifie ; arrêté 329/2017 FAIT le 2026-12-16 (Waqai' n° 255 تابع (ب) du 12/11/2017, lu sur image, art. 16 :
+      délais de déclaration ; publié tva.qmd ; état postérieur de l'art. 16 non vérifié) ; arrêté 418/2025 FAIT le 2026-12-16 (Waqai' n° 237 تابع (ج) du
+      23/10/2025 par almasdar et dspace ; scan signé ETA ; construction : base 36 % pour les contrats
+      antérieurs à 157/2025 ; publié tva.qmd § table ; statut à trancher avec 417/2025 ; date d'effet
+      non écrite, pas de ligne de chronologie) ; arrêté 420/2025 lu (formulaires de la loi 6/2025,
+      Waqai' n° 237 تابع (د)), au registre, non publié (loi 6/2025 publiée le 2026-12-16, § sec-it-small-firms) ; art. 37 du règlement (six périodes) à rapprocher de 149/2026
+      (quatre) : FAIT par l'arrêté 639/2026 (ci-dessous).
+- [x] Arrêté 639/2026 FAIT le 2026-12-16 (Waqai' n° 246 تابع (ب) du 5/11/2026, p. 2-6, en vigueur le
+      6/11/2026 ; pages recomposées par Law Hub, lien Google Drive de lawhub.info/eg/?p=20365, capturé
+      corpus/egypte/lawhub-waqai-arrete-639-2026-reglement-tva-ar.pdf, pages image, lu sur image) : art. 4
+      (5 %, lignes de production, pièces au taux général), 8/1 (transit), 28 point 6, 34 bis, 37/1/2 (quatre
+      périodes, trois mois pour la loi 6/2025), 78/II/28 (siège de direction et d'activité exonéré, siège
+      indépendant de direction taxé, assiette 90 % de la valeur locative), 59 (sachets de nicotine).
+      Publié tva.qmd (calcul, taux, poste 28, ligne r-vat-2026-reg) ; réf. arr639-2026 (162 réf.) ;
+      registre (entrée après 149/2026). Statut verifie : même nature que 155/2026 (Law Hub), à trancher
+      avec les PDF de composition. Suite FAITE le 2026-12-16 (septvicies) : 66/2017 relu sur image (JO
+      p. 10, 52-55, 66-67) : art. 4 de 2017 (sans appareils médicaux), art. 59 (رابعًا) = banderoles
+      (séquences 1 tabac, 2 alcools ; pas de séquence 3 en 2017), art. 78 (II) définitions du poste 28,
+      art. 78 (IV) définition du poste 36 (abrogée) ; publié tva.qmd. Reste (TODO juriste) : texte qui a
+      créé la séquence 3 de l'art. 59 (رابعًا) entre 2017 et 2026 (arrêtés modificatifs du règlement non
+      tous lus ; le registre ne le signale ni pour 329/2017 ni pour 417/2025 ; 24/2023 y est décrit
+      « notamment », à relire). Suite FAITE le 2026-12-16 (undetricies bis) : 639/2026 art. 3 relu (JO
+      p. 6, image) : « تضاف للسلع الواردة بالمسلسلين (1)، و(3) » → la séquence 3 existait avant 2026 ;
+      24/2023 relu (JO p. 2, 17-18) : art. 59 non touché ; liste ETA des arrêtés modificatifs (drhisham :
+      329/2017, 24/2023, 417/2025, 418/2025) : aucun ne touche l'art. 59. INDÉCIDABLE en l'état ; prose
+      corrigée (tva.qmd : séquence 3 ajoutée par un texte de 2017-2026, non nommé). Piste : arrêté hors
+      liste sur les banderoles (liquides, tabac chauffé, après la loi 13/2020) ; Waqai' 2020-2022.
+      FAIT le 2026-12-16 (quatertricies) : arrêté 190/2025 (Waqai' n° 112 تابع du 20/5/2025, p. 2-4,
+      en vigueur 21/5/2025 ; pages recomposées Law Hub, capturé corpus/egypte/lawhub-waqai-arrete-190-
+      2025-reglement-tva-ar.pdf, lu sur image ; absent de la liste ETA) : crée la séquence 3 (cigarettes
+      électroniques jetables, taux général), ajoute tabac chauffé et liquide électronique à la séquence 1,
+      réécrit l'art. 37 al. 1 pt 2 (six périodes) et al. 2 (demande électronique). Publié tva.qmd (art. 37,
+      art. 59, chronologie r-vat-2025-reg190) ; réf. arr190-2025 (164 réf.) ; registre (entrée avant
+      149/2026). Statut verifie de 190/2025 : Law Hub, comme 639/2026 (question en attente).
+- [x] TVA, arrêtés modificatifs du règlement hors liste ETA (2026-12-16 quinquatricies) : lus au JO
+      (images des Waqai' publiées par mof.gov.eg/ar/legislation ; 125/2021 : fichier de composition
+      diffusé par un cabinet ; 249/2023 : manshurat) et versés au corpus : 337/2019 (art. 78 VIII,
+      poste 55), 780/2019 et 197/2020 (art. 38 bis : remboursement anticipé de 65 % contre garantie
+      bancaire, 28/11/2019-12/1/2023), 125/2021 et 181/2022 (art. 38 : certificat du comptable ;
+      factures papier écartées au 1/1/2022 puis 1/7/2022 ; alinéa absent de la version 24/2023, JO
+      p. 13 relue), 249/2023 (art. 34 bis al. 2 : engagement certifié par la banque, 18/5/2023).
+      Publiés tva.qmd (§ remboursements, § suspension, poste 55, chronologie : r-vat-2019-reg,
+      r-vat-2021-reg, r-vat-2023-reg249 ; ligne du 21/5/2025 remise dans l'ordre) ; 6 réf. (170) ;
+      registre (9 entrées avant 24/2023) ; patch 22 hunks (check OK) ; contrôles OK.
+      Lus, non publiés : 160/2020 (art. 34 II/1 هـ), 343/2020 (art. 62, commission), 594/2020 (art. 75,
+      incitations au consommateur). Statut verifie (images MoF) : garder recommandé ; 125/2021 (copie
+      d'un cabinet, mais fichier de composition du JO) : question en attente.
+- [x] TVA, arrêté 93/2025 (2026-12-16, livrable 55) : page des Waqai' n° 69 تابع du 24/3/2025, p. 3
+      (image JPEG d'un cabinet, michaelnabil.com ; capturée corpus/egypte/michaelnabil-waqai-arrete-93-2025-
+      reglement-tva-ar.pdf), lue sur image : art. 55 pts 1-2, banderoles 100 piastres (alcools) et 20 piastres
+      (tabac) par timbre, en vigueur 25/3/2025 ; 2017 (66/2017 JO p. 50, image) : 50 et 10 piastres. Publié
+      tva.qmd (§ banderoles, ligne r-vat-2025-reg93) ; réf. arr93-2025 (171) ; registre ; patch 22 hunks.
+      Statut verifie (image d'un cabinet, comme 190/2025 Law Hub) : question en attente, garder recommandé.
+- [x] TVA, arrêté 160/2020 (2026-12-16, livrable 56) : art. 28 de la loi (67/2016 JO p. 20, image ; non
+      réécrit par les lois de 2017-2026, 157/2025 relue p. 2-6) et art. 34 du règlement (66/2017 JO p. 34-36,
+      image ; non touché par 24/2023) lus ; publié tva.qmd (exonération défense et sécurité nationale, après
+      art. 27 ; ligne r-vat-2020-reg160) ; réf. arr160-2020 (172) ; registre ; patch 22 hunks.
+- [x] TVA, arrêtés 343/2020 et 594/2020 (2026-12-16, livrable 57) : art. 62 (66/2017 JO p. 57-58) et
+      art. 75 (JO p. 63) de 2017, art. 56 (67/2016 JO p. 30-31 ; chapitre « إجراءات الطعن » dès l'art. 55,
+      JO p. 29) et art. 74 (JO p. 38 : au plus 1 % de la taxe perçue) de la loi, lus sur image. Publié
+      tva.qmd (§ calcul, deux paragraphes après l'art. 16 : commissions internes, abrogation du chapitre
+      par 206/2020 sauf art. 62 ; incitations ; lignes r-vat-2020-reg343 et r-vat-2020-reg594) ; 2 réf.
+      (174) ; registre ; patch 22 hunks (check OK) ; contrôles OK.
+- [x] Recours en TVA depuis la loi 206/2020 (2026-12-16, livrable 59) : art. 1 de la loi d'émission (JO p. 2 ;
+      IR, TVA, droit de développement, timbre) et art. 55-67 (JO p. 31-39), lus sur image ; publié tva.qmd
+      (paragraphe après celui de 343/2020) ; réf. loi206-2020 complétée ; registre ; TODO supprimé.
+      Non lus : art. 57 (salaires), 59-60, 62-63 en détail (publiés seulement par renvoi) ; IR : même
+      procédure non encore décrite dans impot-revenu.qmd (report possible).
+- [x] Art. 78 (VIII) (337/2019) après 639/2026 (2026-12-16) : 639/2026 p. 6 relue sur image : art. 4 n'abroge que 78 (رابعًا/36) ; art. 1 ne remplace que 78 (ثانيًا/28) → point VIII maintenu ; publié tva.qmd (poste 55).
+- [ ] Seuil de 500 000 EGP (2026-12-16) : aucun arrêté trouvé ; 639/2026 ne touche pas l'art. 16 ; un
+      seuil de 250 000 EGP au 31/3/2026 n'est affirmé que par un éditeur de logiciel (bse.com.eg), sans
+      texte ; Masrawy (21/12/2025) le dit inchangé depuis 2016. Piste : Waqai' de mars 2026.
+- [ ] Bornes des cigarettes au 5/11/2026 (2026-12-16) : la loi 149/2026 ne touche pas le poste
+      1/ب/3 (couche texte relue ; publié : bornes de 2025 en vigueur au 29/7/2026). Presse de novembre
+      2026 (Shorouk, Muntada al-Mal, 3/11/2026) : deuxième hausse le 5/11/2026, mais chiffres faux
+      (48 EGP en 2025, montants fixes 4/7/7,5) : non citable ; circulaire des douanes 2026 non trouvée.
 - [x] 2026-12-10 (point 5) : règlement 2437/2021 art. 57, 59-60, 132-133 lus (couche texte) :
       accidents du travail 0,5-1 % selon le risque **sans barème publié**, taux réduit de moitié
       (secteur public, employeurs autorisés) ; hausse d'un point « tous les sept ans à compter du
@@ -497,17 +715,51 @@
       2020-2026 et règle des sept ans déjà écrites) ; aucun arrêté des classes de risque ni texte
       disant « 1/1/2027 » trouvés. Pistes : décisions du président de l'Autorité sur les « فئات
       المخاطر », bibliothèque NOSI, fac-similé JO de 2437/2021 (annexe ?).
+      2026-12-16 (recherche déléguée, 2e passe) : INDÉCIDABLE. Loi 148/2019 art. 46 (copie retapée) renvoie
+      au règlement d'exécution, non à un arrêté ; le règlement (copie retapée) répète la règle aux
+      art. 60, 201 (entrepreneurs), 231 (pêcheurs), 242 (transport routier) ; tableaux annexes 1-11 sans
+      classes de risque (recherche par mots, tableaux non lus un à un). Contrôlé par la session sur la
+      couche texte du fac-similé corpus/egypte/manshurat-reglement-ss-148-2019-ar.pdf (286 p., NFKC) :
+      « مخاطر » n'apparaît qu'aux PDF p. 49, 124, 136, 139 (règle 0,5 %-1 %), aucun barème ; la page
+      (« publish no scale of risk classes ») est juste. Pistes non suivies : circulaires NOSI ; formulaires
+      d'adhésion employeur ; barèmes de la loi 79/1975.
 - [ ] Cotisations, reste : barème des classes de risque (arrêté de l'Autorité ?) ; date effective
       de la première hausse d'un point (1/1/2027 ?) ; bornes 2021-2026 dans un texte publié ; dates
-      de démarrage par gouvernorat (décisions) ; modifications de la loi 2/2018 ; prélèvements
-      affectés (tabac, péages, licences : montants de l'art. 40 non reportés dans la page).
+      de démarrage par gouvernorat (décisions) — 2026-12-16 (recherche déléguée) : aucun acte publié
+      fixant une date ; presse seule : Port-Saïd essai 7/2019, lancement 26/11/2019 (uhia.gov.eg,
+      Ahram) ; Louxor essai 9/2020 ; Ismaïlia exercice 2022/23 ; Sinaï-Sud 1/1/2024 ; Suez 1/12/2024 ;
+      Assouan 1/7/2025 (approbations du Conseil des ministres, Youm7/Almasdar) ; Minya essai 1/6/2026 ;
+      Matrouh rien. Décisions du PM de transfert d'actifs (sans date de démarrage ; 4874/2025 : trois
+      ans de mise à niveau « à compter de l'entrée » des gouvernorats) : 3954/2023 (JO n° 44 du
+      2/11/2023), 4874/2025 (JO n° 52 تابع (ب) du 25/12/2025), 1437/2026 (JO n° 18 مكرر (د)), 1449/2026 ;
+      fac-similés à chercher (manshurat). 2026-12-16 (quatertricies) : 4874/2025 : pas sur manshurat
+      (DuckDuckGo) ; dspace.id.com.eg (item da44226b…) sert le fascicule n° 52 تابع (ب) mais le fichier
+      exige une authentification (401) ; presse : 11 établissements dans 5 gouvernorats (Port-Saïd,
+      Ismaïlia, Sinaï-Sud, Suez, Assouan) ; acte de transfert, sans date de démarrage. Pistes : eha.gov.eg, cabinet.gov.eg/News/Details/36370 ; modifications de la loi 2/2018 ; prélèvements
+      affectés : art. 40 « autres sources » FAIT le 2026-12-16 (JO p. 35-36 relues sur image,
+      liste publiée dans cotisations.qmd, version de 2018). Loi 155/2026 FAITE le 2026-12-16 (JO n° 31
+      مكرر (أ) du 2/8/2026, p. 2-3, PDF de composition lawhub capturé) : takafulia = recette fiscale
+      perçue par l'ETA, reversée par le Trésor ; non-déductibilité supprimée ; publiée (cotisations.qmd,
+      ligne r-sc-2026 ; réf. loi155-2026, 160 réf.). Lois modificatives de 2/2018 (2026-12-16) : loi
+      151/2019 (JO n° 34 مكرر (أ) du 25/8/2019 p. 3-5, scan EDA lu sur image : art. 23, achats par
+      l'autorité unifiée, en vigueur 26/2/2020) PUBLIÉE (ligne r-sc-2020-uhi, réf. loi151-2019, 163
+      réf.) ; taux imprimé « ٠,٠٠٢٥ ٪ » de l'art. 40, 9° publié (JO p. 35). Reste : fac-similé du
+      استدراك (JO n° 38 تابع du 20/9/2018 ; lu seulement sur Lexporta) ; confirmer au JO qu'aucune
+      autre loi ne modifie 2/2018 (seule source : consolidation alhasswalawfirm) ;
+      arrêtés du ministre des Finances pris en application (art. 3, 60 jours).
 - [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `socle-engendrer`).
-- [ ] Lacunes documentaires inchangées : décret-loi 96/2015 introuvable (grille 2015-2017) ; JO
+- [ ] Lacunes documentaires : (décret-loi 96/2015 trouvé et lu le 2026-12-16) ; JO
       d'origine de la loi 11/1991 (celui de 91/2005 trouvé le 2026-12-10) ; fin de l'impôt temporaire de 44/2014.
 - [x] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) — faits le
       2026-12-10 (salaire-cotisation, tableau-tva, classes-revenu).
 
 ## Corrections faites en route
+
+- 2026-12-16 : impot-revenu.qmd, passage des plus-values remis dans l'ordre chronologique
+  (art. 56 bis de 96/2015 avant 76/2017 ; art. 53 en paragraphe propre ; « The same law » ambigu
+  après 153/2026 → « Law No. 199 of 2020 »). Aucun fait ajouté.
+- 2026-12-16 : cotisations.qmd, tableau d'aperçu « January 2018 » → « July 2018 » (entrée en
+  vigueur de la loi 2/2018, déjà corrigée dans la chronologie).
 - 2026-12-08 : registre sources-mena, loi 12/2021 (2019/20) — l'« écart de 10 000 EGP » entre
   la somme des chapitres et le total des dépenses était une erreur d'addition (somme exacte).
 

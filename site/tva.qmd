@@ -165,7 +165,10 @@ price.
 
 Registration is compulsory for businesses whose sales reach 500,000 EGP over twelve months
 (art. 16); the threshold may be changed by decree. Exports are taxed at 0 % (art. 3): the
-exporter remits no tax and deducts the tax on its inputs. Exempt goods and services, listed in an
+exporter remits no tax and deducts the tax on its inputs. Goods in transit carried under customs
+control bear no tax [@loi67-2016, art. 5, p. 10]; since 29 July 2026, neither do the services
+performed on them [@loi149-2026, art. 1], as art. 8 of the regulations has also said since
+November 2026 [@arr639-2026, art. 1]. Exempt goods and services, listed in an
 annex to the law (57 items in 2016: bread, milk, medicines, education…), bear no tax on their
 sale, and their seller deducts nothing.
 
@@ -173,17 +176,145 @@ The deduction is set by art. 22. Tax paid on inputs is deducted from the tax due
 cannot be deducted in a period is carried over to the following periods. Three amounts are never
 deducted: the table tax (@sec-vat-table), input tax included in the cost, and tax on exempt goods
 and services. Since 2022, businesses under the simplified registration of art. 17 deduct nothing
-either.
+either. Conversely, the deduction also applies to sales that bear no tax: sales to the bodies
+exempted by art. 8 of the issuing law and by art. 23, and sales of goods and services financed by
+grants that a law exempts [@loi67-2016, art. 22]; since 2026, also sales of the machinery,
+equipment and medical devices whose tax is suspended under art. 28 bis [@loi149-2026, art. 3].
 
 Art. 30 lists the cases in which the tax is refunded, within 45 days of a documented request:
 tax on exports, tax collected by mistake, and a credit balance carried over for more than six
 consecutive tax periods. In 2016 the tax paid on production machinery was also refunded; Law
 No. 3 of 2022 moves that machinery to the suspension of art. 28 bis. Law No. 149 of 2026 shortens
 the credit-balance period to four tax periods, and to three months for businesses with an annual
-turnover of at most 20 million EGP.
+turnover of at most 20 million EGP. Those that opt into the regime of Law No. 6 of 2025 file their
+value added tax return every three months, with payment in the month after the quarter, and their returns
+are examined only after five years (art. 12; @sec-it-small-firms) [@loi6-2025].
 
-The implementing regulations, issued by decision No. 66 of 2017 of the Minister of Finance, set
-the details. Decision No. 417 of 2025, in force on [24 October 2025](#r-vat-2025-reg), rewrites
+Law No. 3 of 2022 also rewrote the rules for non-resident suppliers, free zones and public bodies
+[@loi3-2022, art. 1-2, p. 7-14]. A non-resident without a permanent establishment in Egypt who
+sells goods or taxable services to unregistered persons in Egypt must register under a
+*simplified registration* system set by the regulations, within six months of the start of the
+system for services and within at most two years for goods (art. 17); it then charges the tax
+itself, and goods it has already taxed are not taxed again at customs (art. 5, last paragraph,
+and art. 31). When an unregistered non-resident sells a service in Egypt to a registered business
+that does not need it for its activity, or to a government body, a public authority or any other
+body, the buyer computes the tax and pays it within thirty days of the sale: this is the *reverse
+charge* (art. 32), for which legal persons that sell nothing taxable must register (art. 17). The
+Minister may ask the public prosecutor to bar or restrict the access to the Egyptian market of a
+registered non-resident who does not meet its obligations (art. 67 bis). Goods and services that
+the projects of free zones, free cities and markets and special economic zones export abroad, and
+those supplied to these projects for their licensed activity, except passenger cars, are taxed at
+0 % (art. 6, which in 2016 did not name special economic zones); the tax is due on what enters these zones for local consumption and on what leaves
+them for the local market, imports for trade inside a free zone that covers a whole city counting
+as local consumption, and the goods and services made by the projects of these zones are treated
+as imported goods when they are withdrawn for local consumption or use, within limits and rules
+set by the executive regulations (art. 7). Ministries, government departments, local administration units,
+public authorities and other public legal persons remit directly to the Tax Authority, within ten
+days of its due date, the table tax due on their purchases and 20 % of the value added tax due on
+them, on account of the seller's tax, which the Authority may not then claim from the seller
+(art. 31). By decision, the Minister may exempt gifts and donations to the State administration,
+local units and public authorities, and imports for scientific, educational or cultural purposes
+by scientific and educational institutes and research institutes (art. 27 of the law). Since
+2016, the law has exempted all goods, equipment, devices and services needed for armament purposes
+for defence and national security, with the raw materials, production inputs and parts used to make
+them [@loi67-2016, art. 28, p. 20]; none of the amending laws of 2017-2026 rewrites this article.
+The regulations apply it to the needs of the Ministry of Defence, under a certificate of its armed
+forces financial affairs authority, and to the needs of the companies and units of the Ministry of
+Military Production, the Ministry of the Interior, the Arab Organization for Industrialization and
+the National Security Authority, for defence and national security purposes; sellers keep the right
+to deduct or to recover the tax on the inputs of the exempt goods [@arr66-2017, art. 34, p. 34-36].
+Decision No. 160 of 2020 added the Administrative Control Authority to that list from 12 March 2020
+[@arr160-2020, art. 1]. The
+Authority may assess the tax for a period without a return, stating the grounds of its
+assessment (art. 14). A breach of the law's rules that is not tax evasion costs 1 % of the tax and
+table tax due, at least 1,000 and at most 10,000 EGP, on top of the tax and the additional tax;
+the amount doubles for a repeat within three years (art. 50).
+
+The 2016 text shows what these rewrites changed [@loi67-2016, art. 7, 14, 17, 27, 31, 32 and 50,
+p. 10-27]. A non-resident without a permanent establishment that sold to unregistered persons in
+Egypt had to appoint a representative or an agent in Egypt, answerable for all its obligations;
+the resident that dealt with it had to check that it had done so and, failing that, paid the tax
+itself (art. 17). The reverse charge already existed, but only when the non-resident had appointed
+no representative, and a registered business that imported a service needed for its activity was
+treated as both importer and supplier of it (art. 32). Article 31 provided only for the monthly
+payment of the tax with the return and for payment at customs on imports; the rule on public
+bodies is new in 2022. Article 27 already allowed exemptions by ministerial decision, for goods
+only, in agreement with the competent minister, for gifts to the State administration and to local
+units and for the scientific, educational and cultural imports; public authorities were added in
+2022. Article 7 already taxed what entered the zones for consumption there and what left them for
+the local market, with the same rule for free zones covering a whole city, and treated the goods
+and services made in the zones as imports when withdrawn for local use; it did not name the special
+economic zones. Articles 14 (monthly
+returns, filed within two months, and assessment without a return) and 50 (write-off of
+unrecoverable debts) had been repealed, with the first paragraph of article 31, by the unified
+tax procedures law, No. 206 of 2020 [@loi206-2020,
+art. 4]; Law No. 3 of 2022 restored an article 14, reduced to the assessment without a return,
+and gave article 50 its new content, the fine.
+
+The implementing regulations, issued by decision No. 66 of 2017 of the Minister of Finance
+[@arr66-2017], set the details; decision No. 24 of 2023, in force on [12 January
+2023](#r-vat-2023-reg), rewrites their articles on refunds [@arr24-2023]. A business deducts
+three kinds of tax (art. 26): the tax it had charged on goods that are returned to it, against a
+credit note sent to the buyer; the tax paid on its inputs, direct or indirect, and on goods bought
+for resale; and the tax paid at customs on its imports. Every deduction requires a tax invoice or
+the customs documents. When some of its sales are taxable and others exempt or subject to the
+table tax only, the tax on inputs used for taxable sales is deducted in full, the tax on inputs
+used only for the other sales is not deducted, and the tax on common inputs is deducted in
+proportion to the share of taxable sales in total sales (art. 27). Sales to exempt buyers keep the
+right to deduct: embassies and diplomats, within reciprocity, and sales financed by grants that a
+law exempts (art. 28). Tax already counted in the cost is deducted only if the accounts are
+corrected and the correction notified within three years of the purchase (art. 28). At the end of
+each financial year, the business files a certificate signed by an accountant on the official
+register of accountants and auditors, confirming its right to the deduction; since 2023 the
+certificate is not required when the payment of the tax appears in the electronic system of the
+Tax Authority (art. 30).
+
+The regulations then set the conditions of each refund of art. 30 of the law, within the
+same 45 days. An exporter of goods recovers the tax on goods bought from a registered business
+against a tax invoice, exported through customs and not used beforehand, provided that the
+proceeds of the export come back through a bank supervised by the Central Bank or by one of the
+settlements the regulations list (barter, settlements between a parent company and its
+subsidiaries, foreign currency deposits where bank transfers are impossible), and only up to the
+credit balance (art. 35). Similar conditions apply to services performed on exported goods and to
+exported services, whose value must not be lower than the value of their inputs. A credit
+balance is refunded when it arises from a difference in rates between inputs and outputs, from
+tax accumulated on stock, or from sales to exempt buyers who keep the right to deduct; the
+regulations, in the wording that Decision No. 190 of 2025 gave them from [21 May
+2025](#r-vat-2025-reg190), still speak of six consecutive periods, which Law No. 149 of 2026
+brought down to four (art. 37). That 2025 wording adds that a registered business dealing with the
+Tax Authority's integrated centres and zones must file its refund request electronically, and that
+the Authority checks the credit balance or the amounts claimed in every case [@arr190-2025, art. 1]. Decision No. 639 of 2026, in force on [6 November
+2026](#r-vat-2026-reg), brings art. 37 into line: four consecutive periods, or more than three
+months for businesses under Law No. 6 of 2025, on a written or electronic request with its
+supporting documents [@arr639-2026, art. 1]. Every refund request must come with the accountant's
+certificate, unless the payment of the tax appears in the electronic system (art. 38). In the
+wording that Decision No. 181 of 2022 gave art. 38 from 21 April 2022, the certificate had to be
+signed by an accountant entered in the register of accountants and auditors, and a request without
+it was not accepted. Decision No. 125 of 2021, in force on 9 March 2021, had added to art. 38 that
+paper invoices would no longer count for deduction or refund from 1 January 2022, except those
+issued before the business was required to use electronic invoices and those of businesses not
+yet so required; Decision No. 181 of 2022 kept the rule and its exceptions and moved the date to
+1 July 2022 [@arr125-2021; @arr181-2022]. The 2023 wording of art. 38 no longer contains that
+paragraph [@arr24-2023, p. 13].
+
+From [28 November 2019](#r-vat-2019-reg) to 12 January 2023 the regulations also offered an early
+refund against a bank guarantee (art. 38 bis, added by Decision No. 780 of 2019). A business that
+wanted its refund before its file was complete or examined applied with an irrevocable, renewable
+bank guarantee for 65 % of the amount claimed, the documents proving payment of the tax (purchase
+invoices, customs clearance forms and payment receipts) and an accountant's certificate; it had to
+keep regular books and not have been finally convicted of tax evasion. The scheme covered only
+the first two cases of refund under art. 31 of the general sales tax law and the first three
+under art. 30 of the VAT law. The Authority refunded 65 % of the amount within fifteen days of the
+request, and on filing from 8 April 2020 (Decision No. 197 of 2020); the remaining documents were
+due within three months, the final report within nine months of the request, and the guarantee
+was returned within fifteen days of that report [@arr780-2019; @arr197-2020]. Decision No. 24 of
+2023 repealed art. 38 bis [@arr24-2023, art. 3].
+
+A foreign visitor leaving Egypt recovers the tax on goods bought from a
+registered seller for at least 1,500 EGP per invoice and taken out of the country within three
+months of arrival, less 5 % in administrative costs (art. 36, applying art. 30 bis of the law).
+
+Decision No. 417 of 2025, in force on [24 October 2025](#r-vat-2025-reg), rewrites
 three of their articles [@arr417-2025]. *Indirect inputs* are the costs a business bears
 indirectly for a taxable sale: set-up, financing, indirect production and operating costs,
 selling and distribution costs, and administrative and general expenses (art. 1). A business that
@@ -194,8 +325,66 @@ files a statement of its stock, and has not already counted that tax in its cost
 law); the regulations list them: telecommunications, cleaning and security, transport of goods,
 and construction contracts that combine supply and installation (art. 43).
 
-<!-- TODO (juriste) : arrêtés modifiant le seuil de 500 000 EGP ; texte du règlement 66/2017
-(conditions de la déduction et du remboursement) et de l'arrêté 24/2023 qui le modifie. -->
+The regulations also set the deadlines of the return. In the wording given by decision No. 329
+of 2017, in force on [13 November 2017](#r-vat-2017-reg) [@arr329-2017], the return is filed,
+together with the payment of the tax and of the table tax, within the two months following the
+end of each tax period; companies in which the State holds more than 50 % of the capital file
+and pay by the first day of the second month. In all cases, the April return is filed and its tax
+paid by 15 June. The head of the Tax Authority may allow exporters, importers or service
+providers who export, import or perform a service only once or twice a year to file a return for
+the month of that operation alone, when it comes with a sale or a payment in the same period,
+instead of a monthly return (art. 16).
+
+The 2016 law dealt with objections in a chapter on appeal procedures, which opens at article 55.
+A registrant could object within thirty days to an adjustment or an assessment of its tax, and
+the Authority examined the objection through internal committees, within sixty days, before any
+referral to the appeal committees [@loi67-2016, art. 56, p. 30-31]. The regulations had each
+internal committee formed by decision of the head of the Authority, with a chair of the rank of
+director general and two other members of staff, none of whom had already examined the case;
+membership lasted one year, renewable, and the committee gave a reasoned, unconditional decision
+stating the tax due within sixty days of a complete objection [@arr66-2017, art. 62, p. 57-58].
+Decision No. 343 of 2020, in force on [20 July 2020](#r-vat-2020-reg343), let it call on
+technical staff of the Authority, without a vote [@arr343-2020, art. 1]. Three months later, the
+unified tax procedures law repealed that chapter of the VAT law [@loi206-2020, art. 4], except
+its last article, which applies the arbitration procedures of the customs law to imported goods
+and services subject to customs control [@loi67-2016, art. 62, p. 33].
+
+Since then, VAT objections follow the unified tax procedures law, which governs the assessment
+and collection of income tax, VAT, the state resource development duty and stamp duty
+[@loi206-2020, art. 1 of the law of issue, p. 2]. The taxpayer may object within thirty days of
+learning of the assessment; without a timely objection, the assessment becomes final (art. 55).
+The Authority's internal committees, chaired by an official of the rank of director general,
+set a hearing within thirty days of the objection and decide within sixty days of receiving the
+file, a period they may extend once for serious reasons; the points left in dispute go to an
+appeal committee within thirty days (art. 56 and 58). The appeal committees, formed by decision
+of the Minister, are chaired by a member of a judicial body and include two officials of the
+Authority and two tax experts, one nominated by the federation of chambers of commerce or the
+federation of industries and the other by the syndicate of commerce graduates from among
+registered accountants (art. 61); they decide by majority, by reasoned decision, within sixty
+days, which may be extended once, and the tax becomes payable under their decision even if it is
+challenged in court (art. 61 and 64). Either side may bring the decision before the
+administrative courts within sixty days (art. 65). Until the appeal committee decides, the
+taxpayer may ask the tax office for a settlement, which suspends the appeal; an agreed settlement
+is recorded in minutes that are enforceable (art. 66). Within five years of a final assessment,
+the Authority may correct it on the taxpayer's request in listed cases, such as tax on an activity
+not carried on, on income outside the scope of the tax or exempt, a wrong rate or the same income
+taxed twice, through reconsideration committees chaired by a member of the Council of State
+[@loi206-2020, art. 67, p. 31-39].
+
+Article 74 of the law allows the Minister, with the approval of the Council of Ministers, to set
+up a system of incentives that encourages the use of tax invoices, at a cost of no more than 1 %
+of the tax collected each year [@loi67-2016, art. 74, p. 38]. In 2017 the regulations provided
+for incentives in the form of a refund of tax to final consumers who buy for purposes other than
+trade and present valid tax invoices [@arr66-2017, art. 75, p. 63]. Decision No. 594 of 2020, in
+force on [6 December 2020](#r-vat-2020-reg594), widened them to discounts, cash prizes or tax
+refunds, with the winners drawn by lot or chosen through competitions, and allowed prizes for
+the retailers taking part, designated in the same way [@arr594-2020, art. 1].
+
+<!-- TODO (juriste) : arrêtés modifiant le seuil de 500 000 EGP (aucun trouvé : 639/2026 ne
+touche pas l'art. 16 ; un seuil de 250 000 EGP au 31/3/2026 n'est affirmé que par un éditeur de
+logiciel, sans texte cité ; la presse de décembre 2025 le dit inchangé depuis 2016) ; art. 26-28 du règlement
+66/2017 dans leur état actuel (vérifier qu'aucun arrêté postérieur à 24/2023 ne les modifie) ;
+art. 16 du règlement après 329/2017 (même vérification). -->
 
 ## The rates {#sec-vat-rates}
 
@@ -217,9 +406,31 @@ Source: Law No. 67 of 2016, art. 3 [@loi67-2016]; Law No. 149 of 2026 [@loi149-2
 
 Since [27 January 2022](#r-vat-2022), Law No. 3 of 2022 suspends the payment of the tax on
 industrial machinery for one year, after which the machinery is exempt (art. 28 bis), and taxes
-advertising at 14 %. For production lines bought disassembled or in several shipments, decision
+advertising at 14 %. The suspension covers machinery and equipment imported or bought locally by
+factories and production units for industrial production; the Tax Authority may extend it for
+justified reasons by at most one more year in total. Once exempt, the machinery may not be put to
+another use for five years unless the Authority is notified and the tax paid on its value at that
+time; if the period ends without industrial use, the tax and the additional tax are due from the
+date of release or purchase [@loi3-2022, art. 28 bis]. Law No. 149 of 2026 extends the suspension
+to medical devices and allows extensions of up to three years in total [@loi149-2026, art. 1]. For production lines bought disassembled or in several shipments, decision
 No. 417 of 2025 starts the year at the last purchase or the last customs clearance (art. 34 bis of
-the regulations) [@arr417-2025].
+the regulations) [@arr417-2025]. Decision No. 639 of 2026 rewrites art. 34 bis for the 2026 law,
+and keeps that rule [@arr639-2026, art. 1-2]. The suspension covers medical devices and complete
+production lines. The producer gives Customs or the Tax Authority a document from the competent
+technical body showing that the goods are for its licensed industrial production. An importer who
+buys them for resale also gives Customs the producer's registration certificate or tax card, and
+the suspended tax stands in the producer's name. Extensions are granted by the head of the Tax
+Authority, up to three years in total. In every case the producer gives an undertaking,
+certified by a bank, to pay the suspended tax and the additional tax if they become due; that
+requirement dates from Decision No. 249 of 2023, which rewrote the second paragraph of art. 34 bis
+from 18 May 2023 [@arr249-2023]. The
+sales of these goods keep the right to deduct (art. 28 of the regulations, item 6). In the
+wording of art. 4 of the regulations given by the same decision, the 5 % rate covers complete
+production lines, even when they arrive in parts. Parts and spare parts pay the general rate, and
+so do machines whose use is not limited to production, with adjustment or refund when they are
+used to produce a good or a service. The 2017 wording of art. 4 already set these rules for
+machinery and equipment, buses and passenger cars excepted; the 2026 wording adds medical devices
+and devices for medical use [@arr66-2017, art. 4, p. 10].
 
 ## The table: tobacco and other goods {#sec-vat-table}
 
@@ -229,6 +440,17 @@ In 2016 it included cigarettes, construction, biscuits and soaps (5 %) and profe
 leaves in 2025 (Law No. 157 of 2025); gypsum and soaps leave and natural gas enters at 20 EGP per
 1,000 cubic feet in 2026 (Law No. 149 of 2026).
 
+Once out of the table, construction bears VAT. Decision No. 418 of 2025 of the Minister of
+Finance, published on 23 October 2025 [@arr418-2025], sets how: the general contractor or the
+subcontractor collects VAT at the legal rate on the total of each invoice issued on a progress
+statement certified by the consulting engineer, with the usual deduction. For contracts concluded
+and already invoiced, or given a certified progress statement, before Law No. 157 of 2025 came
+into force, and still being performed, the tax is computed on 36 % of the invoice, without
+deduction; at the general rate of 14 %, this comes to 5.04 % of the invoice, close to the former
+table rate of 5 %. A subcontractor is deemed to have paid the tax on works for which the general
+contractor proves, by a certificate, that it has paid it. The renewal of a contract, or an
+increase in the works beyond what the contract provides, counts as a new contract (art. 1).
+
 The table has two sections, and the section decides whether VAT is also due. Goods and services of
 the first section bear the table tax only: tobacco, petroleum products, the 5 % items and
 professional services. Those of the second section bear the table tax on top of VAT: in 2016,
@@ -236,14 +458,26 @@ soft drinks, cosmetics, television sets, air conditioners and mobile telephony a
 drinks, and cars at 1 %, 15 % or 30 %. The table tax is due once, at the first sale or at import
 (art. 38). It is not deductible (art. 22), so it stays in the price at every later stage.
 
+Law No. 3 of 2022 rewrote the wording of four items of the table; their rates are not touched
+[@loi3-2022, art. 3, p. 14-15; @loi67-2016, table, p. 43 and 45]. Edible vegetable oils (first
+section, item 3, 0.5 %) now include blended oils, and their importer or producer must tell the Tax
+Authority, within the fifteen days following the month of sale, who bought the oils and what was
+done with the quantities sold. Item 4, animal or vegetable oils and fats that are hydrogenated,
+frozen or otherwise refined (0.5 %), is limited to edible ones. Contracting and construction works
+(item 9, 5 %) exclude, from 2022, the building, maintenance and restoration of places of worship,
+until Law No. 157 of 2025 takes the item out of the table. In the second section, item 7 (8 %)
+covers air-cooling as well as air-conditioning appliances and units, and their separate units. The
+same article strikes the words "new item" from item 13 of the first section (media, film and drama
+production) and corrects the title of the table, which in 2016 still referred to the draft law.
+
 Cigarettes are taxed at 50 % of the retail price plus a fixed amount per packet, which depends on
 the price band of the packet (@tbl-vat-cigarettes). The five laws that set it have each moved
 the price bands as well as the amounts.
 
 | Retail price of the packet | 2016<br>(Law 67/2016) | From 24 Nov. 2017<br>(Law 208/2017) | From 25 Feb. 2020<br>(Law 13/2020) | From 5 Nov. 2023<br>(Law 177/2023) | From 18 July 2025<br>(Law 157/2025) |
 |:---------------------------|:----:|:----:|:----:|:----:|:----:|
-| Lowest band | below 13 EGP: 2.75 | up to 18 EGP: 3.50 | up to 24 EGP: 4.00 | up to 31 EGP: 4.50 | up to 48 EGP: 5.00 |
-| Middle band | 13 to 23 EGP: 4.25 | 18 to 30 EGP: 5.50 | 24 to 35 EGP: 6.50 | 31 to 45 EGP: 7.00 | 48 to 69 EGP: 7.50 |
+| Lowest band | below 13 EGP: 2.75 | up to 18 EGP: 3.50 | up to 24 EGP: 4.00 | local, up to 31 EGP: 4.50 | local, up to 48 EGP: 5.00 |
+| Middle band | 13 to 23 EGP: 4.25 | 18 to 30 EGP: 5.50 | 24 to 35 EGP: 6.50 | local, 31 to 45 EGP; imported, up to 45 EGP: 7.00 | local, 48 to 69 EGP; imported, up to 69 EGP: 7.50 |
 | Highest band | 23 EGP and above: 5.25 | above 30 EGP: 6.50 | above 35 EGP: 7.00 | above 45 EGP: 7.50 | above 69 EGP: 8.00 |
 
 : Cigarettes: fixed amount per packet (EGP) by retail price band, on top of 50 % of the retail price, 2016-2025 {#tbl-vat-cigarettes}
@@ -251,12 +485,30 @@ the price bands as well as the amounts.
 Source: Law No. 67 of 2016, table [@loi67-2016]; Law No. 208 of 2017 [@loi208-2017]; Law No. 13
 of 2020 [@loi13-2020]; Law No. 177 of 2023 [@loi177-2023]; Law No. 157 of 2025 [@loi157-2025].
 The amounts are set in piastres by the laws (275, 425, 525; 350, 550, 650; 400, 650, 700; 450,
-700, 750; 500, 750, 800).
+700, 750; 500, 750, 800). Since Law No. 177 of 2023, the lowest band applies only to cigarettes
+made in local factories, that is factories licensed to make cigarettes and tobacco products in
+Egypt; imported packets priced up to the upper limit of the middle band pay the middle amount
+[@loi177-2023, table item 1/b/3 and note 4; @loi157-2025]. Before 2023, the bands made no
+distinction between local and imported packets.
 
 The tax is charged on the full retail price, all taxes and duties included, and collected from
 the producer, or from the importer at customs clearance. In 2016 the retail price declared when
 the law entered into force was the minimum base. Since Law No. 208 of 2017, the base is the higher
 of that price and a price set by decision of the Minister of Finance.
+
+Part of the tax on cigarettes is earmarked. Law No. 3 of 2017, in force on 16 January 2017, adds
+to art. 2 of the VAT law a second paragraph: an amount of 40 piastres from the proceeds of the tax
+on item 1/b/3 of the table (cigarettes) goes to the Health Insurance Organization, under rules
+set by decision of the Minister of Finance in agreement with the Minister of Health
+[@loi3-2017, art. 2]. Law No. 2 of 2018 on the comprehensive health insurance does not repeal Law
+No. 3 of 2017: it suspends it, with the other laws on the former health insurance, for the
+insured persons of each governorate once the new system applies to them (issuing law, art. 3)
+[@loi2-2018, p. 5]. The levies on tobacco that Law No. 2 of 2018 allocates to the comprehensive
+health insurance are described in the chapter on contributions.
+
+<!-- TODO (juriste) : portée de la suspension de 3/2017 (art. 3 de la loi d'émission de 2/2018)
+sur l'affectation des 40 piastres, qui n'est pas attachée à des assurés ; unité des 40 piastres
+non écrite dans la loi (paquet ?) ; arrêté du ministre des Finances non trouvé. -->
 
 Law No. 177 of 2023 also provides that the limits of the price bands rise by 12 % a year for five
 years. Law No. 157 of 2025 replaces that rule: the limits rise by 12 % a year for three years
@@ -264,7 +516,8 @@ from 5 November 2025, and the Council of Ministers may lower the rate. The first
 limits from 48 and 69 EGP to 53.76 and 77.28 EGP from 5 November 2025, as Customs applied them in
 tariff circular No. 58 of 2025, on a letter of the Tax Authority [@almal-cigarettes-2025-11]; the
 fixed amounts (5.00, 7.50 and 8.00 EGP) are unchanged. No decision of the Council of Ministers
-lowering the rate was found.
+lowering the rate was found. Law No. 149 of 2026 leaves the cigarette item unchanged, so these
+limits and amounts were still those in force on 29 July 2026 [@loi149-2026].
 
 Water-pipe tobacco (*mu'assel*) was taxed at 150 % of its value in 2016. Law No. 208 of 2017
 splits the rate into 175 % when imported and 150 % when locally produced; Law No. 13 of 2020
@@ -272,7 +525,11 @@ raises it to 200 % and 165 %, Law No. 177 of 2023 to 225 % and 190 %. Law No. 13
 heated tobacco, at 1,400 EGP per net kilogram of tobacco, and liquids for electronic cigarettes,
 at 2 EGP per millilitre, with or without nicotine; Law No. 177 of 2023 raises them to 1,800 EGP
 and 4 EGP. Raw tobacco other than *tombak* pays 75 % of its value, with a minimum per net
-kilogram of 16 EGP in 2016, 20 EGP from 2017 and 30 EGP from 2020. Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
+kilogram of 16 EGP in 2016, 20 EGP from 2017, 30 EGP from 2020 and 60 EGP from 2023. Since
+Law No. 177 of 2023, importers of raw tobacco must tell the Tax Authority, within the first
+fifteen days of the following month, to whom they sold it and how the imported quantities were
+used; the table tax paid on raw tobacco is set off against the table tax due on the local product
+that contains it [@loi177-2023, table item 1/a/2, notes 1-2]. Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
 hectolitre, according to their alcohol content (up to 8 %, above 8 % to 16 %, above 16 %), and
 raises these amounts by 15 % a year for three years from the year after its entry into force, then
 by 12 % a year. Decision No. 417 of 2025 dates the first rise to 1 January 2026 and the change to
@@ -287,13 +544,25 @@ des prix calendaire disponible. -->
 |:-------|:------|:------------------|:---------------|
 | 1991 []{#r-vat-1991} | break | Law No. 11 of 1991 on the general sales tax [@loi11-1991] | General sales tax on goods and on the services of a table (read in a compilation) |
 | 8 September 2016 []{#r-vat-2016} | break | Law No. 67 of 2016, art. 3, 16, table and exemptions [@loi67-2016] | Sales tax → VAT; 13 % in 2016/17, 14 % from 2017/18; 5 % production machinery; 0 % exports; registration at 500,000 EGP; 57 exempt items |
+| 16 January 2017 []{#r-vat-2017-hi} | adjustment | Law No. 3 of 2017, art. 2 [@loi3-2017] | 40 piastres of the tax on cigarettes (item 1/b/3) earmarked for the Health Insurance Organization |
+| 13 November 2017 []{#r-vat-2017-reg} | adjustment | Decision No. 329 of 2017, art. 16 of the regulations [@arr329-2017] | Return and payment within two months of the end of the tax period (first day of the second month for companies more than 50 % State-owned; April return by 15 June); one or two returns a year for occasional exporters, importers and service providers |
 | 24 November 2017 []{#r-vat-2017} | step | Law No. 208 of 2017, table items 1/a/2, 1/b/3 and 1/b/4 [@loi208-2017] | Cigarettes 50 % + 2.75 / 4.25 / 5.25 EGP (limits 13 and 23 EGP) → 3.50 / 5.50 / 6.50 EGP (limits 18 and 30 EGP); water-pipe tobacco 150 % → 175 % imported, 150 % local; raw tobacco minimum 16 → 20 EGP/kg |
+| 28 November 2019 []{#r-vat-2019-reg} | adjustment | Decisions No. 780 of 2019 and No. 197 of 2020, art. 38 bis of the regulations [@arr780-2019; @arr197-2020] | Early refund of 65 % against a bank guarantee (within fifteen days; on filing from 8 April 2020); repealed on 12 January 2023 |
 | 25 February 2020 []{#r-vat-2020} | step | Law No. 13 of 2020, table items 1/a/2, 1/b/3, 1/b/4, 1/b/7 and 14 [@loi13-2020] | Cigarettes → 4.00 / 6.50 / 7.00 EGP (limits 24 and 35 EGP); water-pipe tobacco → 200 % / 165 %; raw tobacco minimum → 30 EGP/kg; heated tobacco 1,400 EGP/kg and liquids 2 EGP/ml added |
-| 27 January 2022 []{#r-vat-2022} | adjustment | Law No. 3 of 2022, art. 22, 28 bis, 30, table item 15, exemptions [@loi3-2022] | Industrial machinery: payment suspended, then exempt; advertising at 14 %; refund of art. 30 rewritten; exempt item 52 repealed, item 58 added |
-| 5 November 2023 []{#r-vat-2023} | step | Law No. 177 of 2023 [@loi177-2023] | Cigarettes 50 % + 4.50 / 7.00 / 7.50 EGP; water-pipe tobacco 225 % / 190 %; heated tobacco 1,800 EGP/kg; liquids 4 EGP/ml |
+| 12 March 2020 []{#r-vat-2020-reg160} | adjustment | Decision No. 160 of 2020, art. 34 of the regulations [@arr160-2020] | Administrative Control Authority added to the bodies whose purchases for defence and national security are exempt |
+| 20 July 2020 []{#r-vat-2020-reg343} | adjustment | Decision No. 343 of 2020, art. 62 of the regulations [@arr343-2020] | Internal objection committees may call on technical staff of the Authority, without a vote |
+| 6 December 2020 []{#r-vat-2020-reg594} | adjustment | Decision No. 594 of 2020, art. 75 of the regulations [@arr594-2020] | Incentives to final consumers who present tax invoices: discounts, cash prizes or tax refunds, drawn by lot or by competition; prizes for retailers |
+| 9 March 2021 []{#r-vat-2021-reg} | adjustment | Decisions No. 125 of 2021 and No. 181 of 2022, art. 38 of the regulations [@arr125-2021; @arr181-2022] | Paper invoices no longer count for deduction or refund from 1 January 2022, then 1 July 2022 (exceptions); accountant's certificate required |
+| 27 January 2022 []{#r-vat-2022} | adjustment | Law No. 3 of 2022, art. 6-7, 14, 17, 22, 27, 28 bis, 30-32, 50, 67 bis, table items 3, 4, 9, 13, 15 and II-7, exemptions [@loi3-2022] | Industrial machinery: payment suspended, then exempt; advertising at 14 %; refund of art. 30 rewritten; simplified registration of non-residents and reverse charge; public bodies remit 20 % of the tax; exempt item 52 repealed, item 58 added |
+| 12 January 2023 []{#r-vat-2023-reg} | adjustment | Decision No. 24 of 2023, art. 29, 30, 35-38 of the regulations [@arr24-2023] | Accountant's certificate waived when the payment appears in the electronic system; refund conditions for exports, credit balances, buses and cars, non-residents; refund to foreign visitors (1,500 EGP per invoice) |
+| 18 May 2023 []{#r-vat-2023-reg249} | adjustment | Decision No. 249 of 2023, art. 34 bis of the regulations [@arr249-2023] | Suspension of the tax on machinery: undertaking of the producer certified by a bank |
+| 5 November 2023 []{#r-vat-2023} | step | Law No. 177 of 2023, table items 1/a/2, 1/b/3, 1/b/4, 1/b/7 and 14 [@loi177-2023] | Cigarettes 50 % + 4.50 (local only) / 7.00 / 7.50 EGP; raw tobacco minimum → 60 EGP/kg; water-pipe tobacco 225 % / 190 %; heated tobacco 1,800 EGP/kg; liquids 4 EGP/ml |
+| 25 March 2025 []{#r-vat-2025-reg93} | adjustment | Decision No. 93 of 2025, art. 55 of the regulations [@arr93-2025] | Price of banderoles doubled: 100 piastres per stamp for alcoholic beverages, 20 piastres for cigarettes and tobacco |
+| 21 May 2025 []{#r-vat-2025-reg190} | adjustment | Decision No. 190 of 2025, art. 37 and 59 of the regulations [@arr190-2025] | Electronic refund requests; banderoles extended to heated tobacco, electronic liquid and disposable electronic cigarettes |
 | 18 July 2025 []{#r-vat-2025} | step | Law No. 157 of 2025, table and exemptions [@loi157-2025] | Cigarettes 50 % + 5.00 / 7.50 / 8.00 EGP; alcohol 2,800 / 3,600 / 4,800 EGP/hl; crude oil 10 %; construction (item 9) removed; price limits +12 % a year for three years from 5 Nov. 2025; exempt items 18 and 48 repealed |
 | 24 October 2025 []{#r-vat-2025-reg} | adjustment | Decision No. 417 of 2025, art. 1, 29, 34 bis, 43, 45 bis of the regulations [@arr417-2025] | Deduction of the tax on opening stock; services of a continuing nature listed; alcohol amounts +15 % a year from 1 January 2026, +12 % from 1 January 2029 |
 | 29 July 2026 []{#r-vat-2026} | adjustment | Law No. 149 of 2026, art. 3, 22, 30 [@loi149-2026] | 5 % extended to medical devices; natural gas 20 EGP per 1,000 cubic feet; items 8 (gypsum) and 10 (soaps) removed; refund of a credit balance after four tax periods instead of six |
+| 6 November 2026 []{#r-vat-2026-reg} | adjustment | Decision No. 639 of 2026, art. 4, 8, 28, 34 bis, 37, 59, 78 of the regulations [@arr639-2026] | Regulations aligned with Law No. 149 of 2026: suspension for medical devices and production lines, refund after four periods (three months under Law No. 6 of 2025); rental of premises: tax on 90 % of the rental value; oral nicotine pouches |
 
 : Texts on the value added tax and the general sales tax, 1991-2026 {#tbl-vat-registre}
 
@@ -310,9 +579,106 @@ packet according to the price band set in 2025, the limits of the bands rising b
 hectolitre after the first rise of 15 % on 1 January 2026 (our computation). Of the 57 exempt items of 2016, Law No. 3 of 2022
 repeals item 52 (medical vehicles for people with disabilities) and adds item 58 (Suez Canal
 Authority services to ships in transit); Law No. 157 of 2025 repeals items 18 (crude oil) and 48
-(news agencies). These laws and Law No. 149 of 2026 also rewrite other items.
+(news agencies). These laws and Law No. 149 of 2026 also rewrite other items. In the wording of
+Law No. 149 of 2026, item 19 exempts butane gas; item 20, natural materials, including the
+products of mines and quarries in their natural state, except crude oil and natural gas; item 28,
+the sale and rental of vacant and agricultural land and of residential buildings and units, and
+the sale and rental of non-residential buildings, except the rental of premises used as the
+separate seat of an activity, even a commercial one dealing with customers (premises of religious,
+charitable, social, educational and health activities, and of other activities named by decision
+of the Minister, stay exempt); item 32, wheelchairs, artificial limbs, hearing aids and other
+devices worn or implanted to make up for a disability and the inputs used to produce them,
+dialysis equipment and its inputs, infant incubators, sera, vaccines, blood and its derivatives, and family planning means; item 35, the banking
+services of the postal savings fund and the financial services of the National Postal Authority;
+item 36, non-bank financial services supervised by the Financial Regulatory Authority or the
+Central Bank [@loi149-2026, art. 2].
 
-<!-- TODO (juriste) : bornes de prix des cigarettes au 29/7/2026 (première hausse de 12 % au
-5/11/2025 ou au 5/11/2026 ? arrêté du Conseil des ministres réduisant le taux ?) ; texte des
-postes d'exonération réécrits en 2022, 2025 et 2026 ; loi 3/2017 (art. 2 al. 2, JO n° 2 مكرر (ب)
-du 15/1/2017) non lue. -->
+The items rewritten by Law No. 3 of 2022 and not touched since read as follows: item 5, milling
+products, except imported fine flour and imported leavened flour; item 12, agricultural products
+sold in their natural state, including seeds, seed stock and seedlings; item 14, locally processed
+vegetables and fruit, except juices and their concentrates; item 15, pulses, grains, table salt
+and processed spices, and the freight services on their imports; item 17, sewerage services and
+the purification, desalination or distribution of water, except bottled water; item 24, prepared
+feed for animals, poultry and fish (premixes, feed additives and concentrates), except food for
+cats, dogs and ornamental fish; item 25, bagasse, paper pulp, newsprint and printing and writing
+paper; item 29, banknotes and coins in circulation, commemorative coins and blanks for minting;
+item 31, civil aircraft, their engines, parts, components and spare parts and the equipment needed
+to use them, services supplied to these aircraft inside the customs zone, and the leasing of these
+aircraft, under the Agreement on Trade in Civil Aircraft (presidential decree No. 414 of 1983),
+the tax due on aircraft leasing before 27 January 2022 and not yet collected being waived; item
+41, non-tourist transport of persons by water and air transport of persons; item 55, medicines
+and, on a decision of the Egyptian Drug Authority, the materials used to produce them
+[@loi3-2022, art. 3, p. 15-16]. For item 55, Decision No. 337 of 2019, published on 19 May 2019,
+had added a rule to art. 78 of the regulations: the Ministry of Health notifies the Tax Authority
+of lists, approved by the minister, of the active ingredients used to produce medicines, and the
+Authority grants the exemption accordingly [@arr337-2019]; Decision No. 639 of 2026, which
+rewrote point II and repealed point IV of the same article, left that rule in place [@arr639-2026,
+art. 1 and 4]. Item 57 of 2022 exempted advertisements ordered by public
+authorities or informing the public of laws and regulations, general awareness campaigns and the
+advertisements of government tourism and information services, calls for donations to non-profit
+hospitals and government institutes, notices of forced sales, election advertisements, job
+seekers' advertisements, advertisements on the organisation of work in establishments and notices
+of missing persons (p. 16); since 18 July 2025 it covers only calls for donations to treat and
+care for patients in non-profit hospitals and government institutes [@loi157-2025, art. 4, p. 5].
+Law No. 157 of 2025 had also written item 20 as natural materials, including the products of
+mines and quarries in their natural state, except crude oil; Law No. 149 of 2026 adds natural
+gas to the exception.
+
+The 2016 list shows what these rewrites changed [@loi67-2016, list of exempt goods and services,
+p. 47-50]. Most of them widen the exemption. In 2016, item 12 excluded tobacco, item 14 excluded
+potatoes, and item 5 put the word "imported" after leavened flour only, so that fine flour was
+taxed whatever its origin. Law No. 3 of 2022 adds the freight on imported pulses and grains (item
+15), sewerage services (item 17), feed additives and concentrates (item 24), bagasse and paper pulp
+(item 25), blanks for minting (item 29), the leasing of civil aircraft (item 31), and sera,
+vaccines, blood and its derivatives, and family planning means (item 32); it drops the word
+"inland" from the water transport of persons (item 41). Item 55
+exempted, in 2016, medicines and the active materials used to produce them, local or imported;
+since 2022 the materials are exempt only on a decision of the Egyptian Drug Authority. Item 57
+exempted all advertising services in 2016: Law No. 3 of 2022 narrows it to the advertisements it
+lists, and other advertising becomes taxable. Law No. 149 of 2026 adds the inputs used to produce
+the devices and the dialysis equipment of item 32, the financial
+services of the National Postal Authority to item 35, and the services supervised by the Central
+Bank to the non-bank financial services of item 36. It narrows two items: item 19 exempted natural
+gas as well as butane in 2016, and item 28 exempted every sale and rental of land, buildings and
+units, residential or not, without the exception for premises used as the seat of an activity.
+
+Decision No. 639 of 2026, in force on 6 November 2026, sets out how the regulations apply the
+2026 wording of item 28 [@arr639-2026, art. 1, art. 78 (II) of the regulations]. The rental of
+non-residential premises used both as the seat of the management and of the activity stays exempt,
+whether or not it deals with customers; the rental of premises used only as the separate seat of
+the management of an activity is taxed. For taxed premises that have a commercial character and
+deal with customers, the tax is levied on 90 % of the rental value, under item 28 and under item 15
+of the part of the table that bears the table tax alone. The same decision adds oral nicotine
+pouches to art. 59 of the regulations: those that contain tobacco and nicotine are counted with
+tobacco extracts and essences [@arr639-2026, art. 3]. Art. 59 (3), item IV, lists the goods on which
+industrial producers and importers must affix tax stamps (banderoles) before they reach the market.
+In 2017 the list had two sequences: the tobacco products of item 1 of section I of the table
+(cigarettes, mu'assel, snuff and chewing tobacco, tumbak, cigars, pipe and pressed tobacco) and the alcoholic beverages of
+item 3 (c, d) of section II [@arr66-2017, art. 59, p. 55]. The 2026 decision adds goods to those already listed in the first and
+third sequences: nicotine pouches for oral use that contain tobacco and nicotine, under the heading of
+tobacco extracts and essences in the first sequence, and nicotine pouches without tobacco in the third
+[@arr639-2026, art. 3]. The third sequence dates from Decision No. 190 of 2025, in force on 21 May
+2025, which rewrote item IV: producers and importers must affix banderoles or secured distinctive
+marks; heated tobacco products and electronic liquid join the first sequence; and a third sequence
+covers goods taxed at the general rate, namely disposable electronic cigarettes, which hold the
+electronic liquid and the battery in one body and are thrown away once the liquid runs out
+[@arr190-2025, art. 1]. Art. 55 of the regulations, which applies art. 46 of the law, set the
+price of the banderoles in 2017 at 50 piastres per stamp for alcoholic
+beverages and 10 piastres per stamp for cigarettes and tobacco products, local or imported
+[@arr66-2017, art. 55, p. 50]. Decision No. 93 of 2025, in force on 25 March 2025, doubled both
+prices, to 100 piastres and 20 piastres per stamp [@arr93-2025, art. 1-2].
+
+The 2017 regulations defined the residential unit of item 28 as any unit that its owner prepares
+for others to live in, and the non-residential unit as any unit prepared for others to carry on a
+commercial, industrial or professional activity; commercial premises under Law No. 11 of 1940 and
+hotel establishments were outside the definition [@arr66-2017, art. 78 (II), p. 66]. The 2026
+wording replaces these definitions with the list of exempt and taxed cases given above. The same
+decision repeals art. 78 (IV) of the regulations [@arr639-2026, art. 4], which in 2017 defined the
+non-bank financial services of item 36: the non-bank financial instruments supervised by the
+Financial Regulatory Authority under Law No. 10 of 2009, including capital markets, futures
+exchanges, insurance, mortgage finance, financial leasing, factoring, securitisation and microfinance
+[@arr66-2017, art. 78 (IV), p. 67]. Law No. 149 of 2026 had added to item 36 the services supervised by the Central Bank.
+
+<!-- TODO (juriste) : bornes de prix des cigarettes après la deuxième hausse de 12 % (5/11/2026,
+selon la presse) : circulaire des douanes non trouvée ; la presse de novembre 2026 se contredit
+(première borne à 48 EGP en 2025, montants fixes de 4, 7 et 7,5 EGP) et n'est pas citable. -->
