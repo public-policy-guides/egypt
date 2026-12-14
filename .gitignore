@@ -10,3 +10,8 @@ __pycache__/
 
 # habillage déposé par socle-rendre (thème, script des infobulles)
 **/_socle_*
+
+# Outils locaux (pi, opencode) et relais de session
+.pi/
+opencode.json
+.claude/
