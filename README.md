@@ -1,4 +1,4 @@
-# Egypt — tax and benefit guide
+# Public Policy Guide — Egypt
 
 **Site: <https://public-policy-guides.github.io/egypt/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
 
@@ -32,7 +32,7 @@ Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0.
 
 ## For maintainers (notes in French)
 
-Repères socio-fiscaux de l'**Égypte** (ébauche) : budget de l'État réalisé (lois de règlement),
+Guide des politiques publiques — dépôt de l'**Égypte** (ébauche) : budget de l'État réalisé (lois de règlement),
 subventions, dons et prestations sociales (chapitre 4 du budget), transferts monétaires Takāful et
 Karāma. Bâti sur le cœur `socle-socio-fiscal` (shared core, private) ;
 les sources sont inventoriées et capturées dans le dépôt `sources-mena` (registre, corpus).
