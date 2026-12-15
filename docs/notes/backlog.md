@@ -263,6 +263,14 @@
       (presse, 675/800/900 et 700/825/925). 2807/2016, 1552/2019, 1558/2019 (transcriptions laweg
       seulement ; 1558 : « annuelle » contre trimestrielle ; hors de portée de Wayback) ; décision de la baisse d'octobre 2019 (absente
       du tableau) ; 1595/2024 : le JO imprime « صدر فى 2023/7/24 » (coquille).
+      **2026-12-16 : piste close (indécidable en ligne).** (1) Page « قوانين تسعير منتجات البترول »
+      du ministère du Pétrole (petroleum.gov.eg/ar-eg/investment/rules-decisions/Pages/pricing-rules.aspx) :
+      14 PDF, de 1795/2008 à 1435/2017, rien après 2017. (2) Wayback, CDX de
+      alamiria.com/Sec/TashTxt (préfixe, 2021-2024) : 3 456 pages, dont 61 capturées de 2022 à juin 2023,
+      toutes relevées : aucune décision pétrolière (échantillon d'autres décisions). Captures de
+      juillet-décembre 2023 (703) et 2024 non relevées (postérieures aux décisions visées ; débit
+      Wayback ~8 pages/min, blocage au-delà). (3) alamiria.com injoignable d'ici ; manshurat : recherche
+      interne 403 ; DuckDuckGo : rien, puis captcha. Les quatre décisions restent sourcées par la presse.
 - [x] 2026-12-11 : recettes : instantané `data/series/impots-realise.csv` régénéré depuis
       sources-mena (+93 lignes de l'édition 2025/26 pour 2021/22, aucune valeur existante
       modifiée ; contrôles d'`impots_postes`, `impots_grands`, `impots_autres` passés) ; docstring
