@@ -88,10 +88,11 @@ Three of these breaks have a dated legal text:
   the corresponding decisions [@egyptera-tarif-2024]. In 2026, the ministry announces two
   increases without publishing the schedule: in April, prices are kept unchanged up to 2000 kWh
   a month and raised by 16 % on average above that [@moere-2026-04] (the regulator's schedule,
-  however, raises the bracket above 1000 kWh, as the press confirms in August, @tbl-electricite);
+  however, raises the bracket above 1000 kWh, as its August statement confirms, @tbl-electricite);
   in August, the first bracket is kept unchanged and the other residential brackets rise by 12 %
-  on average [@moere-2026-08]; the schedule is known only from the press.
-  According to this last statement, users pay 25 % of the cost of their bill at 50 kWh a month,
+  on average [@moere-2026-08]; the regulator gives the increase of each bracket, from 16 to 31
+  piastres per kWh [@egyptera-tn-2026-08].
+  According to the ministry statement, users pay 25 % of the cost of their bill at 50 kWh a month,
   42 % at 200 kWh and the whole of it at 2000 kWh; the State bears 100 billion EGP of it a year.
   The electricity subsidy in the budget is zero from 2019/20 to 2021/22.
 - **Pensions, 2019**: Law No. 148 of 2019 (*Gazette* No. 33 مكرر (أ) of 19 August 2019, art. 111)
@@ -158,11 +159,11 @@ only) [@decp1269-2023] and No. 166 of 2025 (No. 81 تابع of 10/4/2025) [@decp
 | Jan.-July 2024 | No. 342 of 2023 (g); EgyptERA page [@egyptera-tarif-2024] | 58 | 68 | 83 | 125 | 140 | 150 (d) | 165 |
 | Aug. 2024-March 2026 | No. 146 of 2024 (g); EgyptERA page [@egyptera-tarif-2024] | 68 | 78 | 95 | 155 | 195 | 210 (d) | 223 |
 | April-July 2026 (f) | EgyptERA page [@egyptera-tarif-2026-04] | 68 | 78 | 95 | 155 | 195 | 210 (d) | 258 |
-| from August 2026 (h) | press [@youm7-elec-2026-08; @amay-elec-2026-08] | 68 | 87 | 100 | 173 | 218 | 235 (d) | 289 |
+| from August 2026 (h) | EgyptERA statement [@egyptera-tn-2026-08] | 68 | 98 | 115 | 173 | 214 | 241 (d) | 274 |
 
 (a) The texts from 2014/15 to 2021/22 are read from the facsimiles of the *Official Gazette* or
 of the *Waqā'i' Miṣriyya* distributed by the regulator (signed original for 2016); the next three
-rows come from the pages of its website, the last one from the press. (b) A consumer who exceeds 100 kWh a month loses the
+rows come from the pages of its website, the last one from its statement of August 2026. (b) A consumer who exceeds 100 kWh a month loses the
 first two brackets: their consumption is billed at the price of the "0-200" bracket, then at the
 following brackets. (c) Price of the bracket above 1000 kWh. From 2016/17, a consumer of more than
 1000 kWh pays this price on all their consumption, from the first kWh. (d) From 2020/21, a
@@ -172,12 +173,17 @@ consumer of more than 650 kWh pays this price on all their consumption, from the
 been added, which rises with the bracket [@decelec111-2019].
 (f) The regulator's page applies the new price to consumers of more than 1000 kWh a month; the
 ministry statement of 4 April 2026 announces prices unchanged up to 2000 kWh [@moere-2026-04].
-The press reports of August 2026 confirm the 1000 kWh threshold: they give 289 piastres "instead
-of 258" above 1000 kWh, with no bracket at 223 [@youm7-elec-2026-08; @amay-elec-2026-08].
+The regulator's statement of August 2026 confirms the 1000 kWh threshold: its last bracket runs
+"from zero to more than 1000" kWh [@egyptera-tn-2026-08].
 (h) The ministry statement announces a 12 % average increase, the first bracket unchanged, from
-the August 2026 bill (July consumption) [@moere-2026-08], without a schedule; the regulator has
-published none. The prices are those reported by two newspapers, which agree; the number of the
-decision has not been found.
+the August 2026 bill (July consumption) [@moere-2026-08]. The regulator's statement gives, for
+each bracket, the increase in piastres per kWh (0, 20, 20, 18, 19, 31 and 16) and the monthly
+bill at eleven levels of consumption, from 50 to 2000 kWh [@egyptera-tn-2026-08]. The prices of the
+row are those of April 2026 plus these increases; they give back the bills printed in the
+statement (83 EGP at 100 kWh, 230 at 200, 403 at 300, 1025 at 600, 2410 at 1000, 5480 at 2000).
+Two newspapers reported other prices for five brackets (87, 100, 218, 235 and 289 piastres instead
+of 98, 115, 214, 241 and 274), which do not give these bills [@youm7-elec-2026-08; @amay-elec-2026-08]. The number of the decision has not been
+found.
 (g) Number and date of the minister's decision as given by the annual report of the Egyptian
 Electricity Holding Company [@eehc-ra-2024]: No. 342 of 31 December 2023, applied from 1 January
 to 30 June 2024 and extended through July 2024; No. 146 of 18 August 2024, applied from August 2024
@@ -186,9 +192,10 @@ consumption. The texts themselves have not been found; the prices are those of t
 <!-- TODO (juriste) : électricité — textes de 342/2023 et 146/2024 (numéros connus par le rapport
 annuel de l'EEHC 2023/24, p. 93, et 2024/25, p. 100 ; textes non lus) ; décisions d'avril et d'août 2026
 (numéros non retrouvés ; pages EgyptERA et communiqués seulement ; absentes des Waqa'i 2024 du
-dépôt SIS ; EgyptERA n'a toujours pas de page pour août 2026 au 10/12/2026) ; avril 2026 :
-seuil de la tranche à 258 = 1000 kWh (page EgyptERA) contre 2000 kWh (communiqué) — écart à
-lever ; la piste 217/2024
+dépôt SIS ; EgyptERA n'a toujours pas de page de tarif pour août 2026 au 16/12/2026, seulement
+le communiqué TN2026.pdf, hausses par tranche, publié ici) ; avril 2026 : seuil de la tranche à
+258 = 1000 kWh (page EgyptERA, communiqué EgyptERA d'août) contre 2000 kWh (communiqué du
+ministère) ; la piste 217/2024
 (Waqa'i n° 194) est réfutée : nomination à la Société holding, pas une grille (registre
 sources-mena) ; décisions 160/2022 et 8/2023 (visées par 207/2023,
 non ouvertes) ; dates d'effet 2017/18-2019/20

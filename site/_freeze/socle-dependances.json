@@ -2,9 +2,9 @@
  "#resultats": {
   "budget.qmd": "2d6f1e8ffd1c9adabf6ac83c5e1dbe93431e8906",
   "impot-revenu.qmd": "a37acd9b537af7458d8676eda8a2e3197d6b79af",
-  "subventions.qmd": "ade80a83662b5ab4238f1758f0fa503b19eb0254",
+  "subventions.qmd": "6ec302ffb19788cf7c19380f03284d0ada13735b",
   "takaful-karama.qmd": "5b2160acb6f890fdb39004ef1b0ac661ca435161",
-  "tva.qmd": "4aa39eaa48ea1ae4fc789072459a0cd56e25455c"
+  "tva.qmd": "250f6d7202003908c9d2f5c7dba1ec9abc74288b"
  },
  "budget.qmd": {
   "data/series/budget-realise.csv": "655e40d02c07c994f94c87ce091eed7b1f468365",

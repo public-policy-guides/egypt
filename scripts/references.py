@@ -252,7 +252,7 @@ REFS = [
      "issued": {"date-parts": [[2026, 8, 2]]}, "language": "ar",
      "note": "Statement distributed by the State Information Service (SIS).",
      "URL": "https://mediadr.sis.gov.eg/handle/123456789/132446"},
-    # Électricité : presse (grille d'août 2026, aucune page du régulateur ; captures dans
+    # Électricité : presse (grille d'août 2026, contredite par le communiqué du régulateur egyptera-tn-2026-08 ; captures dans
     # sources-mena/corpus/egypte, youm7-2026-08-01- et almasryalyoum-2026-08-tarifs-electricite-ar.html)
     {"id": "youm7-elec-2026-08", "type": "article-newspaper",
      "title": "تعرف على الأسعار الجديدة لشرائح الكهرباء بعد تطبيق زيادة 12% (new electricity bracket prices after the 12 % increase)",
@@ -311,6 +311,12 @@ REFS = [
      "issued": {"date-parts": [[2026]]}, "accessed": {"date-parts": [[2026, 12, 10]]}, "language": "ar",
      "note": "Page TarrifApril2026.aspx, read in the Internet Archive copy of 31 May 2026 (the page answers 404 on 8 December 2026).",
      "URL": "https://web.archive.org/web/20260531195825/https://egyptera.org/ar/TarrifApril2026.aspx"},
+    {"id": "egyptera-tn-2026-08", "type": "report",
+     "title": "بيان إعلامي (press statement on the August 2026 update of residential electricity tariffs)",
+     "author": [{"literal": "Egyptian Electric Utility and Consumer Protection Regulatory Agency (EgyptERA)"}],
+     "issued": {"date-parts": [[2026, 8, 1]]}, "accessed": {"date-parts": [[2026, 12, 16]]}, "language": "ar",
+     "note": "Two pages: increase per bracket in piastres per kWh, monthly bill borne by the user and by the State at eleven levels of consumption.",
+     "URL": "https://egyptera.org/ar/Images/TN2026.pdf"},
     loi("loi12-2025", "Law No. 12 of 2025 on social security (الضمان الاجتماعي)",
         (2025, 4, 3), "الجريدة الرسمية No. 14 (تابع) of 3 April 2025; repeals Law No. 137 of 2010."),
     loi("loi91-2005", "Law No. 91 of 2005 on income tax",

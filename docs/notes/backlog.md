@@ -290,6 +290,12 @@
 - [x] 2026-12-10 : piste 217/2024 réfutée (texte lu sur alamiria.com, Wayback du 4/9/2024 :
       nomination à la Société holding d'électricité, pas une grille). EgyptERA, au 10/12/2026,
       présente encore la grille d'avril 2026 comme en vigueur, sans page pour août 2026.
+- [x] 2026-12-16 : grille d'août 2026 sur source officielle : communiqué d'EgyptERA (TN2026.pdf, 1/8/2026,
+      capté au corpus, lu sur image) : hausses par tranche (0, 20, 20, 18, 19, 31, 16 pt/kWh) ; ligne
+      « from August 2026 » de `tbl-electricite` = 68, 98, 115, 173, 214, 241, 274 (avril + hausses,
+      contrôlé sur les factures du communiqué) au lieu des prix de presse (87, 100, 218, 235, 289 :
+      contredits) ; notes (a), (f), (h), texte et TODO ; réf. `egyptera-tn-2026-08` ; registre.
+      Numéros de 2024 déjà connus (342/2023, 146/2024, rapport EEHC) : la ligne ci-dessous date d'avant.
 - [ ] Électricité, suite : numéros des décisions de janvier 2024, août 2024, avril et août 2026
       (introuvables sur EgyptERA le 2026-12-08 ; absentes aussi des Waqa'i de 2024 indexées par le
       dépôt SIS mediadr.sis.gov.eg, fouillé le 2026-12-08 ; communiqués officiels du 17/8/2023, du

@@ -1415,6 +1415,37 @@
   "URL": "https://web.archive.org/web/20260531195825/https://egyptera.org/ar/TarrifApril2026.aspx"
  },
  {
+  "id": "egyptera-tn-2026-08",
+  "type": "report",
+  "title": "بيان إعلامي (press statement on the August 2026 update of residential electricity tariffs)",
+  "author": [
+   {
+    "literal": "Egyptian Electric Utility and Consumer Protection Regulatory Agency (EgyptERA)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     1
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     16
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Two pages: increase per bracket in piastres per kWh, monthly bill borne by the user and by the State at eleven levels of consumption.",
+  "URL": "https://egyptera.org/ar/Images/TN2026.pdf"
+ },
+ {
   "id": "loi12-2025",
   "type": "legislation",
   "title": "Law No. 12 of 2025 on social security (الضمان الاجتماعي)",
