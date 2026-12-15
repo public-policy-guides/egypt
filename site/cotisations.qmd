@@ -340,8 +340,10 @@ The 1992 law adds other resources for students: a third of the price of medicine
 hospital, paid by the student, save for chronic diseases defined by the Minister of Health; a fee
 of 3 to 5 EGP for each home visit, according to the place of residence; grants and donations; and
 a health insurance duty of 10 piastres on every 20 cigarettes sold on the local market, local or
-foreign, collected under a decision of the Minister of Finance (art. 3, c-f) [@loi99-1992,
-*Gazette* p. 4-5]. A share of the value added tax on cigarettes has been earmarked for the Health
+foreign, collected under rules set by the Minister of Finance in agreement with the Minister of
+Health (art. 3, c-f) [@loi99-1992, *Gazette* p. 4-5]. Those rules are in Minister of Finance
+decision No. 290 of 1992; a decision of 23 February 2015 (No. 120) amending them was withdrawn the
+next day [@arr125-2015, p. 2]. A share of the value added tax on cigarettes has been earmarked for the Health
 Insurance Organization since 2017 (@sec-vat-table).
 
 The contributions of both schemes go to the resources of the fund for sickness and work injury
@@ -354,6 +356,9 @@ art. 1, *Gazette* p. 5]. The contributions are exempt from all taxes and fees (L
 art. 12; Decree-law No. 86 of 2012, art. 8).
 
 <!-- TODO (juriste) : sort du droit de 10 piastres par 20 cigarettes (art. 3, و, de 99/1992) après
-les lois de taxe sur les ventes (11/1991) et de TVA (67/2016) ; décisions du Premier ministre
+les lois de taxe sur les ventes (11/1991) et de TVA (67/2016) et la loi 2/2018 : aucun texte
+officiel trouvé (2026-12-16) ; JO de l'arrêté 290/1992 (montant et perception : reproduction
+Lexporta seule) et de la décision 369/2022 (40 piastres de TVA, abattement par gouvernorat :
+presse seule) à trouver ; décisions du Premier ministre
 modifiant les cotisations après 2017 ; arrêtés du ministre de la Santé fixant les étapes de
 l'art. 2 de 99/1992. Manshurat ne signale pas d'autre texte modificatif que 3/2017. -->

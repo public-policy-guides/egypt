@@ -548,15 +548,17 @@ was challenged (art. 122). Either side could bring the decision before the court
 sitting in commercial matters, within thirty days (art. 123). Within five years of a final
 assessment, the Authority corrected it on request in listed cases, through reconsideration
 committees that included a member of the Council of State (art. 124) [@loi91-2005, *Gazette*
-p. 58-63]. Law No. 206 of 2020 repealed that chapter, save art. 126 (general rules issued by the
+p. 58-63]. These articles kept their 2005 wording until 2020: the Authority's compilation of the
+law, which notes article by article the amendments made up to Law No. 158 of 2018, records none for them
+[@eta-recueil-2018, p. 211-224], and the two later amending laws, Law No. 26 of 2020 (art. 8, 13
+and 87 bis) and Law No. 199 of 2020, did not touch them [@loi26-2020; @loi199-2020]. Law No. 206 of
+2020 repealed that chapter, save art. 126 (general rules issued by the
 Minister) [@loi206-2020, art. 4, *Gazette* p. 3]. Since 20 October 2020, objections to the income
 tax follow the unified procedure described in the chapter on value added tax
 (@sec-vat-calculation): thirty days to object, internal committees, appeal committees chaired by a
 member of a judicial body, then the administrative courts within sixty days instead of the court
 of first instance [@loi206-2020, art. 55-67, *Gazette* p. 31-39].
 
-<!-- TODO (juriste) : modifications des art. 116-124 de 91/2005 entre 2005 et 2020 (11/2013,
-53/2014, 26/2020 ?) non vérifiées : le paragraphe décrit le texte de 2005. -->
 
 **Higher Council of Taxes.** The final provisions of the 2005 law (Book 8) set up a Higher Council
 of Taxes, attached to the Prime Minister and seated in Cairo, to protect the rights of taxpayers of

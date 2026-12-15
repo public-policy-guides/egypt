@@ -699,6 +699,8 @@
       impot-revenu.qmd (paragraphe « Objections and appeals », avant le Conseil supérieur des impôts), avec
       renvoi à @sec-vat-calculation pour la procédure de 206/2020 ; registre (entrée 206/2020). Reste
       (TODO juriste) : modifications des art. 116-124 entre 2005 et 2020 non vérifiées.
+      → FAIT le 2026-12-16 : non modifiés (recueil ETA du 15/8/2018 à jour de 158/2018, p. 211-224 vues sur
+      image ; 26/2020 et 199/2020 n'y touchent pas) ; phrase publiée, réf. eta-recueil-2018 ; TODO supprimé.
 - [x] Art. 78 (VIII) (337/2019) après 639/2026 (2026-12-16) : 639/2026 p. 6 relue sur image : art. 4 n'abroge que 78 (رابعًا/36) ; art. 1 ne remplace que 78 (ثانيًا/28) → point VIII maintenu ; publié tva.qmd (poste 55).
 - [ ] Seuil de 500 000 EGP (2026-12-16) : aucun arrêté trouvé ; 639/2026 ne touche pas l'art. 16 ; un
       seuil de 250 000 EGP au 31/3/2026 n'est affirmé que par un éditeur de logiciel (bse.com.eg), sans
@@ -794,4 +796,11 @@
       r-sc-2017 ; titre 1992-2026) ; réf. loi99-1992, dl86-2012 (176) ; registre (nouvelle entrée après
       loi 2/2018). Reste (TODO juriste) : sort du droit de 10 piastres par 20 cigarettes (art. 3 و de
       99/1992) ; décisions du PM modifiant les cotisations après 2017 ; arrêtés d'étapes (art. 2).
+      → 2026-12-16 (juriste + session) : art. 3 (و) relu (JO p. 5 : perception par arrêté du ministre des
+      Finances « en accord avec le ministre de la Santé ») ; arrêté 125/2015 (Waqai' n° 44 تابع du
+      24/2/2015, p. 2, fac-similé manshurat, image) : vise l'arrêté de perception 290/1992 et retire
+      l'arrêté 120/2015 du 23/2/2015 → publié (cotisations.qmd), réf. arr125-2015 (178). Sort du droit
+      après 2016-2018 : INDÉCIDABLE (aucun texte officiel). Reste : JO de 290/1992 (Lexporta seul) ;
+      décision 369/2022 (40 piastres de TVA, presse seule) ; circulaire douanière 47/2024 (125 piastres,
+      assurance santé universelle) non lue.
 

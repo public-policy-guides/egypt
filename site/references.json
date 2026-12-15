@@ -2127,6 +2127,23 @@
   "URL": "https://lawhub.info/eg/?p=13428"
  },
  {
+  "id": "arr125-2015",
+  "type": "legislation",
+  "title": "Minister of Finance decision No. 125 of 2015 withdrawing decision No. 120 of 2015 (health insurance duty on cigarettes, Law No. 99 of 1992)",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     2,
+     24
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية No. 44 تابع of 24 February 2015, p. 2. Facsimile hosted by manshurat.org.",
+  "URL": "https://manshurat.org/node/9636"
+ },
+ {
   "id": "arr93-2025",
   "type": "legislation",
   "title": "Minister of Finance decision No. 93 of 2025 amending the implementing regulations of the value added tax law (decision No. 66 of 2017)",
@@ -3436,5 +3453,27 @@
   "language": "ar",
   "note": "Breakdown of the grants of 2013/14 from the closing account. Internet Archive copy (2015).",
   "URL": "https://gate.ahram.org.eg/News/557693.aspx"
+ },
+ {
+  "id": "eta-recueil-2018",
+  "type": "report",
+  "title": "قانون الضريبة على الدخل الصادر بالقانون رقم 91 لسنة 2005 ولائحته التنفيذية طبقاً لآخر التعديلات (Income Tax Law No. 91 of 2005 and its executive regulation, as last amended)",
+  "author": [
+   {
+    "literal": "Egyptian Tax Authority"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     8,
+     15
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Second edition, 15 August 2018: the articles of the law up to Law No. 158 of 2018, each with a footnote giving the amending text and the former wording. Compilation by the Authority, not the Gazette. Internet Archive copy (21 September 2018).",
+  "URL": "http://web.archive.org/web/20180921143955/http://www.incometax.gov.eg:80/inst/law91/law91-exts-v2.pdf"
  }
 ]
