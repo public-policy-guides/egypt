@@ -593,7 +593,8 @@
       assurés à mesure que le nouveau régime s'applique ; publié tva.qmd et cotisations.qmd.
       Reste : portée de cette suspension sur l'affectation des 40 piastres ; unité des 40 piastres ; arrêté du ministre ; art. 1
       (cotisations d'assurance maladie des élèves et enfants : 12 EGP + 15 EGP Trésor) non publié —
-      cotisations.qmd ne traite pas l'assurance des élèves (lois 99/1992, 86/2012) : section à créer ?
+      cotisations.qmd ne traite pas l'assurance des élèves (lois 99/1992, 86/2012) : section à créer
+      (décision humaine du 2026-12-16 : oui, dans le périmètre ; voir « Décisions du 2026-12-16 »).
 - [x] Loi 149/2026 relue le 2026-12-16 (couche texte ; rectificatif sur image) : art. 28 bis (appareils
       médicaux, prorogation ≤ 3 ans ; version 2022 relue JO p. 12-13 : ≤ 1 an, cession interdite 5 ans,
       impôt dû si non utilisé), art. 22 al. 2 point 3 (déduction sur ventes de ces machines ; al. 2 de
@@ -693,7 +694,11 @@
       IR, TVA, droit de développement, timbre) et art. 55-67 (JO p. 31-39), lus sur image ; publié tva.qmd
       (paragraphe après celui de 343/2020) ; réf. loi206-2020 complétée ; registre ; TODO supprimé.
       Non lus : art. 57 (salaires), 59-60, 62-63 en détail (publiés seulement par renvoi) ; IR : même
-      procédure non encore décrite dans impot-revenu.qmd (report possible).
+      procédure non encore décrite dans impot-revenu.qmd (report possible) → FAIT le 2026-12-16 : chapitre 6
+      du livre 6 de 91/2005 (art. 116-126, JO 2005 p. 58-63, scan manshurat, lu sur image) décrit dans
+      impot-revenu.qmd (paragraphe « Objections and appeals », avant le Conseil supérieur des impôts), avec
+      renvoi à @sec-vat-calculation pour la procédure de 206/2020 ; registre (entrée 206/2020). Reste
+      (TODO juriste) : modifications des art. 116-124 entre 2005 et 2020 non vérifiées.
 - [x] Art. 78 (VIII) (337/2019) après 639/2026 (2026-12-16) : 639/2026 p. 6 relue sur image : art. 4 n'abroge que 78 (رابعًا/36) ; art. 1 ne remplace que 78 (ثانيًا/28) → point VIII maintenu ; publié tva.qmd (poste 55).
 - [ ] Seuil de 500 000 EGP (2026-12-16) : aucun arrêté trouvé ; 639/2026 ne touche pas l'art. 16 ; un
       seuil de 250 000 EGP au 31/3/2026 n'est affirmé que par un éditeur de logiciel (bse.com.eg), sans
@@ -772,3 +777,21 @@
       ruptures, étape 2, colonne 2005 de `tbl-it-2011-2013`, ligne `r-ir-2005`, § renommé
       « 2005-2016 ») ; référence `loi91-2005` → JO (ETA). Autre scan du même numéro :
       nib.gov.eg (36 images, 300 dpi, deux pages par image), non capturé.
+
+## Décisions du 2026-12-16 (humain)
+
+- [x] Statuts « verifie » sur PDF de composition, images MoF, Law Hub, image de cabinet (66/2017, 24/2023,
+      96/2015, 11/2013, 76/2017, 199/2020, 206/2020, 417/2025, 418/2025, 125/2021, 190/2025, 93/2025,
+      639/2026, 155/2026, 337/2019 … 249/2023) : GARDÉS.
+- [x] Décision PM 2703/2023 : RÉTROGRADÉE en « reproduction » au registre (texte lu sur mksegypt, pas sur
+      le fac-similé du JO). La page takaful-karama.qmd le disait déjà (« text read on a reproduction ») et
+      recoupe les montants par l'ICR de la Banque mondiale : pas de changement de page.
+- [x] Assurance maladie des élèves : FAIT le 2026-12-16. Loi 99/1992 (JO n° 31 تابع du 30/7/1992, p. 3-9)
+      et décret-loi 86/2012 (JO n° 35 مكرر (ب) du 2/9/2012, p. 3-5), scans manshurat capturés
+      (sources-mena/corpus/egypte/manshurat-jo-loi-99-1992-assurance-eleves-ar.pdf,
+      manshurat-jo-dl-86-2012-assurance-enfants-ar.pdf), lus sur image ; 3/2017 art. 1 relu (JO p. 4-5).
+      Publié : cotisations.qmd § sec-sc-students (tbl-sc-students ; chronologie r-sc-1992, r-sc-2012,
+      r-sc-2017 ; titre 1992-2026) ; réf. loi99-1992, dl86-2012 (176) ; registre (nouvelle entrée après
+      loi 2/2018). Reste (TODO juriste) : sort du droit de 10 piastres par 20 cigarettes (art. 3 و de
+      99/1992) ; décisions du PM modifiant les cotisations après 2017 ; arrêtés d'étapes (art. 2).
+

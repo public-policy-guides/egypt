@@ -533,6 +533,31 @@ ministerial decision, examines the cases, and the taxpayer may not be notified o
 without its approval [@dl53-2014, art. 3, *Gazette* p. 13-14]. Law No. 206 of 2020 did not list
 art. 92 bis among the articles it repealed [@loi206-2020, art. 4, *Gazette* p. 3].
 
+**Objections and appeals.** In the text of 2005, chapter 6 of Book 6 (art. 116-126) organised
+appeals. A taxpayer could object to an assessment made by the Authority within thirty days of
+receiving it, failing which the assessment became final (art. 117); an employee could object,
+within thirty days, to the tax withheld from wages, through the body that withheld it (art. 118).
+The tax office settled the points in dispute through an internal committee within sixty days of
+the objection and referred those left to the competent appeal committee within thirty days
+(art. 119). The appeal committees, formed by decision of the Minister, had a chair from outside
+the Authority, two of its officials and two experts chosen by the federation of chambers of
+commerce together with the federation of industries from among registered accountants (art. 120);
+they also ruled on disputes over stamp duty and the state resource development duty (art. 121).
+They decided by a reasoned majority vote, and the tax became payable on their decision even if it
+was challenged (art. 122). Either side could bring the decision before the court of first instance,
+sitting in commercial matters, within thirty days (art. 123). Within five years of a final
+assessment, the Authority corrected it on request in listed cases, through reconsideration
+committees that included a member of the Council of State (art. 124) [@loi91-2005, *Gazette*
+p. 58-63]. Law No. 206 of 2020 repealed that chapter, save art. 126 (general rules issued by the
+Minister) [@loi206-2020, art. 4, *Gazette* p. 3]. Since 20 October 2020, objections to the income
+tax follow the unified procedure described in the chapter on value added tax
+(@sec-vat-calculation): thirty days to object, internal committees, appeal committees chaired by a
+member of a judicial body, then the administrative courts within sixty days instead of the court
+of first instance [@loi206-2020, art. 55-67, *Gazette* p. 31-39].
+
+<!-- TODO (juriste) : modifications des art. 116-124 de 91/2005 entre 2005 et 2020 (11/2013,
+53/2014, 26/2020 ?) non vérifiées : le paragraphe décrit le texte de 2005. -->
+
 **Higher Council of Taxes.** The final provisions of the 2005 law (Book 8) set up a Higher Council
 of Taxes, attached to the Prime Minister and seated in Cairo, to protect the rights of taxpayers of
 all taxes, to see that the tax administrations apply the law and that assessment and collection

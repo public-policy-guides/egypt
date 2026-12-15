@@ -412,6 +412,14 @@ REFS = [
     # TVA : impôt général sur les ventes et modifications de la loi 67/2016
     loi("loi11-1991", "Law No. 11 of 1991 on the general sales tax",
         (1991, 5, 2), "الجريدة الرسمية No. 18 تابع (أ) of 2 May 1991. Read in the Amiriya compilation of 2009."),
+    loi("loi99-1992", "Law No. 99 of 1992 on the health insurance system for students",
+        (1992, 7, 30), "الجريدة الرسمية No. 31 تابع of 30 July 1992, p. 3-9; in force the next day. "
+        "Gazette scan published by Manshurat Qanuniya.",
+        "https://manshurat.org/node/14717"),
+    loi("dl86-2012", "Decree-law No. 86 of 2012 on the health insurance system for children below school age",
+        (2012, 9, 2), "الجريدة الرسمية No. 35 مكرر (ب) of 2 September 2012, p. 3-5; in force the next day. "
+        "Gazette scan published by Manshurat Qanuniya.",
+        "https://manshurat.org/node/8103"),
     loi("loi3-2017", "Law No. 3 of 2017 amending the social insurance, health insurance and value added tax laws",
         (2017, 1, 15), "الجريدة الرسمية No. 2 مكرر (ب) of 15 January 2017, p. 4-5; in force the next day. "
         "Facsimile published by the Ministry of Finance.",

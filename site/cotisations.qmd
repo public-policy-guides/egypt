@@ -5,7 +5,8 @@
 
 Social Insurance and Pensions Law No. 148 of 2019 [@loi148-2019] and its implementing regulations
 (Prime Minister's decree No. 2437 of 2021) [@dec2437-2021]; Comprehensive Health Insurance Law
-No. 2 of 2018 [@loi2-2018]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
+No. 2 of 2018 [@loi2-2018]; health insurance of students and young children: Law No. 99 of 1992
+[@loi99-1992], Decree-law No. 86 of 2012 [@dl86-2012] and Law No. 3 of 2017 [@loi3-2017]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
 wage limits after 2020: annual notices of the National Organization for Social Insurance
 [@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Law No. 8 of 2024 [@loi8-2024] is read
 in a retyped copy with the pagination of the *Gazette*; no image of the *Gazette* was found. Rates in % of the contribution wage; amounts in current
@@ -45,8 +46,8 @@ de l'assurance santé universelle — comptes hors du champ du volume (budget de
 réunir. -->
 
 The chapter sets out the contribution wage (@sec-sc-wage), the rates by risk (@sec-sc-rates),
-the financing by the Treasury (@sec-sc-treasury) and the health insurance contributions
-(@sec-sc-uhi).
+the financing by the Treasury (@sec-sc-treasury), the health insurance contributions
+(@sec-sc-uhi) and the former health insurance of students and young children (@sec-sc-students).
 
 ## The contribution wage {#sec-sc-wage}
 
@@ -128,10 +129,13 @@ contributions go to a personal account (regulations, art. 59 and 132-133; law, a
 n'en publie pas : arrêté du président de l'Autorité ?) ; date effective de la première hausse
 d'un point (« كل سبع سنوات اعتبارا من 2020/1/1 », soit le 1/1/2027 si l'on compte sept ans). -->
 
-::: {.chronologie-repliable titre="Social contributions: texts, rates and limits, 2018-2026"}
+::: {.chronologie-repliable titre="Social contributions: texts, rates and limits, 1992-2026"}
 
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
+| 31 July 1992 []{#r-sc-1992} | break | Law No. 99 of 1992, art. 1-3, 8 and 13 [@loi99-1992] | Health insurance of students: 4 EGP a year (10 % of fees, up to 50 EGP, in private schools), Treasury 12 EGP |
+| 3 September 2012 []{#r-sc-2012} | step | Decree-law No. 86 of 2012, art. 1, 3 and 11 [@dl86-2012] | Health insurance of children below school age: guardian 8 EGP a year, Treasury 12 EGP |
+| 16 January 2017 []{#r-sc-2017} | adjustment | Law No. 3 of 2017, art. 1 [@loi3-2017] | Students and young children: 12 EGP a year, Treasury 15 EGP |
 | July 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, issuing law art. 3 and 5, art. 40 and tables 1-5 [@loi2-2018] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
 | 20 August 2019 []{#r-sc-2019} | step | Law No. 148 of 2019, art. 111-114 [@loi148-2019] | Annual payment of the Treasury: 160.5 billion EGP, +5.7 % a year for fifty years |
 | 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
@@ -178,7 +182,7 @@ gradually, governorate by governorate, following six phases listed in table 5 of
 law, art. 3). Until the system starts in their governorate, insured persons keep the health
 insurance of the former laws. From that date, the former laws are suspended for them, not
 repealed: Law No. 10 of 1967 (medicines of the Health Insurance Organization), Law No. 126 of 1981
-(Higher Council for Insurance Medical Care), Law No. 99 of 1992 (pupils and students), Law No. 23
+(Higher Council for Insurance Medical Care), Law No. 99 of 1992 (pupils and students, @sec-sc-students), Law No. 23
 of 2012 (women heads of household), Law No. 86 of 2012 (children below school age), Law No. 127
 of 2014 (farmers and agricultural workers), Law No. 3 of 2017 and Presidential Decree No. 1209 of
 1964 (Health Insurance Organization), together with any provision of the Social Insurance Law
@@ -289,3 +293,67 @@ démarrage passe, selon la presse, par une approbation du Conseil des ministres)
 transfert d'actifs à lire au JO : 3954/2023 (JO n° 44 du 2/11/2023), 4874/2025 (JO n° 52 تابع (ب) du
 25/12/2025), 1437/2026 (JO n° 18 مكرر (د)), 1449/2026 (Minya) ; modifications de la loi 2/2018 ; recettes de cotisations de l'Autorité
 du système (comptes hors budget). -->
+
+## Health insurance of students and young children {#sec-sc-students}
+
+Before the comprehensive health insurance, two schemes covered children outside the social
+insurance laws. Both are run by the Health Insurance Organization (الهيئة العامة للتأمين الصحي),
+and Law No. 2 of 2018 suspends both, governorate by governorate (@sec-sc-uhi).
+
+Law No. 99 of 1992, published in the *Gazette* of 30 July 1992 and in force the next day, creates a
+health insurance for students (art. 1 and 13) [@loi99-1992]. It covers in particular children in
+kindergartens, students in basic education, general and technical secondary education,
+five-year technical schools, experimental secondary schools for future teachers, private schools
+and al-Azhar institutes. A decision of the Prime Minister may add other groups of students and set
+their contributions, at up to twice the amounts of the law. The law was to apply gradually, to the
+groups and bodies named by the Minister of Health, within five years at most; then the insurance
+became compulsory for all students (art. 2) [@loi99-1992, *Gazette* p. 3-4].
+
+Decree-law No. 86 of 2012, published in the *Gazette* of 2 September 2012 and in force the next day,
+extends compulsory insurance to all newborns and children below the age of basic education who do
+not fall under Law No. 99 of 1992 (art. 1 and 11) [@dl86-2012]. Cover ends when the child comes
+under the students' scheme, or at seven years of age if the child is not enrolled at school
+(art. 6). Vaccinations remain the task of the Ministry of Health (art. 4) [@dl86-2012, *Gazette*
+p. 3-4].
+
+Both schemes are financed by flat annual contributions, paid by the student or the guardian, and
+by a payment of the Treasury for each child (@tbl-sc-students). In 1992 the student paid 4 EGP a
+year; in fee-paying private kindergartens and schools, the contribution was 10 % of the annual
+school fees, up to 50 EGP. The Treasury paid 12 EGP for each student of state schools and
+kindergartens and of subsidised private schools (art. 3, a-b) [@loi99-1992, *Gazette* p. 4]. Law
+No. 3 of 2017, in force on 16 January 2017, replaces these rules: every student covered pays
+12 EGP a year, whatever the school, and the Treasury pays 15 EGP for each of them; for young
+children, the guardian pays 12 EGP instead of 8 and the Treasury 15 EGP instead of 12 [@loi3-2017,
+art. 1, *Gazette* p. 4-5].
+
+| Contributor | Law No. 99 of 1992 (students) | Decree-law No. 86 of 2012 (children below school age) | Law No. 3 of 2017 (both) |
+|:------------|:------------------------------|:-------------------------------------------------------|:-------------------------|
+| Student or guardian | 4 EGP; in fee-paying private kindergartens and schools, 10 % of annual fees, up to 50 EGP | 8 EGP | 12 EGP |
+| Treasury | 12 EGP per student of state and subsidised private schools | 12 EGP | 15 EGP |
+
+: Annual contributions to the health insurance of students and of children below school age, EGP per child {#tbl-sc-students}
+
+Source: Law No. 99 of 1992, art. 3 [@loi99-1992]; Decree-law No. 86 of 2012, art. 3 [@dl86-2012];
+Law No. 3 of 2017, art. 1 [@loi3-2017].
+
+The 1992 law adds other resources for students: a third of the price of medicines dispensed outside
+hospital, paid by the student, save for chronic diseases defined by the Minister of Health; a fee
+of 3 to 5 EGP for each home visit, according to the place of residence; grants and donations; and
+a health insurance duty of 10 piastres on every 20 cigarettes sold on the local market, local or
+foreign, collected under a decision of the Minister of Finance (art. 3, c-f) [@loi99-1992,
+*Gazette* p. 4-5]. A share of the value added tax on cigarettes has been earmarked for the Health
+Insurance Organization since 2017 (@sec-vat-table).
+
+The contributions of both schemes go to the resources of the fund for sickness and work injury
+created by the Social Insurance Law (Law No. 79 of 1975), in a special account of the Health
+Insurance Organization whose financial position is reviewed each year. Under the 1992 law, the
+Treasury covers any deficit that the reserves cannot meet, and a decision of the Prime Minister
+may raise or lower the contributions in the light of that review (art. 8) [@loi99-1992, *Gazette*
+p. 7]; Law No. 3 of 2017 gives the Prime Minister the same power for young children [@loi3-2017,
+art. 1, *Gazette* p. 5]. The contributions are exempt from all taxes and fees (Law No. 99 of 1992,
+art. 12; Decree-law No. 86 of 2012, art. 8).
+
+<!-- TODO (juriste) : sort du droit de 10 piastres par 20 cigarettes (art. 3, و, de 99/1992) après
+les lois de taxe sur les ventes (11/1991) et de TVA (67/2016) ; décisions du Premier ministre
+modifiant les cotisations après 2017 ; arrêtés du ministre de la Santé fixant les étapes de
+l'art. 2 de 99/1992. Manshurat ne signale pas d'autre texte modificatif que 3/2017. -->
