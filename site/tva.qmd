@@ -164,7 +164,14 @@ paid on its inputs; the tax it remits is $T = t\,V - D$. The final consumer bear
 price.
 
 Registration is compulsory for businesses whose sales reach 500,000 EGP over twelve months
-(art. 16); the threshold may be changed by decree. Exports are taxed at 0 % (art. 3): the
+(art. 16); the threshold may be changed by decision of the Minister of Finance. The test counts
+taxable and exempt sales together: a seller that had reached 500,000 EGP in the twelve months
+before the law took effect, or that reaches it in any fiscal year or part of one, must apply
+within thirty days, but a natural person who does not carry on the business of selling goods or
+providing services is not bound by it. Importers of taxable goods or services for trade,
+exporters and distribution agents must register whatever their turnover
+[@loi67-2016, art. 16, p. 16]. The two paragraphs of art. 16 on the notice of registration and on
+unregistered sellers deemed registered were repealed in 2020 [@loi206-2020, art. 4]. Exports are taxed at 0 % (art. 3): the
 exporter remits no tax and deducts the tax on its inputs. Goods in transit carried under customs
 control bear no tax [@loi67-2016, art. 5, p. 10]; since 29 July 2026, neither do the services
 performed on them [@loi149-2026, art. 1], as art. 8 of the regulations has also said since
@@ -380,9 +387,7 @@ force on [6 December 2020](#r-vat-2020-reg594), widened them to discounts, cash 
 refunds, with the winners drawn by lot or chosen through competitions, and allowed prizes for
 the retailers taking part, designated in the same way [@arr594-2020, art. 1].
 
-<!-- TODO (juriste) : arrêtés modifiant le seuil de 500 000 EGP (aucun trouvé : 639/2026 ne
-touche pas l'art. 16 ; un seuil de 250 000 EGP au 31/3/2026 n'est affirmé que par un éditeur de
-logiciel, sans texte cité ; la presse de décembre 2025 le dit inchangé depuis 2016) ; art. 26-28 du règlement
+<!-- TODO (juriste) : seuil de 500 000 EGP : aucune décision du ministre le modifiant trouvée (FAQ de l'ETA non datée, consultée le 2026-12-15 : inchangé ; 250 000 au 31/3/2026 affirmé par un seul éditeur de logiciel, sans texte) ; art. 26-28 du règlement
 66/2017 dans leur état actuel (vérifier qu'aucun arrêté postérieur à 24/2023 ne les modifie) ;
 art. 16 du règlement après 329/2017 (même vérification). -->
 

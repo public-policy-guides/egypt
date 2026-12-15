@@ -705,6 +705,11 @@
 - [ ] Seuil de 500 000 EGP (2026-12-16) : aucun arrêté trouvé ; 639/2026 ne touche pas l'art. 16 ; un
       seuil de 250 000 EGP au 31/3/2026 n'est affirmé que par un éditeur de logiciel (bse.com.eg), sans
       texte ; Masrawy (21/12/2025) le dit inchangé depuis 2016. Piste : Waqai' de mars 2026.
+      2026-12-15 : FAQ de l'ETA (eta.gov.eg/ar/node/1379, non datée) : 500 000, aucun seuil pour tableau,
+      distributeurs, importateurs, exportateurs ; nouvelle recherche DuckDuckGo : rien d'autre → tenu pour
+      inchangé (indécidable au JO). Art. 16 de 67/2016 relu sur image (JO p. 16) : ventes taxables et
+      exonérées, 30 jours, personnes physiques sans activité, importateurs/exportateurs/agents sans seuil,
+      al. 3-4 abrogés par 206/2020 → PUBLIÉ tva.qmd (§ calcul) ; registre (entrée 67/2016).
 - [ ] Bornes des cigarettes au 5/11/2026 (2026-12-16) : la loi 149/2026 ne touche pas le poste
       1/ب/3 (couche texte relue ; publié : bornes de 2025 en vigueur au 29/7/2026). Presse de novembre
       2026 (Shorouk, Muntada al-Mal, 3/11/2026) : deuxième hausse le 5/11/2026, mais chiffres faux
