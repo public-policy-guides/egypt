@@ -710,6 +710,11 @@
       inchangé (indécidable au JO). Art. 16 de 67/2016 relu sur image (JO p. 16) : ventes taxables et
       exonérées, 30 jours, personnes physiques sans activité, importateurs/exportateurs/agents sans seuil,
       al. 3-4 abrogés par 206/2020 → PUBLIÉ tva.qmd (§ calcul) ; registre (entrée 67/2016).
+      2026-12-16 (dernière passe, bornée) : DuckDuckGo (ar) : aucune décision du ministre ; communiqué ETA
+      du 13/4/2022 (eta.gov.eg/ar/news/altsjyl-aldryby-lmn-lm-tblgh-…) : 500 000 ; le « 250 000 » de 2026 est
+      rapporté par felukaa.com et lexcouncil.com au seuil de la FACTURE ÉLECTRONIQUE, pas à la TVA (aucun
+      texte vu). Piste close : indécidable sans le Waqai' ; rien à publier. Piste annexe éventuelle : seuil
+      de la facture électronique 2026 (décision de l'ETA ?) si le chapitre traite un jour la facturation.
 - [ ] Bornes des cigarettes au 5/11/2026 (2026-12-16) : la loi 149/2026 ne touche pas le poste
       1/ب/3 (couche texte relue ; publié : bornes de 2025 en vigueur au 29/7/2026). Presse de novembre
       2026 (Shorouk, Muntada al-Mal, 3/11/2026) : deuxième hausse le 5/11/2026, mais chiffres faux
@@ -808,4 +813,8 @@
       après 2016-2018 : INDÉCIDABLE (aucun texte officiel). Reste : JO de 290/1992 (Lexporta seul) ;
       décision 369/2022 (40 piastres de TVA, presse seule) ; circulaire douanière 47/2024 (125 piastres,
       assurance santé universelle) non lue.
+      → 2026-12-16 (dernière passe, DuckDuckGo) : 290/1992 toujours Lexporta seul (manshurat : 403 en
+      recherche) ; aucune décision du PM modifiant les cotisations des élèves après 2017 (presse : seule une
+      décision de l'Autorité de régulation financière, février 2026, sur le fonds d'assurance des élèves —
+      autre dispositif, non suivi). Pistes CLOSES (indécidables) ; ne rouvrir que sur un fac-similé.
 
