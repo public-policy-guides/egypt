@@ -12,3 +12,9 @@ nb_fichiers = 10
 # Langue de l'édition principale (lue par `ppg-render`) : guide anglophone, comme la Jordanie.
 [rendu]
 langue = "en"
+
+[publication]
+# Paramètres de `ppg-deploy install` (sans argument, il redonne le workflow du dépôt).
+optimiser = true
+# Version de Quarto du CI = celle du poste (golden capturé en local).
+quarto_version = "1.6.39"

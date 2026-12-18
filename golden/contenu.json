@@ -1,0 +1,178 @@
+{
+ "format": 2,
+ "n_pages": 9,
+ "pages": {
+  "_glossaire.html": {
+   "empreinte": "fa7496e28d027c261d217cdf146b05b35b5a45e1",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "08af9bf44761fe74c6387275381e3f791cb84a4e",
+   "figures": 0,
+   "mots_prose": 961,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Chapter 4 of the budget",
+    "Classes of total income",
+    "Co-payment",
+    "Comprehensive health insurance",
+    "Contribution wage",
+    "Final account (final account law)",
+    "Financial statement (البيان المالي)",
+    "Fiscal year",
+    "Personal exemption",
+    "Social security pension (ḍamān)",
+    "Supplementary pension",
+    "Table (VAT)",
+    "Takāful and Karāma",
+    "Tax reduction (2017-2020)",
+    "Zero-rate band"
+   ]
+  },
+  "budget.html": {
+   "empreinte": "210a8f079ec682344eb280af7704d98785b35bce",
+   "empreinte_cellules": "c5ddeff5629d26f36f094f9792c013a931c2aa5b",
+   "empreinte_titres": "72132ecb7e9bd8a824f8c4e78a7f0c8c62e8260e",
+   "figures": 0,
+   "mots_prose": 3510,
+   "n_cellules": 1310,
+   "titres": [
+    "Table of contents",
+    "1 The actual State budget",
+    "1.1 Overview",
+    "1.2 Revenue and expenditure, 2008/09-2024/25",
+    "1.3 In constant 2024/25 pounds",
+    "1.4 As a share of GDP",
+    "1.5 The structure of expenditure",
+    "1.6 Taxes by type, 2008/09-2024/25",
+    "1.7 Notes on the sources"
+   ]
+  },
+  "comment-constitue.html": {
+   "empreinte": "507fb8065ef2adaeefcc36f6f0c8e924f4a25ef0",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4ab6b99a36f39803a2ba9e81c52874ff99fbbf45",
+   "figures": 0,
+   "mots_prose": 281,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "How this guide is compiled",
+    "The sources",
+    "Reading the documents",
+    "The statistical series",
+    "The fiscal year",
+    "References"
+   ]
+  },
+  "cotisations.html": {
+   "empreinte": "b1538d4b784cba7e2b09c1dd277066dfa463da5c",
+   "empreinte_cellules": "89efbb0d778933ed5f4375363444f719f8b02cba",
+   "empreinte_titres": "0d588c0e4ea6d2ea09f81f0c1d7237d33f7656ff",
+   "figures": 0,
+   "mots_prose": 3513,
+   "n_cellules": 162,
+   "titres": [
+    "Table of contents",
+    "6 Social contributions",
+    "6.1 Overview",
+    "6.2 The contribution wage",
+    "6.3 The rates by risk",
+    "6.4 The financing by the Treasury",
+    "6.5 Comprehensive health insurance",
+    "6.6 Health insurance of students and young children"
+   ]
+  },
+  "impot-revenu.html": {
+   "empreinte": "44fb9a10095eacb527db3a9dea13f55b8d79c3e5",
+   "empreinte_cellules": "8498b4cf49b98bdc4e773b5c845173cbe07e1d7c",
+   "empreinte_titres": "68dceb6796ffea9ec3511cf92f4be6fe3de52d45",
+   "figures": 1,
+   "mots_prose": 11176,
+   "n_cellules": 469,
+   "titres": [
+    "Table of contents",
+    "4 Personal income tax",
+    "4.1 Overview",
+    "4.2 Revenue",
+    "4.3 How the tax is computed",
+    "4.4 The reforms of the schedule",
+    "4.4.1 2005-2016: three rates, then a fourth for high incomes",
+    "4.4.2 July 2017: a tax reduction that falls with income",
+    "4.4.3 July 2020: classes of total income",
+    "4.4.4 2023-2024: a 27.5 % rate and higher thresholds",
+    "4.5 The law in force",
+    "4.6 Firms with a turnover up to 20 million EGP",
+    "4.7 Provisions outside the schedule amended in 2026"
+   ]
+  },
+  "index.html": {
+   "empreinte": "9c6d0955d1e694271117bcb0464050f7c339f6e8",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "cda24c65649c10c23e7e9a4d166a600b4f870539",
+   "figures": 0,
+   "mots_prose": 253,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Public Policy Guide — Egypt",
+    "Public Policy Guide — Egypt",
+    "What this guide covers",
+    "Scope",
+    "Further reading"
+   ]
+  },
+  "subventions.html": {
+   "empreinte": "c3c36588542ff182c3381c2688c440ffe0d447a6",
+   "empreinte_cellules": "562f6b738cb8ef677086821f74fb26d77362bfb5",
+   "empreinte_titres": "34ce612c09ce8ffba859a2427d5322cc0d6c2dca",
+   "figures": 1,
+   "mots_prose": 2906,
+   "n_cellules": 749,
+   "titres": [
+    "Table of contents",
+    "2 Subsidies, grants and social benefits",
+    "2.1 Overview",
+    "2.2 Composition, 2011/12-2024/25",
+    "2.3 In constant 2024/25 pounds",
+    "2.4 As a share of GDP",
+    "2.5 What the table does not say"
+   ]
+  },
+  "takaful-karama.html": {
+   "empreinte": "a4fc0f63c79a20eea1144a3e1955c8a600ec727f",
+   "empreinte_cellules": "510d070eb3c1ec4f5663488bea737626c0caf828",
+   "empreinte_titres": "a37d3da1ac70412d0ccb3c7567fe2205e464998e",
+   "figures": 0,
+   "mots_prose": 1419,
+   "n_cellules": 301,
+   "titres": [
+    "Table of contents",
+    "3 Cash transfers: Takāful and Karāma",
+    "3.1 Overview",
+    "3.2 The amounts",
+    "3.3 The 2025 social security law",
+    "3.4 Appropriations and households covered",
+    "3.5 Actual payments"
+   ]
+  },
+  "tva.html": {
+   "empreinte": "f5d1e5194fe5d370726d2284f7a1deb2f1ba4f1b",
+   "empreinte_cellules": "499c369dcd5de3c2d9981feec7674f65047ab49b",
+   "empreinte_titres": "ea11d3b941fff4ae3a69791f619c3e02f0567f90",
+   "figures": 1,
+   "mots_prose": 9648,
+   "n_cellules": 335,
+   "titres": [
+    "Table of contents",
+    "5 Value added tax",
+    "5.1 Overview",
+    "5.2 Revenue",
+    "5.3 How the tax is computed",
+    "5.4 The rates",
+    "5.5 The table: tobacco and other goods",
+    "5.6 The law on 29 July 2026"
+   ]
+  }
+ }
+}
