@@ -19,12 +19,14 @@ sert plus que pour un exercice absent de toutes les éditions du بيان (aucun
 """
 
 import csv
+import os
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
+SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
 SORTIE = RACINE / "data" / "series" / "budget-realise.csv"
-BAYAN = RACINE.parent.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
-MENSUEL = RACINE.parent.parent / "sources-mena" / "sources" / "series" / "egypte-budget-realise-rapport-mensuel.csv"
+BAYAN = SOURCES / "mena" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
+MENSUEL = SOURCES / "mena" / "sources" / "series" / "egypte-budget-realise-rapport-mensuel.csv"
 # poste du بيان → poste de la série
 POSTES_BAYAN = {"recettes_totales": "recettes", "recettes_fiscales": "impots",
                 "depenses_totales": "depenses"}

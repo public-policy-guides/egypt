@@ -4,7 +4,7 @@ socles = ["../../socle-socio-fiscal"]
 ecartes = []
 
 [session]
-voisins = ["../../socle-socio-fiscal", "../../sources-mena"]
+voisins = ["../../socle-socio-fiscal", "${POLICY_GUIDES_SOURCES}/mena"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
