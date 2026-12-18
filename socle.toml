@@ -1,4 +1,4 @@
-# Déclaration des socles suivis par ce dépôt (lue par `socle-agents --configurer`).
+# Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
 [agents]
 socles = ["../../socle-socio-fiscal"]
 ecartes = []
@@ -9,6 +9,6 @@ relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
 
-# Langue de l'édition principale (lue par `socle-rendre`) : guide anglophone, comme la Jordanie.
+# Langue de l'édition principale (lue par `ppg-render`) : guide anglophone, comme la Jordanie.
 [rendu]
 langue = "en"

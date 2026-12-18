@@ -5,7 +5,7 @@
 
 ## Publication
 
-- [ ] Socle (2026-12-16) : `socle-check-jargon` sans argument contrôle 0 fichier ; passer `site/*.qmd` en attendant. À signaler au développeur du socle.
+- [ ] Socle (2026-12-16) : `ppg-check-jargon` sans argument contrôle 0 fichier ; passer `site/*.qmd` en attendant. À signaler au développeur du socle.
 - [x] 2026-12-08 : dépôt GitHub public `benjello/reperes-socio-fiscaux-egypte`, commit 1b37b0c,
       Pages « workflow », clé « CI repère Égypte (lecture) » (id 172491428) sur `socle-socio-fiscal`,
       secret `SOCLE_DEPLOY_KEY` ; action verte, https://benjello.github.io/reperes-socio-fiscaux-egypte/
@@ -20,18 +20,18 @@
       de fichiers et ancres `#g-…` inchangés ; nombres à l'anglaise (1,234.5) dans le texte et les
       tableaux (`series_eg.fmt`, `to_markdown(disable_numparse=True)`) ; libellés de `series_eg.py`
       et notices de `scripts/references.py` en anglais ; `glossaire.yml` : blocs `en:` (fr gardés) ;
-      rendu `socle-rendre --lang en` (AGENTS, README, `.github/workflows/pages.yml`). Contrôle :
+      rendu `ppg-render --lang en` (AGENTS, README, `.github/workflows/pages.yml`). Contrôle :
       cellules des tableaux et nombres du texte identiques avant/après (normalisation des formats).
 - [x] 2026-12-09 : langue de rendu au socle (choix : la langue décide, pas de couche régionale
       MENA, trop peu de fiscalité commune) : `precis-en.csl` empaquetée et `en` dans
-      `CSL_PAR_LANGUE` ; `[rendu] langue = "en"` dans `socle.toml`, lu par `socle-rendre` ;
+      `CSL_PAR_LANGUE` ; `[rendu] langue = "en"` dans `socle.toml`, lu par `ppg-render` ;
       `site/precis.csl` retiré ; `socle.chiffres_arabes` (٠-٩ → 0-9). Socle non commité : le
       `pyproject.toml` pointe vers `../../socle-socio-fiscal` (path) — revenir au git après push.
 - [ ] À remonter au socle (traduction anglaise) : `glossaire.rendre_qmd` écrit en dur « Glossaire »,
       « Synonymes : », « Voir aussi : » (restent en français dans l'annexe ; glossaire.py en cours
       de modification par une autre session le 2026-12-09) ;
-      `socle-check-jargon` n'a aucun motif anglais (contrôle vide en `--langue en`) ;
-      `socle-verifier-liens` plante sur un `references.json` en liste (`'list' object has no
+      `ppg-check-jargon` n'a aucun motif anglais (contrôle vide en `--langue en`) ;
+      `ppg-check-links` plante sur un `references.json` en liste (`'list' object has no
       attribute 'get'`).
 - [ ] Relecture humaine de la traduction : termes à valider — *final account law* (loi de
       règlement), *financial statement* (البيان المالي), *ration goods*, *National Organization for
@@ -383,8 +383,8 @@
 - [x] 2026-12-10 : plan `docs/notes/impots-cotisations-plan.md` ; `textes.qmd` remplacé par trois
       chapitres anglais (*Personal income tax*, *Value added tax*, *Social contributions*) ;
       `scripts/references.py` : 21 références ajoutées (lois modificatives, règlement 2437/2021,
-      loi 2/2018, communiqués NOSI) ; `socle-rendre` sans référence ni renvoi manquant ;
-      `socle-check-jargon` et `socle-check-modele` propres. Index mis à jour.
+      loi 2/2018, communiqués NOSI) ; `ppg-render` sans référence ni renvoi manquant ;
+      `ppg-check-jargon` et `ppg-check-model` propres. Index mis à jour.
 - [x] 2026-12-10 : loi IR 30/2023 lue sur la version électronique officielle du JO (ETA,
       `jo-loi-30-2023-ir-ar.pdf`, filigrane « صورة إلكترونية ») : barème, classes, art. 13/1
       (15 000) confirmés p. 6-7 ; registre passé à `verifie` ; barème publié.
@@ -435,7 +435,7 @@
 - [ ] Impôts : (TVA, douanes et autres impôts de l'édition 2025/26 : transcrits depuis l'image
       dans sources-mena, versés le 2026-12-11) ; lois de règlement 2011/12-2014/15 pour recouper
       les totaux (aujourd'hui recoupés par le tableau d'évolution de l'édition 2017/18).
-- [ ] Socle : `socle-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
+- [ ] Socle : `ppg-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
       `site/*.qmd`) — à corriger dans le socle.
 - [ ] Monnaie constante (r. 8-9) : bornes de cotisation et montants fixes du tabac — il faut un
       indice des prix calendaire (l'instantané n'a que des moyennes d'exercice, jusqu'à 2024/25).
@@ -778,7 +778,7 @@
       استدراك (JO n° 38 تابع du 20/9/2018 ; lu seulement sur Lexporta) ; confirmer au JO qu'aucune
       autre loi ne modifie 2/2018 (seule source : consolidation alhasswalawfirm) ;
       arrêtés du ministre des Finances pris en application (art. 3, 60 jours).
-- [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `socle-engendrer`).
+- [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `ppg-generate`).
 - [ ] Lacunes documentaires : (décret-loi 96/2015 trouvé et lu le 2026-12-16) ; JO
       d'origine de la loi 11/1991 (celui de 91/2005 trouvé le 2026-12-10) ; fin de l'impôt temporaire de 44/2014.
 - [x] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) — faits le

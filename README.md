@@ -63,8 +63,8 @@ Provenance des séries (produites dans `sources-mena`) :
 ```bash
 uv sync --extra site
 uv run python scripts/budget_realise.py   # si les valeurs changent
-uv run socle-rendre --racine . --site site --lang en   # site en anglais (glossaire : blocs en:)
+uv run ppg-render --root . --site site --lang en   # site en anglais (glossaire : blocs en:)
 ```
 
-Déploiement : GitHub Pages par `.github/workflows/pages.yml` (`socle-deployer`), cache `_freeze`
+Déploiement : GitHub Pages par `.github/workflows/pages.yml` (`ppg-deploy`), cache `_freeze`
 versionné ; secret `SOCLE_DEPLOY_KEY` (clé de lecture du socle).

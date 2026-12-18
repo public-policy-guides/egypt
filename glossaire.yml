@@ -1,4 +1,4 @@
-# Glossaire du dépôt (bloc en: pour le site anglais, fr: gardé pour mémoire). Validé et rendu par socle.glossaire (socle-rendre).
+# Glossaire du dépôt (bloc en: pour le site anglais, fr: gardé pour mémoire). Validé et rendu par socle.glossaire (ppg-render).
 # Chaque entrée : id (slug -> ancre #g-<id>), acronyme, statut, references, voir_aussi,
 # fr{…} et en{terme, definition, synonymes} ; rendu avec --lang en. Définitions reprises des pages, avec leurs sources.
 
