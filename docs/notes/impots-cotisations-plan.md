@@ -2,7 +2,7 @@
 
 Modèle : `../jordan/site/en/income-tax/_income_tax.qmd`. Conventions :
 `../../socle-socio-fiscal/docs/conventions/rediger-un-chapitre-court.md` (règle 16, plan type).
-Faits : registre `../../sources-mena/sources/registre.yml`, section egypte (entrées citées par chapitre).
+Faits : registre `${POLICY_GUIDES_SOURCES}/mena/sources/registre.yml`, section egypte (entrées citées par chapitre).
 Voie retenue : rédaction directe en `.qmd` (pas de plan YAML `socle.squelette`), tableaux écrits à la
 main — trois chapitres courts, aucune série nouvelle.
 

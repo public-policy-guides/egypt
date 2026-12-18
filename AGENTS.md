@@ -8,7 +8,7 @@ Repères socio-fiscaux de l'Égypte, sur le socle `socle-socio-fiscal`. Conventi
   rédigées en anglais, nombres à l'anglaise (1,234.5), glossaire lu dans les blocs `en:` de
   `glossaire.yml`, style de citation local `site/precis-en.csl`. Noms de fichiers et ancres
   `#g-…` inchangés (liens publiés). Commentaires `<!-- TODO -->` en français.
-- **Sources** : registre et corpus dans `../../sources-mena` (`sources/registre.yml`, `corpus/egypte/`).
+- **Sources** : registre et corpus dans `${POLICY_GUIDES_SOURCES}/mena` (`sources/registre.yml`, `corpus/egypte/`).
   Une valeur n'entre dans une page que si elle est `verifie` au registre ; un texte lu seulement
   sur reproduction est dit tel ; aucun barème publié sans la *Gazette*.
 - **Séries** : instantanés dans `data/series/`, recopiés de `sources-mena/sources/series/` ; la
