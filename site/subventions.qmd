@@ -262,39 +262,6 @@ Markdown(t.to_markdown(disable_numparse=True))
 
 *Source*: as for @fig-chapitre4.
 
-## In constant 2024/25 pounds
-
-Expressed in 2024/25 pounds (indices back-cast before 2015/16: see the note to
-@tbl-chapitre4-constants), Chapter 4 does not quadruple: it peaks at 1,138 billion in 2013/14,
-falls to 519 billion in 2019/20 and stands at 645 billion in 2024/25, 27 % less than in 2011/12
-(880 billion). The decline comes from **petroleum products** (658 billion in 2012/13, 41 in
-2020/21, 156 in 2024/25). **Ration goods** remain between 157 and 219 billion throughout the
-period (165 in 2024/25). **Contributions to pension funds** rise from 36 to 240 billion (2021/22)
-then return to 143 billion; **social assistance** triples (from 15 to 44 billion).
-
-::: {.column-page-right}
-```{python}
-#| label: tbl-chapitre4-constants
-#| tbl-cap: "Actual Chapter 4 by group of items, 2011/12-2024/25 (billion 2024/25 EGP, computed values)"
-fc = s.en_constants(fam, "index")
-ch = s.exercices_chaines()
-fc.index = [f"{e} (a)" if e in ch else e for e in fc.index]
-t = fc.T.map(lambda x: s.fmt(x, 1))
-Markdown(t.to_markdown(disable_numparse=True))
-```
-:::
-
-*Source*: @tbl-chapitre4, deflated by the CAPMAS urban consumer price index as a fiscal-year
-average (base 2018/19 = 100) [@capmas-ipc-2019-12; @capmas-ipc-2020-07; @capmas-ipc-2025-12].
-**Computed values**: current amount × 2024/25 index / index of the fiscal year. (a) CAPMAS does
-not publish a fiscal-year index on base 2018/19 before 2015/16: for 2011/12 to 2014/15, the
-fiscal-year indices it published on base January 2010 = 100 (bulletin of July 2016, annex 4/4)
-are linked to base 2018/19 in 2015/16, the year published in both bases (173.5 and 58.8)
-[@capmas-ipc-2016-07]. In each base, published indices and published fiscal-year inflation rates
-agree to within 0.15 point. The bulletin of June 2015 prints 160.8 (13.4 %) for 2014/15: that is
-the average of January-June 2015 only; the average of its twelve monthly indices, July 2014 to
-June 2015, gives 157.4 (11.0 %), the value of the July 2016 bulletin [@capmas-ipc-2015-06]. *How to read*: the 150 billion current EGP of 2011/12 are worth 880 billion 2024/25 EGP.
-
 ## As a share of GDP
 
 Chapter 4 represents 9 % of GDP in 2011/12 and nearly 11 % in 2012/13-2013/14, then falls to

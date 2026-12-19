@@ -30,22 +30,21 @@
    ]
   },
   "budget.html": {
-   "empreinte": "210a8f079ec682344eb280af7704d98785b35bce",
-   "empreinte_cellules": "c5ddeff5629d26f36f094f9792c013a931c2aa5b",
-   "empreinte_titres": "72132ecb7e9bd8a824f8c4e78a7f0c8c62e8260e",
+   "empreinte": "7c9eda2f6c8c069f85a7abfb58bcf19a4ebe6c31",
+   "empreinte_cellules": "ac3dc296cc3075804dc86a640406d47429270597",
+   "empreinte_titres": "8ac638e01f52bb60c98bd72baded3b13534a254a",
    "figures": 0,
-   "mots_prose": 3510,
-   "n_cellules": 1310,
+   "mots_prose": 3050,
+   "n_cellules": 987,
    "titres": [
     "Table of contents",
     "1 The actual State budget",
     "1.1 Overview",
     "1.2 Revenue and expenditure, 2008/09-2024/25",
-    "1.3 In constant 2024/25 pounds",
-    "1.4 As a share of GDP",
-    "1.5 The structure of expenditure",
-    "1.6 Taxes by type, 2008/09-2024/25",
-    "1.7 Notes on the sources"
+    "1.3 As a share of GDP",
+    "1.4 The structure of expenditure",
+    "1.5 Taxes by type, 2008/09-2024/25",
+    "1.6 Notes on the sources"
    ]
   },
   "comment-constitue.html": {
@@ -123,20 +122,19 @@
    ]
   },
   "subventions.html": {
-   "empreinte": "c3c36588542ff182c3381c2688c440ffe0d447a6",
-   "empreinte_cellules": "562f6b738cb8ef677086821f74fb26d77362bfb5",
-   "empreinte_titres": "34ce612c09ce8ffba859a2427d5322cc0d6c2dca",
+   "empreinte": "ddad11c5d745287d374f56ec709d789a97728aca",
+   "empreinte_cellules": "e6b977f4d7557ceffe3495e1d774835e14c707bb",
+   "empreinte_titres": "6df7a8de21334504f7dc7d3346a9f1f2ca0509a8",
    "figures": 1,
-   "mots_prose": 2906,
-   "n_cellules": 749,
+   "mots_prose": 2624,
+   "n_cellules": 585,
    "titres": [
     "Table of contents",
     "2 Subsidies, grants and social benefits",
     "2.1 Overview",
     "2.2 Composition, 2011/12-2024/25",
-    "2.3 In constant 2024/25 pounds",
-    "2.4 As a share of GDP",
-    "2.5 What the table does not say"
+    "2.3 As a share of GDP",
+    "2.4 What the table does not say"
    ]
   },
   "takaful-karama.html": {
