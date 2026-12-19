@@ -336,6 +336,10 @@
       déc. 2023-fév. 2024, juil.-sept. 2024, fin mars 2026 ; 371 pages TashTxt de mars-mai et
       juil.-sept. 2026) : aucune décision tarifaire du ministre (registre sources-mena, « Constat du
       2026-12-11 »). Pistes automatiques épuisées : il faut le navigateur de l'humain ou Brave.
+      2026-12-16 : circulaires d'EgyptERA (كتب دورية) 2024 et 2026 relevées par `web.py liens` : titres
+      (raccordement, licences, incitations, comptage net), aucune grille ni décision tarifaire ;
+      fichiers scannés sans couche texte. Menu « القرار الوزاري للتعريفة » : 207/2023 et 100/2020 seulement
+      (déjà publiés). Piste close.
       **Lacune (2026-12-11)** : navigateur de l'humain indisponible ; 342/2023 et 146/2024 et les
       grilles 2026 restent non lues en texte officiel.
 - [ ] Décomposition de la ligne « contributions aux caisses de retraite » vs versement de
