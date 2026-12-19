@@ -1,0 +1,76 @@
+// ppg-optimize v1 : glossaire des infobulles, externalisé (un téléchargement, mis en cache).
+// Le JSON entre les bornes est identique, octet pour octet, au bloc inline retiré des pages.
+// >>> glossaire-json
+const SOCLE_GLOSSAIRE =
+{
+  "exercice-budgetaire": {
+    "terme": "Fiscal year",
+    "definition": "Period covered by the Egyptian State budget: from 1 July to 30 June. \"2024/25\" denotes the fiscal year opened on 1 July 2024 and closed on 30 June 2025."
+  },
+  "compte-definitif": {
+    "terme": "Final account (final account law)",
+    "definition": "Actual budget of a fiscal year (\"ختامي\"), approved by a law published in the Gazette (الجريدة الرسمية). Its articles 1 to 4 and its overall table (\"الصورة الإجمالية\") give actual revenue and expenditure by main aggregate and by chapter."
+  },
+  "expose-financier": {
+    "terme": "Financial statement (البيان المالي)",
+    "definition": "Ministry of Finance document attached to each draft budget. It gives the detail of items, including those of Chapter 4, with three years of actuals, and the amounts of social benefits (section \"مخصصات الأمان الاجتماعي\")."
+  },
+  "chapitre-4": {
+    "terme": "Chapter 4 of the budget",
+    "definition": "Chapter of Egyptian State expenditure devoted to subsidies, grants and social benefits (الباب الرابع: \"الدعم والمنح والمزايا الاجتماعية\"): ration goods, petroleum products, electricity, State contributions to pension funds, the social security pension and the Takāful and Karāma programme, among others."
+  },
+  "takaful-karama": {
+    "terme": "Takāful and Karāma",
+    "definition": "Cash transfer programme created by decision No. 540 of 2015 and written into Law No. 12 of 2025 on social security. Takāful (\"solidarity\") is a monthly transfer to poor households with children, made conditional by the 2025 law on schooling and health requirements; Karāma (\"dignity\") is an individual allowance, without behavioural conditions, for persons aged 65 and over, persons with disabilities and other vulnerable categories."
+  },
+  "pension-securite-sociale": {
+    "terme": "Social security pension (ḍamān)",
+    "definition": "Assistance pension (معاش الضمان الاجتماعي) paid to poor households, last under Law No. 137 of 2010. The Takāful and Karāma programme gradually replaces it; Law No. 12 of 2025 repeals the 2010 law and merges the two schemes."
+  },
+  "exoneration-personnelle": {
+    "terme": "Personal exemption",
+    "definition": "Annual amount deducted from the net income of wage earners before the income tax schedule applies (art. 13, para. 1 of Law No. 91 of 2005): 4,000 EGP in 2005, 9,000 EGP from 8 May 2020."
+  },
+  "tranche-taux-zero": {
+    "terme": "Zero-rate band",
+    "definition": "First bracket of the income tax schedule (art. 8 of Law No. 91 of 2005), taxed at 0 %: 5,000 EGP from 2005 to 2015, 7,200 EGP in 2017, 15,000 EGP in 2020, 30,000 EGP in October 2023, 40,000 EGP in March 2024."
+  },
+  "reduction-impot": {
+    "terme": "Tax reduction (2017-2020)",
+    "definition": "Reduction of the income tax created by Law No. 82 of 2017, whose rate depends on the highest bracket the income reaches: 80 %, 40 % or 5 % of the tax (85 %, 45 %, 7.5 % in 2018), none in the top bracket. Replaced in 2020 by the classes of total income."
+  },
+  "classes-revenu": {
+    "terme": "Classes of total income",
+    "definition": "Schedule by classes of total annual net income, created by Law No. 26 of 2020: above 600,000 EGP, each class of 100,000 EGP loses one more bracket of the schedule, and the income is taxed from the first pound at the rate of the first bracket kept."
+  },
+  "tableau-tva": {
+    "terme": "Table (VAT)",
+    "definition": "Table annexed to VAT Law No. 67 of 2016: goods and services listed in it (tobacco, petroleum products, among others) are taxed at the rates of that table, ad valorem or as specific amounts, not at the general rate. The financial statement publishes its revenue separately (\"table tax\")."
+  },
+  "salaire-cotisation": {
+    "terme": "Contribution wage",
+    "definition": "Base of contributions under Law No. 148 of 2019: the monthly wage of the insured person within a floor and a ceiling (1,000 and 7,000 EGP on 1 January 2020, raised by 15 % each 1 January for seven years, then according to inflation)."
+  },
+  "pension-complementaire": {
+    "terme": "Supplementary pension",
+    "definition": "Voluntary scheme (المعاش الإضافى) open, on request and before old age, to an employee whose wage exceeds the maximum contribution wage. The employee alone pays 10 % of the part of the wage above the maximum, and this part counts only up to the maximum itself; the contributions go to a personal account (regulations 2437/2021, art. 59 and 132-133; Law No. 148 of 2019, art. 38)."
+  },
+  "assurance-sante-globale": {
+    "terme": "Comprehensive health insurance",
+    "definition": "Health insurance compulsory for all citizens living in Egypt (التأمين الصحي الشامل), created by Law No. 2 of 2018, in force since July 2018 and extended governorate by governorate in six phases (table 5). It is funded by contributions on wages, incomes and pensions, a contribution of 0.25 % of firms' turnover, levies on tobacco, and the Treasury's payment for persons unable to pay."
+  },
+  "ticket-moderateur": {
+    "terme": "Co-payment",
+    "definition": "Share of the cost of some services paid by the person insured under the comprehensive health insurance (Law No. 2 of 2018, table 3): 100 EGP for a home visit; 10 % of the price of medicines, up to 1,000 EGP (15 % from the tenth year of application); 10 % of imaging and laboratory tests, up to 750 EGP per case; 5 % of a hospital stay, up to 300 EGP each time. Chronic diseases and tumours are exempt."
+  }
+}
+;
+// <<< glossaire-json
+(function () {
+  if (document.getElementById("glossaire-infobulles")) return;
+  const bloc = document.createElement("script");
+  bloc.type = "application/json";
+  bloc.id = "glossaire-infobulles";
+  bloc.textContent = JSON.stringify(SOCLE_GLOSSAIRE);
+  document.head.appendChild(bloc);
+})();
