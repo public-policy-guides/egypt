@@ -41,7 +41,7 @@ les sources sont inventoriées et capturées dans le dépôt `sources-mena` (reg
 
 | Élément | Rôle |
 |---|---|
-| `site/` | volume Quarto (pages `.qmd`, `references.json`, `series_eg.py` pour lire les séries) |
+| `site/` | `en/<slug>/` : un volume Quarto par dispositif (`index.qmd` + chapitre `_*.qmd`, `_quarto.yml` engendré) ; `en/about.qmd` ; `references.json` et `series_eg.py` (lecture des séries) communs |
 | `data/series/` | instantanés versionnés des séries (le rendu ne lit jamais la source vive) |
 | `scripts/budget_realise.py` | grandes masses réalisées, sommes contrôlées → `data/series/budget-realise.csv` |
 | `scripts/references.py` | écrit `site/references.json` |
@@ -63,8 +63,12 @@ Provenance des séries (produites dans `sources-mena`) :
 ```bash
 uv sync --extra site
 uv run python scripts/budget_realise.py   # si les valeurs changent
-uv run ppg-render --root . --site site --lang en   # site en anglais (glossaire : blocs en:)
+uv run ppg-structure --manifest structure-en.yml --root site   # _quarto.yml des volumes + accueil
+uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize
+uv run ppg-verify-all --manifest structure-en.yml --root site --output site/_site --golden golden/contenu.json --no-render
 ```
 
-Déploiement : GitHub Pages par `.github/workflows/pages.yml` (`ppg-deploy`), cache `_freeze`
-versionné ; secret `SOCLE_DEPLOY_KEY` (clé de lecture du socle).
+Site multi-book (manifeste `structure-en.yml`, depuis le 20/12/2026) : un volume par dispositif sous
+`site/en/<slug>/`, accueil et fil d'Ariane engendrés ; les anciennes adresses du site mono-site
+redirigent (`redirections:` du manifeste). Déploiement : GitHub Pages par `.github/workflows/pages.yml`
+(`ppg-deploy install --manifest structure-en.yml`), cache `_freeze` non versionné ; secret `SOCLE_DEPLOY_KEY` (clé de lecture du socle).

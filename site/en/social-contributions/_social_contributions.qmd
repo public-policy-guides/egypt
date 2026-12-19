@@ -1,0 +1,364 @@
+# Social contributions {#sec-social-contributions}
+
+::: {.callout-note appearance="simple"}
+## Sources and dating
+
+Social Insurance and Pensions Law No. 148 of 2019 [@loi148-2019] and its implementing regulations
+(Prime Minister's decree No. 2437 of 2021) [@dec2437-2021]; Comprehensive Health Insurance Law
+No. 2 of 2018 [@loi2-2018]; health insurance of students and young children: Law No. 99 of 1992
+[@loi99-1992], Decree-law No. 86 of 2012 [@dl86-2012] and Law No. 3 of 2017 [@loi3-2017]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
+wage limits after 2020: annual notices of the National Organization for Social Insurance
+[@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Law No. 8 of 2024 [@loi8-2024] is read
+in a retyped copy with the pagination of the *Gazette*; no image of the *Gazette* was found. Rates in % of the contribution wage; amounts in current
+Egyptian pounds (EGP) per month.
+:::
+
+This chapter covers the contributions levied on wages and other incomes to finance social
+insurance — pensions, end-of-service gratuity, work injury, sickness and unemployment — and the
+[*comprehensive health insurance*](#g-assurance-sante-globale). Law No. 148 of 2019, in force since 1 January 2020, sets the
+rates of social insurance (art. 19, 36, 46, 70 and 86); its regulations set the limits of the
+wage on which they are levied (art. 53). Law No. 2 of 2018 sets the contributions to the new
+health insurance, introduced governorate by governorate (art. 40).
+
+## Overview {#sec-sc-overview}
+
+An employee and their employer pay together 21 % of the contribution wage for old-age,
+disability and death insurance, plus smaller contributions for the other risks. The wage on which
+they are levied lies between a floor and a ceiling, 2,700 and 16,700 EGP a month in 2026. Two
+laws have rebuilt the system since 2018 (@tbl-sc-breaks).
+
+| Date and text | Before → after | What it creates |
+|:--------------|:---------------|:----------------|
+| [July 2018](#r-sc-2018), Law No. 2 of 2018 | Health insurance under the social insurance laws → a comprehensive health insurance, extended governorate by governorate | Contributions of employees (1 %, more for dependants), employers (4 %), the self-employed (5 %) and pensioners (2 %); a contribution of 0.25 % of firms' turnover; levies on tobacco |
+| [1 January 2020](#r-sc-2020), Law No. 148 of 2019 | Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980 → one law | Old-age contribution of 21 % rising by one point every seven years up to 26 %; contribution wage between a floor and a ceiling raised each year; an annual payment of the Treasury for fifty years |
+
+: The two breaks of social contributions, 2018-2020 {#tbl-sc-breaks}
+
+- **The old-age contribution is set to rise**: 21 % of the wage in 2020, one more point every
+  seven years, shared equally between employer and employee, up to 26 % (art. 19).
+- **The limits of the contribution wage rise by 15 % a year** from 1,000 and 7,000 EGP a month in
+  2020, for seven years, then with inflation (regulations, art. 53).
+- **The Treasury pays the Authority a fixed annuity**, 160.5 billion EGP in the first year,
+  increased by 5.7 % a year for fifty years (art. 111).
+
+<!-- TODO (donnees) : recettes de cotisations de l'Autorité (الهيئة القومية للتأمين الاجتماعي) et
+de l'assurance santé universelle — comptes hors du champ du volume (budget de l'État), à
+réunir. -->
+
+The chapter sets out the contribution wage (@sec-sc-wage), the rates by risk (@sec-sc-rates),
+the financing by the Treasury (@sec-sc-treasury), the health insurance contributions
+(@sec-sc-uhi) and the former health insurance of students and young children (@sec-sc-students).
+
+## The contribution wage {#sec-sc-wage}
+
+Contributions are levied on the [*contribution wage*](#g-salaire-cotisation) (أجر الاشتراك), the monthly wage of the
+insured person within a floor $w_{\min}$ and a ceiling $w_{\max}$. For a monthly wage $w$ and a
+rate $\tau$, the contribution is
+$$C = \tau \cdot \min\bigl(\max(w,\ w_{\min}),\ w_{\max}\bigr).$$
+Art. 53 of the regulations sets $w_{\min} = 1{,}000$ EGP and $w_{\max} = 7{,}000$ EGP on 1 January
+2020, raised by 15 % each 1 January for seven years, then according to inflation, and rounded to
+the hundred pounds. The Authority publishes the limits each year (@tbl-sc-limits).
+
+| 1 January | Floor (EGP per month) | Ceiling (EGP per month) |
+|:---------:|------:|-------:|
+| 2020 | 1,000 | 7,000 |
+| 2021 | 1,200 | 8,100 |
+| 2022 | 1,400 | 9,400 |
+| 2023 | 1,700 | 10,900 |
+| 2024 | 2,000 | 12,600 |
+| 2025 | 2,300 | 14,500 |
+| 2026 | 2,700 | 16,700 |
+
+: Limits of the monthly contribution wage, 2020-2026 {#tbl-sc-limits}
+
+Source: 2020, regulations of Law No. 148 of 2019, art. 53 [@dec2437-2021]; 2021-2026, notices of
+the National Organization for Social Insurance [@nosi-bornes-2022; @nosi-bornes-2024;
+@nosi-bornes-2026]. Each year's limits equal those of the previous year raised by 15 % and
+rounded up to the hundred pounds.
+
+For a wage of 20,000 EGP a month in 2026, the old-age contribution is levied on the ceiling:
+$C = 21\,\% \times 16{,}700 = 3{,}507$ EGP, of which 2,004 EGP by the employer (12 %) and
+1,503 EGP by the employee (9 %).
+
+<!-- TODO (redacteur) : bornes en monnaie constante (indice des prix calendaire à réunir) ;
+bornes de 2021-2026 à lire dans un texte publié (arrêté ou JO), les communiqués étant de la
+doctrine administrative. -->
+
+## The rates by risk {#sec-sc-rates}
+
+For employees (first category of art. 2), Law No. 148 of 2019 sets the following rates, levied on
+the contribution wage.
+
+| Risk | Employer | Employee | Article |
+|:-----|-------:|-------:|:-------:|
+| Old age, disability and death | 12 % | 9 % | 19 |
+| End-of-service gratuity | 1 % | 1 % | 36 |
+| Work injury: medical care (employees outside the comprehensive health insurance) | 1 % | – | 46 |
+| Work injury: cash benefits | 0.5 % to 1 % | – | 46 |
+| Sickness: medical care (outside the comprehensive health insurance) | 3 % or 3.25 % | 1 % | 70 |
+| Unemployment | 1 % | – | 86 |
+
+: Social insurance contribution rates for employees, from 1 January 2020 {#tbl-sc-rates}
+
+Source: Law No. 148 of 2019 [@loi148-2019]; implementing regulations, art. 57-60
+[@dec2437-2021]. The work injury rate for cash benefits rises from 0.5 % up to 1 % according to
+the degree of risk of the activity of the firm. The implementing regulations repeat this rule
+but publish no scale of risk classes (art. 60). The rate is halved for the State administration,
+public bodies, the public sector and the public business sector, which pay the wage compensation
+and travel costs themselves. It is also halved for other employers whom the head of the Authority
+allows to do the same, for one year, renewable. The sickness rate of the employer is 3 % or
+3.25 % according to the category of employee. Where the comprehensive health insurance
+applies, its own contributions replace the medical care contributions (@sec-sc-uhi). The
+gratuity contributions are paid into a personal account of the insured person.
+
+The old-age rate rises by one point every seven years from 1 January 2020, half for the employer
+and half for the employee, up to 26 % (art. 19 of the law, art. 57 of the regulations). For
+irregular workers, the rise is shared between the Treasury and the insured person, within the
+annual payment of the Treasury. Self-employed persons and employers (second category) and
+Egyptian workers abroad (third category) pay 21 % of the income they choose from a schedule
+annexed to the regulations. For irregular workers (fourth category), the contribution is 9 % of
+the minimum contribution wage, and the Treasury adds 12 %.
+
+An employee whose wage exceeds the maximum contribution wage may join a [*supplementary pension*](#g-pension-complementaire)
+(المعاش الإضافى), on request, before reaching old age. The employee alone pays 10 % of the part
+of the wage above the maximum, and this part counts only up to the maximum itself. Employers and
+self-employed persons may join if they contribute on the highest income of the schedule. The
+contributions go to a personal account (regulations, art. 59 and 132-133; law, art. 38).
+
+<!-- TODO (juriste) : barème des classes de risque des accidents du travail (le règlement 2437/2021
+n'en publie pas : arrêté du président de l'Autorité ?) ; date effective de la première hausse
+d'un point (« كل سبع سنوات اعتبارا من 2020/1/1 », soit le 1/1/2027 si l'on compte sept ans). -->
+
+::: {.chronologie-repliable titre="Social contributions: texts, rates and limits, 1992-2026"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| 31 July 1992 []{#r-sc-1992} | break | Law No. 99 of 1992, art. 1-3, 8 and 13 [@loi99-1992] | Health insurance of students: 4 EGP a year (10 % of fees, up to 50 EGP, in private schools), Treasury 12 EGP |
+| 3 September 2012 []{#r-sc-2012} | step | Decree-law No. 86 of 2012, art. 1, 3 and 11 [@dl86-2012] | Health insurance of children below school age: guardian 8 EGP a year, Treasury 12 EGP |
+| 16 January 2017 []{#r-sc-2017} | adjustment | Law No. 3 of 2017, art. 1 [@loi3-2017] | Students and young children: 12 EGP a year, Treasury 15 EGP |
+| July 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, issuing law art. 3 and 5, art. 40 and tables 1-5 [@loi2-2018] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
+| 20 August 2019 []{#r-sc-2019} | step | Law No. 148 of 2019, art. 111-114 [@loi148-2019] | Annual payment of the Treasury: 160.5 billion EGP, +5.7 % a year for fifty years |
+| 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
+| 26 February 2020 []{#r-sc-2020-uhi} | adjustment | Law No. 151 of 2019, issuing law art. 5 [@loi151-2019] | Comprehensive health insurance: purchases of medicines and supplies by the Unified Procurement Authority |
+| 28 September 2021 []{#r-sc-2021} | step | Decree No. 2437 of 2021, art. 53 [@dec2437-2021] | Contribution wage between 1,000 and 7,000 EGP on 1 January 2020, +15 % a year |
+| 2021-2026 []{#r-sc-limits} | adjustment | Notices of the Authority [@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026] | Limits raised each 1 January (@tbl-sc-limits) |
+| February 2024 []{#r-sc-2024} | adjustment | Law No. 8 of 2024, art. 112 [@loi8-2024] | Review of the Treasury payment every fifteen years instead of twenty |
+| August 2026 []{#r-sc-2026} | adjustment | Law No. 155 of 2026, art. 1-2 [@loi155-2026] | Solidarity contribution of 0.25 %: collected by the Ministry of Finance, not deductible → tax revenue collected by the Tax Authority, paid over by the Treasury; non-deductibility clause deleted |
+
+: Texts on social contributions, 2018-2026 {#tbl-sc-registre}
+
+:::
+
+## The financing by the Treasury {#sec-sc-treasury}
+
+Art. 111 of Law No. 148 of 2019, in force the day after its publication, obliges the State
+Treasury to pay the National Organization for Social Insurance 160.5 billion EGP a year, increased
+by 5.7 % a year compounded, for fifty years. Law No. 8 of 2024 amends the rule for reviewing this
+payment (art. 112): the adequacy of the payment is reviewed every fifteen years instead of every
+twenty. In 2019, art. 112 provided for a single review after thirty years; the text that
+introduced the twenty-year review has not been identified. The contributions are unchanged.
+
+<!-- TODO (juriste) : texte qui a remplacé « بعد ثلاثين عاماً » (2019) par « كل عشرين عاماً »
+(art. 112), avant la loi 8/2024. -->
+
+The budget does not pay this annuity in a single line. According to the financial statement for
+2026/27, the Treasury bears 254,232 million EGP under art. 111 in the draft budget: 169,211 million
+in appropriations of Chapter 4, under "contributions to pension funds" (مساهمات فى صناديق
+المعاشات), and the remainder by an issue of bonds at the market rate [@bayan2026]. These are
+budget estimates. In the actual accounts, the Chapter 4 line amounts to 55 billion EGP in
+2019/20, 99 billion in 2020/21, 120 billion in 2021/22, 127 billion in 2022/23, 135 billion in
+2023/24 and 143 billion in 2024/25 ([Subsidies, grants and social benefits](../subsidies/_subsidies.html#sec-subventions)); the part of the annuity paid in bonds is
+not published for these years.
+
+<!-- TODO (donnees) : part de l'annuité de l'art. 111 réglée en obligations, par exercice
+(réalisé) ; recettes de cotisations de l'Autorité (comptes de la NOSI, hors budget de l'État). -->
+
+## Comprehensive health insurance {#sec-sc-uhi}
+
+Law No. 2 of 2018 creates a comprehensive health insurance (التأمين الصحي الشامل). The law was
+published on 11 January 2018 and came into force the day after six months had passed, in July
+2018 (issuing law, art. 5). It is compulsory for all citizens living in Egypt. It applies
+gradually, governorate by governorate, following six phases listed in table 5 of the law (issuing
+law, art. 3). Until the system starts in their governorate, insured persons keep the health
+insurance of the former laws. From that date, the former laws are suspended for them, not
+repealed: Law No. 10 of 1967 (medicines of the Health Insurance Organization), Law No. 126 of 1981
+(Higher Council for Insurance Medical Care), Law No. 99 of 1992 (pupils and students, @sec-sc-students), Law No. 23
+of 2012 (women heads of household), Law No. 86 of 2012 (children below school age), Law No. 127
+of 2014 (farmers and agricultural workers), Law No. 3 of 2017 and Presidential Decree No. 1209 of
+1964 (Health Insurance Organization), together with any provision of the Social Insurance Law
+(Law No. 79 of 1975) or of any other law that conflicts with the new law (issuing law, art. 3)
+[@loi2-2018, p. 4-5].
+
+| Phase | Governorates |
+|:------|:-------------|
+| 1 | Port Said, Suez, Ismailia, South Sinai, North Sinai |
+| 2 | Aswan, Luxor, Qena, Matrouh, Red Sea |
+| 3 | Alexandria, Beheira, Damietta, Sohag, Kafr El-Sheikh |
+| 4 | Assiut, New Valley, Fayoum, Minya, Beni Suef |
+| 5 | Dakahlia, Sharqia, Gharbia, Monufia |
+| 6 | Cairo, Giza, Qalyubia |
+
+: Phases of application of the comprehensive health insurance, Law No. 2 of 2018, table 5 {#tbl-sc-uhi-phases}
+
+The law does not date the phases. Its implementing regulations leave the timetable to an
+executive plan adopted by decision of the Minister of Health, covering all governorates within
+fifteen years at most (decree, art. 4-5) [@dec909-2018]. The plan weighs, for each phase and
+governorate, the health facilities, staff and financial means, including the share of persons
+unable to pay. According to the financial statement for 2026/27, the system
+runs in full in six governorates (Port Said, South Sinai, Ismailia, Luxor, Aswan and Suez); the
+plan for 2026/27 is to reach 75 % of Minya and 25 % of Matrouh [@bayan2026]. North Sinai, in the
+first phase, is not among the six.
+
+Its contributions are set by art. 40 and tables 1-2. They are due on all the income of the
+worker, from one job or more. The social insurance fund collects them and pays them over to the
+health insurance authority each month, by the middle of the second month at the latest
+(regulations, art. 38). The Ministry of Finance collected the contribution of 0.25 % of the annual
+revenue of firms and public economic bodies, assessed on the financial report filed with the
+Tax Authority (art. 46). Since Law No. 155 of 2026, in force the day after its publication in the
+*Gazette* of 2 August 2026, the contribution counts as tax revenue: the Tax Authority audits,
+assesses and collects it, by the deadline for the income tax return at the latest; the yield goes
+to the Treasury, which must pay an equal amount over to the health insurance authority, with no
+deduction [@loi155-2026, art. 1, *Gazette* p. 2].
+
+| Contributor | Rate | Base |
+|:------------|-----:|:-----|
+| Employee | 1 % | wage |
+| — for a spouse without income | + 3 % | wage |
+| — for each child or other dependant | + 1 % | wage |
+| Employer | 4 % (3 % sickness, 1 % work injury), at least 50 EGP a month | wage |
+| Employers, self-employed, liberal professions | 5 % | income |
+| Pensioner | 2 % | pension |
+| Treasury, for persons unable to pay | 5 % | national minimum wage |
+| Firms (solidarity contribution) | 0.25 % | annual turnover |
+
+: Contributions to the comprehensive health insurance, Law No. 2 of 2018 {#tbl-sc-uhi}
+
+Source: Law No. 2 of 2018, art. 40 and tables 1-2 [@loi2-2018].
+
+The insured person also pays a share of the cost of some services, a
+[*co-payment*](#g-ticket-moderateur) (table 3): 100 EGP for a home
+visit; 10 % of the price of medicines, up to 1,000 EGP, rising to 15 % in the tenth year of
+application; 10 % of the cost of imaging and laboratory tests, up to 750 EGP per case; 5 % of a
+hospital stay, up to 300 EGP each time. Medicines, tests and hospital stays for chronic diseases
+and tumours are free of these shares. A note under table 4 raises the fixed amounts "mentioned
+above", including the national minimum wage, by 7 % a year.
+
+The Treasury pays the contributions of persons unable to pay, at 5 % of the national minimum wage
+(table 4). In the budget, this line amounts to 588 million EGP in 2023/24 and 2,399 million in
+2024/25 (actual), 4,979 million in the budget for 2025/26 and 15,725 million in the draft budget
+for 2026/27 [@bayan2026].
+
+Besides contributions, investment returns, the payments of the Treasury, fees for other services,
+grants, loans and donations, art. 40 allocates to the system a list of levies ("other sources"),
+as enacted in 2018 [@loi2-2018, art. 40, *Gazette* p. 35-36]:
+
+- 75 piastres on each packet of cigarettes sold on the local market, locally made or imported,
+  raised by 25 piastres every three years up to 1.50 EGP; 10 % of the value of each unit sold of
+  other tobacco products;
+- 1 EGP for each vehicle passing on the tolled highways;
+- 20 EGP a year on issuing or renewing a driving licence; on issuing or renewing a vehicle
+  licence, 50 EGP a year for engines below 1.6 litres, 150 EGP from 1.6 to under 2 litres and
+  300 EGP for 2 litres or more;
+- 1,000 to 15,000 EGP when clinics, treatment centres, pharmacies and pharmaceutical companies
+  contract with the system, and 1,000 EGP per bed on licensing hospitals and medical centres;
+- the solidarity contribution of 0.25 % of the annual revenue of individual firms, companies of
+  any form and public economic bodies;
+- 50 % of the revenue raised by hospitals under the self-financing rules of the Minister of
+  Health's decisions No. 239 of 1997 and No. 200 of 2002;
+- a stamp of 5 EGP in the name of the system on applications to the health insurance authority,
+  the healthcare authority and the accreditation and oversight authority, save those the
+  regulations exempt.
+
+The solidarity contribution of firms was not deductible from income tax. In 2026, Law No. 151
+makes it deductible ([Personal income tax, provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)) and Law No. 155 deletes from art. 40 the sentence that excluded
+it, together with the reference to collection rules set by the regulations [@loi155-2026, art. 2,
+*Gazette* p. 2]. The 2018 *Gazette* prints the rate of that contribution as "0.0025 %", next to
+the words "two and a half per thousand", which give the 0.25 % used here [@loi2-2018, art. 40,
+*Gazette* p. 35].
+
+The other amendment of Law No. 2 of 2018 found so far does not touch its financing. Law No. 151 of
+2019, which set up the Unified Procurement Authority and the Egyptian Drug Authority, rewrote the
+last paragraph of art. 23 from 26 February 2020. The healthcare authority still supplies the
+medicines and supplies its services need, but the Unified Procurement Authority does the buying;
+the healthcare authority may set up pharmacies in its hospitals and contract with public and
+private pharmacies [@loi151-2019, issuing law art. 5-6, *Gazette* p. 5].
+
+<!-- TODO (juriste) : art. 40 de la loi 2/2018 : un استدراك (JO n° 38 تابع du 20/9/2018) corrigerait
+« (٠,٠٠٢٥٪) » en « (٠,٠٠٢٥) » — lu seulement sur copie retapée (Lexporta) : trouver le fac-similé.
+Aucune autre loi modificative de 2/2018 entre 2018 et 2026 que 151/2019 et 155/2026 n'est signalée
+par la version consolidée d'un cabinet (alhasswalawfirm) ; à confirmer au JO. -->
+
+<!-- TODO (documentaliste) : dates de démarrage par gouvernorat : aucun acte publié trouvé (le
+démarrage passe, selon la presse, par une approbation du Conseil des ministres) ; décisions du PM de
+transfert d'actifs à lire au JO : 3954/2023 (JO n° 44 du 2/11/2023), 4874/2025 (JO n° 52 تابع (ب) du
+25/12/2025), 1437/2026 (JO n° 18 مكرر (د)), 1449/2026 (Minya) ; modifications de la loi 2/2018 ; recettes de cotisations de l'Autorité
+du système (comptes hors budget). -->
+
+## Health insurance of students and young children {#sec-sc-students}
+
+Before the comprehensive health insurance, two schemes covered children outside the social
+insurance laws. Both are run by the Health Insurance Organization (الهيئة العامة للتأمين الصحي),
+and Law No. 2 of 2018 suspends both, governorate by governorate (@sec-sc-uhi).
+
+Law No. 99 of 1992, published in the *Gazette* of 30 July 1992 and in force the next day, creates a
+health insurance for students (art. 1 and 13) [@loi99-1992]. It covers in particular children in
+kindergartens, students in basic education, general and technical secondary education,
+five-year technical schools, experimental secondary schools for future teachers, private schools
+and al-Azhar institutes. A decision of the Prime Minister may add other groups of students and set
+their contributions, at up to twice the amounts of the law. The law was to apply gradually, to the
+groups and bodies named by the Minister of Health, within five years at most; then the insurance
+became compulsory for all students (art. 2) [@loi99-1992, *Gazette* p. 3-4].
+
+Decree-law No. 86 of 2012, published in the *Gazette* of 2 September 2012 and in force the next day,
+extends compulsory insurance to all newborns and children below the age of basic education who do
+not fall under Law No. 99 of 1992 (art. 1 and 11) [@dl86-2012]. Cover ends when the child comes
+under the students' scheme, or at seven years of age if the child is not enrolled at school
+(art. 6). Vaccinations remain the task of the Ministry of Health (art. 4) [@dl86-2012, *Gazette*
+p. 3-4].
+
+Both schemes are financed by flat annual contributions, paid by the student or the guardian, and
+by a payment of the Treasury for each child (@tbl-sc-students). In 1992 the student paid 4 EGP a
+year; in fee-paying private kindergartens and schools, the contribution was 10 % of the annual
+school fees, up to 50 EGP. The Treasury paid 12 EGP for each student of state schools and
+kindergartens and of subsidised private schools (art. 3, a-b) [@loi99-1992, *Gazette* p. 4]. Law
+No. 3 of 2017, in force on 16 January 2017, replaces these rules: every student covered pays
+12 EGP a year, whatever the school, and the Treasury pays 15 EGP for each of them; for young
+children, the guardian pays 12 EGP instead of 8 and the Treasury 15 EGP instead of 12 [@loi3-2017,
+art. 1, *Gazette* p. 4-5].
+
+| Contributor | Law No. 99 of 1992 (students) | Decree-law No. 86 of 2012 (children below school age) | Law No. 3 of 2017 (both) |
+|:------------|:------------------------------|:-------------------------------------------------------|:-------------------------|
+| Student or guardian | 4 EGP; in fee-paying private kindergartens and schools, 10 % of annual fees, up to 50 EGP | 8 EGP | 12 EGP |
+| Treasury | 12 EGP per student of state and subsidised private schools | 12 EGP | 15 EGP |
+
+: Annual contributions to the health insurance of students and of children below school age, EGP per child {#tbl-sc-students}
+
+Source: Law No. 99 of 1992, art. 3 [@loi99-1992]; Decree-law No. 86 of 2012, art. 3 [@dl86-2012];
+Law No. 3 of 2017, art. 1 [@loi3-2017].
+
+The 1992 law adds other resources for students: a third of the price of medicines dispensed outside
+hospital, paid by the student, save for chronic diseases defined by the Minister of Health; a fee
+of 3 to 5 EGP for each home visit, according to the place of residence; grants and donations; and
+a health insurance duty of 10 piastres on every 20 cigarettes sold on the local market, local or
+foreign, collected under rules set by the Minister of Finance in agreement with the Minister of
+Health (art. 3, c-f) [@loi99-1992, *Gazette* p. 4-5]. Those rules are in Minister of Finance
+decision No. 290 of 1992; a decision of 23 February 2015 (No. 120) amending them was withdrawn the
+next day [@arr125-2015, p. 2]. A share of the value added tax on cigarettes has been earmarked for the Health
+Insurance Organization since 2017 ([Value added tax, the table: tobacco and other goods](../vat/_vat.html#sec-vat-table)).
+
+The contributions of both schemes go to the resources of the fund for sickness and work injury
+created by the Social Insurance Law (Law No. 79 of 1975), in a special account of the Health
+Insurance Organization whose financial position is reviewed each year. Under the 1992 law, the
+Treasury covers any deficit that the reserves cannot meet, and a decision of the Prime Minister
+may raise or lower the contributions in the light of that review (art. 8) [@loi99-1992, *Gazette*
+p. 7]; Law No. 3 of 2017 gives the Prime Minister the same power for young children [@loi3-2017,
+art. 1, *Gazette* p. 5]. The contributions are exempt from all taxes and fees (Law No. 99 of 1992,
+art. 12; Decree-law No. 86 of 2012, art. 8).
+
+<!-- TODO (juriste) : sort du droit de 10 piastres par 20 cigarettes (art. 3, و, de 99/1992) après
+les lois de taxe sur les ventes (11/1991) et de TVA (67/2016) et la loi 2/2018 : aucun texte
+officiel trouvé (2026-12-16) ; JO de l'arrêté 290/1992 (montant et perception : reproduction
+Lexporta seule) et de la décision 369/2022 (40 piastres de TVA, abattement par gouvernorat :
+presse seule) à trouver ; décisions du Premier ministre
+modifiant les cotisations après 2017 ; arrêtés du ministre de la Santé fixant les étapes de
+l'art. 2 de 99/1992. Manshurat ne signale pas d'autre texte modificatif que 3/2017. -->

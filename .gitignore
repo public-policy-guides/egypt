@@ -15,3 +15,14 @@ __pycache__/
 .pi/
 opencode.json
 .claude/
+
+# Multi-book (structure-en.yml) : sorties des livres, caches, annexes régénérées
+**/_site/
+**/_freeze/
+**/.quarto/
+/site/en/*/_glossaire.qmd
+/site/en/*/_glossaire.infobulles.html
+site/*/index.html
+site/*/index_files/
+site/*/about.html
+site/*/about_files/

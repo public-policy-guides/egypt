@@ -40,16 +40,14 @@ jobs:
       - name: Synchroniser l'environnement
         run: uv sync --extra site
 
-      - name: Rendre le site (site)
-        run: uv run ppg-render --root . --site site
-      - name: Optimiser le site (site)
-        run: uv run ppg-optimize --site site/_site --self-host
+      - name: Assembler le multi-book
+        run: uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize
       - name: Garde-fou golden (non-régression du contenu)
         run: |
           if [ -f golden/contenu.json ]; then
             uv run ppg-golden verify --site site/_site --golden golden/contenu.json
           else echo 'pas de golden — garde-fou ignoré'; fi
-      - name: Recette de qualité (site) — code visible, mentions, tiers, actifs, budget
+      - name: Recette de qualité (code visible, mentions, tiers, actifs, budget)
         run: uv run ppg-acceptance --site site/_site --max-page-kb 1800
       - name: Pages HTML en artefact (diagnostic d'un échec)
         if: failure()

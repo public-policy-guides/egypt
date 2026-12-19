@@ -1,40 +1,64 @@
 {
  "format": 2,
- "n_pages": 9,
+ "n_pages": 29,
  "pages": {
   "_glossaire.html": {
-   "empreinte": "fa7496e28d027c261d217cdf146b05b35b5a45e1",
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "08af9bf44761fe74c6387275381e3f791cb84a4e",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "figures": 0,
-   "mots_prose": 961,
+   "mots_prose": 7,
    "n_cellules": 0,
-   "titres": [
-    "Table of contents",
-    "Glossary",
-    "Chapter 4 of the budget",
-    "Classes of total income",
-    "Co-payment",
-    "Comprehensive health insurance",
-    "Contribution wage",
-    "Final account (final account law)",
-    "Financial statement (البيان المالي)",
-    "Fiscal year",
-    "Personal exemption",
-    "Social security pension (ḍamān)",
-    "Supplementary pension",
-    "Table (VAT)",
-    "Takāful and Karāma",
-    "Tax reduction (2017-2020)",
-    "Zero-rate band"
-   ]
+   "titres": []
   },
   "budget.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "comment-constitue.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "cotisations.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/about.html": {
+   "empreinte": "d31c999cb0fcb13d140c571441548d8544a614fb",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "77520200352199f4f6ac7da69ef0430738e5896a",
+   "figures": 0,
+   "mots_prose": 275,
+   "n_cellules": 0,
+   "titres": [
+    "How this guide is compiled",
+    "The sources",
+    "Reading the documents",
+    "The statistical series",
+    "The fiscal year"
+   ]
+  },
+  "en/budget/_budget.html": {
    "empreinte": "7c9eda2f6c8c069f85a7abfb58bcf19a4ebe6c31",
    "empreinte_cellules": "ac3dc296cc3075804dc86a640406d47429270597",
    "empreinte_titres": "8ac638e01f52bb60c98bd72baded3b13534a254a",
    "figures": 0,
-   "mots_prose": 3050,
+   "mots_prose": 3058,
    "n_cellules": 987,
    "titres": [
     "Table of contents",
@@ -47,130 +71,327 @@
     "1.6 Notes on the sources"
    ]
   },
-  "comment-constitue.html": {
-   "empreinte": "507fb8065ef2adaeefcc36f6f0c8e924f4a25ef0",
+  "en/budget/_glossaire.html": {
+   "empreinte": "1df71dac05be4ee149e3c5e0808ca8e143a1b951",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "4ab6b99a36f39803a2ba9e81c52874ff99fbbf45",
+   "empreinte_titres": "7d01d6cc016042b3319be70b54969fc747c20546",
    "figures": 0,
-   "mots_prose": 281,
+   "mots_prose": 260,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
-    "How this guide is compiled",
-    "The sources",
-    "Reading the documents",
-    "The statistical series",
-    "The fiscal year",
-    "References"
+    "Glossary",
+    "Chapter 4 of the budget",
+    "Final account (final account law)",
+    "Financial statement (البيان المالي)",
+    "Fiscal year"
    ]
   },
-  "cotisations.html": {
-   "empreinte": "b1538d4b784cba7e2b09c1dd277066dfa463da5c",
-   "empreinte_cellules": "89efbb0d778933ed5f4375363444f719f8b02cba",
-   "empreinte_titres": "0d588c0e4ea6d2ea09f81f0c1d7237d33f7656ff",
-   "figures": 0,
-   "mots_prose": 3513,
-   "n_cellules": 162,
-   "titres": [
-    "Table of contents",
-    "6 Social contributions",
-    "6.1 Overview",
-    "6.2 The contribution wage",
-    "6.3 The rates by risk",
-    "6.4 The financing by the Treasury",
-    "6.5 Comprehensive health insurance",
-    "6.6 Health insurance of students and young children"
-   ]
-  },
-  "impot-revenu.html": {
-   "empreinte": "44fb9a10095eacb527db3a9dea13f55b8d79c3e5",
-   "empreinte_cellules": "8498b4cf49b98bdc4e773b5c845173cbe07e1d7c",
-   "empreinte_titres": "68dceb6796ffea9ec3511cf92f4be6fe3de52d45",
-   "figures": 1,
-   "mots_prose": 11176,
-   "n_cellules": 469,
-   "titres": [
-    "Table of contents",
-    "4 Personal income tax",
-    "4.1 Overview",
-    "4.2 Revenue",
-    "4.3 How the tax is computed",
-    "4.4 The reforms of the schedule",
-    "4.4.1 2005-2016: three rates, then a fourth for high incomes",
-    "4.4.2 July 2017: a tax reduction that falls with income",
-    "4.4.3 July 2020: classes of total income",
-    "4.4.4 2023-2024: a 27.5 % rate and higher thresholds",
-    "4.5 The law in force",
-    "4.6 Firms with a turnover up to 20 million EGP",
-    "4.7 Provisions outside the schedule amended in 2026"
-   ]
-  },
-  "index.html": {
-   "empreinte": "9c6d0955d1e694271117bcb0464050f7c339f6e8",
+  "en/budget/index.html": {
+   "empreinte": "5244691213de0ac787d70fd4c3889f8e59c7655d",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "cda24c65649c10c23e7e9a4d166a600b4f870539",
+   "empreinte_titres": "88af6412e9cfd05fd707637ae72880e36a791709",
    "figures": 0,
-   "mots_prose": 253,
+   "mots_prose": 73,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
-    "Public Policy Guide — Egypt",
-    "Public Policy Guide — Egypt",
-    "What this guide covers",
-    "Scope",
-    "Further reading"
+    "The actual State budget",
+    "Overview"
    ]
   },
-  "subventions.html": {
-   "empreinte": "ddad11c5d745287d374f56ec709d789a97728aca",
-   "empreinte_cellules": "e6b977f4d7557ceffe3495e1d774835e14c707bb",
-   "empreinte_titres": "6df7a8de21334504f7dc7d3346a9f1f2ca0509a8",
-   "figures": 1,
-   "mots_prose": 2624,
-   "n_cellules": 585,
-   "titres": [
-    "Table of contents",
-    "2 Subsidies, grants and social benefits",
-    "2.1 Overview",
-    "2.2 Composition, 2011/12-2024/25",
-    "2.3 As a share of GDP",
-    "2.4 What the table does not say"
-   ]
-  },
-  "takaful-karama.html": {
-   "empreinte": "a4fc0f63c79a20eea1144a3e1955c8a600ec727f",
+  "en/cash-transfers/_cash_transfers.html": {
+   "empreinte": "71d3c8ca84d0c5ab7493de6ec7e9c1b61825a56a",
    "empreinte_cellules": "510d070eb3c1ec4f5663488bea737626c0caf828",
-   "empreinte_titres": "a37d3da1ac70412d0ccb3c7567fe2205e464998e",
+   "empreinte_titres": "53be77a6251802df7fd4bc1709ed813298fecc2b",
    "figures": 0,
-   "mots_prose": 1419,
+   "mots_prose": 1433,
    "n_cellules": 301,
    "titres": [
     "Table of contents",
-    "3 Cash transfers: Takāful and Karāma",
-    "3.1 Overview",
-    "3.2 The amounts",
-    "3.3 The 2025 social security law",
-    "3.4 Appropriations and households covered",
-    "3.5 Actual payments"
+    "1 Cash transfers: Takāful and Karāma",
+    "1.1 Overview",
+    "1.2 The amounts",
+    "1.3 The 2025 social security law",
+    "1.4 Appropriations and households covered",
+    "1.5 Actual payments"
    ]
   },
-  "tva.html": {
-   "empreinte": "f5d1e5194fe5d370726d2284f7a1deb2f1ba4f1b",
-   "empreinte_cellules": "499c369dcd5de3c2d9981feec7674f65047ab49b",
-   "empreinte_titres": "ea11d3b941fff4ae3a69791f619c3e02f0567f90",
+  "en/cash-transfers/_glossaire.html": {
+   "empreinte": "d080b62f2718dcc95ff0b2b69c005488486517e9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "34394d2c11a684760d01fcc9e421e2aa01537a74",
+   "figures": 0,
+   "mots_prose": 166,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Social security pension (ḍamān)",
+    "Takāful and Karāma"
+   ]
+  },
+  "en/cash-transfers/index.html": {
+   "empreinte": "6715aa266e2677eb5fde25da25fba5009f9b7a96",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "49548f44fcf96afee0e7341b25b129f18cd61783",
+   "figures": 0,
+   "mots_prose": 55,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Cash transfers: Takāful and Karāma",
+    "Overview"
+   ]
+  },
+  "en/income-tax/_glossaire.html": {
+   "empreinte": "b902598bf58a766fc006ed637289b2aa19d928bc",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "21d4dd8f13850c534b5db4a605fc273a28c948e3",
+   "figures": 0,
+   "mots_prose": 376,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Classes of total income",
+    "Financial statement (البيان المالي)",
+    "Personal exemption",
+    "Tax reduction (2017-2020)",
+    "Zero-rate band"
+   ]
+  },
+  "en/income-tax/_income_tax.html": {
+   "empreinte": "71e484af16e14687b848f66ad78f511f3033158f",
+   "empreinte_cellules": "8498b4cf49b98bdc4e773b5c845173cbe07e1d7c",
+   "empreinte_titres": "1d33358451c38a3227ecdee424fb9118edbd32ea",
    "figures": 1,
-   "mots_prose": 9648,
+   "mots_prose": 11200,
+   "n_cellules": 469,
+   "titres": [
+    "Table of contents",
+    "1 Personal income tax",
+    "1.1 Overview",
+    "1.2 Revenue",
+    "1.3 How the tax is computed",
+    "1.4 The reforms of the schedule",
+    "1.4.1 2005-2016: three rates, then a fourth for high incomes",
+    "1.4.2 July 2017: a tax reduction that falls with income",
+    "1.4.3 July 2020: classes of total income",
+    "1.4.4 2023-2024: a 27.5 % rate and higher thresholds",
+    "1.5 The law in force",
+    "1.6 Firms with a turnover up to 20 million EGP",
+    "1.7 Provisions outside the schedule amended in 2026"
+   ]
+  },
+  "en/income-tax/index.html": {
+   "empreinte": "670f2a5e13de701dca66b114f241b3c4dd3025b4",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "cc4b9122bcb27baaa12d87688a064f0f211d67d6",
+   "figures": 0,
+   "mots_prose": 73,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Personal income tax",
+    "Overview"
+   ]
+  },
+  "en/index.html": {
+   "empreinte": "9f38b87117718d83b9d7c7f81c9c2f8f27df5217",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7b79e03560793dfea64996ea35c1b7982749ba53",
+   "figures": 0,
+   "mots_prose": 323,
+   "n_cellules": 0,
+   "titres": [
+    "Public Policy Guide — Egypt",
+    "Parts",
+    "I. The framework",
+    "III. Generation and allocation of primary income",
+    "IV. Secondary distribution of income",
+    "Other pages"
+   ]
+  },
+  "en/social-contributions/_glossaire.html": {
+   "empreinte": "627c884e6f5522c9f5f057511c69b109c49b0598",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "aabc798ddf10c599a37aafc6f49cdb170bd06aaf",
+   "figures": 0,
+   "mots_prose": 373,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Co-payment",
+    "Comprehensive health insurance",
+    "Contribution wage",
+    "Supplementary pension"
+   ]
+  },
+  "en/social-contributions/_social_contributions.html": {
+   "empreinte": "83aac65ec82208e9c50d80b1394b6eb02ee57012",
+   "empreinte_cellules": "1c147d5b3e6c81d415dc34ebf3e6a8bab5e6c75d",
+   "empreinte_titres": "f299c67f44610ac0f033386657d7be81adbd06d5",
+   "figures": 0,
+   "mots_prose": 3539,
+   "n_cellules": 162,
+   "titres": [
+    "Table of contents",
+    "1 Social contributions",
+    "1.1 Overview",
+    "1.2 The contribution wage",
+    "1.3 The rates by risk",
+    "1.4 The financing by the Treasury",
+    "1.5 Comprehensive health insurance",
+    "1.6 Health insurance of students and young children"
+   ]
+  },
+  "en/social-contributions/index.html": {
+   "empreinte": "ed6b14385225ce67a277749528382c28de2ec870",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "2be423cf7e485a1ee1e19c7a49b56a5689138093",
+   "figures": 0,
+   "mots_prose": 51,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Social contributions",
+    "Overview"
+   ]
+  },
+  "en/subsidies/_glossaire.html": {
+   "empreinte": "c43ffc97debc22b76f8fc705dbe7e254b25d07ae",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "28099c66447f64655923428c6f5e132bf763835e",
+   "figures": 0,
+   "mots_prose": 126,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Chapter 4 of the budget",
+    "Financial statement (البيان المالي)"
+   ]
+  },
+  "en/subsidies/_subsidies.html": {
+   "empreinte": "8c9133f962e3f9d19f684ff696b9d115a5547af2",
+   "empreinte_cellules": "e6b977f4d7557ceffe3495e1d774835e14c707bb",
+   "empreinte_titres": "87460e1f124e9aef5986b8d5b6fdeb8bc15a3794",
+   "figures": 1,
+   "mots_prose": 2648,
+   "n_cellules": 585,
+   "titres": [
+    "Table of contents",
+    "1 Subsidies, grants and social benefits",
+    "1.1 Overview",
+    "1.2 Composition, 2011/12-2024/25",
+    "1.3 As a share of GDP",
+    "1.4 What the table does not say"
+   ]
+  },
+  "en/subsidies/index.html": {
+   "empreinte": "4992b067b52d98d62a33450092afc5ca1ba18f55",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3b479f2ab31aa4f38877c6023bcff54343fa4580",
+   "figures": 0,
+   "mots_prose": 71,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Subsidies, grants and social benefits",
+    "Overview"
+   ]
+  },
+  "en/vat/_glossaire.html": {
+   "empreinte": "b18c5d23479d82c8084e4fcbb0bdaa9692cf86c9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3ad537069646b70bf5c93688b35b0a54e3dad516",
+   "figures": 0,
+   "mots_prose": 129,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Financial statement (البيان المالي)",
+    "Table (VAT)"
+   ]
+  },
+  "en/vat/_vat.html": {
+   "empreinte": "60c10736c493085520141e1adc7e7aa8b9134b38",
+   "empreinte_cellules": "499c369dcd5de3c2d9981feec7674f65047ab49b",
+   "empreinte_titres": "ae680c88b37930c2d96a5e6d571b8dd97206c1b9",
+   "figures": 1,
+   "mots_prose": 9671,
    "n_cellules": 335,
    "titres": [
     "Table of contents",
-    "5 Value added tax",
-    "5.1 Overview",
-    "5.2 Revenue",
-    "5.3 How the tax is computed",
-    "5.4 The rates",
-    "5.5 The table: tobacco and other goods",
-    "5.6 The law on 29 July 2026"
+    "1 Value added tax",
+    "1.1 Overview",
+    "1.2 Revenue",
+    "1.3 How the tax is computed",
+    "1.4 The rates",
+    "1.5 The table: tobacco and other goods",
+    "1.6 The law on 29 July 2026"
    ]
+  },
+  "en/vat/index.html": {
+   "empreinte": "78afa558b54603776482ee2383f6d800cc11f8cd",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "56dbea3ee256bfc2887852f2bbf41ac26fc66c38",
+   "figures": 0,
+   "mots_prose": 72,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Value added tax",
+    "Overview"
+   ]
+  },
+  "impot-revenu.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "index.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 6,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "subventions.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "takaful-karama.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "tva.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
   }
  }
 }

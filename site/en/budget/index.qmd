@@ -1,0 +1,5 @@
+# Overview {.unnumbered}
+
+This volume sets out the actual State budget of Egypt: revenue and expenditure by main chapter, as a share of GDP, the structure of expenditure and taxes by type, from 2008/09 to 2024/25, according to the final account laws. It is the frame against which the other volumes are read.
+
+The [actual State budget](_budget.html) chapter dates each figure and gives its source.

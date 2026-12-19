@@ -1,0 +1,67 @@
+---
+title: Public Policy Guide — Egypt
+subtitle: History, texts, data and analysis of public policy
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.objet-precis}
+Draft, first version (December 2026). This guide sets out, for each scheme, its history, the laws that govern it — each tied to its publication in the *Official Gazette* (الجريدة الرسمية) or in the *Waqā'i' Miṣriyya* (الوقائع المصرية) — and the figures where series exist. It covers the central government (State budget: administrative apparatus, local administration, public service authorities); public economic authorities, the accounts of the National Organization for Social Insurance and the national accounts are not yet covered. Every statement refers to the text or source on which it rests, so that the reader can check it.
+:::
+
+## Parts
+
+::: {.sommaire-parties}
+
+### I. The framework {#partie-1}
+
+[The framework]{.etiquette-compte}
+
+The actual State budget, against which the other volumes are read.
+
+- [The actual State budget](./budget/)
+
+  Revenue and expenditure by main chapter, as a share of GDP, and taxes by type, from 2008/09 to 2024/25, according to the final account laws.
+
+### III. Generation and allocation of primary income {#partie-2}
+
+[Generation and allocation of primary income accounts]{.etiquette-compte}
+
+Taxes on products and the subsidies that lower prices: what is levied on sales and what the State pays to keep goods cheap.
+
+- [Value added tax](./vat/)
+
+  Law No. 67 of 2016, the computation of the tax, its rates and the table of goods taxed at their own rates (tobacco and others), 2016-2026.
+
+- [Subsidies, grants and social benefits](./subsidies/)
+
+  "Chapter 4" of the budget, item by item, from 2011/12 to 2024/25: fuels, electricity, bread and ration goods, pension funds, assistance.
+
+### IV. Secondary distribution of income {#partie-3}
+
+[Secondary distribution of income account]{.etiquette-compte}
+
+Current taxes on income and social contributions: what households pay, and the cash benefits they receive.
+
+- [Personal income tax](./income-tax/)
+
+  The schedule of Law No. 91 of 2005 and its reforms from 2011 to 2024, the turnover regime of small firms and the provisions amended in 2026.
+
+- [Social contributions](./social-contributions/)
+
+  Social insurance rates and contribution wage limits since 2020, the financing by the Treasury, and the comprehensive health insurance.
+
+- [Cash transfers: Takāful and Karāma](./cash-transfers/)
+
+  Laws, amounts, appropriations and actual payments since 2015.
+
+:::
+
+## Other pages
+
+::: {.pages-generales}
+
+- [How this guide is compiled](about.html)
+
+:::

@@ -1,0 +1,5 @@
+# Overview {.unnumbered}
+
+This volume documents the value added tax: Law No. 67 of 2016, how the tax is computed, its rates, and the table of goods taxed at their own rates (tobacco and others), from 2016 to 2026.
+
+The [value added tax](_vat.html) chapter ties each rule to the text that lays it down, and ends with the law in force.
