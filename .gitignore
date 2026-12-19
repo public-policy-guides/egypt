@@ -26,3 +26,4 @@ site/*/index.html
 site/*/index_files/
 site/*/about.html
 site/*/about_files/
+**/.render-times.json
