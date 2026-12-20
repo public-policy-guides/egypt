@@ -836,3 +836,7 @@
       décision de l'Autorité de régulation financière, février 2026, sur le fonds d'assurance des élèves —
       autre dispositif, non suivi). Pistes CLOSES (indécidables) ; ne rouvrir que sur un fac-similé.
 
+## Reports du socle (20/12/2026, session policy-lab-deploy ; détail : socle-socio-fiscal/docs/notes/backlog.md, D3 et D12)
+
+- [ ] Ajouter un `tests/` minimal (au moins un `tests/test_*.py` avec une fonction de test) : `ppg-doctor` passera ce contrôle en `fail` (D12 b).
+- [ ] `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
