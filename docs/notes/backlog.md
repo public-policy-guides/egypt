@@ -840,3 +840,20 @@
 
 - [ ] Ajouter un `tests/` minimal (au moins un `tests/test_*.py` avec une fonction de test) : `ppg-doctor` passera ce contrôle en `fail` (D12 b).
 - [ ] `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
+
+## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
+
+#### 5. `series_eg` au lieu des modules du socle (reste de L. 1307) — cible `docs/notes/backlog.md`
+
+
+- [ ] À reverser : « Utiliser `socle.monnaie_constante` (ou `socle.constant_currency`) et `socle.denominateurs`
+  au lieu de `series_eg` ; `series_eg` est lu par 5 qmd (A4, 20/12 ; inventaire lot C5) ». Recoupe D13 et D19
+  (code mort de `series_eg.py` supprimé après passage dans les qmd).
+
+Texte complet de l'entrée d'origine (socle, retirée car périmée pour le reste) :
+
+> - [x] (périmée, nuit 20/12, A4) Adoptions : Maroc (tableaux riches faits le 2026-12-12, non commités, attendent le push du socle ; reste glossaire vide, `dispositifs/`, `socle.cache`) ; Égypte
+>       (structure-*.yml, `socle-assembler --optimiser`, golden, recette ; `socle.monnaie_constante`
+>       et `socle.denominateurs` au lieu de `series_eg` ; `socle-bibliographie`) ; Tunisie (169
+>       tableaux ; 3 copies locales d'onglet itables : `entreprises_publiques/figures/carte_controle.py`,
+>       `education/figures/fig_educ_scolaire.py`, `fig_educ_depense.py`) ; Jordanie (1 tableau).
