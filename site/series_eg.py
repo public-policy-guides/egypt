@@ -374,6 +374,37 @@ def nosi_pensions() -> pd.DataFrame:
     return t
 
 
+POSTES_NOSI_ESCWA = {
+    "cotisations": "Insurance contributions",
+    "cotisations_vid": "&nbsp;&nbsp;of which old age, disability and death",
+    "obligations_tresor": "Public Treasury obligations",
+    "revenus_placement": "Investment return",
+    "autres_recettes": "Other revenue",
+    "total_recettes": "**Total revenue**",
+    "depenses_assurance": "Insurance expenditure",
+    "pensions_vid": "&nbsp;&nbsp;of which old age, disability and death pensions",
+    "droits_ancien_systeme": "Pension rights related to the old system",
+    "frais_administratifs": "Administrative expenditure",
+    "charges_pertes": "Charges and losses",
+    "total_depenses": "**Total expenditure**",
+}
+
+
+def nosi_comptes_escwa() -> pd.DataFrame:
+    """Recettes et dépenses de la NOSI selon l'ESCWA (2025), millions d'EGP, telles que publiées
+    (tableaux 22 et 24) ; aucune valeur calculée."""
+    d = pd.read_csv(DATA / "nosi-comptes-escwa.csv")
+    v = d.pivot(index="poste", columns="exercice", values="valeur_m_egp").reindex(
+        list(POSTES_NOSI_ESCWA))
+    t = v.apply(lambda col: col.map(lambda x: "–" if pd.isna(x) else fmt(x, 0)))
+    for p in ("total_recettes", "total_depenses"):
+        t.loc[p] = [f"**{x}**" for x in t.loc[p]]
+    t.index = [POSTES_NOSI_ESCWA[p] for p in t.index]
+    t.index.name = "Item<br>(million EGP)"
+    t.columns.name = None
+    return t
+
+
 # --- Subventions : lignes transport, exportations et agriculteurs du البيان 2026/27 -------------
 POSTES_TRANSPORT = {
     "transport_voyageurs": "Passenger transport (Cairo and Alexandria authorities)",

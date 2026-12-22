@@ -593,7 +593,8 @@ rises by 4.7 %. Over the same years, the yearly increases of pensions range from
 not break it down.
 
 <!-- TODO (donnees) : expliquer la hausse de +33,9 % des pensions NOSI en 2023/24 (tableaux
-détaillés du bulletin CAPMAS 2024, ou source de l'Autorité) ; pensions 2024/25 (bulletin 2025) ;
+détaillés du bulletin CAPMAS 2024, ou source de l'Autorité) ; pensions 2024/25 : ni bulletin 2025, ni annuaire 2025 (s'arrête à 2022/23), ni « Misr fi
+arqam » 2026 (s'arrête à 2023/24, valeur marquée « * ») — attendre l'annuaire 2026 ou une source NOSI ;
 assurés cotisants (tableau « عدد المؤمن عليهم », à lire sur image). -->
 
 The same summary table shows, on a separate line, the pensions of former government employees,
@@ -641,6 +642,40 @@ docs/notes/doc-nosi-hiecs.md, § A6) -->
 study by an international organisation, not an official account of the Authority; they are
 reproduced as printed. Other revenue includes overdue contributions (4.7 and 9.7 billion EGP) and
 permits (3.3 and 3.9 billion EGP).
+
+A review of the social protection system by the UN Economic and Social Commission for Western Asia
+(ESCWA) publishes the revenue and expenditure of the Authority for 2020/21 to 2022/23, from data
+provided by the Authority (@tbl-sc-nosi-finances-escwa). Revenue rises from 357.9 billion EGP to
+435.9 billion, and the Treasury obligations remain the first resource, ahead of contributions:
+190.7 billion against 160.6 billion in 2022/23. Old age, disability and death pensions reach
+332.1 billion EGP in 2022/23 [@escwa-social-protection-egypt-2025, tables 22 and 24].
+
+```{python}
+#| label: tbl-sc-nosi-finances-escwa
+#| tbl-cap: "Revenue and expenditure of the National Organization for Social Insurance, 2020/21-2022/23, as published by ESCWA from data provided by the Authority (million current EGP)"
+t = s.nosi_comptes_escwa()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('left',) + ('right',) * 3))
+```
+
+*Source*: ESCWA, comprehensive national review of the social protection system of Egypt, tables 24
+(revenue, p. 101) and 22 (expenditure, p. 95) [@escwa-social-protection-egypt-2025]. *Reading
+note*: values of an international organisation, from data provided by the Authority, reproduced as
+printed; they are kept apart from the World Bank figures of @tbl-sc-nosi-finances and are not
+chained with them. For 2020/21 the two sources give the same revenue (357.9 billion EGP) but
+different expenditure (255.0 billion here, 259.2 billion in the World Bank study). The pensions of
+this table are not comparable with the pensions paid counted by the statistical office
+(@tbl-sc-nosi-pensions), 158.5 billion EGP in 2022/23; no published document reconciles the two.
+
+A later World Bank note, drawing on the Authority's annual reports for 2022/23 and 2023/24, gives
+its membership at two dates. At 30 June 2023, 13.72 million insured persons contribute (4.08 million
+in government and 9.64 million in the public and private sectors); at 30 June 2024, 13.63 million
+(3.85 and 9.78 million). Old-age and disability pensioners rise over the same year from 4.54 to 4.67
+million, survivors' pensioners from 6.50 to 6.67 million [@worldbank-reform-national-pension-system-egypt-2025,
+table 1]. These are persons, not the pension files counted by the statistical office
+(@tbl-sc-nosi-pensions), and the two counts are not comparable.
+
+<!-- TODO (donnees) : pensions moyennes du tableau 1 de la note Banque mondiale 2025 non reprises
+(moyenne « survivants » 2023 incohérente avec ses composantes ; tableau 2 non additif). -->
 
 <!-- TODO (donnees) : comptes de l'Autorité 2015/16-2018/19 et 2021/22-2024/25 (cotisations,
 revenus de placement, réserves) ; vérifier les tableaux 3.3 et 3.5 sur le rapport annuel 2020/21

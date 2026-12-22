@@ -440,9 +440,9 @@ from 5 July 2019, the commercial cylinder of 25 kg at 130 EGP and bulk gas at 5,
 in 2021 and 75 EGP in 2022 [@masrawy-butane-2025]. Decision No. 917 of 2024 then raises it to
 100 EGP from 22 March 2024, the 25 kg cylinder to 200 EGP and bulk gas to 8,000 EGP per tonne
 [@pm-dec917-2024, arts 1 and 3]. Five revisions follow in less than three years: 150 EGP in
-September 2024 [@masrawy-butane-2025], 200 EGP on 11 April 2025 [@mop-comite-2025-04], 225 EGP on
+September 2024 [@pm-dec3001-2024], 200 EGP on 11 April 2025 [@mop-comite-2025-04], 225 EGP on
 17 October 2025 [@masrawy-butane-2025], 275 EGP on 10 March 2026 [@pm-dec715-2026] and 300 EGP in
-December 2026, according to the press [@elaosboa-gaz-menages-2026]. Over the whole period, the
+December 2026, according to the press [@elaosboa-gaz-menages-2026; @pm-dec3945-2026]. Over the whole period, the
 domestic cylinder is multiplied by 37.5 in current pounds, from 8 to 300 EGP (@tbl-butane).
 
 : Selling prices of butane cylinders, 2013-2026 (EGP per cylinder, delivered at the distribution depot; bulk gas in EGP per tonne; dates day/month/year) {#tbl-butane}
@@ -455,13 +455,13 @@ domestic cylinder is multiplied by 37.5 in current pounds, from 8 to 300 EGP (@t
 | press (a, b) [@masrawy-butane-2025] | 2018 | 50 | – | – |
 | No. 1553 of 2019 (*Gazette* No. 27 تابع of 4/7/2019) (c) [@pm-dec1553-2019; @mop-2019-07] | 5/7/2019 | 65 | 130 | 5,200 |
 | press (a) [@masrawy-butane-2025] | 2021 | 70 | – | – |
-| No. 1056 of 2022 (d) [@masrawy-butane-2025] | 2022 | 75 | – | – |
+| No. 1056 of 2022 (*Gazette* No. 11 تابع of 17/3/2022) (d) [@pm-dec1056-2022] | 18/3/2022 | 75 | 150 | 6,000 |
 | No. 917 of 2024 (*Gazette* No. 12 تابع of 21/3/2024) (e) [@pm-dec917-2024] | 22/3/2024 | 100 | 200 | 8,000 |
-| press (a) [@masrawy-butane-2025] | Sept. 2024 | 150 | – | – |
+| No. 3001 of 2024 (a, h) [@pm-dec3001-2024] | 18/9/2024 | 150 | 300 | 12,000 |
 | committee statement of 11/4/2025 (f) [@mop-comite-2025-04] | 11/4/2025 | 200 | 400 | 16,000 |
 | No. 3752 of 2025 (a, g) [@masrawy-butane-2025] | 17/10/2025 | 225 | 450 | – |
 | No. 715 of 2026 (*Gazette* of 10/3/2026) (c) [@pm-dec715-2026] | 10/3/2026 | 275 | 550 | 22,000 |
-| press (a) [@elaosboa-gaz-menages-2026] | Dec. 2026 | 300 | 600 | – |
+| No. 3945 of 2026 (*Gazette* No. 49 مكرر (د) of 9/12/2026) (a) [@elaosboa-gaz-menages-2026; @pm-dec3945-2026] | Dec. 2026 | 300 | 600 | 24,000 |
 
 – : not given by the source cited. Prices include stamp duty; bulk gas excludes transport.
 (a) Price as reported in the press; the corresponding decision has not been found in the
@@ -472,17 +472,20 @@ without stating their object [@pm-dec1553-2019]. (c) Text as reproduced by a thi
 (2019) or in the press (2026); the facsimile of the *Gazette* has not been read; the 2019 prices
 are confirmed by the statement of the Ministry of Petroleum of 5/7/2019. (d) Decision "setting
 the selling prices of butane" cited in the preamble of No. 917 of 2024 [@pm-dec917-2024]; its text
-has not been found. (e) Read from the facsimile of the *Gazette*. (f) Statement of the Ministry of
+is known from the press, which reproduces the *Gazette* [@pm-dec1056-2022]; the facsimile has not
+been read. (e) Read from the facsimile of the *Gazette*. (f) Statement of the Ministry of
 Petroleum; the corresponding decision has not been found. (g) The press describes it as a
 decision of the Minister of Petroleum; the preamble of No. 715 of 2026, as reproduced in the press,
-cites it as a decision of the Prime Minister.
+cites it as a decision of the Prime Minister. (h) Number and prices as quoted from the text by the
+press; part of the press prints the number as 300 and the 25 kg price as 200 EGP, figures
+corrected by a later press notice [@pm-dec3001-2024].
 
 <!-- TODO (juriste) : butane — fac-similés de 1553/2019 (laweg seulement), 1056/2022, 3752/2025,
 715/2026 (Dostor seulement) ; décisions de nov. 2016 (série 2807-2809/2016 ? ou 1208/2016 visée par
 1553/2019 : objet non établi), 1436/2017, 1131/2018, déc. 2021 (70/140 EGP, presse Al-Watan et
-Masrawy 4/12/2021 sans clé), 18/3/2022 (75/150, vrac 6 000 : presse sans clé), 300/2024 (150 ;
-bouteille de 25 kg à 200 selon Vetogate : à vérifier), 1287/2025 (avril 2025, numéro d'après un
-communiqué de gouvernorat), décision du 10/12/2026 (comité). Les visas de 243/2026 (1161/2014,
+Masrawy 4/12/2021 sans clé), 3001/2024 (et non 300 ; 150/300/12 000 d'après le texte cité par la
+presse, 2026-12-22), 1287/2025 (avril 2025, numéro d'après un communiqué de gouvernorat), 3945/2026
+(JO 49 مكرر (د) du 9/12/2026, presse) ; pistes : Wayback TashTxt d'alamiria (10-15/3/2026). Les visas de 243/2026 (1161/2014,
 2810/2016, 1438/2017…) sont la série du GNC, pas du butane. -->
 <!-- RECHERCHE recherche-eg-butane-decisions-pm : décisions de prix du butane (voir
 docs/notes/doc-gaz-eau.md, § 4) -->
@@ -562,7 +565,7 @@ only one of the three that rests on a law; it is also the one whose budget grows
 
 Law No. 155 of 2002 on export development (قانون تنمية التصدير), published in the *Official
 Gazette* No. 24 مكرر of 18 June 2002 and in force three months later (art. 10), is the legal basis
-of the subsidy; its text is read here on a reproduction, not on the facsimile of the *Gazette*
+of the subsidy; its text is read here on the facsimile of the *Gazette*, pp. 5-9
 [@eg-loi-155-2002]. The law creates an **[Export Development Fund](#g-fonds-developpement-exportations)** (صندوق تنمية الصادرات), a public
 legal person attached to the minister in charge of foreign trade, whose purpose is to increase the
 volume of exports, widen their fields, raise the competitiveness of exported goods and services and
@@ -588,8 +591,8 @@ the export promotion subsidy as "what the State bears to support Egyptian export
 is provided through the transfers to the export support fund by the Ministry of Trade and Industry
 and the export and import control authority, "in accordance with article 3" of the 2002 law
 (printed in the statement as "No. 15 of 2002") [@mof-bayan-maly-2022-23, p. 105].
-<!-- TODO (juriste) : loi 155/2002 — fac-similé du JO n° 24 مكرر du 18/6/2002 non lu (reproduction
-lawyeregypt « محدثاً حتى 2025 ») ; lois modificatrices non relevées ; règlement d'exécution (art. 9)
+<!-- TODO (juriste) : loi 155/2002 — fac-similé lu le 2026-12-22 (art. 1-4, 7-10 ; art. 5-6 non lus ;
+concorde avec la reproduction lawyeregypt) ; lois modificatrices non relevées ; règlement d'exécution (art. 9)
 et décret présidentiel portant statut du fonds (art. 3) non cherchés. -->
 
 ### Export support programmes and the payment of arrears, 2019-2026
@@ -607,7 +610,12 @@ agroalimentaire, chimie ; 50 % emballage, médicaments, cuir, confection, textil
 d'ingénierie : Youm7 24/11/2026, liste tronquée) : assiette du taux non établie ; document source
 du ministère à trouver (goeic.gov.eg, edf.gov.eg, mti.gov.eg) avant tout tableau. -->
 
-From 2019, the budget also finances the payment of the fund's **arrears** to exporters. According
+From 2019, the budget also finances the payment of the fund's **arrears** to exporters. The
+2020/21 draft budget raises the export promotion subsidy to about 7,000 million EGP, 1,000 million
+(16.7 %) more than the 6,000 million of 2019/20 [@bayan2020, p. 87]. The 2021/22 draft brings it
+back to about 4,200 million EGP, against 7,000 million in the revised 2020/21 budget, "as a result of
+the Ministry of Finance paying accumulated amounts of export support" of about 21.0 to 25.0 billion
+EGP over the two previous fiscal years [@bayan2021, p. 111]. According
 to the 2024/25 financial statement, the Council of Ministers approved in October 2019 the launch of
 six initiatives to repay the dues of exporters to the Export Development Fund; at the beginning of
 2024, a seventh phase, the "immediate cash payment" initiative (السداد النقدي الفوري), was opened
@@ -636,9 +644,9 @@ line. The actual line stays between 2.3 and 5.7 billion EGP from 2011/12 to 2021
 2.0 billion in 2022/23, against 6.0 billion in the draft budget [@mof-bayan-maly-2022-23, p. 105],
 then reaches 12.8 billion in 2023/24 and 18.0 billion in 2024/25, against about 23 billion
 budgeted (@tbl-export-transport-serie).
-<!-- TODO (rédacteur) : budget 2023/24 (≈ 28 125 M, البيان التحليلي 2023/24) et 2019/20-2020/21
-(7 000 ? / 5 000 ?, chiffres altérés de la couche texte) à confirmer sur l'image avant d'ajouter
-la colonne « budget » ; part de la dépense de l'État et du PIB de la ligne à construire. -->
+<!-- TODO (rédacteur) : budget 2023/24 (≈ 28 125 M, البيان التحليلي 2023/24) à confirmer sur
+l'image ; budgets 2019/20 (6 000), 2020/21 (7 000) et 2021/22 (4 200) lus sur l'image (bayan2020
+p. 87, bayan2021 p. 111) : colonne « budget » à ajouter ; part de la dépense de l'État et du PIB de la ligne à construire. -->
 <!-- TODO (statisticien) : montants versés par le fonds, par exercice et par secteur (comptes des
 fonds spéciaux, rapport annuel du fonds) ; rapprocher le cumul officiel de 68,5 Md EGP (août 2024)
 du chiffre de 70 Md EGP (presse, 2025). -->

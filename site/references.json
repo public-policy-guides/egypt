@@ -3778,8 +3778,8 @@
     ]
    ]
   },
-  "note": "الجريدة الرسمية، العدد 24 مكرر، 18 يونية 2002 ; texte lu en reproduction (lawyeregypt.net)",
-  "URL": "https://lawyeregypt.net/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1/"
+  "note": "الجريدة الرسمية، العدد 24 مكرر، 18 يونية 2002، ص 5-9 ; read on the facsimile (manshurat.org)",
+  "URL": "https://manshurat.org/node/330"
  },
  {
   "id": "mof-bayan-maly-2026-27",
@@ -4643,5 +4643,271 @@
   "language": "ar",
   "note": "Floor EGP 120, ceiling EGP 1,222 (search extract; page body to be re-captured).",
   "URL": "https://www.nosi.gov.eg/ar/News/Pages/21-3-2022.aspx"
+ },
+ {
+  "id": "capmas-hiecs-2023-24-vol4-expenditure",
+  "type": "report",
+  "title": "بحث الدخل والإنفاق والاستهلاك 2023/2024 — المجلد الرابع : متوسط الإنفاق (HIECS 2023/24, volume IV)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "363 p., 80.5 MB, sha256 6ad92883…37946. Ration-card transfer (imputed, EGP per year) by expenditure group: Table 1-10 p. 48 (per household), Table 2-10 p. 199 (per person).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/8854732a-640c-49fa-a22e-b27b1a440e4f.pdf"
+ },
+ {
+  "id": "escwa-egypt-mpi-policy-brief-2022",
+  "type": "report",
+  "title": "الفقر المتعدّد الأبعاد في مصر: تحليل مُعمَّق (Multidimensional poverty in Egypt: an in-depth analysis, policy brief)",
+  "author": [
+   {
+    "literal": "ESCWA"
+   }
+  ],
+  "publisher": "United Nations Economic and Social Commission for Western Asia",
+  "number": "E/ESCWA/CL2.GPID/2023/TP.8/Rev.1/Policy brief.1",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "10 p. Prepared with CAPMAS, Ministry of Planning, Ministry of Social Solidarity, UNICEF, OPHI. Year of data: 2022 (survey not named). Hosted by CAPMAS. Issue year 2024 unconfirmed (PDF created 2024-11-20).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/b2e140a8-a8d9-440b-a273-c563a3bf1a40.pdf"
+ },
+ {
+  "id": "capmas-hiecs-2023-24-vol1-methodology",
+  "type": "report",
+  "title": "بحث الدخل والإنفاق والاستهلاك 2023/2024 — المجلد الأول : منهجية البحث (HIECS 2023/24, volume I: methodology)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "235 p. Methodology: sample 27,008 households (p. 8, 10), five volumes list (p. 9). No ration-card or Takaful/Karama tables.",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/d5a82606-4765-4181-ba46-2998392b2853.pdf"
+ },
+ {
+  "id": "capmas-hiecs-2023-24-vol2-households",
+  "type": "report",
+  "title": "بحث الدخل والإنفاق والاستهلاك 2023/2024 — المجلد الثاني : خصائص الأسرة والأفراد والظروف السكنية (HIECS 2023/24, volume II)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "151 p., scanned. Household and housing characteristics; equipment tables (section 2) list appliances only, no ration-card holding; no decile breakdown.",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/6d7130d7-ca28-4347-b60d-a70b6b5d4022.pdf"
+ },
+ {
+  "id": "pm-dec3945-2026",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 3945 لسنة 2026 بتحديد أسعار بيع الغاز السائل (البوتاجاز)",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     9
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 49 مكرر (د)، 9 ديسمبر 2026 ; connu par la presse (texte JO non lu) ; 300/600 EGP",
+  "URL": "https://www.cairo24.com/2544371"
+ },
+ {
+  "id": "pm-dec3001-2024",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 3001 لسنة 2024 بتحديد سعر بيع الغاز السائل البوتاجاز",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     18
+    ]
+   ]
+  },
+  "note": "en vigueur le 18/9/2024 à 6 h ; numéro d'après le texte cité par Almasry Al-Youm / Osoul Misr (la presse écrit aussi 300) ; texte JO non lu ; 150/300 EGP",
+  "URL": "https://www.osoulmisrmagazine.com/388124"
+ },
+ {
+  "id": "pm-dec1056-2022",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 1056 لسنة 2022 بشأن تحديد سعر بيع الغاز السائل البوتاجاز",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     3,
+     17
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 11 (تابع)، 17 مارس 2022 ; en vigueur le 18/3/2022 ; reproduction presse (Vetogate) ; 75/150 EGP",
+  "URL": "https://www.vetogate.com/4551742"
+ },
+ {
+  "id": "capmas-hiecs-results-2023-24",
+  "type": "report",
+  "title": "نتائج بحث الدخل والإنفاق والاستهلاك 2023/2024 (Results of the Income, Expenditure and Consumption Survey 2023/24)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Presentation of 21 Dec 2026, 25 p. Monetary poverty 36.6 % (2023/24), 33.5 % (2021/22); poverty lines by region (p. 16): 25,523-28,466 EGP per person per year; 46.9 % before subsidies (p. 18).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/ae81c854-1f1f-4f85-a80b-fc423137bf8f.pdf"
+ },
+ {
+  "id": "capmas-hiecs-note-2023-24",
+  "type": "report",
+  "title": "مذكرة إيضاحية حول نتائج بحث الدخل والإنفاق والاستهلاك لعام 2023/2024",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Explanatory note, 3 p.: poverty 36.6 %, multidimensional poverty 23.8 %, subsidies cut poverty by about 10 points.",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/f1bb1f8e-bd6e-4e1d-94f4-506997975718.pdf"
+ },
+ {
+  "id": "capmas-hiecs-poverty-indicators-2019-20",
+  "type": "report",
+  "title": "مؤشرات الفقر — بحث الدخل والإنفاق والاستهلاك 2019/2020 (Poverty indicators, HIECS 2019/20)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Poverty 29.7 %, extreme poverty 4.5 %, national poverty line 10,279 EGP per person per year (857 per month).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/1aec8e0e-b8fc-481a-8a57-c7940fa10299.pdf"
+ },
+ {
+  "id": "capmas-hiecs-subsidy-indicators-2019-20",
+  "type": "report",
+  "title": "مؤشرات منظومة الدعم — بحث الدخل والإنفاق والاستهلاك 2019/2020 (Subsidy system indicators, HIECS 2019/20)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Ration-card coverage: 84 % of households (rural 91.1 %, urban 74.9 %), p. 2.",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/cb6e527b-f00e-4cf6-9c6c-6b2b9fcce9c0.pdf"
+ },
+ {
+  "id": "escwa-social-protection-egypt-2025",
+  "type": "report",
+  "title": "Social protection landscape and perspectives: Comprehensive national review of the system and reforms of Egypt, Edition 1",
+  "author": [
+   {
+    "literal": "United Nations Economic and Social Commission for Western Asia (ESCWA)"
+   }
+  ],
+  "publisher": "ESCWA",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Tables 22 and 24 (pp. 96, 101): NOSI revenues and expenses 2020/21-2022/23, source 'Data provided by the National Organization for Social Insurance'. International-organisation compilation, not a NOSI document.",
+  "URL": "https://socialprotection.org/sites/default/files/publications_files/comprehensive-national-review-system-reforms-egypt-edition-1-english.pdf"
+ },
+ {
+  "id": "worldbank-reform-national-pension-system-egypt-2025",
+  "type": "report",
+  "title": "Reform of the National Pension System of Egypt: Client-Centric Digital Transformation that Revolutionized Service Delivery",
+  "author": [
+   {
+    "literal": "World Bank"
+   }
+  ],
+  "publisher": "World Bank, Social Protection & Jobs Policy and Technical Note FY25-01",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "26 p. Project P507129 (Expanding Coverage and Reforming Social Insurance in Egypt). Table 1 (PDF p. 9): insured persons, old-age/disability and survivor pensioners and average pensions at 30 June 2023 and 30 June 2024, from the NOSI annual reports 2022/23 and 2023/24; Table 2 (PDF p. 9): pensioners by sector at 30 June 2024; PDF p. 16: Treasury annuity 160.5 bn EGP in 2019/20 (70.1 bn bonds, 90.4 bn cash), 170 bn in 2020/21, +5.7 % a year for 50 years. No series of contribution revenue, reserves or balance. Printed page = PDF page minus 3.",
+  "URL": "https://documents1.worldbank.org/curated/en/099070325005525237/pdf/P507129-b46fd13e-aebe-496a-8e3f-a9d2e48829c4.pdf"
  }
 ]

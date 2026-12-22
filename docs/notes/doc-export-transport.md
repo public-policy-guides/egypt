@@ -48,14 +48,14 @@ Source : **البيان المالي 2025/26 (projet), section « أهم مبا�
 - « مبادرة السداد الفوري » : environ **5 Md EGP versés de juillet à août 2024**, « ليصبح إجمالي ما تم سداده **68,5** مليار جنيه » (cumul depuis 2019) ;
 - « آلية سداد المستحقات المتأخرة للمصدرين » : **50 % en espèces** sur **4 exercices consécutifs** à partir de l'exercice courant (estimation **60 Md EGP**), et **50 % par compensation** (« تسويات ومقاصة ») avec les dettes de ces sociétés envers les administrations ;
 - programme de remboursement 2024/25 : 3 Md EGP déjà versés (sur les expéditions de 2024/25) ; crédit de **44,5 Md EGP** retenu au projet 2025/26, contre 21 Md EGP prévus pour 2024/25 (texte p. ≈ 25 ; chiffres lus avec police altérée : « 44,5 » et « 21 » concordent avec le tableau 7 de 2026/27 pour 44,5).
-Autres mentions : البيان المالي 2020/21 (p. imprimée ≈ 104) : le budget 2020/21 propose **5 000 M** (chiffre altéré, à confirmer) contre ≈ 7 000 M (budget modifié 2019/20) et indique que le ministère des Finances **a réglé des arriérés cumulés de 12,5 à 14,5 Md** (chiffres altérés) — *à relire sur l'image* ; البيان المالي 2022/23 (p. 105) : 6 000 M contre 4 200 M en 2021/22 (+42,9 %, **lu**) ; البيان المالي 2023/24 : « زيادة دعم تنشيط الصادرات ليصل إلى نحو 28 مليار جنيه » (**lu**, narratif ; le tableau analytique 2023/24 donne 28 124,8 M) ; البيان المالي 2024/25 : « برنامج دعم ومساندة تنشيط الصادرات بموازنة العام المالي 2024/2025 … مخصصاته بنحو **23 مليار جنيه** » (**lu**). Le texte note l'existence de la **mission** « زيادة دعم الصادرات من 6 مليار » (البيان 2023/24, narratif).
+Autres mentions : البيان المالي 2020/21 (p. imprimée 87, **lu sur image** le 2026-12-22) : le budget 2020/21 propose **7 000 M** contre 6 000 M en 2019/20 ; البيان 2021/22 (p. 111, image) : 4 200 M contre 7 000 M (modifié 2020/21), après règlement d'arriérés de **21,0 à 25,0 Md** sur les deux exercices précédents (les « 5 000 » et « 12,5-14,5 » antérieurs étaient des artefacts de police) ; البيان المالي 2022/23 (p. 105) : 6 000 M contre 4 200 M en 2021/22 (+42,9 %, **lu**) ; البيان المالي 2023/24 : « زيادة دعم تنشيط الصادرات ليصل إلى نحو 28 مليار جنيه » (**lu**, narratif ; le tableau analytique 2023/24 donne 28 124,8 M) ; البيان المالي 2024/25 : « برنامج دعم ومساندة تنشيط الصادرات بموازنة العام المالي 2024/2025 … مخصصاته بنحو **23 مليار جنيه** » (**lu**). Le texte note l'existence de la **mission** « زيادة دعم الصادرات من 6 مليار » (البيان 2023/24, narratif).
 Presse : cnbcarabia 1/8/2025 (« 70 Md EGP d'arriérés payés à plus de 2 800 sociétés de 2019 à 2025 », « آلية جديدة 60 مليار ») : **presse**, à rapprocher du 68,5 officiel (écart de périmètre/date).
 
 ### 1.4 Montants budgétés / réalisés (EGP million, ligne « دعم تنشيط الصادرات » du tableau 7)
 | Exercice | Budget (prévu) | Réalisé (CSV) | Source |
 |---|---|---|---|
-| 2019/20 | ≈ 7 000 (modifié, d'après 2020/21 ; chiffre altéré) | 5 682 | CSV ; بيان 2020/21 |
-| 2020/21 | 5 000 (?) | 3 927 | CSV |
+| 2019/20 | 6 000 (base de comparaison du بيان 2020/21, image) | 5 682 | CSV ; بيان 2020/21 |
+| 2020/21 | 7 000 (projet ; = modifié d'après بيان 2021/22, image) | 3 927 | CSV |
 | 2021/22 | 4 200 | 2 528 | بيان 2022/23 p. ≈105 ; CSV |
 | 2022/23 | 6 000 | 1 959 | بيان 2022/23 ; CSV |
 | 2023/24 | 28 125 | 12 840 | تحليلي 2023/24 (28 124,8) ; CSV |
@@ -117,7 +117,7 @@ export development fund (صندوق تنمية الصادرات) ; export promot
 - **Loi 155/2002** : fac-similé du JO n° 24 مكرر du 18/6/2002 non lu (reproduction seule) ; liste des lois modificatrices non relevée. Où : JO via manshurat.org / alamiria ; cc.gov.eg ; Waqai'.
 - **Règlement d'exécution** de la loi 155/2002 (art. 9 : décision du ministre sous trois mois) et **décret présidentiel sur le statut du fonds** (art. 3) : non cherchés. Où : EDF (edf.gov.eg), goeic.gov.eg.
 - **Programmes de soutien 2016, juillet 2019, déc. 2019, 2024 (nouveau programme, taux par secteur)** : aucun texte officiel (règlement de programme ou décision du PM/du ministre) ouvert. Les communiqués du Conseil des ministres (cabinet.gov.eg News 75377, 75597, 75936, 76109, 77370, 77480, 78123) n'ont pas pu être chargés (échec réseau). Alborsaa 1271435 et suivants : « texte complet » du règlement 2019 à lire en reproduction.
-- **Chiffres altérés** (couche texte à police codée) : البيان المالي 2020/21 (5 000 ? / 7 000 ? ; arriérés 12,5-14,5 ?) ; 2021/22 (idem). À relire sur l'image avant toute publication.
+- ~~Chiffres altérés~~ : relus sur l'image le 2026-12-22 (voir dernière section) ; publiés dans #sec-sub-export-transport.
 - **Montants versés** par le fonds (par exercice, par secteur) : non trouvés ; le compte du fonds n'est pas dans le البيان المالي. Où : comptes définitifs des fonds spéciaux ; rapport annuel du fonds.
 - **Métro** : décisions ou communiqués officiels de la NAT / du ministère des Transports (numéros, dates, JO) ; hausse de 2019 non détaillée ; règle d'abonnements (tarifs des cartes). Où : site de la NAT (nat.gov.eg), ministère des Transports (mot.gov.eg), JO.
 - **Chemins de fer** : barème officiel des billets ; hausses 2020, 2023, 2024, 2025, 2026 par décision.
@@ -195,7 +195,29 @@ export development fund (صندوق تنمية الصادرات) ; export promot
 ## Reports pour le backlog
 1. Lire le fac-similé du JO n° 24 مكرر (2002) et lister les lois modificatrices de 155/2002.
 2. Ouvrir les communiqués cabinet.gov.eg (75377, 75597, 75936, 76109, 77370, 77480, 78123) par Wayback ; trouver les règlements officiels des programmes de 2019 et 2024 et leurs taux ; vérifier les 70/60/50/40 % (Youm7).
-3. Relire sur l'image les montants altérés de بيان 2020/21 et 2021/22 (5 000 / 7 000 / arriérés 12,5-14,5 Md).
+3. ~~Relire sur l'image les montants de بيان 2020/21 et 2021/22~~ — fait le 2026-12-22 (dernière section).
 4. Trouver les décisions officielles de tarif du métro, du rail et du CTA (JO 2017-2026, notamment n° 70 تابع du 30/3/2026) ; protocole « coût standard » (lignes non économiques).
 5. Rapprocher le 68,5 Md (officiel, cumul) et le 70 Md (CNBC) ; expliquer le pic 2024/25 de دعم المزارعين (3 198) par le compte définitif.
 6. Verser les fiches §6 ; ajouter la provenance de la copie loi 155/2002 ; proposer les deux séries du §5.
+
+## Relecture sur image des البيان 2020/21 et 2021/22 (2026-12-22)
+
+Méthode : pages repérées par `pdftotext -layout` (les mots arabes sont souvent mutilés : « ر » perdu, ordre visuel), rendues en PNG à 110 dpi, chiffres lus sur l'image (9 pages). Fichiers : `~/projets/sources-mena/corpus/egypte/mof-bayan-maly-2020-21-ar.pdf` (projet 2020/21) et `…-2021-22-ar.pdf` (projet 2021/22). Statut : **verifie** (image).
+
+**Correction majeure** : les chiffres « 5 000 M » et « 12,5 à 14,5 Md » du §1.3/§1.4 sont **faux** (artefacts de police). Le PDF 2020/21 est à la p. imprimée **87** (PDF 91), pas ≈104.
+
+| Chiffre | Lu sur image | Page PDF / imprimée | Concordance |
+|---|---|---|---|
+| دعم تنشيط الصادرات, projet 2020/21 | **7 000 M** (« نحو ٧،٠٠٠ مليون جنيه ») | 2020/21 : PDF 91 / 87 | texte altéré, image nette ; remplace « 5 000 » |
+| id., budget 2019/20 de comparaison | **6 000 M**, « بزيادة قدرها ١،٠٠٠ مليون … ١٦,٧٪ » (1 000/6 000 = 16,7 % ✓) | PDF 91 / 87 | cohérent |
+| Engagement « رد الأعباء التصديرية المتأخرة » | hausse **16,7 %**, « توفير **7 مليارات** » pour la promotion des exportations | PDF 44 / 40 | concorde avec le tableau |
+| Arriérés d'export 2020/21 | **aucun montant** : « سداد جزء كبير من المتأخرات الخاصة بمساندة الصادرات » ; 12,5-14,5 Md introuvable | PDF 27 / 23 | « 12,5-14,5 » non confirmé, à retirer |
+| Initiative de règlement des arriérés 2021/22 | État supporte **6,0 Md** d'échéances aux banques ; règlement en espèces aux exportateurs **21-25 Md** sur 2020/21 | 2021/22 : PDF 59 / 55 | concorde avec p. 111 |
+| دعم تنشيط الصادرات, projet 2021/22 | **4 200 M** contre **7 000 M** (budget modifié 2020/21) | PDF 115 / 111 | texte = tableau |
+| Arriérés réglés sur les 2 exercices précédents | **21,0 à 25,0 Md** (« من نحو ٢١,٠ إلى ٢٥,٠ مليار جنيه ») | PDF 115 / 111 | 21-25 (et non 12,5-14,5) |
+| Transport de voyageurs, projet 2020/21 | 1 800 M (ONT Le Caire/Alexandrie) ; 600 M (étudiants : 200 SNCF Égypte + 400 métro) ; **700 M** lignes ferroviaires non économiques ; 300 M concessions | 2020/21 : PDF 85 / 81 | lu sur image seule |
+| Transport de voyageurs, projet 2021/22 | 1 795 M ; 600 M (200 + 400) ; 300 M concessions (100 + 200) ; lignes non économiques **5 200 M** (total ONCF 5,5 Md, décision du Conseil des ministres) | PDF 109 / 105 | lu sur image seule |
+| دعم المزارعين, projet 2021/22 | **665 M** = 600 (écart de taux, Banque agricole) + 50 (coton) + 15 (fonds) (somme ✓) | PDF 107 / 103 | texte = tableau |
+| Autres (hors sujet) | pain 44 884 + farines 2 558 + points 3 180 + cartes 36 600 = **87 222 M** (✓) | PDF 107 / 103 | somme ✓ |
+
+À reporter dans les §1.3-1.4 : 2020/21 budget = 7 000 (projet) ; 2019/20 projet = 6 000 ; 2021/22 = 4 200 ; supprimer « 5 000 ? » et « 12,5-14,5 Md ». Pas de budget modifié 2019/20 lu (seul 6 000 « 2019/20 » comme base de comparaison). Les pages du dépôt ne sont pas modifiées.

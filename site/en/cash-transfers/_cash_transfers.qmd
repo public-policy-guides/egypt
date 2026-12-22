@@ -413,21 +413,52 @@ the [Household Income, Expenditure and Consumption Survey](#g-hiecs) (بحث ا�
 which the statistical office, CAPMAS, carries out on a sample of households. CAPMAS publishes from
 it the official poverty rate; the distribution of benefits across households, by decile or
 quintile of income, is published in studies of the World Bank that use the survey's microdata.
-The figures of this section are therefore of two kinds: an official rate, known through the press
-report of its announcement, and the results of studies, attributed to their authors.
+The figures of this section are therefore of two kinds: official results published by CAPMAS,
+and the results of studies, attributed to their authors.
 
-According to the press report of the announcement made by CAPMAS on
-[3 December 2020]{.insecable}, the share of the population living below the national [poverty line](#g-ligne-pauvrete)
-is 29.7 % in 2019/20, against 32.5 % in 2017/18 [@capmas-poverty-announcement-2020]. The World Bank
-takes up the rate of 29.7 % in its studies
+In the 2019/20 survey, the share of the population living below the national [poverty line](#g-ligne-pauvrete)
+is 29.7 %, against 32.5 % in 2017/18, and the share below the extreme poverty line is 4.5 %. The
+national poverty line is 10,279 EGP per person per year, about 857 EGP a month, and the extreme
+poverty line 6,604 EGP a year [@capmas-hiecs-poverty-indicators-2019-20]. The World Bank takes up
+the rate of 29.7 % in its studies
 [@worldbank-egypt-per-human-development-2022; @worldbank-egypt-ccdr-people-centered-2022, p. 4].
+The results of the 2023/24 survey, collected from October 2023 to November 2024 on a sample of
+27,000 households and announced on [21 December 2026]{.insecable}, put the poverty rate at 36.6 %,
+against 33.5 % in 2021/22 [@capmas-hiecs-results-2023-24, pp. 5 and 15]. CAPMAS estimates that
+the rate would reach 46.9 % without subsidies [@capmas-hiecs-results-2023-24, p. 18;
+@capmas-hiecs-note-2023-24]. The poverty line of 2023/24 is published by region only, from
+25,523 EGP per person per year in the urban areas of Lower Egypt to 28,466 EGP in the rural areas
+of the frontier governorates [@capmas-hiecs-results-2023-24, p. 16].
 
-<!-- TODO (bibliographe) : clés citables (communiqué ou rapport CAPMAS, à défaut presse marquée)
-pour : taux de pauvreté 2021/22 (33,5 %) et 2023/24 (36,6 % ; 46,9 % sans soutien public), connus
-par un seul article de presse du 22/12/2026 (Reuters, repris par Zawia3) ; part des ménages
-porteurs d'une carte de rationnement en 2019/20 (84 %, 88,5 % en 2017/18 ; 91,1 % rural, 74,9 %
-urbain : elbalad.news 4598031, propos du directeur de l'enquête). Ne publier qu'avec la clé et la
-mention « presse ». -->
+Besides the monetary poverty line, a policy brief of the UN Economic and Social Commission for
+Western Asia (ESCWA), prepared with CAPMAS and the ministries of Planning and of Social Solidarity,
+proposes a national [multidimensional poverty index](#g-pauvrete-multidimensionnelle) for Egypt: 19
+indicators grouped in seven dimensions, a person counting as poor when deprived in at least two of
+them. For 2022, it finds 21.2 % of the population multidimensionally poor, with an average intensity
+of deprivation of 36.5 % and an index of 0.077; the share is 28.0 % in rural areas against 11.9 % in
+urban areas [@escwa-egypt-mpi-policy-brief-2022, pp. 4-5]. The brief does not relate these results
+to Takāful and Karāma or to the ration card, and the index is not comparable with the monetary
+poverty rate.
+
+<!-- TODO (statisticien) : enquête sous-jacente de l'indice (HIECS 2021/22 ?) et date de
+publication du brief, à confirmer (mpi.unescwa.org) ; écart 21,2 / 21,3 % avec la note HIECS 2023/24. -->
+
+The same survey measures the coverage of the [ration card](#g-carte-rationnement). In 2019/20, 84 % of
+households benefit from the ration card system: 91.1 % in rural areas and 74.9 % in urban areas.
+Ranked by expenditure per person, coverage falls from 90.6 % of the poorest tenth of the population
+to 72.7 % of the richest [@capmas-hiecs-subsidy-indicators-2019-20, p. 1].
+
+The published volumes of the 2023/24 survey do not give the share of households holding a card.
+They value instead the ration-card transfer received by households, counted in their consumption:
+430 EGP per person a year on average, falling from 988.5 EGP in households spending
+30,000-40,000 EGP a year to 224.2 EGP in those spending 390,000 EGP or more
+[@capmas-hiecs-2023-24-vol4-expenditure, table 2-10, p. 199]. These averages are taken over all
+households, holders or not, and by brackets of household expenditure, not by deciles; they are not
+comparable with the coverage rates of 2019/20.
+
+<!-- TODO (statisticien) : part des ménages porteurs d'une carte en 2021/22 et 2023/24 : absente des
+volumes publiés I-V de la HIECS 2023/24 (microdonnées seules) ; brochure « subventions » 2023/24 à
+chercher ; 88,5 % en 2017/18 (presse seule, elbalad.news 4598031). -->
 <!-- RECHERCHE R-HIECS-1 : tableaux CAPMAS d'incidence par décile tirés de la HIECS (voir
 docs/notes/doc-nosi-hiecs.md, § B4) -->
 

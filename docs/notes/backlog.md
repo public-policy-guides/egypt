@@ -107,10 +107,15 @@ foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export,
       (scripts/references/export-transport.json). Section #sec-sub-export-transport en rédaction. Reports :
       fac-similé JO n° 24 مكرر/2002 et lois modificatrices de 155/2002 ; communiqués cabinet.gov.eg
       (75377, 75597, 75936, 76109, 77370, 77480, 78123, par Wayback) et règlements des programmes d'export
-      2016/2019/2024 (taux 70/60/50/40 % : Youm7 seul) ; montants altérés des البيان 2020/21 et 2021/22 à relire
-      sur image ; décisions de tarif métro/rail/CTA (JO n° 70 تابع du 30/3/2026, décision 4691/2026) ;
+      2016/2019/2024 (taux 70/60/50/40 % : Youm7 seul) ; ~~montants altérés des البيان 2020/21 et 2021/22~~
+      (FAIT 2026-12-22 : lus sur image — 7 000/6 000 M p. 87, 4 200 M et arriérés 21-25 Md p. 111 ; les
+      « 5 000 » et « 12,5-14,5 » étaient faux ; publiés dans #sec-sub-export-transport) ; décisions de tarif métro/rail/CTA (JO n° 70 تابع du 30/3/2026, décision 4691/2026) ;
       protocole « coût standard » des lignes non économiques ; 68,5 Md (officiel) / 70 Md (CNBC) ; pic
-      2024/25 de دعم المزارعين (3 198 M) ; provenance de la copie lawyeregypt de 155/2002 à verser.
+      2024/25 de دعم المزارعين (3 198 M) ; ~~provenance de la copie lawyeregypt de 155/2002~~ (FAIT
+      2026-12-22 : fac-similé manshurat JO 24 مكرر p. 5-9 au corpus et au registre, art. 1-4 et 7-10 lus
+      sur image, concorde ; page passe « read on the facsimile »). Reste 155/2002 : art. 5-6, lois
+      modificatrices, règlement (art. 9), décret portant statut du fonds (provenance
+      consignée dans l'entrée du registre ; aucun manshurat-provenance.csv n'existe dans sources-mena).
 - [x] (6) fin : logement social [N] — RÉDIGÉ 2026-12-22 (reports ci-dessous restent ouverts) — note docs/notes/doc-logement-social.md (2026-12-22), registre +2
       (fac-similé 93/2018 manshurat, circulaire BCE 13/7/2021 via Wayback), 4 références + clé
       egypte-loi-93-2018-logement-social remplacée (fac-similé, JO 23 مكرر (أ)). À rédiger : section dans
@@ -152,8 +157,18 @@ foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export,
       RÉDIGÉ le 2026-12-22 : tbl-sc-annuity (#sec-sc-treasury), #sec-sc-nosi-accounts (tbl-sc-nosi-pensions,
       tbl-sc-nosi-finances « World Bank study »), #sec-ct-incidence ; chiffres vérifiés à l'image (البيان
       2022/23 p. 108, 2023/24 p. 116, 2024/25 p. 118, 2025/26 p. 108, 2026/27 p. 139 ; CAPMAS 2022 et 2024
-      p. 20) ; Banque mondiale sur couche texte seulement. Reste : taux de pauvreté 2021/22-2023/24 et 84 %
-      des cartes (TODO bibliographe, sans clé) ; figures 2.12 et 3.6 Banque mondiale sur image ; OCR du
+      p. 20) ; Banque mondiale sur couche texte seulement. ~~Reste : taux de pauvreté 2021/22-2023/24 et 84 %
+      des cartes~~ (FAIT 2026-12-22, docs/notes/doc-reports-nosi-pauvrete-2026-12-22.md : documents CAPMAS
+      via l'API capmas.gov.eg:8080 ; 29,7/33,5/36,6 %, 46,9 % sans subventions, lignes 2019/20 et 2023/24,
+      cartes 84 % (91,1/74,9 ; 90,6 → 72,7 par dixième) publiés dans #sec-ct-incidence ; 33,5/36,6 et 84 %
+      revus sur image ; glossaire hiecs et ligne-pauvrete sourcés CAPMAS). Restent : cartes 2021/22 et
+      2023/24 (volumes I-V HIECS) ; pauvreté multidimensionnelle 2021/22 (PDF au corpus, non lu) ;
+      NOSI : rapport annuel toujours introuvable (nosi.gov.eg 404, Wayback CDX : rapport 2009 seul) ;
+      ESCWA 2025 (tableaux 22 et 24, « données fournies par la NOSI ») donne recettes/dépenses
+      2020/21-2022/23 — (TRANCHÉ ET FAIT 2026-12-22 : tbl-sc-nosi-finances-escwa) QUESTION : l'ajouter à tbl-sc-nosi-finances comme source distincte de la Banque
+      mondiale (dépenses 2020/21 : 255,0 contre 259,2 Md) ? reco : oui, colonne/source séparée, sans
+      chaîner les deux ; pensions 2024/25 : bulletin CAPMAS 2025 (scripts/capmas.py lister 59) ;
+      Banque mondiale P507129 (2025) non ouverte ; figures 2.12 et 3.6 Banque mondiale sur image ; OCR du
       chapitre 8 du compte définitif ; pensions NOSI 2024/25 ; +33,9 % en 2023/24. Glossaire proposé :
       NOSI, Treasury annuity (القسط السنوي المستحق للهيئة), loan repayment (سداد القروض), HIECS, poverty line
       (خط الفقر). Export/transport : export development fund, export promotion subsidy, export arrears,
@@ -183,12 +198,55 @@ foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export,
       pas MONTER le statut d'une entrée existante (a_verifier → verifie après lecture sur image). Fait à la
       main le 2026-12-22 pour 111/1980, 147/1984, 3/2022 (champ `lecture_2026_12_22`). Option `--update`
       (appariement par url/fichier) à ajouter.
+- [ ] Reports traités le 2026-12-22 (3e passe, 3 sous-agents ; notes doc-reports-{p507129,capmas,butane-wayback}-2026-12-22.md) :
+      FAIT — Banque mondiale P507129 (note FY25-01, fév. 2025, corpus worldbank-p507129-…-2025-en.pdf) : pas de
+      série NOSI ; annuité 160,5/170 concordante ; tableau 1 (assurés et pensionnés au 30/6/2023 et 2024, vérifié
+      sur image) publié dans social-contributions après tbl-sc-nosi-finances (clé
+      worldbank-reform-national-pension-system-egypt-2025) ; pensions moyennes et tableau 2 NON repris
+      (incohérences internes, TODO en page). FAIT — CAPMAS : bulletin « 2025 » inexistant (API pdfUrl null 2025-2026 ;
+      dernier = 2024, p. 20 relue sur image, identique au CSV) → pensions 2024/25 indécidables par ce moyen ; piste :
+      annuaire statistique 2025 (publication 166). HIECS 2023/24 vol. I-II téléchargés : ni carte ni Takaful par
+      décile ; vol. III-V (48-80 Mo) non examinés (absence non prouvée). Déciles 2019/20 reconfirmés sur image
+      (90,6…72,7 ; 6e > 5e). Hausse +34 % 2023/24 : non expliquée (Takaful +34,7 %, Karama +39,3 % à effectifs
+      stables, calcul non publié). Références +2 (volumes I-II HIECS 2023/24) ; 252 au total.
+      INDÉCIDABLE — butane par Wayback TashTxt (fenêtres 9/2024, 10/2025, 3/2026, 12/2026) : 95 % des captures
+      sont des 302 non archivées ; abandon de la piste ; reste : « بوابة التشريعات » alamiria par navigateur humain.
+      Presse : 25 kg sept. 2024 = 200 (almasdar 146645, vetogate 5240939) contre 300 — déjà couvert par la note (h)
+      de tbl-butane ; 3945/2026 décision du PM (cairo24 2544371), conforme à la page.
+      Provenance des PDF capturés : consignée dans les notes, à verser à capture.txt de sources-mena (fait pour
+      P507129, à vérifier pour CAPMAS).
+- [x] Décisions 1-8 tranchées le 2026-12-22 (humain : « je suis tes recos ») : 1 valeurs presse/reproduction
+      marquées gardées ; 2 bornes 65/80 % gardées ; 3 commit unique gardé, rebase sur origin (PR #4, #5) et golden
+      recapturé (36 pages) ; 4 push socle + PR ; 5 glossaire provisoire gardé ; 6 .tableau-prose gardé ; 7 parts
+      d'annuité gardées ; 8 FAIT : tbl-sc-nosi-finances-escwa (série data/series/nosi-comptes-escwa.csv ←
+      sources-mena egypte-nosi-comptes-escwa.csv ; tableaux 22 p. 95 et 24 p. 101 relus sur image), source séparée
+      de la Banque mondiale, non chaînée ; registre ESCWA passé « verifie ». .gitignore : contribute.html.
+- [ ] Reports traités le 2026-12-22 (4e passe, 3 sous-agents ; notes doc-reports-{annuaire-2025,hiecs-3-5,
+      pauvrete-multidim}-2026-12-22.md ; références scripts/references/reports-annuaire-hiecs-mpi-2026-12-22.json, 254) :
+      INDÉCIDABLE — pensions NOSI 2024/25 : annuaire statistique 2025 (pub. 166, tableau 15-10 p. 459, s'arrête
+      à 2022/23 ; corpus capmas-kitab-ihsai-2025-ar.pdf) ; « Misr fi arqam » 2026 p. 154 s'arrête à 2023/24
+      (212 205, « * » non expliqué) ; TODO de social-contributions mis à jour. Reste : annuaire 2026, source NOSI,
+      note « * » p. 154. Socle/sources : `capmas.py lister` ignore `publicationDetailsFiles` (annuaire 2025
+      invisible) — à corriger dans sources-mena.
+      FAIT — HIECS 2023/24 vol. III-V (corpus, capture.txt et SHA256SUMS consignés) : ni détention de carte ni
+      Takaful/Karama par décile (microdonnées seules ; questions au vol. I section 9). Publié dans
+      #sec-ct-incidence : transfert « carte de rationnement » imputé, 430 EGP/personne/an, 988,5 → 224,2 par
+      tranche de dépense (vol. IV tableau 2-10 p. 199, revu sur image). Restent : vol. V p. 133 et vol. III non
+      revus sur image ; brochure « subventions » 2023/24 à chercher.
+      FAIT — pauvreté multidimensionnelle : le PDF est une note ESCWA (E/ESCWA/CL2.GPID/2023/TP.8/Rev.1), pas
+      CAPMAS ; 2022 : H 21,2 %, A 36,5 %, M0 0,077, rural 28,0 / urbain 11,9 (p. 4-5, revu sur image) publié dans
+      #sec-ct-incidence ; glossaire pauvrete-multidimensionnelle (provisoire). Restent : enquête sous-jacente et
+      date (mpi.unescwa.org) ; écart 21,2/21,3 % ; registre sources-mena à corriger (auteur ESCWA, nom de
+      fichier trompeur capmas-hiecs-pauvrete-multidimensionnelle-2021-22-ar.pdf).
 - [ ] Reports des notes du 2026-12-22 (détail dans docs/notes/doc-*.md) :
       pain/rationnement — aucune décision numérotée aux Waqai' (prix 2024, points 2014, 50 EGP 2017,
       directives 24/2017, 28 et 36/2020) ; allocation 2014 (14 ou 15 EGP) ; série du nombre de cartes
       (piste : البيان المالي) ; sites bloqués (almasryalyoum, alwafd, masrawy, cabinet.gov.eg) ;
       provenance des 5 HTML capturés par curl à consigner.
-      gaz/eau — fac-similés butane 2016-2018, 2021, 1056/2022, 300/2024, 3752/2025, déc. 2026 ; eau
+      gaz/eau — fac-similés butane 2016-2018, 2021, 1056/2022, 3001/2024 (et non 300), 3752/2025,
+      3945/2026 (2026-12-22 : numéros/JO de 1056, 3001, 3945 relevés par presse et publiés marqués dans
+      tbl-butane ; 25 kg sept. 2024 = 300 ; piste : Wayback TashTxt alamiria 10-15/3/2026, voir
+      docs/notes/doc-reports-facsimiles-2026-12-22.md) ; eau
       après 2018 (EWRA en 502), loi 172/2025 ; gaz ménager sans texte (EGAS) ; urée 269/290 ;
       provenance des 2 PDF manshurat à verser à manshurat-provenance.csv.
       prestations 148/2019 — chômage, maladie, AT, rachat, art. 22 et 163 lus sur traduction seule

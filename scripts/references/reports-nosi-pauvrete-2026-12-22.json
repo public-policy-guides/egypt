@@ -1,0 +1,113 @@
+[
+ {
+  "id": "capmas-hiecs-results-2023-24",
+  "type": "report",
+  "title": "نتائج بحث الدخل والإنفاق والاستهلاك 2023/2024 (Results of the Income, Expenditure and Consumption Survey 2023/24)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Presentation of 21 Dec 2026, 25 p. Monetary poverty 36.6 % (2023/24), 33.5 % (2021/22); poverty lines by region (p. 16): 25,523-28,466 EGP per person per year; 46.9 % before subsidies (p. 18).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/ae81c854-1f1f-4f85-a80b-fc423137bf8f.pdf"
+ },
+ {
+  "id": "capmas-hiecs-note-2023-24",
+  "type": "report",
+  "title": "مذكرة إيضاحية حول نتائج بحث الدخل والإنفاق والاستهلاك لعام 2023/2024",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Explanatory note, 3 p.: poverty 36.6 %, multidimensional poverty 23.8 %, subsidies cut poverty by about 10 points.",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/f1bb1f8e-bd6e-4e1d-94f4-506997975718.pdf"
+ },
+ {
+  "id": "capmas-hiecs-poverty-indicators-2019-20",
+  "type": "report",
+  "title": "مؤشرات الفقر — بحث الدخل والإنفاق والاستهلاك 2019/2020 (Poverty indicators, HIECS 2019/20)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Poverty 29.7 %, extreme poverty 4.5 %, national poverty line 10,279 EGP per person per year (857 per month).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/1aec8e0e-b8fc-481a-8a57-c7940fa10299.pdf"
+ },
+ {
+  "id": "capmas-hiecs-subsidy-indicators-2019-20",
+  "type": "report",
+  "title": "مؤشرات منظومة الدعم — بحث الدخل والإنفاق والاستهلاك 2019/2020 (Subsidy system indicators, HIECS 2019/20)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Ration-card coverage: 84 % of households (rural 91.1 %, urban 74.9 %), p. 2.",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/cb6e527b-f00e-4cf6-9c6c-6b2b9fcce9c0.pdf"
+ },
+ {
+  "id": "escwa-social-protection-egypt-2025",
+  "type": "report",
+  "title": "Social protection landscape and perspectives: Comprehensive national review of the system and reforms of Egypt, Edition 1",
+  "author": [
+   {
+    "literal": "United Nations Economic and Social Commission for Western Asia (ESCWA)"
+   }
+  ],
+  "publisher": "ESCWA",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Tables 22 and 24 (pp. 96, 101): NOSI revenues and expenses 2020/21-2022/23, source 'Data provided by the National Organization for Social Insurance'. International-organisation compilation, not a NOSI document.",
+  "URL": "https://socialprotection.org/sites/default/files/publications_files/comprehensive-national-review-system-reforms-egypt-edition-1-english.pdf"
+ }
+]

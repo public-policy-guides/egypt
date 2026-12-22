@@ -775,7 +775,7 @@ entries:
   - id: hiecs
     acronyme: HIECS
     statut: provisoire
-    references: [capmas-poverty-announcement-2020]
+    references: [capmas-hiecs-poverty-indicators-2019-20, capmas-hiecs-results-2023-24]
     voir_aussi: [ligne-pauvrete]
     fr:
       terme: Enquête sur le revenu, les dépenses et la consommation des ménages
@@ -793,7 +793,7 @@ entries:
   - id: ligne-pauvrete
     acronyme: null
     statut: provisoire
-    references: [capmas-poverty-announcement-2020]
+    references: [capmas-hiecs-poverty-indicators-2019-20]
     voir_aussi: [hiecs]
     fr:
       terme: Seuil de pauvreté national
@@ -807,3 +807,23 @@ entries:
         Threshold (خط الفقر) measured on the household survey, below which a household counts as
         poor; the share of the population below it is 29.7 % in 2019/20.
       synonymes: [poverty line]
+  - id: pauvrete-multidimensionnelle
+    acronyme: null
+    statut: provisoire
+    references: [escwa-egypt-mpi-policy-brief-2022]
+    voir_aussi: [ligne-pauvrete]
+    fr:
+      terme: Indice de pauvreté multidimensionnelle
+      definition: >
+        Mesure (méthode Alkire-Foster) qui compte pauvre une personne privée dans une part pondérée
+        suffisante d'indicateurs ; l'indice national proposé pour l'Égypte retient 19 indicateurs en
+        sept dimensions, avec un seuil de deux dimensions, et donne 21,2 % de pauvres en 2022.
+      synonymes: [الفقر متعدد الأبعاد]
+    en:
+      terme: Multidimensional poverty index
+      definition: >
+        Measure (Alkire-Foster method) that counts as poor a person deprived in a large enough
+        weighted share of indicators; the national index proposed for Egypt uses 19 indicators in
+        seven dimensions, with a cut-off of two dimensions, and finds 21.2 % of the population poor
+        in 2022. It complements the monetary poverty line.
+      synonymes: [MPI]

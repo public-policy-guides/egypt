@@ -20,7 +20,7 @@ Base juridique : décret-loi 163/1950 (tarification obligatoire) ; loi 20/1976 (
 | 5/12/2021 environ | 70 | 140 | PM (n° non relevé) | presse (Watan ; Masrawy 4/12/2021 « ننشر نص قرار ») |
 | 18/3/2022 | 75 | 150 ; vrac 6000/t | PM 1056/2022 (visé par 917/2024 : « 1056 لسنة 2022 بتحديد أسعار بيع البوتاجاز ») ; publié au JO le 18/3/2022 | presse (Balad 5206083, Youm7 17/3/2022) ; numéro lu sur fac-similé de 917/2024 |
 | **22/3/2024** | **100** | **200 ; vrac 8000/t** | **PM 917/2024, JO n° 12 (تابع) du 21/3/2024, art. 1 et 3 (p. 2-3 de l'extrait)** | **fac-similé** (couche texte, `manshurat-qarar-ra-wuzara-917-2024-butagaz-ar.pdf`) ; concorde avec le communiqué du comité 22/3/2024 (déjà au corpus) |
-| 18/9/2024 | 150 | 200 (? voir lacune) ; vrac 12 000/t | PM 300/2024 | presse (Vetogate 5240939, Amwal Al-Ghad 18/9/2024, Hapi) |
+| 18/9/2024 | 150 | 300 (corrigé 2026-12-22, doc-reports-facsimiles) ; vrac 12 000/t | PM 3001/2024 (et non 300) | presse (Vetogate 5240939, Amwal Al-Ghad 18/9/2024, Hapi) |
 | 11/4/2025 (6 h) | 200 | 400 | PM 1287/2025 d'après un communiqué de gouvernorat (christian-dogma) ; communiqué du comité du 11/4/2025 déjà au corpus | presse + communiqué ministère |
 | 17/10/2025 (6 h) | 225 | 450 | PM 3752/2025 (visa de 715/2026) | presse (Masrawy, Youm7) ; texte du JO non lu |
 | **10/3/2026 (3 h)** | **275** | **550 ; vrac 22 000/t** | **PM 715/2026, JO du 10/3/2026, art. 1 et 3** | **reproduction** (texte intégral dans Dostor 5451939, 10/3/2026) |
@@ -121,7 +121,7 @@ Absentes de `references.json` pour autant que vérifié par nom ; à confirmer p
     Fac-similé lu : décision PM 917/2024 (JO n° 12 تابع du 21/3/2024 ; effet 22/3/2024) : 100 EGP la bouteille de 12,5 kg,
     200 la bouteille de 25 kg, 8000 EGP/t en vrac, timbre compris ; vise 1056/2022. Reproduction (texte) : 715/2026
     (10/3/2026, 275/550/22 000) via Dostor 5451939 ; 1553/2019 (65/130) via laweg. Presse seule : 15 (4/11/2016), 30 (2017),
-    50 (2018, PM 1131), 70 (déc. 2021), 75/150 (18/3/2022, PM 1056/2022), 150 (18/9/2024, PM 300/2024), 200/400
+    50 (2018, PM 1131), 70 (déc. 2021), 75/150 (18/3/2022, PM 1056/2022), 150 (18/9/2024, PM 3001/2024), 200/400
     (11/4/2025), 225/450 (17/10/2025, PM 3752/2025), 300/600 (10/12/2026).
 - nom: Eau potable et assainissement — tarif de 2018/19 (décision PM 1012/2018)
   url: https://manshurat.org/node/44211
