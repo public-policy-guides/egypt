@@ -1,0 +1,1958 @@
+# Catalogue des séries de l'Égypte. Validé par socle.serie.charger_catalogue().
+# Entrées des comptes nationaux GÉNÉRÉES par scripts/comptes_nationaux_eg.py (ne pas éditer à la main).
+# Une famille par édition de source, jamais de raccord implicite entre bases ou éditions.
+- id: eg.mped_pib_depenses_courant.conso_privee
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Consommation finale privée'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.3 (S.14+S.15)
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.conso_publique
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Consommation finale des administrations publiques'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.3 (S.13)
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.fbc
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Formation brute de capital'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.5
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.investissement_public
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Investissement public'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.51g (public, à confirmer)
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.investissement_prive
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Investissement privé'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.51g (privé, à confirmer)
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.variation_stocks
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Variation des stocks'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.52+P.53
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.exportations
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Exportations de biens et services'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.6
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.importations
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : Importations de biens et services'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: P.7
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_courant.pib
+  famille: eg.mped_pib_depenses_courant
+  titre: 'PIB par composante de la dépense, prix courants : PIB aux prix du marché'
+  unite: milliards de livres égyptiennes (EGP)
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: prix courants
+  code_scn: B.1*g
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_constant_2021_22.conso_privee
+  famille: eg.mped_pib_depenses_constant_2021_22
+  titre: 'PIB par composante de la dépense, prix constants 2021/22 : Consommation finale privée'
+  unite: milliards de livres égyptiennes (EGP), prix 2021/22
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: 2021/22
+  code_scn: P.3 (S.14+S.15)
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_constant_2021_22.conso_publique
+  famille: eg.mped_pib_depenses_constant_2021_22
+  titre: 'PIB par composante de la dépense, prix constants 2021/22 : Consommation finale des administrations publiques'
+  unite: milliards de livres égyptiennes (EGP), prix 2021/22
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: 2021/22
+  code_scn: P.3 (S.13)
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_constant_2021_22.fbc
+  famille: eg.mped_pib_depenses_constant_2021_22
+  titre: 'PIB par composante de la dépense, prix constants 2021/22 : Formation brute de capital'
+  unite: milliards de livres égyptiennes (EGP), prix 2021/22
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: 2021/22
+  code_scn: P.5
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_constant_2021_22.exportations
+  famille: eg.mped_pib_depenses_constant_2021_22
+  titre: 'PIB par composante de la dépense, prix constants 2021/22 : Exportations de biens et services'
+  unite: milliards de livres égyptiennes (EGP), prix 2021/22
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: 2021/22
+  code_scn: P.6
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_constant_2021_22.importations
+  famille: eg.mped_pib_depenses_constant_2021_22
+  titre: 'PIB par composante de la dépense, prix constants 2021/22 : Importations de biens et services'
+  unite: milliards de livres égyptiennes (EGP), prix 2021/22
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: 2021/22
+  code_scn: P.7
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_pib_depenses_constant_2021_22.pib
+  famille: eg.mped_pib_depenses_constant_2021_22
+  titre: 'PIB par composante de la dépense, prix constants 2021/22 : PIB aux prix du marché'
+  unite: milliards de livres égyptiennes (EGP), prix 2021/22
+  perimetre: Égypte, économie totale (S.1)
+  frequence: A
+  base: 2021/22
+  code_scn: B.1*g
+  exercice: juillet-juin (« 2025/26 » = juil. 2025-juin 2026)
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
+  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+- id: eg.mped_vab_activites_courant_total.agriculture
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Agriculture, sylviculture, pêche'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.industries_extractives
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Industries extractives'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.petrole
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont pétrole'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.gaz
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont gaz'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.autres_extractives
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont autres extractions'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.industries_manufacturieres
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Industries manufacturières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.raffinage
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont raffinage du pétrole'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.autres_manufacturieres
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont autres industries manufacturières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.electricite
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Électricité'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.eau_assainissement
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Eau, assainissement, dépollution'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.construction
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Construction'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.transports
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Transports et entreposage'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.communication
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Communication'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.information
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Information'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.canal_suez
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Canal de Suez'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.commerce
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Commerce de gros et de détail'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.finance
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Intermédiation financière et services auxiliaires'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.securite_sociale_assurance
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Sécurité sociale et assurance'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.hebergement_restauration
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Hébergement et restauration'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.immobilier
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Activités immobilières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.immobilier_propriete
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont propriété immobilière'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.services_aux_entreprises
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont services aux entreprises'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.administration_publique
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Administration publique'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.services_sociaux
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Services sociaux'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.education
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont éducation'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.sante
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont santé'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.autres_services
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont autres services'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_total.total
+  famille: eg.mped_vab_activites_courant_total
+  titre: 'Valeur ajoutée brute au coût des facteurs, Total : Total (valeur ajoutée brute totale)'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, Total
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.agriculture
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Agriculture, sylviculture, pêche'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.industries_extractives
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Industries extractives'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.petrole
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont pétrole'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.gaz
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont gaz'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.autres_extractives
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont autres extractions'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.industries_manufacturieres
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Industries manufacturières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.raffinage
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont raffinage du pétrole'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.autres_manufacturieres
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont autres industries manufacturières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.electricite
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Électricité'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.eau_assainissement
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Eau, assainissement, dépollution'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.construction
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Construction'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.transports
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Transports et entreposage'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.communication
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Communication'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.information
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Information'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.canal_suez
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Canal de Suez'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.commerce
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Commerce de gros et de détail'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.finance
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Intermédiation financière et services auxiliaires'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.securite_sociale_assurance
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Sécurité sociale et assurance'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.hebergement_restauration
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Hébergement et restauration'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.immobilier
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Activités immobilières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.immobilier_propriete
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont propriété immobilière'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.services_aux_entreprises
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont services aux entreprises'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.administration_publique
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Administration publique'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.services_sociaux
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Services sociaux'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.education
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont éducation'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.sante
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont santé'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.autres_services
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont autres services'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_public.total
+  famille: eg.mped_vab_activites_courant_public
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Total (valeur ajoutée brute totale)'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur public (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.agriculture
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Agriculture, sylviculture, pêche'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.industries_extractives
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Industries extractives'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.petrole
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont pétrole'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.gaz
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont gaz'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.autres_extractives
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont autres extractions'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.industries_manufacturieres
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Industries manufacturières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.raffinage
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont raffinage du pétrole'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.autres_manufacturieres
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont autres industries manufacturières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.electricite
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Électricité'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.eau_assainissement
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Eau, assainissement, dépollution'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.construction
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Construction'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.transports
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Transports et entreposage'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.communication
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Communication'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.information
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Information'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.canal_suez
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Canal de Suez'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.commerce
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Commerce de gros et de détail'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.finance
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Intermédiation financière et services auxiliaires'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.securite_sociale_assurance
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Sécurité sociale et assurance'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.hebergement_restauration
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Hébergement et restauration'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.immobilier
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Activités immobilières'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.immobilier_propriete
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont propriété immobilière'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.services_aux_entreprises
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont services aux entreprises'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.administration_publique
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Administration publique'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.services_sociaux
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Services sociaux'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.education
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont éducation'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.sante
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont santé'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.autres_services
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont autres services'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.mped_vab_activites_courant_prive.total
+  famille: eg.mped_vab_activites_courant_prive
+  titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Total (valeur ajoutée brute totale)'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, secteur privé (distinction publique/privée MPED, non un secteur institutionnel SCN)
+  frequence: A
+  base: prix courants
+  code_scn: B.1g par activité (au coût des facteurs MPED, à confirmer)
+  exercice: juillet-juin
+  sources:
+  - nom: MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)
+    url: https://mped.gov.eg/GrossDomestic?lang=en
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
+  - Publique/privée = propriété de l'unité, pas S.13/S.11.
+- id: eg.fmi_gfs_s13_tresorerie.recettes
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Recettes'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: GFS 1 (≈ P.1 hors ventes… cf. GFSM 2014)
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.impots
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Impôts'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.2+D.5+D.91
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.cotisations_sociales
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Cotisations sociales'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.61
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.dons_recus
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Dons reçus'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.74 (reçus)
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.autres_recettes
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Autres recettes'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.4+D.7+P.11/P.12
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.depenses_courantes
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Dépenses courantes (expense)'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: GFS 2
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.remuneration_salaries
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Rémunération des salariés'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.1
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.biens_services
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Utilisation de biens et services'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: P.2
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.interets
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Intérêts payés'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.41
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.subventions
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Subventions'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.3
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.dons_verses
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Dons versés'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.74 (versés)
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.prestations_sociales
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Prestations sociales'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.62+D.632
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.autres_depenses
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Autres dépenses'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.7 autres
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.investissement_non_financier
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Investissement en actifs non financiers'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: P.5+NP
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.depenses_totales
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Dépenses totales (expenditure)'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: GFS 2M
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.capacite_besoin_financement
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Capacité / besoin de financement'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: B.9
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+- id: eg.fmi_gfs_s13_tresorerie.solde_primaire
+  famille: eg.fmi_gfs_s13_tresorerie
+  titre: 'Administrations publiques (S.13), flux de trésorerie : Solde primaire'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: B.9 + D.41
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
+  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.

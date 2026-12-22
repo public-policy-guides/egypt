@@ -1,0 +1,7 @@
+serie,periode,regle,ecart_millions_egp,statut,note
+gfs_s13,2011,dépenses courantes = somme des postes,-1.2,hors tolérance (arrondis des 7 postes non éliminables),résiduel 1,2 M EGP sur 400 223 M ; classé incohérence d'arrondi de la source
+gfs_s13,2012,recettes = impôts + cotisations + dons + autres,670,incohérence de la publication (non expliquée),somme des 4 postes > total FMI de 670 M EGP ; poste G23 absent de la base caisse sans effet sur les recettes ; à relire sur le tableau GFS du FMI (data.imf.org)
+gfs_s13,2013,dépenses courantes = somme des postes,40.4,incohérence de la publication (non expliquée),somme des postes > total de 40 M EGP (0,007 %)
+gfs_s13,2014,recettes = impôts + cotisations + dons + autres,219,incohérence de la publication (non expliquée),idem 2012
+gfs_s13,2014,dépenses courantes = somme des postes,42.4,incohérence de la publication (non expliquée),idem 2013
+gfs_s13,2015,dépenses courantes = somme des postes,-824.6,incohérence de la publication (non expliquée),total > somme des postes de 825 M EGP (0,1 %) : un poste (consommation de capital fixe G23, ou autres charges) probablement non transmis
