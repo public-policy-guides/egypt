@@ -954,8 +954,10 @@ the issuer (@tbl-housing-cbe-2021). (c) Decision of the Fund's board amending th
 the cash support, known from a press report of its approval by the Council of Ministers.
 <!-- TODO (juriste) : plafonds de 2024 (10 000 individu / 13 000 famille, presse sans clé :
 almasryalyoum 3261255, aleqaria 230302) et de 2026 après la décision 4/35/2026 (15 000 / 19 000,
-presse sans clé : cairomubasher 256128) ; à publier marqués (a) une fois la clé versée
-(bibliographe), ou d'après la décision elle-même. Plafonds en EGP constants à construire. -->
+presse sans clé : cairomubasher 256128, elaosboa 3058092) ; à publier marqués (a) une fois la clé versée
+(bibliographe), ou d'après la décision elle-même. Les « 16 000 » de la presse (matnnews, dostor
+5723348) sont le plafond familial de l'appel « Housing for All Egyptians 9 », à la LOCATION (aide au
+loyer ≤ 1 000 EGP/mois) : autre régime, ne pas le confondre avec la vente. Plafonds en EGP constants à construire. -->
 
 ### The budget line, 2011/12-2024/25
 

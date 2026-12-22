@@ -137,6 +137,15 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       (décisions 575 et 576/2021 signalées par lawhub) ; DL 33/2014 ; circulaires BCE 2019 et oct. 2025 ;
       programme « un million de logements » ; saut de la ligne budgétaire en 2022/23 (2 048 → 7 608 M) ;
       البيان المالي non rouvert.
+      Décision 4/35/2026 — recherche du 2026-12-22 : INDÉCIDABLE en ligne (aucun document émetteur lisible).
+      Essayés : shmff.gov.eg (inaccessible ; Wayback 12/4/2026 = accueil seul, puis Wayback hors ligne) ;
+      cservices.shmff.gov.eg/shmff-reg et assign.newcities.gov.eg/housing-program/details/1 (applis
+      JavaScript, API non trouvée) ; cabinet.gov.eg, sis.gov.eg inaccessibles ; communiqué du 11/3/2026 sans
+      valeurs. Presse seule : 15 000 / 19 000 (almawq3, cairomubasher 256128, elaosboa 3058092) ; soutien
+      « jusqu'à 180 000 EGP » (youm7 27/10/2026, propos de la directrice du Fonds) ; les « 16 000 » (matnnews,
+      dostor 5723348) = appel 9 à la LOCATION, autre régime. Pistes : navigateur humain sur les deux portails
+      (PDF du cahier des charges 2026), Wayback rétabli, mhuc.gov.eg, nuca.gov.eg, Facebook du Fonds,
+      الوقائع المصرية, demande au Fonds. Plafonds 2024 : source émettrice non cherchée.
 - [x] Contrôle « tableaux » de ppg-verify-all en échec (2026-12-22) — RÉGLÉ le même jour : tbl-sc-annuity,
       tbl-sc-nosi-pensions, tbl-transport-detail en séries (data/series/nosi-annuite-art111.csv,
       nosi-pensions-versees.csv, chapitre4-transport-2026-27.csv ← sources-mena/sources/series/egypte-*) ;
