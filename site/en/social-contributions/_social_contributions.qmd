@@ -74,29 +74,31 @@ Art. 53 of the regulations sets $w_{\min} = 1{,}000$ EGP and $w_{\max} = 7{,}000
 2020, raised by 15 % each 1 January for seven years, then according to inflation, and rounded to
 the hundred pounds. The Authority publishes the limits each year (@tbl-sc-limits).
 
-| 1 January | Floor (EGP per month) | Ceiling (EGP per month) |
-|:---------:|------:|-------:|
-| 2020 | 1,000 | 7,000 |
-| 2021 | 1,200 | 8,100 |
-| 2022 | 1,400 | 9,400 |
-| 2023 | 1,700 | 10,900 |
-| 2024 | 2,000 | 12,600 |
-| 2025 | 2,300 | 14,500 |
-| 2026 | 2,700 | 16,700 |
+A fixed 15 % a year is not an indexation on prices. Measured in pounds of 2025, the floor rises
+from about 2,350 EGP in 2020 to 2,740 EGP in 2022, then falls back to 2,280 EGP in 2024, when
+urban consumer prices rise by 33.9 % in 2023 and 28.3 % in 2024; the ceiling follows the same
+path, from 16,440 to 18,410, then 14,370 EGP [@capmas-ipc-2025-12, pp. 81 and 95].
 
-: Limits of the monthly contribution wage, 2020-2026 {#tbl-sc-limits}
+```{python}
+#| label: tbl-sc-limits
+#| tbl-cap: "Limits of the monthly contribution wage on 1 January, 2020-2026, in current EGP and in EGP of 2025"
+t = s.bornes_salaire()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('center',) + ('right',) * 4))
+```
 
 Source: 2020, regulations of Law No. 148 of 2019, art. 53 [@dec2437-2021]; 2021-2026, notices of
 the National Organization for Social Insurance [@nosi-bornes-2022; @nosi-bornes-2024;
 @nosi-bornes-2026]. Each year's limits equal those of the previous year raised by 15 % and
-rounded up to the hundred pounds.
+rounded up to the hundred pounds. Amounts in EGP of 2025: computed, current amount divided by the
+urban consumer price index of CAPMAS, calendar-year average, 2025 = 100 (indices published with
+base 2018/19 = 100) [@capmas-ipc-2019-12, p. 69; @capmas-ipc-2022, p. 70; @capmas-ipc-2025-12,
+p. 81], rounded to ten pounds; 2026 awaits the yearly average of 2026.
 
 For a wage of 20,000 EGP a month in 2026, the old-age contribution is levied on the ceiling:
 $C = 21\,\% \times 16{,}700 = 3{,}507$ EGP, of which 2,004 EGP by the employer (12 %) and
 1,503 EGP by the employee (9 %).
 
-<!-- TODO (redacteur) : bornes en monnaie constante (indice des prix calendaire à réunir) ;
-bornes de 2021-2026 à lire dans un texte publié (arrêté ou JO), les communiqués étant de la
+<!-- TODO (redacteur) : bornes de 2021-2026 à lire dans un texte publié (arrêté ou JO), les communiqués étant de la
 doctrine administrative. -->
 
 ## The rates by risk {#sec-sc-rates}
@@ -355,26 +357,20 @@ contribution wage on the date of entitlement (art. 24, last paragraph) [@loi148-
 p. 27]. Both bounds therefore move with the limits of the contribution wage (@sec-sc-wage), which
 rise by 15 % a year from 2020 to 2026 (@tbl-sc-pension-bounds).
 
-| Year of entitlement | Minimum pension<br>(EGP per month) | Maximum pension<br>(EGP per month) |
-|:---------:|------:|-------:|
-| 2020 | 650 | 5,600 |
-| 2021 | 780 | 6,480 |
-| 2022 | 910 | 7,520 |
-| 2023 | 1,105 | 8,720 |
-| 2024 | 1,300 | 10,080 |
-| 2025 | 1,495 | 11,600 |
-| 2026 | 1,755 | 13,360 |
-
-: Minimum and maximum old-age pension at the date of entitlement, 2020-2026 {#tbl-sc-pension-bounds .tableau-prose}
+```{python}
+#| label: tbl-sc-pension-bounds
+#| tbl-cap: "Minimum and maximum old-age pension at the date of entitlement, 2020-2026, in current EGP and in EGP of 2025"
+t = s.bornes_pension()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('center',) + ('right',) * 4))
+```
 
 Source: Law No. 148 of 2019, art. 24 [@loi148-2019]; limits of the contribution wage of
 @tbl-sc-limits [@dec2437-2021; @nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Minimum
 pension: 65 % of the floor of the contribution wage; maximum pension: 80 % of its ceiling, both
-on 1 January of the year; amounts in current EGP, computed, not observed. A pension already in
-payment moves afterwards with the yearly increases (@tbl-sc-increases).
+on 1 January of the year; amounts computed, not observed; EGP of 2025 as in @tbl-sc-limits. A
+pension already in payment moves afterwards with the yearly increases (@tbl-sc-increases).
 
-<!-- TODO (redacteur) : bornes de pension en monnaie constante (indice des prix à réunir) ;
-série du nombre de pensionnés et de la pension moyenne (rapports de l'Autorité) à construire. -->
+<!-- TODO (redacteur) : série du nombre de pensionnés et de la pension moyenne (rapports de l'Autorité) à construire. -->
 
 ### The yearly increase of pensions
 

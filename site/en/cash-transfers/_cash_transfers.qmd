@@ -439,17 +439,18 @@ of deprivation of 36.5 % and an index of 0.077; the share is 28.0 % in rural are
 urban areas [@escwa-egypt-mpi-policy-brief-2022, pp. 4-5]. The brief does not relate these results
 to Takāful and Karāma or to the ration card, and the index is not comparable with the monetary
 poverty rate. The full report behind the brief, published in 2024, gives the same figures and
-builds the index on the HIECS, which it dates 2021/22 in its section on data sources and 2020/21
-elsewhere [@escwa-egypt-mpi-report-2024, pp. 22, 41 and 46].
+builds the index on the HIECS, which it dates 2020/21 in its methodological annex and both 2021/22
+and 2020/21 in its section on data sources; it puts the 95 % confidence interval of the 21.2 % share
+at 20.2 to 22.3 % [@escwa-egypt-mpi-report-2024, pp. 22, 41 and 46].
 
 CAPMAS publishes its own figure with the 2023/24 results: 23.8 % of the population
 multidimensionally poor in 2023/24, against 21.3 % in the previous survey, dated 2020/21 in the
 text of the slide and 2021/22 on its chart [@capmas-hiecs-results-2023-24, p. 22]. The gap of 0.1
-point with the ESCWA figure is not explained in either source.
+point with the ESCWA figure lies within that confidence interval; neither source explains it.
 
 <!-- TODO (statisticien) : écart 21,2 (ESCWA) / 21,3 (CAPMAS) et millésime de l'enquête (2020/21 ou
-2021/22) : note méthodologique CAPMAS de l'indice 2023/24 à chercher ; pages 41 et 46 du rapport non
-relues sur image. -->
+2021/22) : note méthodologique CAPMAS de l'indice 2023/24 à chercher (pages 41 et 46 du rapport
+relues sur image le 2026-12-22). -->
 
 The same survey measures the coverage of the [ration card](#g-carte-rationnement). In 2019/20, 84 % of
 households benefit from the ration card system: 91.1 % in rural areas and 74.9 % in urban areas.

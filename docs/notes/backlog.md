@@ -61,7 +61,10 @@ Ordre : (1) pain et rationnement, section du volume subsidies [O+J+K] ; (2) pres
 intérêts des bons du Trésor + ventilation de la recette d'IR [E+F+I] ; (4) « Other taxes » (timbre 111/1980,
 foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export, transport [Q] ;
 (6) handicap 10/2018 [L], aides exceptionnelles 2020-2024 [M], logement social [N] ; (7) comptes de la NOSI
-[C], incidence HIECS [S]. Reportés : cas types [T] (calcul en page, après A et J/K), monnaie constante [U].
+[C], incidence HIECS [S]. Monnaie constante [U] : FAIT 2026-12-22 (voir « Monnaie constante (r. 8-9) »). RETIRÉ du guide (décision humaine 2026-12-22) :
+cas types [T] — un cas type est une simulation, pas la loi ; renvoi au simulateur individuel (gabarit
+`openfisca-policy-app`, chantier du socle) et lien depuis le guide quand il existera. Dans le guide, seulement les
+exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section concernée.
 - [x] (1) Pain et rationnement — 2026-12-22 : section « Bread and ration cards » {#sec-sub-bread}
       (tbl-pain) dans subsidies ; (5) en partie : « Bottled gas, natural gas and water »
       {#sec-sub-gas-water} (tbl-butane, tbl-eau). Valeurs de presse publiées et marquées (notes des
@@ -241,7 +244,13 @@ foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export,
       ESCWA/OPHI 2024 capturé (corpus escwa-ophi-egypt-mpi-rapport-2024-en.pdf, registre verifie, clé
       escwa-egypt-mpi-report-2024) : enquête HIECS, datée 2021/22 (p. 46) et 2020/21 (p. 41) ; CAPMAS 21,3 %
       (p. 22, revu sur image : texte 2020/21, graphique 2021/22) publié avec 23,8 % en 2023/24. Restent : écart
-      21,2/21,3 non expliqué ; p. 41/46 non relues sur image ; nom de fichier trompeur de la note (inchangé).
+      21,2/21,3 non expliqué (publié : dans l'IC à 95 % 20,2-22,3 du rapport, p. 22) ; nom de fichier
+      trompeur de la note (inchangé). FAIT 2026-12-22 : p. 41/46 relues sur image (p. imprimées 31/36 :
+      annexe « 2020/2021 » ; sources « 2021/2022 » puis « The 2020/2021 survey… 26,000 households »).
+      Note méthodologique CAPMAS : NON TROUVÉE (recherche web courte 2026-12-22 ; OPHI egypt-mpi dit
+      « 2021/2022 », résumé du rapport ; Ahram Online 586491 : 21,3 % = 2021/22, extrait seul). Pistes non
+      suivies : capmas.gov.eg en direct, mpi.unescwa.org, unescwa.org/publications/multidimensional-poverty-egypt,
+      version arabe du rapport, censusinfo.capmas.gov.eg catalog/747, Wayback ; en dernier recours, CAPMAS.
 - [ ] Reports des notes du 2026-12-22 (détail dans docs/notes/doc-*.md) :
       pain/rationnement — aucune décision numérotée aux Waqai' (prix 2024, points 2014, 50 EGP 2017,
       directives 24/2017, 28 et 36/2020) ; allocation 2014 (14 ou 15 EGP) ; série du nombre de cartes
@@ -661,8 +670,14 @@ foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export,
       les totaux (aujourd'hui recoupés par le tableau d'évolution de l'édition 2017/18).
 - [x] (réglé au socle, constaté le 2026-12-22 : sans argument, 14 pages contrôlées) Socle : `ppg-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
       `site/*.qmd`) — à corriger dans le socle.
-- [ ] Monnaie constante (r. 8-9) : bornes de cotisation et montants fixes du tabac — il faut un
-      indice des prix calendaire (l'instantané n'a que des moyennes d'exercice, jusqu'à 2024/25).
+- [x] Monnaie constante (r. 8-9) : FAIT 2026-12-22 [U]. Indice calendaire : IPC urbain CAPMAS en
+      année civile, indices publiés 2016-2025 (base 2018/19, ann. 3/1 : bulletins 2019-12 p. 69, 2022 p. 70
+      — capturé, capmas-ipc-bulletin-2022-ar.pdf, mois non lu —, 2025-12 p. 81) et taux 2011-2025 (p. 95) →
+      data/series/ipc-urbain-annee-civile.csv (`series_eg.ipc_civil`, base 2025). Bornes de cotisation →
+      data/series/nosi-bornes-salaire-cotisation.csv ; tbl-sc-limits et tbl-sc-pension-bounds passés en
+      cellules avec EGP de 2025 (2026 en attente de la moyenne annuelle 2026) ; tabac : paragraphe en page
+      TVA (5,25 EGP de 2016 ≈ 20,90 EGP de 2025). Reste : 2026 dès le bulletin de décembre 2026 ;
+      indices 2011-2015 en base 2018/19 non publiés (chaîner les taux si besoin, en le signalant).
 - [x] 2026-12-10 : IR — classes de la loi 175/2023 relevées sur l'image du JO (n° 43 مكرر (ج),
       p. 2-3, filigrane « صورة إلكترونية ») : 600-700 000 dès 10 % (-45 000), 700-800 000 dès 15 %,
       800-900 000 dès 20 %, 900 000-1 200 000 dès 22,5 % (en-tête imprimé « 1 000 000 », lu comme
@@ -1018,7 +1033,7 @@ foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export,
       décision du PM de l'art. 41 (calendrier 60 → 65, fiche F1-age-65 d'`introuvables.md`) ; recapture
       NOSI 21/3/2022 ; facteur de rente viagère (art. 40).
 - [ ] Prestations 148/2019 — données : nombre de pensionnés et pension moyenne (série) ; coût des
-      revalorisations en part des dépenses de l'État et du PIB ; bornes de pension en monnaie constante.
+      revalorisations en part des dépenses de l'État et du PIB (bornes de pension en monnaie constante : FAIT 2026-12-22).
 - [ ] Prestations 148/2019 — terminologue : glossaire proposé (statutory old age, settlement wage,
       minimum pension, pension increase, early exit, lump-sum compensation, disability allowance,
       end-of-service gratuity, survivors' pension) ; ancres à poser dans la section.
@@ -1036,8 +1051,7 @@ PIB ; six tableaux marqués `.tableau-prose`. Reports :
 
 - [ ] Séries `sources-mena` créées sans entrée au registre (`source` = clé de référence) : rattacher
       au registre (fichiers PDF, statut) par l'analyste des sources.
-- [ ] `tbl-sc-limits` (admis au cliquet) et `tbl-sc-pension-bounds` (exempté, tableau calculé) : passer en
-      série en monnaie constante dès qu'un indice des prix calendaire existe.
+- [x] `tbl-sc-limits` et `tbl-sc-pension-bounds` : séries en monnaie constante (FAIT 2026-12-22, cliquet consigné).
 - [ ] `tbl-ct-rates`, `tbl-ct-bills` (exemptés : comparaison de textes, cellules textuelles) : escalier
       riche des taux (`tableau_valeurs` + `escalier: true`) à envisager.
 - [ ] `tbl-stamp-wages-1980`, `tbl-eau` (exemptés) : `figure_escalier` quand le mode d'application des

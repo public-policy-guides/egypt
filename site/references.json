@@ -2702,7 +2702,7 @@
     ]
    ]
   },
-  "note": "Table \"Urban Egypt (Fiscal years)\", fiscal-year indices and inflation rates (base 2018/19 = 100).",
+  "note": "Tables \"Urban Egypt (Fiscal years)\" and \"Urban Egypt (Calendar years)\", indices and inflation rates (base 2018/19 = 100).",
   "URL": "https://metadata.capmas.gov.eg/"
  },
  {
@@ -2723,7 +2723,7 @@
     ]
    ]
   },
-  "note": "Table \"Urban Egypt (Fiscal years)\", fiscal-year indices and inflation rates (base 2018/19 = 100).",
+  "note": "Tables \"Urban Egypt (Fiscal years)\" and \"Urban Egypt (Calendar years)\", indices and inflation rates (base 2018/19 = 100).",
   "URL": "https://metadata.capmas.gov.eg/"
  },
  {
@@ -2744,8 +2744,28 @@
     ]
    ]
   },
-  "note": "Table \"Urban Egypt (Fiscal years)\", fiscal-year indices and inflation rates (base 2018/19 = 100); annex 5 \"Inflation Rates Series\".",
+  "note": "Tables \"Urban Egypt (Fiscal years)\" and \"Urban Egypt (Calendar years)\", indices and inflation rates (base 2018/19 = 100); annex 5 \"Inflation Rates Series\".",
   "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2025"
+ },
+ {
+  "id": "capmas-ipc-2022",
+  "type": "report",
+  "title": "Monthly bulletin of the consumer price index, 2022",
+  "language": "ar",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "note": "Table \"Urban Egypt (Calendar years)\", annex 3/1, indices and inflation rates 2018-2022 (base 2018/19 = 100).",
+  "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2022"
  },
  {
   "id": "capmas-annuaire-2012",

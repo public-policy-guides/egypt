@@ -1,10 +1,8 @@
 # Tableaux bruts admis (cliquet de `ppg-check-tables`, socle.editorial) : {fichier: {classe: n}}.
 # Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
-site/en/social-contributions/_social_contributions.qmd:
-  serie: 1
+site/en/cash-transfers/_cash_transfers.qmd:
+  serie: 2
 site/en/income-tax/_income_tax.qmd:
   bareme: 4
 site/en/subsidies/_subsidies.qmd:
   serie: 1
-site/en/cash-transfers/_cash_transfers.qmd:
-  serie: 2

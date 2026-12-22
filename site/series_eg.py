@@ -178,6 +178,60 @@ def en_constants(t: pd.DataFrame, axe: str = "columns") -> pd.DataFrame:
     return t.mul(100 / i.reindex(t.index).values, axis=0)
 
 
+# --- Prix : IPC urbain de CAPMAS en année civile (montants fixés au 1er janvier) ---------------
+BASE_CIVILE = 2025
+
+
+def ipc_civil() -> pd.Series:
+    """IPC urbain (CAPMAS), moyenne d'année civile, rebasé BASE_CIVILE = 100.
+
+    Indices publiés (base 2018/19 = 100), ann. 3/1 « Urban Egypt (Calendar years) » : 2016-2017
+    bulletin déc. 2019 p. 69 ; 2018-2020 bulletin 2022 p. 70 ; 2021-2025 bulletin déc. 2025 p. 81.
+    Contrôle : indices et taux publiés (annexe 5, bulletin déc. 2025 p. 95) concordent à 0,15 point.
+    """
+    d = pd.read_csv(DATA / "ipc-urbain-annee-civile.csv").set_index("annee")
+    idx = d["indice_2018_19"].dropna()
+    for a, b in zip(idx.index[:-1], idx.index[1:]):
+        assert abs((idx[b] / idx[a] - 1) * 100 - d.loc[b, "taux_pct"]) <= 0.15, (a, b)
+    return idx / idx[BASE_CIVILE] * 100
+
+
+def _bornes() -> pd.DataFrame:
+    return pd.read_csv(DATA / "nosi-bornes-salaire-cotisation.csv").set_index("annee")
+
+
+def _civil_constants(v: pd.Series) -> pd.Series:
+    """Montants courants de l'année civile en EGP de BASE_CIVILE (NaN si l'indice manque)."""
+    return (v * 100 / ipc_civil().reindex(v.index)).round(-1)
+
+
+def bornes_salaire() -> pd.DataFrame:
+    """Bornes du salaire de cotisation au 1er janvier : EGP courants (lus) et EGP de BASE_CIVILE
+    (calculés, IPC urbain de l'année civile)."""
+    b = _bornes()
+    t = pd.DataFrame(index=b.index)
+    t["Floor<br>(EGP per month)"] = b["plancher_egp"].map(lambda x: fmt(x, 0))
+    t["Ceiling<br>(EGP per month)"] = b["plafond_egp"].map(lambda x: fmt(x, 0))
+    t[f"Floor<br>({BASE_CIVILE} EGP)"] = _civil_constants(b["plancher_egp"]).map(lambda x: fmt(x, 0))
+    t[f"Ceiling<br>({BASE_CIVILE} EGP)"] = _civil_constants(b["plafond_egp"]).map(lambda x: fmt(x, 0))
+    t.index.name = "1 January"
+    return t
+
+
+def bornes_pension() -> pd.DataFrame:
+    """Pension minimale (65 % du plancher) et maximale (80 % du plafond) à la date d'ouverture du
+    droit (loi 148/2019, art. 24) : EGP courants et EGP de BASE_CIVILE (valeurs calculées)."""
+    b = _bornes()
+    mini, maxi = b["plancher_egp"] * 0.65, b["plafond_egp"] * 0.80
+    t = pd.DataFrame(index=b.index)
+    t["Minimum pension<br>(EGP per month)"] = mini.map(lambda x: fmt(x, 0))
+    t["Maximum pension<br>(EGP per month)"] = maxi.map(lambda x: fmt(x, 0))
+    t[f"Minimum pension<br>({BASE_CIVILE} EGP)"] = _civil_constants(mini).map(lambda x: fmt(x, 0))
+    t[f"Maximum pension<br>({BASE_CIVILE} EGP)"] = _civil_constants(maxi).map(lambda x: fmt(x, 0))
+    t.index.name = "Year of entitlement"
+    return t
+
+
 def exercices_chaines() -> list[str]:
     p = ipc()
     return list(p.index[p["chaine"]])

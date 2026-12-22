@@ -107,7 +107,7 @@
    "empreinte_cellules": "60def87c20dc582cc2e3e54590e0432026d38253",
    "empreinte_titres": "29f88d511f1abd17b08607a9990af858029b94f9",
    "figures": 0,
-   "mots_prose": 4219,
+   "mots_prose": 4401,
    "n_cellules": 325,
    "titres": [
     "Table of contents",
@@ -385,12 +385,12 @@
    ]
   },
   "en/social-contributions/_social_contributions.html": {
-   "empreinte": "caf24d9d36c3bef43615ca78442d3c6265cb34ef",
-   "empreinte_cellules": "51ca3bb7331321aa34d16d80ae5bf3bf1d65fba4",
+   "empreinte": "a43e815d720d3f40a530a4f3061174ad3dd9c8fc",
+   "empreinte_cellules": "0c8a9449cc7ca4c9ead5dd0e93dc8996f4078b2e",
    "empreinte_titres": "6e210d7da74c488bf0c9820416805e1429400186",
    "figures": 0,
-   "mots_prose": 7947,
-   "n_cellules": 561,
+   "mots_prose": 8084,
+   "n_cellules": 593,
    "titres": [
     "Table of contents",
     "1 Social contributions",

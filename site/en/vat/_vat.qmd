@@ -496,6 +496,14 @@ Egypt; imported packets priced up to the upper limit of the middle band pay the 
 [@loi177-2023, table item 1/b/3 and note 4; @loi157-2025]. Before 2023, the bands made no
 distinction between local and imported packets.
 
+The fixed amounts are set in pounds and are not indexed. From 2016 to 2025 the amount of the
+highest band rises by about half, from 5.25 to 8.00 EGP, while the urban consumer price index of
+CAPMAS, in calendar-year averages, is multiplied by four, from 63.6 to 253.6 (base 2018/19 = 100)
+[@capmas-ipc-2019-12, p. 69; @capmas-ipc-2025-12, p. 81]. In pounds of 2025 (computed), the
+2016 amount is worth about 20.90 EGP, more than twice the 8.00 EGP of 2025; the specific part of
+the tax has lost weight against the 50 % rate, which follows the retail price. The price bands,
+also set in pounds, have moved in the same way.
+
 The tax is charged on the full retail price, all taxes and duties included, and collected from
 the producer, or from the importer at customs clearance. In 2016 the retail price declared when
 the law entered into force was the minimum base. Since Law No. 208 of 2017, the base is the higher

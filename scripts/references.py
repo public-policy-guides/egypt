@@ -592,9 +592,14 @@ for mois, num, url in [
                  "title": f"Monthly bulletin of the consumer price index, {num}",
                  "language": "ar" if mois == "2025-12" else "en",
                  "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[a, m]]},
-                 "note": "Table \"Urban Egypt (Fiscal years)\", fiscal-year indices and inflation rates (base 2018/19 = 100)"
+                 "note": "Tables \"Urban Egypt (Fiscal years)\" and \"Urban Egypt (Calendar years)\", indices and inflation rates (base 2018/19 = 100)"
                          + ("; annex 5 \"Inflation Rates Series\"." if mois == "2025-12" else "."),
                  "URL": url})
+REFS.append({"id": "capmas-ipc-2022", "type": "report",
+             "title": "Monthly bulletin of the consumer price index, 2022",
+             "language": "ar", "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[2022]]},
+             "note": "Table \"Urban Egypt (Calendar years)\", annex 3/1, indices and inflation rates 2018-2022 (base 2018/19 = 100).",
+             "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2022"})
 for annee, tab in [(2012, "19-1"), (2021, "18-2"), (2024, "17-2")]:
     REFS.append({"id": f"capmas-annuaire-{annee}", "type": "report",
                  "title": f"الكتاب الإحصائي السنوي {annee} (statistical yearbook {annee})",
