@@ -226,18 +226,22 @@ foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export,
       INDÉCIDABLE — pensions NOSI 2024/25 : annuaire statistique 2025 (pub. 166, tableau 15-10 p. 459, s'arrête
       à 2022/23 ; corpus capmas-kitab-ihsai-2025-ar.pdf) ; « Misr fi arqam » 2026 p. 154 s'arrête à 2023/24
       (212 205, « * » non expliqué) ; TODO de social-contributions mis à jour. Reste : annuaire 2026, source NOSI,
-      note « * » p. 154. Socle/sources : `capmas.py lister` ignore `publicationDetailsFiles` (annuaire 2025
-      invisible) — à corriger dans sources-mena.
+      note « * » p. 154. FAIT 2026-12-22 (sources-mena, non commité) : `capmas.py` lit les fichiers joints
+      (`publicationDetailsFiles`, via SearchPublicationDetail) ; `lister 166` montre l'annuaire 2025.
       FAIT — HIECS 2023/24 vol. III-V (corpus, capture.txt et SHA256SUMS consignés) : ni détention de carte ni
       Takaful/Karama par décile (microdonnées seules ; questions au vol. I section 9). Publié dans
       #sec-ct-incidence : transfert « carte de rationnement » imputé, 430 EGP/personne/an, 988,5 → 224,2 par
       tranche de dépense (vol. IV tableau 2-10 p. 199, revu sur image). Restent : vol. V p. 133 et vol. III non
-      revus sur image ; brochure « subventions » 2023/24 à chercher.
+      revus sur image. Brochure « subventions » 2023/24 : ABSENTE (2026-12-22, API CAPMAS : id 111 s'arrête en
+      2020 ; bulletin, note, vol. I-II sans tableau par décile) ; publié à la place le « ~70 % des bénéficiaires
+      Takaful/Karama parmi les plus pauvres » et « ~10 points » (note explicative p. 3). Reste : microdonnées.
       FAIT — pauvreté multidimensionnelle : le PDF est une note ESCWA (E/ESCWA/CL2.GPID/2023/TP.8/Rev.1), pas
       CAPMAS ; 2022 : H 21,2 %, A 36,5 %, M0 0,077, rural 28,0 / urbain 11,9 (p. 4-5, revu sur image) publié dans
-      #sec-ct-incidence ; glossaire pauvrete-multidimensionnelle (provisoire). Restent : enquête sous-jacente et
-      date (mpi.unescwa.org) ; écart 21,2/21,3 % ; registre sources-mena à corriger (auteur ESCWA, nom de
-      fichier trompeur capmas-hiecs-pauvrete-multidimensionnelle-2021-22-ar.pdf).
+      #sec-ct-incidence ; glossaire pauvrete-multidimensionnelle (provisoire). FAIT 2026-12-22 : rapport complet
+      ESCWA/OPHI 2024 capturé (corpus escwa-ophi-egypt-mpi-rapport-2024-en.pdf, registre verifie, clé
+      escwa-egypt-mpi-report-2024) : enquête HIECS, datée 2021/22 (p. 46) et 2020/21 (p. 41) ; CAPMAS 21,3 %
+      (p. 22, revu sur image : texte 2020/21, graphique 2021/22) publié avec 23,8 % en 2023/24. Restent : écart
+      21,2/21,3 non expliqué ; p. 41/46 non relues sur image ; nom de fichier trompeur de la note (inchangé).
 - [ ] Reports des notes du 2026-12-22 (détail dans docs/notes/doc-*.md) :
       pain/rationnement — aucune décision numérotée aux Waqai' (prix 2024, points 2014, 50 EGP 2017,
       directives 24/2017, 28 et 36/2020) ; allocation 2014 (14 ou 15 EGP) ; série du nombre de cartes

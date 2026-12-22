@@ -438,10 +438,18 @@ them. For 2022, it finds 21.2 % of the population multidimensionally poor, with 
 of deprivation of 36.5 % and an index of 0.077; the share is 28.0 % in rural areas against 11.9 % in
 urban areas [@escwa-egypt-mpi-policy-brief-2022, pp. 4-5]. The brief does not relate these results
 to Takāful and Karāma or to the ration card, and the index is not comparable with the monetary
-poverty rate.
+poverty rate. The full report behind the brief, published in 2024, gives the same figures and
+builds the index on the HIECS, which it dates 2021/22 in its section on data sources and 2020/21
+elsewhere [@escwa-egypt-mpi-report-2024, pp. 22, 41 and 46].
 
-<!-- TODO (statisticien) : enquête sous-jacente de l'indice (HIECS 2021/22 ?) et date de
-publication du brief, à confirmer (mpi.unescwa.org) ; écart 21,2 / 21,3 % avec la note HIECS 2023/24. -->
+CAPMAS publishes its own figure with the 2023/24 results: 23.8 % of the population
+multidimensionally poor in 2023/24, against 21.3 % in the previous survey, dated 2020/21 in the
+text of the slide and 2021/22 on its chart [@capmas-hiecs-results-2023-24, p. 22]. The gap of 0.1
+point with the ESCWA figure is not explained in either source.
+
+<!-- TODO (statisticien) : écart 21,2 (ESCWA) / 21,3 (CAPMAS) et millésime de l'enquête (2020/21 ou
+2021/22) : note méthodologique CAPMAS de l'indice 2023/24 à chercher ; pages 41 et 46 du rapport non
+relues sur image. -->
 
 The same survey measures the coverage of the [ration card](#g-carte-rationnement). In 2019/20, 84 % of
 households benefit from the ration card system: 91.1 % in rural areas and 74.9 % in urban areas.
@@ -456,9 +464,16 @@ They value instead the ration-card transfer received by households, counted in t
 households, holders or not, and by brackets of household expenditure, not by deciles; they are not
 comparable with the coverage rates of 2019/20.
 
+CAPMAS gives one summary measure of targeting for 2023/24: about 70 % of the beneficiaries of
+Takāful and Karāma are among the poorest of the population, without defining that group; it also
+estimates that government subsidies of all forms lower the poverty rate by about ten points
+[@capmas-hiecs-note-2023-24, p. 3].
+
 <!-- TODO (statisticien) : part des ménages porteurs d'une carte en 2021/22 et 2023/24 : absente des
-volumes publiés I-V de la HIECS 2023/24 (microdonnées seules) ; brochure « subventions » 2023/24 à
-chercher ; 88,5 % en 2017/18 (presse seule, elbalad.news 4598031). -->
+volumes publiés I-V de la HIECS 2023/24 et de toute publication CAPMAS 2023/24 (API : la série
+« حائزى البطاقات التموينية », id 111, s'arrête en 2020 ; pas d'équivalent de la brochure
+« subventions » 2019/20, vérifié le 2026-12-22) — microdonnées ou demande à CAPMAS ; 88,5 % en
+2017/18 (presse seule, elbalad.news 4598031). « Les plus pauvres » du 70 % non défini. -->
 <!-- RECHERCHE R-HIECS-1 : tableaux CAPMAS d'incidence par décile tirés de la HIECS (voir
 docs/notes/doc-nosi-hiecs.md, § B4) -->
 

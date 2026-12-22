@@ -4778,6 +4778,29 @@
   "URL": "https://www.vetogate.com/4551742"
  },
  {
+  "id": "escwa-egypt-mpi-report-2024",
+  "type": "report",
+  "title": "Multidimensional poverty in Egypt: an in-depth analysis",
+  "author": [
+   {
+    "literal": "ESCWA"
+   }
+  ],
+  "publisher": "United Nations Economic and Social Commission for Western Asia",
+  "publisher-place": "Beirut",
+  "number": "E/ESCWA/CL2.GPID/2023/TP.8/Rev.1",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "51 p. Full report behind the policy brief; prepared with OPHI and CAPMAS. Data: HIECS (dated 2021/2022 p. 46, 2020/2021 p. 41).",
+  "URL": "https://ophi.org.uk/sites/default/files/2024-12/Egypt_MPI_2024_EN.pdf"
+ },
+ {
   "id": "capmas-hiecs-results-2023-24",
   "type": "report",
   "title": "نتائج بحث الدخل والإنفاق والاستهلاك 2023/2024 (Results of the Income, Expenditure and Consumption Survey 2023/24)",
