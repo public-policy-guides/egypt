@@ -60,6 +60,12 @@ parties:
     - _budget.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Value added tax and the table tax, the largest tax revenue", volume: vat}
+    - {topic: "The personal income tax and its yield", volume: income-tax}
+    - {topic: '"Chapter 4" of expenditure, item by item: subsidies, grants and social benefits', volume: subsidies}
+    - {topic: "The Takāful and Karāma cash transfers", volume: cash-transfers}
+    - {topic: "Social contributions and the annual payment of the Treasury to the social insurance", volume: social-contributions}
 - titre: III. Generation and allocation of primary income
   compte: revenus_primaires
   resume: 'Taxes on products and the subsidies that lower prices: what is levied on sales and
@@ -74,6 +80,10 @@ parties:
     - _vat.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Tax revenue by type and its share of State revenue", volume: budget}
+    - {topic: "The personal income tax", volume: income-tax}
+    - {topic: "Fuel prices and the petroleum product subsidy", volume: subsidies}
   - slug: subsidies
     titre: Subsidies, grants and social benefits
     resume: '"Chapter 4" of the budget, item by item, from 2011/12 to 2024/25: fuels,
@@ -83,6 +93,10 @@ parties:
     - _subsidies.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "State expenditure and revenue as a whole, of which Chapter 4 is a part", volume: budget}
+    - {topic: "The Takāful and Karāma cash transfers, merged in the line of the social security pension", volume: cash-transfers}
+    - {topic: "The annual payment of the Treasury to the social insurance under Law No. 148 of 2019", volume: social-contributions}
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: 'Current taxes on income and social contributions: what households pay, and the cash
@@ -97,6 +111,10 @@ parties:
     - _income_tax.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Tax revenue by type and its share of State revenue", volume: budget}
+    - {topic: "The social contributions levied on the same wages", volume: social-contributions}
+    - {topic: "Value added tax", volume: vat}
   - slug: social-contributions
     titre: Social contributions
     resume: 'Social insurance rates and contribution wage limits since 2020, the financing by the
@@ -106,6 +124,10 @@ parties:
     - _social_contributions.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "The personal income tax withheld on wages", volume: income-tax}
+    - {topic: "State contributions to pension funds in Chapter 4 of expenditure", volume: subsidies}
+    - {topic: "Tobacco taxed under the value added tax table", volume: vat}
   - slug: cash-transfers
     titre: 'Cash transfers: Takāful and Karāma'
     resume: 'Laws, amounts, appropriations and actual payments since 2015.'
@@ -114,3 +136,6 @@ parties:
     - _cash_transfers.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "The social assistance line of Chapter 4 of expenditure", volume: subsidies}
+    - {topic: "State expenditure and revenue as a whole", volume: budget}

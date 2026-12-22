@@ -3,3 +3,15 @@
 This volume documents "Chapter 4" of State expenditure, subsidies, grants and social benefits, item by item from 2011/12 to 2024/25: fuels, electricity, bread and ration goods, pension funds and social assistance.
 
 The [subsidies, grants and social benefits](_subsidies.html) chapter gives the composition of the chapter, its weight in GDP and what the table does not say.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure “What … weighs” (yield or spending as a share of GDP and revenue), after the map of policies, when a series exists -->
+
+## How this volume is organised {#sec-subsidies-plan}
+
+- @sec-subventions — "Chapter 4" of State expenditure, item by item, from 2011/12 to 2024/25: it grows from 150 to 645 billion current EGP while its composition changes — petroleum product subsidies fall and rise again, the electricity subsidy is zero from 2019/20 to 2021/22, ration goods and bread and State contributions to pension funds grow. The chapter dates the breaks that rest on a legal text, among them the automatic pricing mechanism of fuels created in December 2018, and says what the table does not separate.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

@@ -3,3 +3,15 @@
 This volume documents the personal income tax: the schedule of Law No. 91 of 2005 and its reforms from 2011 to 2024, the revenue of the tax, the turnover regime of small firms and the provisions amended in 2026.
 
 The [personal income tax](_income_tax.html) chapter ties each rule to the text that lays it down, and ends with the law in force.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure “What … weighs” (yield or spending as a share of GDP and revenue), after the map of policies, when a series exists -->
+
+## How this volume is organised {#sec-income-tax-plan}
+
+- @sec-income-tax — The personal income tax of Law No. 91 of 2005, progressive by brackets and, since 2020, by classes of total income. The chapter dates the three breaks of the schedule (2005, the tax reduction of 2017, the classes of 2020) and the later reforms up to the 27.5 % rate of 2023 and the 40,000 EGP zero-rate band of March 2024, gives the revenue of the tax since 2008/09 — 2.1 % of GDP in 2024/25 — and sets out the turnover regime of small firms and the provisions amended in 2026.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

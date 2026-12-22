@@ -3,3 +3,15 @@
 This volume documents social contributions: the contribution wage and its limits, the rates by risk since 2020, the financing by the Treasury, and the comprehensive health insurance.
 
 The [social contributions](_social_contributions.html) chapter ties each rate to the text that sets it.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure “What … weighs” (yield or spending as a share of GDP and revenue), after the map of policies, when a series exists -->
+
+## How this volume is organised {#sec-social-contributions-plan}
+
+- @sec-social-contributions — The contributions of Law No. 148 of 2019, in force since 1 January 2020, which merged four earlier social insurance laws: an old-age contribution of 21 % of the contribution wage, set to rise to 26 %, levied between a floor and a ceiling (2,700 and 16,700 EGP a month in 2026), and the annual payment of the Treasury to the social insurance. The chapter also sets out the contributions to the comprehensive health insurance of Law No. 2 of 2018 and the former health insurance of students and young children.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

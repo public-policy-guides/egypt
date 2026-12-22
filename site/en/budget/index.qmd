@@ -3,3 +3,15 @@
 This volume sets out the actual State budget of Egypt: revenue and expenditure by main chapter, as a share of GDP, the structure of expenditure and taxes by type, from 2008/09 to 2024/25, according to the final account laws. It is the frame against which the other volumes are read.
 
 The [actual State budget](_budget.html) chapter dates each figure and gives its source.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure “What … weighs” (yield or spending as a share of GDP and revenue), after the map of policies, when a series exists -->
+
+## How this volume is organised {#sec-budget-plan}
+
+- @sec-budget — Actual revenue and expenditure of the Egyptian State by main chapter, from 2008/09 to 2024/25, in current pounds, as a share of GDP and as a share of expenditure, with taxes by type. Between 2015/16 and 2024/25, expenditure is multiplied by 4.8 and revenue by 5.4; interest rises from 30 % to 49 % of expenditure, and taxes carry between 70 % and 83 % of revenue except in 2023/24. The chapter also accounts for the exceptional grants of 2013/14, largely from the Gulf states.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
