@@ -62,6 +62,7 @@ Current taxes on income and social contributions: what households pay, and the c
 
 ::: {.pages-generales}
 
+- [Contribute](contribute.html)
 - [How this guide is compiled](about.html)
 
 :::
