@@ -31,6 +31,7 @@ site:
     can check it.'
   pages_generales:
   - index
+  - {id: contribute, menu: true}
   - id: about
     titre: How this guide is compiled
   # Anciennes adresses du site mono-site (avant la migration du 20/12/2026).
