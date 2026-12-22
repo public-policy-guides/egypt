@@ -1,0 +1,80 @@
+[
+ {
+  "id": "president-decision-187-2023",
+  "type": "legislation",
+  "title": "Presidential decision No. 187 of 2023 increasing pensions from 1 April 2023",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     9
+    ]
+   ]
+  },
+  "note": "Reproduced text; 15 % increase, floor EGP 170. Official Gazette publication to be confirmed.",
+  "URL": "https://mksegypt.org/ar/decisions/16525"
+ },
+ {
+  "id": "president-decision-183-2024",
+  "type": "legislation",
+  "title": "Presidential decision No. 183 of 2024 increasing pensions from 1 March 2024",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     25
+    ]
+   ]
+  },
+  "note": "Reproduced text; 15 % increase, floor EGP 195.",
+  "URL": "https://mksegypt.org/ar/decisions/21979"
+ },
+ {
+  "id": "nosi-pension-increase-2026",
+  "type": "webpage",
+  "title": "Pension increase of 15 % from July (press release)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     25
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Maximum increase EGP 2,505; 11.5 million beneficiaries; about EGP 70 billion a year.",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/2026-06-25.aspx"
+ },
+ {
+  "id": "nosi-pension-increase-2022",
+  "type": "webpage",
+  "title": "Pension increase of 13 % from April 2022 (press release)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     3,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Floor EGP 120, ceiling EGP 1,222 (search extract; page body to be re-captured).",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/21-3-2022.aspx"
+ }
+]

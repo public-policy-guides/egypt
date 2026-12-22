@@ -1,0 +1,81 @@
+[
+ {
+  "id": "egypte-bce-circulaire-2021-07-13-initiative-immobiliere",
+  "type": "legislation",
+  "title": "تعليمات البنك المركزي المصري بشأن مبادرة التمويل العقاري لمحدودي ومتوسطي الدخل (100 مليار جنيه، عائد 3%)",
+  "author": [
+   {
+    "literal": "البنك المركزي المصري"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     7,
+     13
+    ]
+   ]
+  },
+  "URL": "https://www.cbe.org.eg/-/media/project/cbe/listing/circulars/july/13-july-20_21_ar.pdf",
+  "note": "accès direct refusé (403) ; lue via web.archive.org/web/2023/ ; copie corpus/egypte/cbe-circulaire-2021-07-13-initiative-3pct-wayback-ar.pdf"
+ },
+ {
+  "id": "egypte-iskan-ijtimai-decision-4-35-2026",
+  "type": "webpage",
+  "title": "قرار مجلس إدارة صندوق الإسكان الاجتماعي ودعم التمويل العقاري رقم (4/35/2026) بتاريخ 17/2/2026 بشأن تعديل حدود الدخل الشهري والدعم النقدي (اعتمده مجلس الوزراء)",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.almasdar.com/167999",
+  "note": "presse (almasdar) ; texte de la décision non lu"
+ },
+ {
+  "id": "marsadomran-skan-7-kurrasat-2025",
+  "type": "webpage",
+  "title": "إعلان سكن لكل المصريين (7) – إيه الفرق بين كراسات الشروط الثلاثة؟",
+  "author": [
+   {
+    "literal": "مرصد العمران"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     25
+    ]
+   ]
+  },
+  "URL": "https://marsadomran.info/2025/07/3988/",
+  "note": "reproduction d'un cahier des charges du Fonds ; plafonds 2025"
+ },
+ {
+  "id": "almasdar-bce-hausse-initiatives-immobilieres-2025-10",
+  "type": "webpage",
+  "title": "البنك المركزي يعلن رفع فائدة مبادرة التمويل العقاري لمتوسطي ومحدودي الدخل",
+  "author": [
+   {
+    "literal": "المصدر"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     16
+    ]
+   ]
+  },
+  "URL": "https://www.almasdar.com/162334",
+  "note": "presse ; circulaire CBE d'octobre 2025 non lue"
+ }
+]

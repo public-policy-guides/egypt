@@ -1,0 +1,15 @@
+# Overview {#sec-other-taxes-presentation}
+
+This volume documents four levies outside the income tax and VAT: the stamp duty of Law No. 111 of 1980, the tax on built real estate of Law No. 196 of 2008, the State resources development duty of Law No. 147 of 1984 and customs duties under Law No. 207 of 2020. It gives the founding text of each, its rates as enacted and the later stages whose wording is established, and their revenue from 2008/09 to 2024/25 — about a tenth of all taxes in 2024/25.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure “What … weighs” (yield or spending as a share of GDP and revenue), after the map of policies, when a series exists -->
+
+## How this volume is organised {#sec-other-taxes-plan}
+
+- @sec-other-taxes — The revenue of the four levies since 2008/09, then each law in turn: the stamp duty rates of 1980 on insurance, banking, advertising (moved to VAT in 2022) and wages; the tax on built real estate, 10 % of the rental value after a 30 % or 32 % allowance, whose exemption threshold rose from 6,000 to 24,000 EGP in 2014 and again in 2026; the development duty of 1984 on high incomes and administrative acts; and, briefly, customs duties. The rates of 1980 and 1984 are given as enacted; later amendments of these two laws are not traced.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

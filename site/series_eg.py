@@ -319,3 +319,94 @@ def impots_autres() -> pd.DataFrame:
     t = p.rename(columns=AUTRES_IMPOTS).T / 1000
     t.columns.name = None
     return t
+
+
+# --- Cotisations sociales : annuité de l'art. 111 (loi 148/2019) et pensions de la NOSI ---------
+def depenses_md() -> pd.Series:
+    """Dépenses réalisées de l'État, milliards d'EGP courants, par exercice."""
+    return budget().loc["Expenditure"]
+
+
+def _pct(montant_md: pd.Series, denominateur: pd.Series) -> pd.Series:
+    """Montant (milliards d'EGP, indexé par exercice) en % d'un dénominateur ; vide sans dénominateur."""
+    return montant_md * 100 / denominateur.reindex(montant_md.index)
+
+
+def nosi_annuite() -> pd.DataFrame:
+    """Annuité de l'art. 111 par mode de paiement (millions d'EGP, projets de budget), avec la part
+    des obligations, la part dans la dépense réalisée de l'État et le % du PIB (valeurs calculées)."""
+    d = pd.read_csv(DATA / "nosi-annuite-art111.csv")
+    v = d.pivot(index="exercice", columns="poste", values="valeur_m_egp")
+    calc = d[(d["poste"] == "obligations_chapitre8") & (d["statut"] == "calcule")]["exercice"]
+    src = d.drop_duplicates("exercice").set_index("exercice")
+    a = v["annuite_art111"]
+    t = pd.DataFrame(index=v.index)
+    t["Annuity under art. 111<br>(million EGP)"] = a.map(lambda x: fmt(x, 0))
+    t["Chapter 4, contributions to pension funds<br>(million EGP)"] = v[
+        "chapitre4_contributions_caisses"].map(lambda x: fmt(x, 0))
+    t["Bonds, Chapter 8<br>(million EGP)"] = [
+        fmt(x, 0) + (" (computed)" if ex in set(calc) else "")
+        for ex, x in v["obligations_chapitre8"].items()]
+    t["Bonds<br>(% of the annuity)"] = (v["obligations_chapitre8"] / a * 100).map(fmt)
+    t["Annuity<br>(% of actual State expenditure)"] = _pct(a / 1000, depenses_md()).map(fmt)
+    t["Annuity<br>(% of GDP)"] = _pct(a / 1000, pib()).map(fmt)
+    t["Source"] = [f"[@{src.loc[ex, 'source']}, p. {src.loc[ex, 'page']}]" for ex in t.index]
+    t.index.name = "Fiscal year"
+    return t
+
+
+def nosi_pensions() -> pd.DataFrame:
+    """Pensions versées par la NOSI (CAPMAS), millions d'EGP et effectifs, avec la part dans la
+    dépense réalisée de l'État et le % du PIB des pensions versées (valeurs calculées)."""
+    d = pd.read_csv(DATA / "nosi-pensions-versees.csv").set_index(["exercice", "poste"])
+    tot = d.xs("pensions_nosi", level="poste")
+    ad = d.xs("pensions_ayants_droit", level="poste")
+    t = pd.DataFrame(index=tot.index)
+    t["Pensions paid<br>(million EGP)"] = tot["valeur_m_egp"].map(lambda x: fmt(x, 0))
+    t["Pension files, living pensioners and heirs<br>(number)"] = tot["beneficiaires"].map(
+        lambda x: fmt(x, 0))
+    t["of which heirs' pensions<br>(million EGP)"] = ad["valeur_m_egp"].map(lambda x: fmt(x, 0))
+    t["Beneficiaries of heirs' pensions<br>(number)"] = ad["beneficiaires"].map(lambda x: fmt(x, 0))
+    t["Pensions paid<br>(% of actual State expenditure)"] = _pct(
+        tot["valeur_m_egp"] / 1000, depenses_md()).map(fmt)
+    t["Pensions paid<br>(% of GDP)"] = _pct(tot["valeur_m_egp"] / 1000, pib()).map(fmt)
+    t.index.name = "Fiscal year"
+    return t
+
+
+# --- Subventions : lignes transport, exportations et agriculteurs du البيان 2026/27 -------------
+POSTES_TRANSPORT = {
+    "transport_voyageurs": "Passenger transport (Cairo and Alexandria authorities)",
+    "abonnements_etudiants_rail": "Student passes, railways",
+    "abonnements_etudiants_metro": "Student passes, Cairo metro",
+    "lignes_non_rentables_rail": "Uneconomic railway lines",
+    "privileges_rail_metro": "Concessions (railways and metro)",
+    "promotion_exportations": "Export promotion",
+    "agriculteurs": "Farmers",
+}
+COLONNES_BAYAN = {"realise": "actual", "budget": "budget", "attendu": "expected", "projet": "draft"}
+
+
+def transport_detail() -> pd.DataFrame:
+    """Sept lignes du chapitre 4 (millions d'EGP) ; leur somme en % de la dépense réalisée de
+    l'État et du PIB, pour les seules colonnes « réalisé » (valeurs calculées)."""
+    d = pd.read_csv(DATA / "chapitre4-transport-2026-27.csv")
+    d["col"] = d["exercice"] + "<br>(" + d["colonne"].map(COLONNES_BAYAN) + ")"
+    ordre = list(dict.fromkeys(d["col"]))
+    v = d.pivot(index="code", columns="col", values="millions_egp").loc[
+        list(POSTES_TRANSPORT), ordre]
+    t = v.map(lambda x: fmt(x, 0)).rename(index=POSTES_TRANSPORT)
+    somme = v.sum()
+    reel = d.drop_duplicates("col").set_index("col")
+    ex = reel["exercice"].where(reel["colonne"] == "realise")
+    dep, p = depenses_md(), pib()
+    t.loc["Seven lines, total"] = somme.map(lambda x: fmt(x, 0))
+    t.loc["Seven lines, % of actual State expenditure"] = [
+        fmt(somme[c] / 1000 * 100 / dep.get(ex[c], float("nan"))) if pd.notna(ex[c]) else "–"
+        for c in ordre]
+    t.loc["Seven lines, % of GDP"] = [
+        fmt(somme[c] / 1000 * 100 / p.get(ex[c], float("nan"))) if pd.notna(ex[c]) else "–"
+        for c in ordre]
+    t.index.name = "Item"
+    t.columns.name = None
+    return t

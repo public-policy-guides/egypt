@@ -219,3 +219,243 @@ Takāful and Karāma" of Chapter 4 ([Subsidies, grants and social benefits](../s
 <!-- TODO (documentaliste) : compte définitif détaillé ou budget-programme du ministère de la
 Solidarité pour isoler la ligne Takāful-Karāma du budget ; écarts annuels de 0,5 à 2,6 milliards
 entre versements CAPMAS et transferts audités, non expliqués. -->
+
+## Persons with disabilities: Law No. 10 of 2018 {#sec-ct-disability}
+
+Law No. 10 of 2018 on the rights of persons with disabilities (قانون حقوق الأشخاص ذوي الإعاقة)
+gathers in one text the status of persons with disabilities: proof of the disability, health
+care, education, employment, social protection, transport and a set of tax exemptions. It applies
+to persons with disabilities and to persons of short stature (الأقزام), and to resident foreigners
+in these categories subject to reciprocity. Promulgated on [19 February 2018]{.insecable}, it was
+published in the *Official Gazette* No. 7 مكرر (ج) of the same day and came into force the day
+after its publication [@egypte-loi-10-2018-droits-handicapes, promulgation law, art. 1 and 3,
+*Gazette* p. 2]. The articles cited below were read on the facsimile of the *Gazette*.
+
+The law replaces Law No. 39 of 1975 on the rehabilitation of the disabled (تأهيل المعوقين), which
+the promulgation law repeals, together with any provision contrary to the new text
+[@egypte-loi-10-2018-droits-handicapes, promulgation law, art. 1, *Gazette* p. 2]. The change of
+vocabulary, from "the disabled" (المعوقين) to "persons with disabilities", follows the commitment
+written into the law: the State undertakes to guarantee the rights set out in the Convention on
+the Rights of Persons with Disabilities and the other international instruments in force in Egypt
+[@egypte-loi-10-2018-droits-handicapes, art. 4, item 4, *Gazette* p. 8]. The Prime Minister was
+to issue the implementing regulations within six months of entry into force
+[@egypte-loi-10-2018-droits-handicapes, promulgation law, art. 2, *Gazette* p. 2]; they were
+issued by Prime Minister's decision No. 2733 of 2018
+[@egypte-decision-pm-2733-2018-reglement-handicapes].
+
+<!-- TODO (juriste) : contenu de la loi 39/1975 (quota d'emploi, avantages) pour dire ce que la loi
+10/2018 reprend et ce qu'elle écarte ; règlement 2733/2018 (fac-similé, 66 p.) : procédure de la
+carte, de la majoration d'exonération d'IR et de l'exonération des véhicules ; date et JO du
+règlement. -->
+
+### The card of proof of disability and integrated services
+
+Entitlement to every advantage of the law runs through one document. The Ministry of Social
+Solidarity, in coordination with the Ministry of Health, issues to each person with a disability
+a **card of proof of disability and integrated services** (بطاقة إثبات الإعاقة والخدمات المتكاملة),
+on the basis of an approved medical diagnosis; the card also serves as the holder's health file.
+The data on the card prove the disability, its type and its degree before every public or private
+body, including investigating authorities and courts. The card is renewed every seven years,
+unless the disability changes in the meantime. A person with a disability who is not covered by
+health insurance is entitled, on the card, to all the health services of the law
+[@egypte-loi-10-2018-droits-handicapes, art. 5, *Gazette* p. 10].
+
+### Cash and tax advantages
+
+The law sets no amount of cash benefit. It refers instead to the social security law then in
+force: persons with disabilities receive **monthly assistance** under Law No. 137 of 2010 on
+social security, the implementing regulations setting the conditions of entitlement
+[@egypte-loi-10-2018-droits-handicapes, art. 25, para. 1, *Gazette* p. 19]. Since 2015, this
+assistance has been paid alongside the Karāma allowance, created for persons with disabilities
+among others, and Law No. 12 of 2025 repeals Law No. 137 of 2010 and merges the two. Since April
+2025, Karāma and social security aid amount to 884 EGP a month for a person with a disability
+[@bayan2025] (@sec-takaful).
+
+The other advantages of the law are of four kinds; all were read on the *Gazette*.
+
+- **Combining pensions.** By way of exception to the social insurance law (Law No. 79 of 1975),
+  a person with a disability may combine two of the pensions due to him or her in his or her own
+  right or from a spouse, parents, children or siblings, without a ceiling, and may combine a
+  pension with a wage from work. The **public Treasury bears the difference**; the implementing
+  regulations set the conditions [@egypte-loi-10-2018-droits-handicapes, art. 25, para. 2,
+  *Gazette* p. 19].
+- **Income tax.** Without prejudice to the exemptions of other laws, the
+  [personal exemption](../income-tax/_income_tax.html#sec-it-calculation) of art. 13, item 1 of
+  the Income Tax Law (Law No. 91 of 2005) is increased by **50 % of its amount** for each person
+  with a disability, or for whoever effectively cares for a person with a disability. An employer
+  who employs persons with disabilities beyond the quota of 5 % is entitled to raise the same
+  personal exemption by **5 % for each worker beyond the quota**
+  [@egypte-loi-10-2018-droits-handicapes, art. 23, *Gazette* p. 18].
+- **Customs duty and VAT.** Equipment, devices, educational and medical materials, assistive
+  devices, prostheses, technical aids and their spare parts for persons with disabilities are
+  exempt from **customs duty** when imported by a person with a disability for personal use, or
+  by an association or institution under the law on non-governmental organisations (Law No. 70 of
+  2017). Cars and individual vehicles fitted for persons with disabilities are exempt from
+  **customs duty of any kind, value added tax and any other tax**, on the same conditions,
+  whatever the disability and whether the person is a minor or an adult, for **one car or
+  vehicle every five years**. The vehicle may be driven only by its owner, if the disability
+  allows it, by his or her insured personal driver, or by a first-degree relative if the owner
+  is a minor or cannot drive; it may not be sold, transferred or used for another purpose within
+  five years of customs clearance unless the taxes and duties are paid
+  [@egypte-loi-10-2018-droits-handicapes, art. 31, items 3 and 4, *Gazette* pp. 21-22].
+  Persons with disabilities are also exempt from the fees of the medical commission that
+  certifies entitlement to the exempt vehicle [@egypte-loi-10-2018-droits-handicapes, art. 9,
+  *Gazette* p. 12].
+- **Fees.** Building permits for premises dedicated to serving persons with disabilities, and
+  permits to adapt existing buildings (up to the value of the adaptation), are exempt from fees;
+  a person with a disability, as claimant or defendant, is exempt from court fees in cases brought
+  under this law or any other law protecting the rights of persons with disabilities
+  [@egypte-loi-10-2018-droits-handicapes, art. 31, items 1, 2 and 5, *Gazette* pp. 21-22].
+
+<!-- TODO (juriste) : art. 25 al. 2 modifié par la loi 99/2018 (mention du régime militaire, loi
+90/1975) selon une reproduction ; texte et JO de 99/2018 à lire avant de publier la version
+modifiée. Montant de la majoration de l'exonération personnelle par année (15 000 EGP d'exonération
+depuis juillet 2023 d'après le volume impôt sur le revenu ; valeur après la loi 7/2024 à établir). -->
+
+### Quotas in employment, housing and transport
+
+The law also reserves shares of jobs and services. Every public or non-governmental body, and
+every employer with **twenty workers or more**, in one place or several, must employ at least
+**5 %** of its workforce from persons with disabilities nominated by the ministry in charge of
+labour from its register; the employer must notify the competent authority of each hire within
+the first month [@egypte-loi-10-2018-droits-handicapes, art. 22, *Gazette* p. 18]. Working hours
+are reduced by **one paid hour a day** for workers with disabilities and for workers who
+effectively care for a relative with a disability up to the second degree
+[@egypte-loi-10-2018-droits-handicapes, art. 24, *Gazette* p. 19]. At least **5 %** of the
+dwellings built or subsidised by the State are allocated to persons with disabilities who lack
+means and meet the conditions of the regulations [@egypte-loi-10-2018-droits-handicapes, art. 26,
+*Gazette* p. 20]. Fares on all means of transport are reduced by **at least 50 %** for the person
+with a disability and his or her companion [@egypte-loi-10-2018-droits-handicapes, art. 30,
+*Gazette* p. 21]. In education, admissions of persons with disabilities may not fall below 5 % of
+those admitted when applicants exceed that share [@egypte-loi-10-2018-droits-handicapes, art. 12,
+*Gazette* p. 13].
+
+Social housing itself, built and financed under Law No. 93 of 2018, is described in the volume on
+subsidies ([Social housing: Law No. 93 of 2018](../subsidies/_subsidies.html#sec-sub-housing)).
+
+<!-- TODO (documentaliste) : nombre de cartes délivrées, coût de la majoration d'exonération d'IR,
+des exonérations de véhicules et du cumul de pensions à la charge du Trésor (série dans le temps). -->
+
+## Exceptional support, 2020-2026 {#sec-ct-exceptional}
+
+Besides the permanent programme (@sec-takaful), the State has paid temporary or exceptional cash
+support to households, announced as "social protection packages" (حزم الحماية الاجتماعية). These measures are mostly decided by presidential directive (توجيهات
+رئاسية) and announced at a press conference; only some of their components then take the form of
+a published legal act.
+
+### The grant to irregular workers, 2020
+
+From April 2020, the State paid a monthly grant to irregular workers
+(العمالة غير المنتظمة) registered with the Ministry of Manpower, by presidential directive. No
+published legal act establishing the grant has been identified; its amount, its duration and its
+extensions are known from the press only.
+<!-- RECHERCHE introuvable-egypte-directive-2020-irreguliers : acte fondateur de l'allocation 2020
+(voir docs/notes/doc-handicap-aides.md, § 2.1) -->
+
+<!-- TODO (bibliographe) : clés à verser pour publier les valeurs de presse (statut « presse ») :
+almasryalyoum 1937386 et youm7 2020/4/27 (500 EGP par mois pendant 3 mois, soit 1 500 EGP) ;
+youm7 2020/4/7 (versements dès avril 2020, 1,5 million de bénéficiaires) ; elwatannews 4997962
+du 8/10/2020 (prolongation jusqu'à fin 2020 ; 1 600 216 travailleurs, 2,4 Md EGP) ; youm7
+2020/12/4 (4e série : 2,3 millions, 1,2 Md EGP par mois, 3,6 Md déc.-fév.) ; elwatannews 6846541
+du 5/10/2023 (plus de 5,3 Md EGP versés jusqu'en février 2021 ; décision PM 2183/2020) ;
+maspero.eg et amwalalghad du 17/4/2025 (financement de primes périodiques de 1 500 EGP). -->
+
+### Social protection packages, 2023-2026
+
+| Announced | Form of the decision | Cash components for households | Announced cost |
+|:-----------------|:---------------------------|:--------------------------------------|:----------------|
+| March 2023 | Presidential directive; Prime Minister's decision No. 2703 of 2023; presidential decision No. 187 of 2023 | Takāful and Karāma +25 % (Takāful basic amount 406.25 EGP per household; Karāma 562.50 EGP); pensions +15 % from 1 April 2023, floor 170 EGP | – |
+| October 2023 | Presidential directive | Takāful and Karāma +15 % from October 2023 | – |
+| February 2024 | Presidential directive; presidential decision No. 183 of 2024; Law No. 7 of 2024 | Takāful and Karāma +15 % from March 2024; pensions +15 % from 1 March 2024, floor 195 EGP; zero-rate band of the income tax raised to 40,000 EGP | – |
+| [27 February 2025]{.insecable} | Package presented by the Minister of Finance at the Prime Minister's press conference | 125 EGP per low-income ration card with one member, 250 EGP per card with two members or two children, in Ramadan and again for Eid al-Fitr (about 10 million households); 300 EGP per Takāful household in Ramadan; Takāful +25 % permanently from April 2025 | 85 billion EGP for wage and pension increases in 2025/26; fund of 10 billion EGP for the economic empowerment of young people |
+| June 2026 | Release of the National Organization for Social Insurance | pensions +15 % from July 2026, maximum increase 2,505 EGP | about 70 billion EGP a year |
+
+: Cash components for households of the social protection packages, March 2023-June 2026 (current EGP) {#tbl-ct-packages}
+
+*Sources and status*: March 2023: Prime Minister's decision No. 2703 of 2023, text read in a
+reproduction [@dec2703-2023]; presidential decision No. 187 of 2023, text read in a reproduction
+[@president-decision-187-2023]. October 2023: press [@youm7-tk-2023-10]. February 2024: press for
+Takāful and Karāma [@dostor-tk-2024-03]; presidential decision No. 183 of 2024, text read in a
+reproduction [@president-decision-183-2024]; Law No. 7 of 2024, text read in a reproduction
+[@loi7-2024]. February 2025: release of the Cabinet [@egypte-conseil-ministres-hazma-himaya-2025-02].
+June 2026: release of the National Organization for Social Insurance
+[@nosi-pension-increase-2026]. "–": no cost given in the sources cited. Pension increases concern
+the contributory pensions of the social insurance system; the zero-rate band is set out in
+[Personal income tax](../income-tax/_income_tax.html#sec-it-reforms).
+
+The packages combine three kinds of measures: increases in the permanent transfers (Takāful and
+Karāma, pensions), one-off payments tied to the calendar (Ramadan, Eid) and measures that raise
+wages or lower income tax. Of the four Takāful and Karāma increases, only that of March 2023
+took the form of a published decision, Prime Minister's decision No. 2703 of 2023 (@sec-takaful);
+those of October 2023, March 2024 and April 2025 rest on directives alone (@tbl-ct-packages). The Minister of Finance presents the package of 27 February 2025 in two parts:
+measures applied from the start of Ramadan to the end of the fiscal year in June, then wage and
+pension increases from July 2025, with the new fiscal year; in the second part, the minimum wage
+in the State sector rises to 7,000 EGP from July 2025
+[@egypte-conseil-ministres-hazma-himaya-2025-02].
+
+<!-- TODO (bibliographe) : clés à verser pour compléter le tableau (statut « presse ») : youm7
+2022/10/26 (paquet d'octobre 2022 : prime exceptionnelle de 300 EGP par mois aux agents publics et
+pensionnés, salaire minimum 3 000 EGP, exonération totale 30 000 EGP) ; youm7 2023/3/10 (coût
+« 400 Md EGP » du paquet de mars 2023) ; CNN Arabic 2024/02/07, aljarida 53246 (paquet de février
+2024 : 180 Md EGP ; salaire minimum 6 000 EGP ; exonération 60 000 EGP, 5 Md EGP par an) ; dostor
+4981568 (coût annuel ~170 Md EGP du paquet 2025) ; youm7 2026/2/16 (paquet de février 2026 :
+400 EGP par carte de rationnement en deux versements, 4 Md EGP pour Takāful, pension de l'enfant et
+ruwād, 40,3 Md EGP jusqu'au 30/6/2026). Le coût « 35-40 Md EGP » du paquet de février 2025 ne figure
+pas dans le communiqué lu. Textes d'exécution : décisions du Conseil national des salaires,
+décision PM 2183/2020. -->
+<!-- RECHERCHE introuvable-egypte-paquets-2022-2024-communiques : communiqués de la présidence et du
+Conseil des ministres sur les paquets 2022-2024 (voir docs/notes/doc-handicap-aides.md, § 2.2) -->
+
+## Who receives: household survey evidence {#sec-ct-incidence}
+
+Who receives Takāful and Karāma, and how far the transfers reach poor households, is measured on
+the [Household Income, Expenditure and Consumption Survey](#g-hiecs) (بحث الدخل والإنفاق والاستهلاك, HIECS),
+which the statistical office, CAPMAS, carries out on a sample of households. CAPMAS publishes from
+it the official poverty rate; the distribution of benefits across households, by decile or
+quintile of income, is published in studies of the World Bank that use the survey's microdata.
+The figures of this section are therefore of two kinds: an official rate, known through the press
+report of its announcement, and the results of studies, attributed to their authors.
+
+According to the press report of the announcement made by CAPMAS on
+[3 December 2020]{.insecable}, the share of the population living below the national [poverty line](#g-ligne-pauvrete)
+is 29.7 % in 2019/20, against 32.5 % in 2017/18 [@capmas-poverty-announcement-2020]. The World Bank
+takes up the rate of 29.7 % in its studies
+[@worldbank-egypt-per-human-development-2022; @worldbank-egypt-ccdr-people-centered-2022, p. 4].
+
+<!-- TODO (bibliographe) : clés citables (communiqué ou rapport CAPMAS, à défaut presse marquée)
+pour : taux de pauvreté 2021/22 (33,5 %) et 2023/24 (36,6 % ; 46,9 % sans soutien public), connus
+par un seul article de presse du 22/12/2026 (Reuters, repris par Zawia3) ; part des ménages
+porteurs d'une carte de rationnement en 2019/20 (84 %, 88,5 % en 2017/18 ; 91,1 % rural, 74,9 %
+urbain : elbalad.news 4598031, propos du directeur de l'enquête). Ne publier qu'avec la clé et la
+mention « presse ». -->
+<!-- RECHERCHE R-HIECS-1 : tableaux CAPMAS d'incidence par décile tirés de la HIECS (voir
+docs/notes/doc-nosi-hiecs.md, § B4) -->
+
+The World Bank's fiscal incidence analysis on the 2019/20 survey finds that 86 % of the
+beneficiaries of Takāful and Karāma belong to the poorest 40 % of households; the same study notes
+that, with about 30 % of households poor and the programme covering about 15 % of the population,
+about half of the eligible poor are not covered
+[@worldbank-egypt-per-human-development-2022, paras. 59-60 and figure 2.12;
+@worldbank-egypt-ccdr-people-centered-2022, p. 8]. Food subsidies reach households across the whole
+distribution: according to the same studies, the share of households of the two richest deciles
+that receive a [ration card](#g-carte-rationnement) falls from 88 % in 2017/18 to 76 % in 2019/20,
+and the share receiving subsidised bread from 74 % to 60 %; coverage of the food subsidy programme
+ranges from 96 % of households in the poorest decile to 74 % in the richest
+[@worldbank-egypt-per-human-development-2022, para. 74;
+@worldbank-egypt-ccdr-people-centered-2022, p. 8]. Contributory pensions are distributed the other
+way: the World Bank counts over three times more households with at least one pensioner of the
+National Organization for Social Insurance in the top income quintiles than in the bottom one
+[@worldbank-egypt-per-human-development-2022, para. 182]. The rules of these benefits are set out
+in [Bread and ration cards](../subsidies/_subsidies.html#sec-sub-bread) and in
+[Pensions paid and the accounts of the Authority](../social-contributions/_social_contributions.html#sec-sc-nosi-accounts).
+
+On the 2017/18 survey, the World Bank and the Ministry of Finance estimate that the main social
+assistance programmes lower the poverty rate by 6.5 percentage points, and that fiscal policy as a
+whole, net of direct and indirect taxes and excluding health and education spending, lowers it by
+2.4 points; food subsidies and Takāful and Karāma account for the largest reductions
+[@worldbank-egypt-per-human-development-2022, para. 50]. An earlier study of the World Bank applies
+the same method to the 2015 survey [@worldbank-pwp8824-2019].
+
+<!-- TODO (donnees) : parts par décile des figures 2.12, 2.18 et 3.6 de l'étude de la Banque
+mondiale (graphiques, à lire sur image, statut « étude ») ; tableaux de la HIECS 2021/22 et 2023/24
+(catalogue de microdonnées de CAPMAS). -->

@@ -730,5 +730,12 @@ REFS.append({"id": "eta-recueil-2018", "type": "report",
                      "the Gazette. Internet Archive copy (21 September 2018).",
              "URL": "http://web.archive.org/web/20180921143955/http://www.incometax.gov.eg:80/inst/law91/law91-exts-v2.pdf"})
 
+# Références versées depuis les notes documentaires (blocs ```json, contrôlés par
+# ppg-references-merge-check) : un fichier par note dans scripts/references/.
+for _f in sorted((Path(__file__).resolve().parent / "references").glob("*.json")):
+    REFS += json.loads(_f.read_text(encoding="utf-8"))
+_ids = [r["id"] for r in REFS]
+assert len(_ids) == len(set(_ids)), sorted({i for i in _ids if _ids.count(i) > 1})
+
 SORTIE.write_text(json.dumps(REFS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(REFS), "références →", SORTIE.relative_to(SORTIE.parent.parent))

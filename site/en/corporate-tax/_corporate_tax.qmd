@@ -1,0 +1,445 @@
+# Corporate income tax {#sec-corporate-tax}
+
+```{python}
+#| echo: false
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parents[1]))  # site/ : series_eg.py
+import matplotlib.pyplot as plt
+import pandas as pd
+from IPython.display import Markdown
+import series_eg as s
+
+# Lignes publiées du tableau « الضرائب العامة » (millions d'EGP) ; regroupements et parts seulement.
+p = s.impots_long().pivot(index="annee", columns="code", values="millions_egp")
+COMPOSANTES = {
+    "is_suez": "Suez Canal Authority",
+    "is_petrole": "Petroleum (EGPC and oil companies)",
+    "is_banque_centrale": "Central Bank of Egypt",
+    "is_autres_societes": "Other companies",
+}
+comp = p[list(COMPOSANTES)].rename(columns=COMPOSANTES) / 1000
+is_total = p["is_total"] / 1000
+ecart = (comp.sum(axis=1) - is_total).abs()
+assert (ecart <= 0.002).all(), ecart[ecart > 0.002]  # arrondis du tableau publié
+bons = p["divers_bons_obligations"] / 1000
+impots = p["total_impots"] / 1000
+recettes = s.budget().loc["Revenue"].reindex(p.index)
+pib = s.pib().reindex(p.index)
+```
+
+::: {.callout-note appearance="simple"}
+## Sources and dating
+
+Income Tax Law No. 91 of 2005 [@loi91-2005], title III (tax on the profits of legal persons,
+art. 47-55) and art. 58 (tax withheld on the yields of Treasury bills and bonds), read on an
+image of the *Official Gazette* (الجريدة الرسمية), and the texts that have amended these
+articles: Decree-law No. 101 of 2012 [@dl101-2012], Law No. 11 of 2013 [@loi11-2013],
+Decree-law No. 44 of 2014 [@dl44-2014], Decree-law No. 53 of 2014 [@dl53-2014], Decree-law
+No. 96 of 2015 [@dl96-2015], Law No. 30 of 2023 [@loi30-2023] and Law No. 151 of 2026
+[@loi151-2026]. Law No. 10 of 2019 [@loi10-2019] is read in the copy of the *Gazette* pages
+published by the Egyptian Tax Authority. Law No. 128 of 2008 [@loi128-2008] is known only from
+the notes of the Tax Authority's compilation of the Income Tax Law [@eta-recueil-2018], a
+commented reproduction and not the *Gazette*; the rate it sets is given as such. Amounts in
+current Egyptian pounds (EGP). Revenue: tables of taxes of the
+[financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2010/11,
+2011/12, 2014/15, 2015/16, 2017/18 and 2018/19 to 2026/27 [@bayan2010; @bayan2011; @bayan2014;
+@bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020; @bayan2021; @bayan2022; @bayan2023;
+@bayan2024; @bayan2025; @bayan2026].
+:::
+
+This chapter covers the [corporate income tax](#g-impot-societes) that Egypt levies on the profits of companies and other legal
+persons, and the [tax withheld at source](#g-retenue-source-bons-tresor) on the yields of [Treasury bills and bonds](#g-bons-obligations-tresor), which falls
+mainly on banks. Both are set by the Income Tax Law No. 91 of 2005, the same law that taxes
+the income of natural persons ([Personal income tax](../income-tax/_income_tax.html#sec-income-tax)).
+Article 47 levies an annual tax on the total net profits of legal persons, "whatever their
+object"; article 48 lists who is a legal person for this purpose: companies of capital and of
+persons, de facto companies, cooperatives, public bodies for their taxable activity, banks,
+foreign companies and establishments, and the units of local government
+[@loi91-2005, *Gazette* p. 30]. The 2005 law replaced Law No. 157 of 1981, which article 2 of
+its promulgating law repealed [@loi91-2005, *Gazette* p. 2-5].
+
+<!-- TODO (documentaliste) : taux de l'impôt sur les bénéfices des sociétés sous la loi 157/1981, et régime antérieur (impôt sur les bénéfices industriels et commerciaux, loi 14/1939) : texte à lire au JO avant toute mention de taux. -->
+
+::: {.callout-note title="How dates are read in this chapter"}
+A legal person is taxed on the profits of its tax period, normally its financial year. A text
+that changes the rate applies from the date it names, or else from the day after its
+publication in the *Gazette*; the rate of 2005 applied to activities from the financial year
+2005. Revenue is counted by [fiscal year](#g-exercice-budgetaire) of the State, from 1 July
+to 30 June, and written 2024/25 for the year ending in June 2025.
+:::
+
+## Overview {#sec-ct-overview}
+
+The general rate of the corporate income tax was 20 % of annual net profit from 2005 and has
+been 22.5 % since August 2015. Three public entities, the Suez Canal Authority, the Egyptian
+General Petroleum Corporation (EGPC) and the Central Bank of Egypt, are taxed at 40 %, and
+companies exploring for and producing oil and gas at 40.55 %; these rates have not changed
+since 2005. Beside this tax on profits, article 58 taxes the yields of Treasury bills and
+bonds at a flat rate, with no deduction of costs. Law No. 91 of 2005 founded both; four texts
+then marked their main steps (@tbl-ct-breaks).
+
+| Date and text | What the law says, in its words | Before → after | What it creates |
+|:--------------|:--------------------------------|:---------------|:----------------|
+| [Financial year 2005](#r-ct-2005), Law No. 91 of 2005, art. 47-49 and 58 | An annual tax on the total net profits of legal persons "whatever their object" (art. 47) | Law No. 157 of 1981 → general rate of 20 %; 40 % for the Suez Canal Authority, EGPC and the Central Bank; 40.55 % for oil and gas companies | The present tax on legal persons; a flat 32 % on the yields of bonds issued to banks (art. 58) |
+| [19 May 2013](#r-ct-2012), Decree-law No. 101 of 2012, art. 58 | The tax withheld on bills and bonds included in the tax base "is deducted from the tax due by the entity" | Treasury bills at 20 % → Treasury bonds also at 20 %; tax withheld credited against the tax on profits | A withholding on all Treasury bills and bonds, credited against the tax of the entity |
+| [21 August 2015](#r-ct-2015), Decree-law No. 96 of 2015, art. 1 | The tax is due "at the rate of 22.5 %" of annual net profits | General rate 20 % (plus the temporary 5 % of 2014 above 1 million EGP) → 22.5 % | The general rate in force |
+| [21 February 2019](#r-ct-2019), Law No. 10 of 2019, art. 1 | The yields "are treated as a base separate from the other taxable revenues" | Withholding credited against the tax on profits → separate base, whose costs may not be deducted from other revenues | The separate tax base of the yields of Treasury bills and bonds |
+
+: The founding law and the main steps of the corporate income tax, 2005-2019 {#tbl-ct-breaks}
+
+<!-- TODO (documentaliste) : exposés des motifs de 101/2012, 44/2014, 96/2015 et 10/2019 (contexte : déficit, accord avec le FMI, alignement sur des pratiques étrangères) : à lire avant de dire le contexte de ces réformes. -->
+
+- **The general rate has moved once in twenty years**, from 20 % to 22.5 % in August 2015;
+  between June 2014 and the change of 2015, profits above 1 million EGP also bore a temporary
+  additional tax of 5 %.
+- **Three public entities and the oil and gas companies are taxed at 40 % and 40.55 %**, against
+  22.5 % for other legal persons: the second paragraph of article 49 has kept these rates since 2005.
+- **The yields of Treasury bills and bonds are taxed apart.** The 20 % withheld on them was
+  credited against the tax on profits from 2013; since February 2019 it forms a base of its own,
+  for which the costs of financing are not deductible.
+
+The tax on the profits of companies brought in 454 billion EGP in 2024/25, 20.6 % of all taxes,
+17.2 % of State revenue and 2.5 % of GDP, against 65 billion, 39.8 %, 23.0 % and 6.2 % in
+2008/09; the tax on Treasury bills and bonds brought in 292 billion, 13.3 % of all taxes, against
+1 billion in 2008/09 (@sec-ct-revenue).
+
+The chapter sets out the revenue of both taxes by component (@sec-ct-revenue), the rates of the
+tax on profits (@sec-ct-rates), the tax on Treasury bills and bonds (@sec-ct-bills), then the
+law in force (@sec-ct-state-of-law). The optional turnover regime of firms with a turnover up to
+20 million EGP, which covers legal persons too, is set out in the volume on the personal income
+tax ([Firms with a turnover up to 20 million EGP](../income-tax/_income_tax.html#sec-it-small-firms)).
+
+## Revenue {#sec-ct-revenue}
+
+The financial statement classes the corporate profits tax among the "general taxes" (الضرائب
+العامة), renamed "taxes on income" (الضرائب على الدخل) from the 2025/26 edition. It splits it
+into four lines: the tax of the Suez Canal Authority, the tax of petroleum (ضرائب البترول), the
+tax of the Central Bank, and the tax of the other companies (ضرائب باقى الشركات). The line of
+petroleum is a single line in the source: it covers EGPC and the oil and gas companies together,
+taxed at 40 % and 40.55 % respectively. The tax on Treasury bills and bonds (الضرائب على الأذون
+والسندات) is a separate line of the same table. The series covers seventeen fiscal years, 2008/09
+to 2024/25 (@fig-ct-revenue, @tbl-ct-revenue).
+
+- **Fact. The corporate profits tax has grown more slowly than taxes as a whole**: 39.8 % of all
+  taxes in 2008/09, 29.9 % in 2014/15, 22.1 % in 2018/19 and 20.6 % in 2024/25; 6.2 % of GDP in
+  2008/09, 3.7 % in 2014/15 and 2.5 % in 2024/25 (@tbl-ct-shares).
+- **Fact. Petroleum has given way to the other companies.** The line of petroleum brought in
+  34 billion EGP in 2008/09, 53 % of the tax; it brings in 54 billion in 2024/25, 12 %. The other
+  companies go from 20 billion (31 %) to 307 billion (68 %) over the same period.
+- **Fact. The Suez Canal Authority brings in between 13 % and 30 % of the tax**: 10 billion EGP in
+  2008/09, 39 billion in 2021/22, 97 billion in 2022/23, 101 billion in 2023/24 and 92 billion
+  in 2024/25.
+- **Fact. The Central Bank line is irregular**: nil from 2008/09 to 2011/12, 8.3 billion EGP in
+  2012/13, between 3.7 and 4.0 billion in 2013/14 and 2014/15, 13.2 billion in 2015/16, 3.9 billion
+  in 2016/17, nil from 2017/18 to 2019/20; the line is no longer printed for 2020/21 and later years.
+- **Fact. The tax on Treasury bills and bonds rises faster than any other income tax**: 1.1
+  billion EGP in 2008/09 (0.6 % of all taxes), 16.7 billion in 2014/15 (5.5 %), 49.0 billion in
+  2019/20 (6.6 %), 157.3 billion in 2023/24 (9.7 %) and 292.0 billion in 2024/25 (13.3 %).
+
+<!-- TODO (documentaliste) : cause du zéro de la Banque centrale en 2017/18-2019/20 et de l'absence de la ligne ensuite (reclassement dans « autres sociétés » ? bénéfice nul ?) : à lire dans le texte du البيان المالي avant de l'écrire. -->
+<!-- TODO (documentaliste) : cause du saut de l'impôt de l'Autorité du canal de Suez entre 2021/22 (39 Md) et 2022/23 (97 Md), et de celui de l'impôt sur les bons entre 2023/24 et 2024/25 : aucune source citable ; ne pas avancer d'explication (change, taux d'intérêt) sans elle. -->
+
+```{python}
+#| label: fig-ct-revenue
+#| fig-cap: "Actual revenue of the corporate profits tax by component and of the tax on Treasury bills and bonds, 2008/09-2024/25 (billion current EGP)"
+series = comp.fillna(0).copy()
+series["Tax on Treasury bills and bonds"] = bons
+couleurs = ["#01665e", "#5ab4ac", "#c7eae5", "#d8b365", "#8c510a"]
+fig, ax = plt.subplots(figsize=(9, 5))
+bas = None
+for col, c in zip(series.columns, couleurs):
+    ax.bar(series.index, series[col], bottom=bas, label=col, color=c, width=0.75)
+    bas = series[col] if bas is None else bas + series[col]
+reperes = {"2015/16": "22.5 % rate\n(Aug. 2015)", "2018/19": "Separate base\n(Feb. 2019)"}
+for annee, texte in reperes.items():
+    x = list(series.index).index(annee)
+    ax.axvline(x - 0.5, color="grey", linestyle="--", linewidth=0.8)
+    ax.text(x - 0.4, bas.max() * 0.97, texte, fontsize=7, va="top", color="dimgrey")
+ax.set_ylabel("billion current EGP")
+ax.tick_params(axis="x", rotation=45)
+ax.legend(fontsize=8, loc="upper left", bbox_to_anchor=(0, 0.85), frameon=False)
+ax.spines[["top", "right"]].set_visible(False)
+plt.tight_layout()
+plt.show()
+```
+
+*Source*: Ministry of Finance, البيان المالي, editions 2010/11 to 2026/27, table "الضرائب العامة"
+(actual columns); each fiscal year from the latest edition that gives it: 2008/09 from the 2010/11
+edition (PDF p. 141), 2009/10 from the 2011/12 edition (PDF p. 195), 2010/11 from the 2014/15
+edition (PDF p. 132), 2024/25 from the 2026/27 edition (PDF p. 161). *How to read*: the four lower
+segments add up to the corporate profits tax; the top segment is the tax on Treasury bills and
+bonds. Dashed lines: first fiscal year of the 22.5 % rate (Decree-law No. 96 of 2015, in force on
+21 August 2015) and fiscal year in which the separate base of the yields of Treasury bills and
+bonds starts (Law No. 10 of 2019, in force on 21 February 2019). Petroleum: EGPC and the oil and
+gas companies, in a single line of the source.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-ct-revenue
+#| tbl-cap: "Actual revenue of the corporate profits tax by component and of the tax on Treasury bills and bonds, 2008/09-2024/25 (billion current EGP)"
+t = comp.copy()
+t["Corporate profits tax"] = is_total
+t["Tax on Treasury bills and bonds"] = bons
+t["Total taxes"] = impots
+t.index.name = "Fiscal year"
+Markdown(t.map(lambda x: "–" if pd.isna(x) else s.fmt(x, 1)).to_markdown(disable_numparse=True))
+```
+:::
+
+*Source*: as for @fig-ct-revenue. (a) "–": line not printed in the edition that gives the year.
+(b) The four components add up to the corporate profits tax, up to rounding (±1 million EGP).
+(c) Total taxes: as in the volume on the actual State budget
+([The actual State budget](../budget/_budget.html#sec-budget)).
+
+```{python}
+#| label: tbl-ct-shares
+#| tbl-cap: "Corporate profits tax and tax on Treasury bills and bonds: share of taxes, of State revenue and of GDP, 2008/09-2024/25 (%)"
+u = pd.DataFrame({
+    "Corporate profits tax<br>(% of taxes)": is_total * 100 / impots,
+    "Corporate profits tax<br>(% of State revenue)": is_total * 100 / recettes,
+    "Corporate profits tax<br>(% of GDP)": is_total * 100 / pib,
+    "Bills and bonds<br>(% of taxes)": bons * 100 / impots,
+    "Bills and bonds<br>(% of State revenue)": bons * 100 / recettes,
+    "Bills and bonds<br>(% of GDP)": bons * 100 / pib,
+})
+u.index.name = "Fiscal year"
+Markdown(u.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
+```
+
+*Source*: revenue as for @fig-ct-revenue; State revenue: actual revenue of the central
+government ([The actual State budget](../budget/_budget.html#sec-budget)); GDP at market prices
+(CAPMAS statistical yearbooks; Ministry of Planning for 2023/24 and 2024/25, preliminary). Values
+computed. (a) Numerator and denominator are both actual amounts. (b) GDP is on a 2006/07 base for
+2008/09 and 2009/10, on a 2016/17 base from 2010/11 to 2021/22 and on a 2021/22 base from 2022/23;
+the segments are not rebased, and a share of GDP is compared across segments with caution
+([The actual State budget](../budget/_budget.html#sec-budget)).
+
+## The rates {#sec-ct-rates}
+
+The tax on legal persons is proportional: a single rate applies to the whole of annual net
+profit, rounded down to the nearest ten pounds. Title III also contains rules proper to legal
+persons, among them the ceiling on deductible interest (art. 52), set out with its amendments of
+2023 and 2026 in the volume on the personal income tax
+([Provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)).
+
+<!-- TODO (documentaliste) : détermination du bénéfice net des personnes morales (art. 51-55 de la loi 91/2005, renvoi aux règles des activités commerciales et industrielles) : à lire au JO avant de la présenter. -->
+
+### 2005: 20 %, and 40 % or 40.55 % for public entities and oil companies {#sec-ct-rates-2005}
+
+Article 49 of Law No. 91 of 2005 sets the rate of the tax on legal persons. Its first paragraph
+rounds the tax base down to the nearest ten pounds and taxes annual net profit at 20 %. Its second
+paragraph sets two exceptions. The profits of the Suez Canal Authority (هيئة قناة السويس), of the
+Egyptian General Petroleum Corporation (الهيئة المصرية العامة للبترول, EGPC) and of the Central
+Bank of Egypt are taxed at 40 %; the profits of companies exploring for and producing oil and
+gas (شركات البحث عن البترول والغاز وإنتاجها) at 40.55 % [@loi91-2005, art. 49, *Gazette* p. 30].
+The rates apply to activities from the financial year 2005 (promulgating law, art. 9). Article
+50 lists the entities exempt from the tax; one of its items, by exception to article 56,
+exempts the interest that legal persons receive on securities of the Central Bank
+[@loi91-2005, art. 50, *Gazette* p. 31].
+
+**Between 2005 and 2014**, the rates of article 49 are not amended. Decree-law No. 101 of 2012 and
+Law No. 11 of 2013, which rewrite the schedule of natural persons and raise its top rate to 25 %,
+leave article 49 untouched [@dl101-2012; @loi11-2013]: the 25 % of those years is a rate of
+natural persons, not of companies.
+
+### 2014-2015: a temporary additional tax of 5 % {#sec-ct-rates-2014}
+
+From [5 June 2014](#r-ct-2014), Decree-law No. 44 of 2014 imposes, for three years from the
+current tax year, a temporary additional tax of 5 % on the part of income above 1 million EGP.
+It applies to natural persons and to legal persons alike [@dl44-2014, *Gazette* p. 2]. For a
+company taxed at the general rate, the part of annual profit above 1 million EGP thus bears
+20 % plus 5 %. At the end of the same month, Decree-law No. 53 of 2014 adds article 49 bis, which taxes at
+10 % the capital gains of legal persons on dealings in listed securities [@dl53-2014,
+*Gazette* p. 12].
+
+### August 2015: 22.5 % {#sec-ct-rates-2015}
+
+From [21 August 2015](#r-ct-2015), Decree-law No. 96 of 2015 replaces the first paragraph of
+article 49: annual net profit is taxed at 22.5 % [@dl96-2015, art. 1, *Gazette* p. 3-4]. The
+same text sets the top rate of natural persons at 22.5 % above 200,000 EGP, so that the two
+taxes share the same top rate. It leaves the second paragraph of article 49 unchanged: the rates
+of 40 % and 40.55 % remain. Its article 3 reduces the duration of the temporary tax of 2014 from
+three years to one year from the current tax year [@dl96-2015, art. 3, *Gazette* p. 6]; its
+article 2 suspends for two years the tax on capital gains on listed securities [@dl96-2015,
+art. 2].
+
+<!-- TODO (documentaliste) : fin de la majoration de 5 % de 44/2014 : l'« année fiscale en cours » de l'art. 3 de 96/2015 (exercice 2014/15 ? année civile 2015 ? exercice de chaque société ?) reste à fixer sur le texte du JO ; ne pas dater la fin avant. -->
+
+| Profits of | 2005<br>(Law 91/2005) | June 2014<br>(Decree-law 44/2014) | August 2015<br>(Decree-law 96/2015) |
+|:-----------|----:|----:|----:|
+| Legal persons in general, up to 1 million EGP of profit | 20 % | 20 % | 22.5 % |
+| Legal persons in general, above 1 million EGP of profit (a) | 20 % | 25 % | 22.5 % |
+| Suez Canal Authority, EGPC, Central Bank of Egypt | 40 % | 40 % (b) | 40 % |
+| Oil and gas exploration and production companies | 40.55 % | 40.55 % (b) | 40.55 % |
+
+: Rate of the tax on the profits of legal persons (art. 49), 2005, 2014 and 2015 {#tbl-ct-rates .tableau-prose}
+
+Source: Law No. 91 of 2005, art. 49 (*Gazette* No. 23 تابع of 9 June 2005, p. 30)
+[@loi91-2005]; Decree-law No. 44 of 2014 (*Gazette* No. 22 مكرر (ج) of 4 June 2014, p. 2)
+[@dl44-2014]; Decree-law No. 96 of 2015, art. 1 and 3 (*Gazette* No. 34 تابع of 20 August 2015,
+p. 3-4 and 6) [@dl96-2015]. (a) In June 2014: 20 % of art. 49 plus the temporary additional tax
+of 5 % on the part of income above 1 million EGP, for the period in which that tax applies.
+(b) Plus, where it applies, the temporary additional tax of 5 % on the part of income above
+1 million EGP.
+
+<!-- TODO (documentaliste) : application de la majoration de 5 % (44/2014) aux entités de l'art. 49 al. 2 (Suez, EGPC, Banque centrale, sociétés pétrolières) : exceptions éventuelles à lire au JO. -->
+
+::: {.chronologie-repliable titre="Rate of the tax on the profits of legal persons (art. 47-49 bis), text by text, 2005-2026"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| Financial year 2005 []{#r-ct-2005} | break | Law No. 91 of 2005, art. 47-49 [@loi91-2005] | Law No. 157 of 1981 → 20 %; 40 % for the Suez Canal Authority, EGPC and the Central Bank; 40.55 % for oil and gas companies |
+| 5 June 2014 []{#r-ct-2014} | adjustment | Decree-law No. 44 of 2014 [@dl44-2014] | Temporary additional tax of 5 % on income above 1,000,000 EGP, natural and legal persons, three years |
+| 1 July 2014 | adjustment | Decree-law No. 53 of 2014 [@dl53-2014] | Art. 49 bis: capital gains of legal persons on listed securities taxed at 10 % |
+| 21 August 2015 []{#r-ct-2015} | step | Decree-law No. 96 of 2015, art. 1-3 [@dl96-2015] | Art. 49, para. 1: 20 % → 22.5 %; para. 2 unchanged; temporary tax of 2014 limited to one year; tax on listed capital gains suspended for two years |
+| 20 June 2017 | adjustment | Law No. 76 of 2017, art. 1 [@loi76-2017] | Tax on listed capital gains, suspended since 17 May 2015, not collected before 17 May 2020 |
+| 29 July 2026 | adjustment | Law No. 151 of 2026, art. 6 [@loi151-2026] | Art. 49 bis repealed; art. 49 unchanged |
+
+: Texts amending the rate of the tax on the profits of legal persons, 2005-2026 {#tbl-ct-registre-rates}
+
+Texts that amended title III of Law No. 91 of 2005 without touching the rate are not listed.
+
+:::
+
+## The tax on Treasury bills and bonds {#sec-ct-bills}
+
+Article 58 of Law No. 91 of 2005 belongs to the book on taxes withheld at source. It taxes the
+yields of securities issued by the Ministry of Finance at a flat rate, on their gross amount,
+with no deduction of costs, and makes the payer withhold the tax. Banks, which hold most of these
+securities, are legal persons taxed at the rate of article 49 on their other profits (art. 48),
+and the Central Bank at 40 %. Article 58 is distinct from article 56, which taxes at 20 % the
+interest, royalties and fees for services paid to non-residents [@loi91-2005, art. 56,
+*Gazette* p. 34]. Two kinds of securities are concerned: *Treasury bills* (أذون الخزانة),
+short-term, and *Treasury bonds* (سندات الخزانة), longer-term.
+
+### 2005: 32 % on bonds issued to banks {#sec-ct-bills-2005}
+
+In 2005, article 58 taxes at 32 % the yields of the bonds that the Ministry of Finance issues in
+favour of the Central Bank or other banks, without deduction of any costs and without prejudice to
+the exemptions set by other laws. The payer or the beneficiary withholds the tax and pays it to
+the Tax Authority within the first fifteen days of the following month [@loi91-2005, art. 58,
+*Gazette* p. 35].
+
+### 2008: Treasury bills at 20 % {#sec-ct-bills-2008}
+
+From [1 July 2008](#r-ct-2008), Law No. 128 of 2008, the budget law of the fiscal year 2008/09,
+adds a second paragraph to article 58: the yields of Treasury bills are taxed at 20 %, without
+deduction of any costs; the payer withholds the tax and pays it the following day. This
+paragraph is known from the notes of the Tax Authority's compilation of the law, not from the
+*Gazette* [@loi128-2008; @eta-recueil-2018, PDF p. 130-131].
+
+<!-- TODO (documentaliste) : JO de la loi 128/2008 (n° 25 تابع du 19/6/2008) : lire l'art. 2 sur l'image du JO et remplacer la mention du recueil. -->
+
+### 2012-2013: Treasury bonds at 20 % and a credit against the tax on profits {#sec-ct-bills-2012}
+
+**Between 2008 and 2012**, the bonds of the Ministry of Finance held by banks remain at 32 %, and
+Treasury bills at 20 %. Decree-law No. 101 of 2012 rewrites article 58. It keeps the rate of 32 %
+on bonds issued in favour of banks and the rate of 20 % on Treasury bills, and adds Treasury bonds
+at 20 %, withheld by the payer and paid on the first working day after payment. It also sets a
+credit: the tax withheld on the yields of Treasury bills and bonds that are
+included in the tax base and shown in the financial statements of the entity "is deducted from
+the tax due by the entity", up to the total tax due on its taxable profits
+[@dl101-2012, art. 58, *Gazette* p. 8-9]. Law No. 11 of 2013 postponed the entry into force of
+the decree-law [@loi11-2013, art. 1]; the compilation of the Tax Authority dates the new article
+58 to [19 May 2013](#r-ct-2012) [@eta-recueil-2018].
+
+<!-- TODO (documentaliste) : date d'effet du nouvel art. 58 (19/5/2013) à confirmer sur le JO de la loi 11/2013 (n° 20 مكرر du 18/5/2013, p. 2). -->
+
+### 2019: a separate tax base {#sec-ct-bills-2019}
+
+**Between 2013 and 2019**, a bank that holds Treasury bills and bonds pays the 20 % withheld on
+their yields, then sets it against the tax on its profits, while the costs of financing the securities
+remain deductible from these profits. From [21 February 2019](#r-ct-2019), Law
+No. 10 of 2019 replaces the last paragraph of article 58: the yields of the preceding paragraphs
+"are treated as a base separate from the other revenues subject to tax", and their costs may not
+be counted among the costs needed to earn the other revenues when the tax on those revenues is
+computed, as the implementing regulations provide (وعاء مستقل). The new rule applies to the bills
+and bonds subscribed from its entry into force, the day after publication (art. 3-4); the rate of
+20 % does not change [@loi10-2019, art. 1, 3 and 4, *Gazette* p. 4]. The credit of 2012 thus gives
+way to a separate base: the yields bear their own tax, and the cost of financing them no longer
+reduces the profits taxed at 22.5 %.
+
+### 2023: the Treasury Single Account {#sec-ct-bills-2023}
+
+From [16 June 2023](#r-ct-2023), Law No. 30 of 2023 rewrites the second paragraph of article 58:
+the yields of Treasury bills and the interest paid to the entities that are creditors of the
+Treasury Single Account (حساب الخزانة الموحد) are taxed at 20 %, without deduction of any costs,
+and the tax is paid the following day [@loi30-2023, art. 1, *Gazette* p. 15]. Its article 9
+repeals the second paragraph of article 1 of Law No. 182 of 2020, a law whose title cancels the
+exemption of the yields of Treasury bills and bonds and of the capital gains on dealings in them
+[@loi30-2023, art. 9].
+
+<!-- TODO (documentaliste) : loi 182/2020 (contenu de l'art. 1, al. 2 : qui était exonéré — non-résidents ?) à lire au JO ; clé de référence à verser. -->
+
+| Yields | 2005<br>(Law 91/2005) | July 2008<br>(Law 128/2008) (a) | May 2013<br>(Decree-law 101/2012) | February 2019<br>(Law 10/2019) | June 2023<br>(Law 30/2023) |
+|:-------|----:|----:|----:|----:|----:|
+| Bonds issued by the Ministry of Finance in favour of the Central Bank or other banks | 32 % | 32 % | 32 % | 32 % | 32 % |
+| Treasury bills | – | 20 % | 20 % | 20 % | 20 % |
+| Treasury bonds | – | – | 20 % | 20 % | 20 % |
+| Interest paid to creditors of the Treasury Single Account | – | – | – | – | 20 % |
+| Relation to the tax on profits | – | – | credit (b) | separate base (c) | separate base (c) |
+
+: Rate of the tax withheld on the yields of Treasury bills and bonds (art. 58), 2005-2023 {#tbl-ct-bills .tableau-prose}
+
+Source: Law No. 91 of 2005, art. 58 (*Gazette* p. 35) [@loi91-2005]; Law No. 128 of 2008
+[@loi128-2008], read in the compilation of the Tax Authority [@eta-recueil-2018, PDF
+p. 130-131]; Decree-law No. 101 of 2012, art. 58 (*Gazette* p. 8-9) [@dl101-2012]; Law No. 10
+of 2019, art. 1 (*Gazette* No. 7 مكرر (أ) of 20 February 2019, p. 4) [@loi10-2019]; Law No. 30 of
+2023, art. 1 (*Gazette* No. 24 تابع of 15 June 2023, p. 15) [@loi30-2023]. All rates apply to the
+gross yield, with no deduction of costs. "–": not covered by article 58. (a) Reproduction, not
+the *Gazette*. (b) The tax withheld is deducted from the tax due on taxable profits, up to that
+tax. (c) For bills and bonds subscribed from 21 February 2019; their costs are not deductible from
+other revenues.
+
+::: {.chronologie-repliable titre="Tax withheld on the yields of Treasury bills and bonds (art. 58), text by text, 2005-2023"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| Financial year 2005 | break | Law No. 91 of 2005, art. 58 [@loi91-2005] | 32 % on the yields of bonds issued to the Central Bank or other banks, no deduction of costs |
+| 1 July 2008 []{#r-ct-2008} | step | Law No. 128 of 2008, art. 2 [@loi128-2008] (reproduction) | Adds para. 2: Treasury bills at 20 %, paid the following day |
+| 19 May 2013 []{#r-ct-2012} | step | Decree-law No. 101 of 2012, art. 58 [@dl101-2012]; Law No. 11 of 2013, art. 1 [@loi11-2013] | Adds Treasury bonds at 20 %; tax withheld credited against the tax on profits |
+| 21 February 2019 []{#r-ct-2019} | break | Law No. 10 of 2019, art. 1, 3 and 4 [@loi10-2019] | Credit → separate base; costs of the yields not deductible from other revenues; for securities subscribed from that date |
+| 16 June 2023 []{#r-ct-2023} | adjustment | Law No. 30 of 2023, art. 1 and 9 [@loi30-2023] | Para. 2 rewritten: adds the interest paid to creditors of the Treasury Single Account at 20 %; para. 2 of art. 1 of Law No. 182 of 2020 repealed |
+
+: Texts amending article 58 of the Income Tax Law, 2005-2023 {#tbl-ct-registre-bills}
+
+Law No. 151 of 2026 does not amend article 58 [@loi151-2026].
+
+:::
+
+## The law in force {#sec-ct-state-of-law}
+
+In July 2026, the tax on the profits of legal persons follows article 49 of Law No. 91 of 2005
+as amended by Decree-law No. 96 of 2015. Law No. 151 of 2026, in force on 29 July 2026, does not
+amend article 49; it repeals article 49 bis, the 10 % tax on the capital gains of legal persons on
+listed securities, suspended since May 2015 [@loi151-2026, art. 6, *Gazette* p. 18].
+
+| Legal person | Rate on annual net profit |
+|:-------------|-------------------------:|
+| General rate | 22.5 % |
+| Suez Canal Authority, Egyptian General Petroleum Corporation, Central Bank of Egypt | 40 % |
+| Companies exploring for and producing oil and gas | 40.55 % |
+
+: Rate of the tax on the profits of legal persons (art. 49), July 2026 {#tbl-ct-in-force}
+
+Source: Law No. 91 of 2005, art. 49, para. 2 (*Gazette* p. 30) [@loi91-2005]; Decree-law No. 96
+of 2015, art. 1 (*Gazette* p. 3-4) [@dl96-2015]; Law No. 151 of 2026 [@loi151-2026]. The tax base
+is rounded down to the nearest ten pounds.
+
+The yields of Treasury bills and bonds bear the tax withheld under article 58, as rewritten by
+Decree-law No. 101 of 2012 and amended by Law No. 10 of 2019 and Law No. 30 of 2023: 32 % on the
+bonds issued in favour of the Central Bank or other banks, 20 % on Treasury bills, Treasury bonds
+and the interest paid to creditors of the Treasury Single Account, with no deduction of costs and
+in a base separate from the other taxable revenues (@tbl-ct-bills).
+
+<!-- TODO (documentaliste) : texte arabe consolidé de l'art. 58 en vigueur (édition consolidée officielle) à lire. -->
+
+Firms with an annual turnover up to 20 million EGP, legal persons included, may opt for a tax on
+turnover instead of the tax on profits since March 2025
+([Firms with a turnover up to 20 million EGP](../income-tax/_income_tax.html#sec-it-small-firms)).
+Law No. 151 of 2026 also amends the ceiling on deductible interest of legal persons (art. 52) and
+the tax on dividends ([Provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)).
+
+<!-- TODO (documentaliste) : régimes de la loi d'investissement 72/2017, zones franches et zones économiques spéciales (exonérations, taux propres, impôt sur le chiffre d'affaires des zones franches) : non instruits ; antécédent : loi 8/1997 (articles abrogés par le DL 17/2015). -->
+<!-- TODO (donnees) : nombre de sociétés imposées et répartition par taux (Autorité fiscale) : source à trouver. -->

@@ -1,0 +1,471 @@
+# Other taxes {#sec-other-taxes}
+
+```{python}
+#| echo: false
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parents[1]))  # site/ : series_eg.py
+from IPython.display import Markdown
+import pandas as pd
+import series_eg as s
+from socle.quarto import figure_series
+
+POSTES = {
+    "timbre_total": "Stamp duty, total",
+    "timbre_specifique": "  of which: specific stamp duty",
+    "timbre_salaires": "  of which: stamp duty on wages",
+    "autres_batiments": "Tax on buildings",
+    "autres_terrains": "Tax on land",
+    "autres_developpement_ressources": "State resources development duty",
+    "douanes": "Customs duties",
+    "total_impots": "Total taxes",
+}
+p = s.impots_long().pivot(index="annee", columns="code", values="millions_egp")
+rec = p[list(POSTES)].rename(columns=POSTES) / 1000          # billion current EGP
+parts = rec.drop(columns="Total taxes").div(rec["Total taxes"], axis=0) * 100
+pib = s.en_part_du_pib(rec.drop(columns="Total taxes").T)    # % of GDP (computed values)
+
+
+def tableau(t, dec=1):
+    return Markdown(t.map(lambda x: s.fmt(x, dec)).to_markdown(disable_numparse=True))
+```
+
+::: {.callout-note appearance="simple"}
+## Sources and dating
+
+**Stamp duty**: Law No. 111 of 1980 issuing the Stamp Duty Law, read on the facsimile of the
+*Official Gazette* (الجريدة الرسمية) No. 22 *bis* (A) of 31 May 1980, pp. 3-42 [@eg-loi-111-1980];
+its rates are given **as enacted in 1980**. Law No. 3 of 2022, read in the *Gazette* No. 3 *bis*
+(E) of 26 January 2022 [@loi3-2022], for the repeal of the duty on advertising. **State
+resources development duty**: Law No. 147 of 1984, read on the facsimile of the *Gazette* No. 40
+*continued* (A) of 4 October 1984, pp. 10-14 [@eg-loi-147-1984]; its amounts are given **as
+enacted in 1984**. **Tax on built real estate**: Law No. 196 of 2008, read in the *Gazette*
+No. 25 *bis* (C) of 23 June 2008 [@loi196-2008], and Decree-Law No. 117 of 2014, read in the
+*Gazette* No. 33 *bis* (A) of 17 August 2014 [@dl117-2014]; Law No. 3 of 2026 is known from
+reproductions of its text and from the press, and is marked as such where used
+[@egypt-loi-3-2026-immeubles-batis]. **Customs**: Law No. 207 of 2020 issuing the Customs Law,
+known from a reproduction of the *Gazette* No. 45 *bis* (D) of 11 November 2020
+[@egypt-loi-207-2020-douanes]. Amounts in Egyptian pounds (EGP, written £ in the texts of 1980 and
+1984); 1 pound = 100 piastres = 1,000 millièmes; ‰ = per thousand. Revenue: tables of taxes of
+the [financial statement](#g-expose-financier) (البيان المالي), actual columns, 2008/09 to
+2024/25, billion current EGP, fiscal years from July to June.
+:::
+
+This chapter covers four levies that the State budget does not class with the income tax or the
+value added tax, though one of them is published among taxes on income: the [**stamp duty**](#g-droit-timbre)
+(ضريبة الدمغة) on documents, contracts and payments, the [**tax on built real estate**](#g-impot-immeubles-batis) (الضريبة على
+العقارات المبنية), the [**State resources development duty**](#g-droit-developpement-ressources) (رسم تنمية الموارد المالية للدولة) and
+**customs duties** (الضرائب الجمركية). Each rests on its own law: Law No. 111 of 1980 for the stamp
+duty, Law No. 196 of 2008 for the tax on buildings, Law No. 147 of 1984 for the development duty,
+Law No. 207 of 2020 for customs. They have in common a long life under texts amended piecemeal,
+and a yield that, taken together, is smaller than that of either of the two large taxes.
+
+## Overview {#sec-other-taxes-overview}
+
+Of the four laws, two are old codes amended many times (stamp duty, 1980; development duty,
+1984), one is a tax on property of 2008, and one is a customs code of 2020. @tbl-other-taxes-stages gives their founding texts
+and the main later stages whose wording is established.
+
+| Date and text | What the law seeks, in its words | Before → after | What it creates |
+|:--|:--|:--|:--|
+| [31 May 1980]{.insecable}, Law No. 111 of 1980 | "issuing the Stamp Duty Law" (بإصدار قانون ضريبة الدمغة) | Law No. 224 of 1951 "establishing a stamp fee" → a stamp duty code (art. 2 of the issuing law) | Specific and proportional duties on insurance, banking, advertising, transport, wagers, sums paid by the State (wages) and securities |
+| [4 October 1984]{.insecable}, Law No. 147 of 1984 | "imposing a duty for the development of the State's financial resources" (بفرض رسم تنمية الموارد المالية للدولة) | – → a duty levied on top of existing taxes and fees (art. 3), paid in full to the Treasury (art. 5) | 2 % on income above 18,000 EGP a year; fixed fees on passports, residence, nationality, departure, arms and work permits; surcharge on vehicle licences |
+| [23 June 2008]{.insecable}, Law No. 196 of 2008 | "issuing the Law on the Tax on Built Real Estate" | – → 10 % of the annual rental value, net of a 30 % or 32 % allowance, valued for five years | Exemption of dwellings with an annual rental value below 6,000 EGP |
+| [17 August 2014]{.insecable}, Decree-Law No. 117 of 2014 | "amending certain provisions of the Law on the Tax on Built Real Estate" | Exemption below 6,000 EGP of rental value → principal residence below 24,000 EGP of *net* rental value | Exemption of business units below 1,200 EGP; tax due from 1 July 2013 |
+| [11 November 2020]{.insecable}, Law No. 207 of 2020 | "issuing the Customs Law" | – → a new customs code | – |
+| [26 January 2022]{.insecable}, Law No. 3 of 2022, art. 5 | "advertising services are subject to value added tax at 14 %" | Stamp duty on advertising (art. 60 and 64 of the Stamp Duty Law) → VAT at 14 % | – |
+| [2 April 2026]{.insecable}, Law No. 3 of 2026 | "amending certain provisions of the Law on the Tax on Built Real Estate" | Principal residence exemption raised (amount reported by the press only) | Indicative price maps before each new valuation (as reported) |
+
+: Other taxes: founding laws and main stages, 1980-2026 {#tbl-other-taxes-stages}
+
+*Note*: "What the law seeks" quotes the title of the law, or, for Law No. 3 of 2022, its
+art. 5. –: not given by the texts cited. The row for 2026 rests on reproductions and on a law
+firm's summary, not on the *Gazette* [@egypt-loi-3-2026-immeubles-batis; @adsero-real-estate-tax-2026].
+
+<!-- TODO (juriste) : ancres de registre (#r-…) des réformes du volume à créer (dispositifs/*.yml) ; les dates ne sont pas encore liées. Antécédent de 196/2008 (impôt sur les immeubles bâtis antérieur) et de 207/2020 (loi 66/1963 ?) à établir. -->
+
+- **After customs, stamp duty is the largest of these levies**: 63 billion EGP in 2024/25,
+  2.9 % of all taxes, of which 57 billion from the *specific* stamp duty and 6 billion from the
+  duty on wages. The [financial statement](#g-expose-financier) publishes it among taxes on income,
+  not among "other taxes".
+- **The rates of 1980 and 1984 are those given here**: the Stamp Duty Law and the development duty
+  law have been amended many times since; their later rates are not traced in this chapter, except
+  for advertising (moved to VAT in 2022) and stock exchange trades (covered in the volume on income
+  tax).
+- **The tax on buildings has kept its 2008 rate**: 10 % of the annual rental value after a 30 %
+  (dwellings) or 32 % (other uses) allowance; its exemption threshold rose from 6,000 to
+  24,000 EGP of rental value in 2014, and again in 2026.
+- **Customs duties weigh less and less**: 8.6 % of all taxes in 2008/09, 4.3 % in 2020/21 and
+  2021/22, 5.0 % in 2024/25.
+
+Together, stamp duty, the taxes on buildings and land, the development duty and customs bring in
+214 billion EGP in 2024/25, close to a tenth of all taxes (2,202 billion EGP; [The actual State
+budget](../budget/_budget.html#sec-budget-taxes)). The chapter sets out their revenue
+(@sec-other-taxes-revenue), then the stamp duty (@sec-other-taxes-stamp), the tax on built real
+estate (@sec-other-taxes-property), the State resources development duty
+(@sec-other-taxes-development) and customs duties (@sec-other-taxes-customs).
+
+## Revenue {#sec-other-taxes-revenue}
+
+The financial statement gives the revenue of each of these levies in its tables of taxes, actual
+columns, from 2008/09. It does not file them in one place. The **stamp duty** is in the table of
+taxes on income and profits ("الضرائب على الدخل والأرباح"), in two lines: the *specific* stamp
+duty (الدمغة النوعية), which covers every stamp duty other than that on wages — insurance, banking,
+advertising until 2022, securities —, and the stamp duty on wages (الدمغة على المرتبات). The **tax on
+buildings** (ضريبة المبانى), the **tax on land** (ضريبة الأراضى) and the **development duty**
+(رسوم تنمية الموارد) are in the table of "other taxes" ("الضرائب الأخرى"). **Customs duties** have
+their own table. The financial statement does not split the specific stamp duty by object.
+
+- **Stamp duty grows with the tax base but loses ground**: 3.7 % of all taxes in 2008/09, 4.0 %
+  in 2009/10, 3.9 % in 2015/16, then 2.2 % in 2019/20 and 2.7-2.9 % from 2020/21; 0.58 % of GDP in
+  2008/09, 0.35 % in 2024/25 (@tbl-other-taxes-shares). In current pounds it rises from 6.0 billion
+  EGP in 2008/09 to 18.1 billion in 2017/18 and 62.9 billion in 2024/25.
+- **The stamp duty on wages halves in 2018/19**: 4.7 billion EGP in 2017/18, 2.2 billion in
+  2018/19 and 1.5 billion in 2019/20, before rising again to 6.0 billion in 2024/25. The financial
+  statement gives no reason for this break.
+  <!-- TODO (juriste) : texte expliquant la baisse du timbre sur salaires en 2018/19 (modification de l'art. 79 de 111/1980 ?) non établi ; ne rien attribuer sans lecture. -->
+- **The development duty doubles in 2020/21**: from 9.6 billion EGP in 2019/20 to 19.9 billion,
+  after a first jump from 5.1 to 9.4 billion in 2018/19; 33.7 billion in 2024/25, 1.5 % of all
+  taxes. The financial statement gives no reason for these breaks either.
+  <!-- TODO (juriste) : modifications de 147/1984 de 2017-2020 (billets d'avion, duty free, droit de départ) à lire avant toute attribution des ruptures 2018/19 et 2020/21. -->
+- **The tax on buildings grows from a very low base**: 0.3 billion EGP in 2008/09 and 0.1 to
+  0.5 billion until 2014/15, 1.0 billion in 2015/16, 2.8 billion in 2017/18, 6.3 billion in 2024/25
+  — at most 0.6 % of all taxes (2018/19 and 2020/21). The tax on land falls from 0.28 billion EGP
+  in 2008/09 to 0.04 billion in 2024/25.
+- **Customs duties**: 14.1 billion EGP in 2008/09, 37.9 billion in 2017/18, 32.6 billion in
+  2019/20, 110.7 billion in 2024/25, of which 108.4 billion of *ad valorem* duties on imports.
+
+```{python}
+#| label: fig-other-taxes-shares
+#| fig-cap: "Actual revenue of stamp duty, the tax on buildings, the development duty and customs duties, 2008/09-2024/25 (% of all taxes)"
+an = [int(a[:4]) + 1 for a in parts.index]
+fig = figure_series(an, {
+    "Customs duties": parts["Customs duties"].tolist(),
+    "Stamp duty, total": parts["Stamp duty, total"].tolist(),
+    "State resources development duty": parts["State resources development duty"].tolist(),
+    "Tax on buildings": parts["Tax on buildings"].tolist(),
+}, xlabel="Fiscal year (year in which it ends)", ylabel="% of all taxes")
+ax = fig.axes[0]
+ax.set_ylim(0, 10.5)
+ax.legend(frameon=False, fontsize="small", loc="upper center",
+          bbox_to_anchor=(0.5, -0.18), ncol=2)
+for annee, texte in [(2015, "DL 117/2014"), (2021, "Law 207/2020"), (2022, "Law 3/2022")]:
+    ax.axvline(annee, color="grey", lw=0.8, ls=":")
+    ax.text(annee, 10.4, texte, fontsize=7, rotation=90, va="top", ha="right")
+fig.tight_layout()
+import matplotlib.pyplot as plt
+plt.show()
+```
+
+*Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2011/12, 2012/13, 2014/15, 2015/16,
+2017/18 and 2018/19 to 2026/27, tables "الضرائب على الدخل والأرباح" (stamp duty), "الضرائب الأخرى"
+(buildings, development duty) and "الضرائب والرسوم الجمركية" (customs), actual columns [@bayan2010;
+@bayan2011; @bayan2012; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020;
+@bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2025; @bayan2026]; each fiscal year from
+the latest edition that gives it. *How to read*: each line is the revenue of a levy divided by
+total tax revenue of the same fiscal year, both actual (computed values). The year on the axis is
+the one in which the fiscal year ends (2025 = 2024/25). Dotted lines: first fiscal year under
+Decree-Law No. 117 of 2014 (2014/15), under the Customs Law of 2020 (2020/21) and without the stamp
+duty on advertising (2021/22, the change applying from 27 January 2022).
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-other-taxes-revenue
+#| tbl-cap: "Actual revenue of stamp duty, the taxes on buildings and land, the development duty and customs duties, 2008/09-2024/25 (billion current EGP)"
+tableau(rec.T)
+```
+:::
+
+*Source*: as for @fig-other-taxes-shares. The two stamp duty lines add up to the total, up to
+rounding. For 2020/21 to 2022/23, the 2024/25 edition publishes a single line for land and
+buildings, equal to the sum of the two lines given by the other editions. "Customs duties": *ad
+valorem* duties, the import tax on cigarettes and tobacco, fines and seizures. *How to read*: in
+2024/25, stamp duty brings in 62.9 billion EGP, of which 6.0 billion from the duty on wages.
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-other-taxes-shares
+#| tbl-cap: "Actual revenue of stamp duty, the taxes on buildings and land, the development duty and customs duties, 2008/09-2024/25 (% of all taxes and % of GDP, computed values)"
+t = pd.concat([parts.T, pib.dropna(axis=1, how="all")],
+              keys=["% of all taxes", "% of GDP"])
+t.index = [f"{a}: {b.strip()}" for a, b in t.index]
+tableau(t, 2)
+```
+:::
+
+*Source*: @tbl-other-taxes-revenue, divided by total tax revenue of the same table, and by GDP at
+market prices (CAPMAS statistical yearbooks 2012, 2021 and 2024; 2023/24 and 2024/25: notes of the
+Ministry of Planning, preliminary GDP) [@capmas-annuaire-2012; @capmas-annuaire-2021;
+@capmas-annuaire-2024; @mped-pib-2023-24; @mped-pib-2024-25]. **Computed values.** GDP is in base
+2006/07 for 2008/09 and 2009/10, base 2016/17 from 2010/11 to 2021/22 and base 2021/22 from
+2022/23; the segments are not linked, and ratios on either side of a change of base are not
+strictly comparable ([The actual State budget](../budget/_budget.html#sec-budget-taxes)).
+
+## Stamp duty {#sec-other-taxes-stamp}
+
+The stamp duty (ضريبة الدمغة) is levied on documents, contracts, operations and payments listed by
+the Stamp Duty Law. It falls on whoever draws up, signs or benefits from the document or the
+operation — the insured, the bank's customer, the advertiser, the employee whose wage is paid by
+the State. Two kinds of duty coexist (art. 1-2 of the code): a *specific* duty (دمغة نوعية), a fixed
+amount per document, and a *proportional* duty (دمغة نسبية), a rate applied to the value of the
+operation [@eg-loi-111-1980, art. 1-2, p. 4].
+
+### The law of 1980 and what it replaced {#sec-other-taxes-stamp-1980}
+
+Law No. 111 of 1980, promulgated by President Sadat on 26 May 1980 and published on 31 May, issues
+a stamp duty code and repeals Law No. 224 of 1951 "establishing a stamp fee", with all its
+amendments (art. 2 of the issuing law); the Minister of Finance issues the implementing decisions
+(art. 3), and the law enters into force the day after its publication (art. 4)
+[@eg-loi-111-1980, art. 1-4, p. 3]. The 1951 law spoke of a stamp "fee" (رسم); the 1980 law
+speaks of a "tax" (ضريبة).
+<!-- TODO (juriste) : contenu de la loi 224/1951 (objets, taux) et régime antérieur, époque coloniale comprise (Waqā'i' Miṣriyya) ; ce que 111/1980 reprend et écarte. -->
+<!-- RECHERCHE intro-timbre-111-1980-texte : texte à jour de la loi 111/1980 et taux en vigueur (voir docs/notes/doc-autres-impots.md) -->
+
+The code is organised by object, one chapter per family of documents: insurance (chapter IX,
+art. 50-51), commercial paper (chapter X, art. 52-53), receipts (chapter XI, art. 54-56), banking
+operations (chapter XII, art. 57-59), advertising (chapter XIII, art. 60-66), transport (chapter XIV,
+art. 67-70), post (chapter XV, art. 71-73), wagers (chapter XVI, art. 74-78), sums paid by the State
+and the public sector, wages included (chapter XVII, art. 79-82), and securities (chapter XVIII,
+art. 83-84) [@eg-loi-111-1980, pp. 19-34].
+
+### The rates of 1980 {#sec-other-taxes-stamp-rates}
+
+@tbl-stamp-1980 gives the main proportional rates **as enacted in 1980**. The law has been amended
+many times since then; except for advertising and securities, the later rates are not traced here,
+and the rates in force today may differ from those of the table.
+
+| Object | Article | Rate in 1980 |
+|:--|:--|:--|
+| Insurance premiums: life, sickness, bodily injury, civil liability (compulsory insurance excluded) | art. 50 | 1.5 % of the premium |
+| Insurance premiums: transport | art. 50 | 7.5 %, at least 20 millièmes |
+| Insurance premiums: other | art. 50 | 10 % |
+| Annuities | art. 50 | 2 % of the capital |
+| Gross premiums of insurance companies | art. 50 | 4 ‰ a year |
+| Opening of credit | art. 57(1) | 5 ‰ of the part not covered in cash, and for each further year |
+| Transfers | art. 57(2) | 3 ‰, at least 60 millièmes |
+| Loans, advances, acknowledgements of debt | art. 57(3) | 1 ‰ (100-200 EGP), 3 ‰ (200-10,000 EGP), 4 ‰ (above 10,000 EGP) |
+| Bank account | art. 58(1) | 300 millièmes a year per account (50 millièmes for a savings account) |
+| Letters of guarantee | art. 58(6) | 500 millièmes per letter |
+| Advertising: radio, press, cinema and television | art. 60 | 120, 80 and 180 millièmes per pound of the price (12 %, 8 %, 18 %) |
+| Advertising: posters and other media | art. 60 | Fixed duties per copy: 60 millièmes on paper, 240 on durable material, 600 millièmes a year off paper |
+| Securities | art. 83 | 4 ‰ (listed, on the average price over six months), 6 ‰ (unlisted) |
+
+: Main stamp duty rates of the 1980 code (rates as enacted, later amendments not traced) {#tbl-stamp-1980}
+
+Source: [@eg-loi-111-1980, art. 50, 57, 58, 60 and 83] (*Official Gazette* No. 22 *bis* (A),
+31 May 1980, pp. 19-25 and 34). *Note*: 1 pound = 1,000 millièmes; the percentages for advertising
+are computed from the amounts per pound. Art. 64 (p. 26) lists the advertisements exempt from the
+duty of art. 60.
+
+<!-- TODO (juriste) : taux actuels non établis au texte — crédits et facilités bancaires (0,4 % par an sur le solde de début de trimestre, partagé banque-client selon PwC, indice seulement [@pwc-egypt-other-taxes]) ; assurances après la loi 31/2023 (+1 point selon la presse) ; publicité 20 % avant 2022 (ETA, actualité) ; décret-loi 53/2014 (titre seul). Lire les modifications de 111/1980 avant tout taux courant. -->
+
+The **stamp duty on wages** is the chapter that the financial statement shows on its own line. In
+1980, art. 79 levies it on the sums that the State and public sector entities pay as wages and
+the like, by band of the amount paid: the first 50 pounds are exempt, and the rate rises from 6 ‰
+to 8 ‰ in five bands up to 10,000 pounds (@tbl-stamp-wages-1980) [@eg-loi-111-1980, art. 79,
+p. 32].
+
+| Amount paid<br>(EGP) | Rate in 1980 |
+|:--|:--|
+| up to 50 | exempt |
+| 50-250 | 6 ‰ |
+| 250-500 | 6.5 ‰ |
+| 500-1,000 | 7 ‰ |
+| 1,000-5,000 | 7.5 ‰ |
+| 5,000-10,000 | 8 ‰ |
+| above 10,000 | 3 ‰ of the excess |
+
+: Stamp duty on wages paid by the State and the public sector, by band, 1980 (rates as enacted, later amendments not traced) {#tbl-stamp-wages-1980 .tableau-prose}
+
+Source: [@eg-loi-111-1980, art. 79] (*Official Gazette* No. 22 *bis* (A), 31 May 1980, p. 32).
+*Note*: the rate of the last band is the one printed in the *Gazette*.
+<!-- TODO (juriste) : 3 ‰ au-delà de 10 000 £ à contrôler sur un texte consolidé ; mode d'application (par tranche ou sur le tout) et période de référence (mois, versement) à préciser ; taux actuels du timbre sur salaires. -->
+
+### Advertising moves to VAT in 2022 {#sec-other-taxes-stamp-2022}
+
+Until January 2022, advertising bore stamp duty under art. 60 of the code, with the exemptions of
+art. 64. Law No. 3 of 2022, which amends both the VAT law and the Stamp Duty Law, makes
+advertising services subject to value added tax at 14 % and repeals art. 60 and 64 of the Stamp
+Duty Law (art. 5); it enters into force the day after its publication of 26 January 2022, that is
+on 27 January 2022 (art. 7) [@loi3-2022, art. 5 and 7, *Gazette* p. 17]. From that date, advertising
+is taxed like other services ([Value added tax](../vat/_vat.html#sec-vat-rates)).
+
+### Other amendments, 2017-2026 {#sec-other-taxes-stamp-amendments}
+
+The duty on stock exchange trades, art. 83 *bis*, was added by Law No. 76 of 2017 and rewritten
+by Law No. 199 of 2020 and Law No. 153 of 2026 [@loi76-2017; @loi199-2020; @loi153-2026]; its
+rates are set out in the volume on income tax ([Personal income tax, how the tax is
+computed](../income-tax/_income_tax.html#sec-it-calculation) and [Provisions amended in
+2026](../income-tax/_income_tax.html#sec-it-2026)). Since Law No. 206 of 2020, the assessment and
+collection of stamp duty follow the unified tax procedures law, which repeals the procedural
+articles of the 1980 code [@loi206-2020, art. 4].
+
+Law No. 31 of 2023, published in the *Gazette* No. 24 (*continued*) of 15 June 2023, amends the
+Stamp Duty Law, Law No. 147 of 1984 and Law No. 24 of 1999 together; its title and date are known
+from reproductions of its text [@eg-loi-31-2023]. A law firm reports that it raises by one point
+the duty on insurance premiums of art. 50 [@ahg-stamp-tax-law-2023]; this rate is not established
+on the text of the law.
+<!-- TODO (juriste) : JO de la loi 31/2023 à lire (en-tête, art. 50 de 111/1980, points de l'art. 1 de 147/1984) ; taux publiables seulement après lecture. -->
+<!-- RECHERCHE intro-loi-2023-timbre-147 : texte de la loi de 2023 sur le timbre et le droit de développement (voir docs/notes/doc-autres-impots.md) -->
+
+::: {.callout-note collapse="true"}
+## Texts amending the Stamp Duty Law cited in this chapter, 2014-2026, with the articles they touch
+
+| Date | Text | Articles of the Stamp Duty Law | Effect |
+|:--|:--|:--|:--|
+| [19 June 2017]{.insecable} | Law No. 76 of 2017, art. 3 | art. 83 *bis* added | Duty on purchases and sales of securities |
+| [30 September 2020]{.insecable} | Law No. 199 of 2020, art. 1 and 5 | art. 83 *bis* rewritten | Duty limited to sales; residents exempt after a deferral |
+| [19 October 2020]{.insecable} | Law No. 206 of 2020, art. 4 | art. 6 (except para. 1), 10 (para. 3-4), 17-20, 25, 26 and 37 repealed | Procedures moved to the unified law |
+| [26 January 2022]{.insecable} | Law No. 3 of 2022, art. 5 | art. 60 and 64 repealed | Advertising moves to VAT at 14 % |
+| [15 June 2023]{.insecable} | Law No. 31 of 2023 | art. 50 (as reported) | Insurance premiums (as reported) |
+| [28 July 2026]{.insecable} | Law No. 153 of 2026 | art. 83 *bis* rewritten | 0.5 ‰ on each side, 0.25 ‰ same-day trades |
+
+Source: [@loi76-2017; @loi206-2020; @loi199-2020; @loi3-2022; @eg-loi-31-2023; @loi153-2026];
+the row for 2023 rests on reproductions and a law firm's summary [@ahg-stamp-tax-law-2023].
+:::
+
+## The tax on built real estate {#sec-other-taxes-property}
+
+The tax on built real estate (الضريبة على العقارات المبنية) is due each year by the owners of
+buildings, whatever their use — dwellings, shops, offices, factories. Its base is the [annual
+rental value](#g-valeur-locative-annuelle) of the property, set by valuation committees for five years. It is due on 1 January
+of each year (art. 3) [@loi196-2008, art. 3]. The financial statement shows it as the "tax on
+buildings" (ضريبة المبانى).
+
+### The law of 2008 {#sec-other-taxes-property-2008}
+
+Law No. 196 of 2008, published on 23 June 2008, issues a Law on the Tax on Built Real Estate. In
+the wording of 2008, the tax is computed as follows.
+
+::: {.callout-note appearance="simple"}
+## How the tax on built real estate is computed (2008 wording)
+
+Let $L$ be the annual rental value of a property set by the valuation committees, and $a$ the
+allowance for all costs: $a = 30\,\%$ for a dwelling, $a = 32\,\%$ for other uses. The tax is
+$T = 10\,\% \times (1 - a)\,L$ (art. 12). The rental value holds for five years (art. 4); at each
+new valuation, the increase is capped at 30 % of the previous value for dwellings and 45 % for other
+uses (art. 5). Several of these values have changed since: see @tbl-property-tax.
+:::
+
+Art. 4 sets the five-year cycle: the general valuation holds for five years, and a new one is
+launched at the earliest one year and at the latest three years before the end of the period. Art. 5
+caps the increase at the new valuation. Art. 12 sets the rate and the allowances. Art. 18 lists the
+exemptions; in 2008, item (د) exempts every dwelling unit whose annual rental value is below
+6,000 EGP [@loi196-2008, art. 4, 5, 12 and 18, *Gazette* pp. 7-12]. The other exemptions of art. 18
+cover property of the State used for public purposes, places of worship, cemeteries, expropriated
+buildings and the premises of parties and trade unions, in the wording of the consolidated
+translation of a law firm [@andersen-loi-196-2008-property-tax-2025].
+<!-- TODO (juriste) : régime antérieur à 196/2008 (impôt sur les immeubles bâtis, loi 56/1954 ?) et ce que la loi reprend ; liste des exonérations de l'art. 18 à confirmer au JO (Andersen : source secondaire). -->
+
+### The 2014 amendment {#sec-other-taxes-property-2014}
+
+Decree-Law No. 117 of 2014, published on 17 August 2014 and in force the next day, fixes when the
+tax is first collected and changes its exemptions. The tax on the first valuation is due from
+1 July 2013, then each 1 January; this first valuation stays in use until the end of 2018 (art. 1).
+The decree-law rewrites art. 5 with the same caps of 30 % and 45 % (art. 2), so that the rate,
+allowances, cycle and caps of 2008 are unchanged. It replaces the exemption of art. 18: the
+exemption now covers the *principal residence* of the taxpayer and his family — the taxpayer, the
+spouse and minor children — whose **net** annual rental value is below 24,000 EGP, and, newly,
+units used for commerce, industry, administration or a profession whose net rental value is below
+1,200 EGP; the excess over these amounts is taxed [@dl117-2014, art. 1-2 and 5, *Gazette* pp. 3-7].
+The threshold thus moves from a gross rental value of 6,000 EGP per dwelling unit to a net rental
+value of 24,000 EGP for one residence per family.
+
+| Element | 2008 (Law No. 196 of 2008) | From 18 August 2014 (Decree-Law No. 117 of 2014) |
+|:--|:--|:--|
+| Rate | 10 % of the rental value net of the allowance | unchanged |
+| Allowance | 30 % (dwellings), 32 % (other uses) | unchanged |
+| Validity of a valuation | 5 years | unchanged; first valuation used until the end of 2018 |
+| Cap on the increase at revaluation | 30 % (dwellings), 45 % (other uses) | unchanged |
+| Exemption of dwellings | dwelling unit with annual rental value below 6,000 EGP | principal residence of the family with net annual rental value below 24,000 EGP |
+| Exemption of business units | – | net annual rental value below 1,200 EGP |
+| Due date | 1 January of each year | first valuation due from 1 July 2013, then each 1 January |
+
+: Tax on built real estate: rate, allowances and exemptions, 2008 and 2014 {#tbl-property-tax}
+
+Source: [@loi196-2008, art. 3-5, 12 and 18] (*Official Gazette* No. 25 *bis* (C), 23 June 2008,
+pp. 7-12); [@dl117-2014, art. 1-2] (*Official Gazette* No. 33 *bis* (A), 17 August 2014, pp. 3-7).
+*Note*: amounts in current EGP of annual rental value; –: no such provision.
+
+### The 2026 amendment {#sec-other-taxes-property-2026}
+
+Law No. 3 of 2026, published in the *Gazette* No. 14 *continued* (A) of 2 April 2026 and in force
+the next day, amends Law No. 196 of 2008; its date and title are known from reproductions
+[@egypt-loi-3-2026-immeubles-batis]. A law firm reports that the 10 % rate and the five-year cycle
+are kept, that indicative price maps are to be published 90 days before new valuations, that the
+principal residence threshold is raised, and that the regulations are to be amended within six
+months, with incentives for early filing and payment [@adsero-real-estate-tax-2026]. In February
+2026, the head of the Real Estate Tax Authority put the new threshold at
+100,000 EGP of net annual rental value, about 8 million EGP of market value, against 2 million
+before, and expected some 2 million taxable units out of 55 million; these figures are
+**statements reported by the press**, not values read in the law
+[@dailynewsegypt-property-tax-2026-02].
+<!-- TODO (juriste) : lire la loi 3/2026 au JO (art. 18 modifié : seuil de la résidence principale) ; concilier 24 000 EGP de valeur locative nette (117/2014) et « 2 M EGP de valeur vénale » (presse). -->
+
+## The State resources development duty {#sec-other-taxes-development}
+
+The State resources development duty (رسم تنمية الموارد المالية للدولة) is a set of levies created
+together by Law No. 147 of 1984: a duty on high incomes and fixed fees on a list of
+administrative acts and services. It is levied on top of existing taxes and fees (art. 3), no
+exemption applies unless the law says so expressly (art. 4), and its whole proceeds go to the
+Treasury (art. 5) [@eg-loi-147-1984, art. 3-5]. The financial statement shows
+it as "رسوم تنمية الموارد", the largest line of its table of "other taxes".
+
+### The law of 1984 {#sec-other-taxes-development-1984}
+
+Law No. 147 of 1984, promulgated by President Mubarak on 3 October 1984 and published on
+4 October, enters into force the day after its publication; the duty on income is due from the
+tax year 1984, or for a financial year ending in that year (art. 6). Art. 1 lists the duties
+(@tbl-development-1984). The first is a duty of 2 % on the part of annual income above
+18,000 EGP, for commercial and industrial profits, the profits of non-commercial professions,
+wages and the like, and the sums received by chairmen and board members of capital companies; a
+person liable under several schedular taxes pays it only once [@eg-loi-147-1984, art. 1,
+*Gazette* pp. 10-13]. Art. 2 computes this duty on the base of the schedular taxes of Law No. 157
+of 1981, the income tax law of the time, leaves out disposals of real estate and orchard farming,
+and requires employees with income above 18,000 EGP to file a yearly return within two months
+[@eg-loi-147-1984, art. 2]. Law No. 157 of 1981 has since been replaced by Law
+No. 91 of 2005 [@loi91-2005].
+
+| Item of art. 1 | Object | Amount in 1984 |
+|:--|:--|:--|
+| 1 | Annual income above 18,000 EGP (profits, professions, wages, directors' fees) | 2 % of the excess |
+| 2 | Passports: issue or renewal | 20 EGP |
+| 3 | Residence of foreigners: late registration or declarations; stay without a permit; applications; permit or card; return visa | 20 EGP; 50 EGP; 5 EGP; 30 EGP per year; 5 EGP |
+| 4 | Nationality | 50 EGP |
+| 5 | Departure from the territory | 5 EGP |
+| 6 | Arms licences | 25 EGP per weapon |
+| 7 | Work permits of foreigners: issue; renewal | 50 EGP; 100 EGP a year |
+| 8 | Vehicle licences: private cars of 2,000 cm³ or more; smaller | 50 % of the licence tax; 25 % |
+| 9 | Each document bearing a specific stamp duty of 5 piastres or more | 5 piastres |
+| 10 | Copy of an official document of the Land Registry | 1 EGP |
+| 11 | Certificate of exemption from military service | 1 EGP |
+
+: State resources development duty: items of art. 1 of Law No. 147 of 1984 (amounts as enacted, later amendments not traced) {#tbl-development-1984}
+
+Source: [@eg-loi-147-1984, art. 1] (*Official Gazette* No. 40 *continued* (A), 4 October 1984,
+pp. 10-13). *Note*: amounts in current EGP of 1984; work permits are free for foreigners whose
+income is below the exemption of art. 60 of Law No. 157 of 1981.
+
+### Later amendments {#sec-other-taxes-development-later}
+
+The duty has been extended since 1984 to objects that the original law does not name: the budget
+volume lists among its components duties on air tickets abroad, quarries and new cars ([The actual
+State budget](../budget/_budget.html#sec-budget-taxes)). The texts that created them, and the rates
+in force today, are not set out here; Law No. 31 of 2023 amends art. 1 again [@eg-loi-31-2023].
+Since 2020, disputes and procedures on the duty fall under the unified tax procedures law
+[@loi206-2020].
+<!-- TODO (juriste) : modifications de 147/1984 (billets d'avion, duty free, droit de départ 100 EGP, carrières, permis de transport ; loi 31/2023 points 5 et 12, point 29) ; taux en vigueur ; renvois de l'art. 2 à 157/1981 après 91/2005. -->
+
+## Customs duties {#sec-other-taxes-customs}
+
+Customs duties are levied on goods entering Egypt, mostly as a percentage of their customs value
+(*ad valorem* duties, الضرائب الجمركية القيمية). The current code is the Customs Law issued by
+Law No. 207 of 2020, published in the *Gazette* No. 45 *bis* (D) of 11 November 2020
+[@egypt-loi-207-2020-douanes]; the customs administration publishes a version consolidated with
+its amendments. Customs brought in 110.7 billion EGP in 2024/25, 5.0 % of all taxes and 0.61 % of
+GDP, against 8.6 % of taxes and 1.35 % of GDP in 2008/09 (@tbl-other-taxes-shares); *ad valorem*
+duties make up 108.4 billion EGP of the total, fines and seizures 2.2 billion. The VAT on imports,
+collected at the border, is covered in the volume on VAT ([Value added
+tax](../vat/_vat.html#sec-vat-revenue)).
+<!-- TODO (juriste) : tarif douanier (nomenclature harmonisée, décrets présidentiels de modification, taux moyens), contenu de la loi 207/2020 et loi antérieure (66/1963 ?) non traités. -->
+<!-- RECHERCHE intro-decrets-tarif-douanier : décrets présidentiels du tarif douanier (voir docs/notes/doc-autres-impots.md) -->

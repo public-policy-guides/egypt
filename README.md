@@ -57,6 +57,10 @@ Provenance des séries (produites dans `sources-mena`) :
   « Ministère des Finances — budgets »).
 - `impots-realise.csv` ← `egypte-impots-realise.csv` (البيان المالي ; 2009/10 tiré du البيان
   2011/12 depuis la 48e session, en remplacement du rapport financier mensuel de février 2012).
+- `nosi-annuite-art111.csv` ← `egypte-nosi-annuite-art111.csv` (البيان المالي 2022/23-2026/27) ;
+- `nosi-pensions-versees.csv` ← `egypte-nosi-pensions-capmas.csv` (bulletins CAPMAS 2022 et 2024) ;
+- `chapitre4-transport-2026-27.csv` ← `egypte-chapitre4-transport-bayan-2026-27.csv` (البيان
+  المالي 2026/27, tableau 7 : réalisé, budget, attendu, projet).
 
 ### Rendu
 

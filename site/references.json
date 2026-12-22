@@ -3506,5 +3506,1142 @@
   "language": "ar",
   "note": "Second edition, 15 August 2018: the articles of the law up to Law No. 158 of 2018, each with a footnote giving the amending text and the former wording. Compilation by the Authority, not the Gazette. Internet Archive copy (21 September 2018).",
   "URL": "http://web.archive.org/web/20180921143955/http://www.incometax.gov.eg:80/inst/law91/law91-exts-v2.pdf"
+ },
+ {
+  "id": "egypt-loi-111-1980-timbre",
+  "type": "legislation",
+  "title": "قانون رقم 111 لسنة 1980 بإصدار قانون ضريبة الدمغة (نص معدل)",
+  "issued": {
+   "date-parts": [
+    [
+     1980
+    ]
+   ]
+  },
+  "note": "Reproduction manshurat.org ; JO d'origine non trouvé ; scan non lu",
+  "URL": "https://www.manshurat.org/node/11789"
+ },
+ {
+  "id": "egypt-loi-147-1984-developpement-ressources",
+  "type": "legislation",
+  "title": "قانون رقم 147 لسنة 1984 بفرض رسم تنمية الموارد المالية للدولة",
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، تابع (أ) ؛ n° et date à relire sur le scan manshurat",
+  "URL": "https://manshurat.org/node/11817"
+ },
+ {
+  "id": "egypt-loi-3-2026-immeubles-batis",
+  "type": "legislation",
+  "title": "قانون رقم 3 لسنة 2026 بتعديل بعض أحكام قانون الضريبة على العقارات المبنية الصادر بالقانون رقم 196 لسنة 2008",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     2
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 14 تابع (أ) ; reproduction, PDF du JO non trouvé",
+  "URL": "https://mksegypt.org/ar/laws/24663"
+ },
+ {
+  "id": "egypt-loi-207-2020-douanes",
+  "type": "legislation",
+  "title": "قانون رقم 207 لسنة 2020 بإصدار قانون الجمارك",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     11
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 45 مكرر (د) ; consolidation sur customs.gov.eg",
+  "URL": "https://customs.gov.eg/Legislations/Manshorat?categoryId=2"
+ },
+ {
+  "id": "andersen-loi-196-2008-property-tax-2025",
+  "type": "report",
+  "title": "Law No. 196 of 2008 on Real Estate Tax on Built Properties (English translation)",
+  "author": [
+   {
+    "literal": "Andersen Egypt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     9
+    ]
+   ]
+  },
+  "note": "Traduction consolidée, source secondaire",
+  "URL": "https://eg.andersen.com/wp-content/uploads/2025/09/Law-No.-196-of-2008.pdf"
+ },
+ {
+  "id": "adsero-real-estate-tax-2026",
+  "type": "webpage",
+  "title": "Egypt's 2026 Real Estate-Related Tax Reforms: What Property Owners Need to Know",
+  "author": [
+   {
+    "literal": "ADSERO"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     6
+    ]
+   ]
+  },
+  "note": "Cabinet d'avocats ; indice",
+  "URL": "https://adsero.me/egypts-2026-real-estate-related-tax-reforms-what-property-owners-need-to-know/"
+ },
+ {
+  "id": "dailynewsegypt-property-tax-2026-02",
+  "type": "article-newspaper",
+  "title": "Only 2 million of Egypt's 55 million properties liable for tax after amendments: RTA",
+  "container-title": "Daily News Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     15
+    ]
+   ]
+  },
+  "note": "Presse ; propos du chef de l'Autorité de l'impôt foncier",
+  "URL": "https://www.dailynewsegypt.com/2026/02/15/only-2-million-of-egypts-55-million-properties-liable-for-tax-after-amendments-rta/"
+ },
+ {
+  "id": "pwc-egypt-other-taxes",
+  "type": "webpage",
+  "title": "Egypt — Corporate — Other taxes (stamp tax)",
+  "author": [
+   {
+    "literal": "PwC"
+   }
+  ],
+  "container-title": "Worldwide Tax Summaries",
+  "note": "Cabinet ; indice (0,4 % sur crédits)",
+  "URL": "https://taxsummaries.pwc.com/egypt/corporate/other-taxes"
+ },
+ {
+  "id": "ahg-stamp-tax-law-2023",
+  "type": "webpage",
+  "title": "Amending the stamp tax law in Egypt 2023",
+  "author": [
+   {
+    "literal": "AHG Egypt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "note": "Cabinet ; indice ; n° de la loi absent",
+  "URL": "https://www.a-h-g.net/en/the-stamp-tax-law-egypt/"
+ },
+ {
+  "id": "eg-loi-111-1980",
+  "type": "legislation",
+  "title": "قانون رقم 111 لسنة 1980 بإصدار قانون ضريبة الدمغة",
+  "container-title": "الجريدة الرسمية",
+  "issue": "22 مكرر (أ)",
+  "issued": {
+   "date-parts": [
+    [
+     1980,
+     5,
+     31
+    ]
+   ]
+  },
+  "page": "3-42",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-147-1984",
+  "type": "legislation",
+  "title": "قانون رقم 147 لسنة 1984 بفرض رسم تنمية الموارد المالية للدولة",
+  "container-title": "الجريدة الرسمية",
+  "issue": "40 تابع (أ)",
+  "issued": {
+   "date-parts": [
+    [
+     1984,
+     10,
+     4
+    ]
+   ]
+  },
+  "page": "10-14",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-3-2022",
+  "type": "legislation",
+  "title": "قانون رقم 3 لسنة 2022 بتعديل بعض أحكام قانون الضريبة على القيمة المضافة وقانون ضريبة الدمغة",
+  "container-title": "الجريدة الرسمية",
+  "issue": "3 مكرر (هـ)",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     26
+    ]
+   ]
+  },
+  "page": "7-17",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-196-2008",
+  "type": "legislation",
+  "title": "قانون رقم 196 لسنة 2008 بإصدار قانون الضريبة على العقارات المبنية",
+  "container-title": "الجريدة الرسمية",
+  "issue": "25 مكرر (ج)",
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     6,
+     23
+    ]
+   ]
+  },
+  "page": "7-12",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-dl-117-2014",
+  "type": "legislation",
+  "title": "قرار بقانون رقم 117 لسنة 2014 بتعديل بعض أحكام قانون الضريبة على العقارات المبنية",
+  "container-title": "الجريدة الرسمية",
+  "issue": "33 مكرر (أ)",
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     8,
+     17
+    ]
+   ]
+  },
+  "page": "3-7",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-31-2023",
+  "type": "legislation",
+  "title": "قانون رقم 31 لسنة 2023 بتعديل بعض أحكام قانون ضريبة الدمغة والقانون 147 لسنة 1984 والقانون 24 لسنة 1999",
+  "container-title": "الجريدة الرسمية",
+  "issue": "24 (تابع)",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     15
+    ]
+   ]
+  },
+  "note": "à vérifier au JO",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-155-2002",
+  "type": "legislation",
+  "title": "قانون رقم 155 لسنة 2002 بشأن تنمية التصدير",
+  "issued": {
+   "date-parts": [
+    [
+     2002,
+     6,
+     18
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 24 مكرر، 18 يونية 2002 ; texte lu en reproduction (lawyeregypt.net)",
+  "URL": "https://lawyeregypt.net/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1/"
+ },
+ {
+  "id": "mof-bayan-maly-2026-27",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2026/2027",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "note": "tableau 7 ; دعم تنشيط الصادرات ; دعم نقل الركاب ; دعم المزارعين"
+ },
+ {
+  "id": "mof-bayan-maly-2025-26",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2025/2026",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "note": "مبادرات رد أعباء الصادرات ; 68,5 مليار جنيه"
+ },
+ {
+  "id": "mof-bayan-maly-2022-23",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2022/2023",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "note": "دعم تنشيط الصادرات ; دعم نقل الركاب"
+ },
+ {
+  "id": "eg-waqai-70-tabi-2026-cairo-4691",
+  "type": "legislation",
+  "title": "قرار محافظ القاهرة رقم 4691 لسنة 2026 بشأن تعديل تعريفة خطوط هيئة النقل العام وشركات النقل الجماعي",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     30
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية، العدد 70 (تابع), 30/3/2026 ; connu par almasdar.com (presse) ; texte JO non lu",
+  "URL": "https://www.almasdar.com/168625"
+ },
+ {
+  "id": "youm7-metro-tarifs-2026",
+  "type": "article-newspaper",
+  "title": "تعرف على أسعار تذاكر المترو الجديدة بعد تعديل أول شريحتين",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     27
+    ]
+   ]
+  },
+  "note": "Youm7 ; presse ; 10/12/15/20 EGP",
+  "URL": "https://www.youm7.com/story/2026/3/27/7355148"
+ },
+ {
+  "id": "almanassa-metro-tarifs-2024",
+  "type": "article-newspaper",
+  "title": "للمرة الثانية في 2024.. الحكومة ترفع أسعار تذاكر المترو",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     1
+    ]
+   ]
+  },
+  "note": "Almanassa ; presse ; historique 2017-2024",
+  "URL": "https://almanassa.com/news/18750"
+ },
+ {
+  "id": "youm7-export-rates-2026",
+  "type": "article-newspaper",
+  "title": "خريطة نسب المساندة التصديرية وفق برنامج رد الأعباء الجديد",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "note": "Youm7 ; presse ; taux de 40 à 70 %",
+  "URL": "https://www.youm7.com/story/2026/11/24/7630515"
+ },
+ {
+  "id": "pm-dec917-2024",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 917 لسنة 2024 بتحديد سعر بيع الغاز السائل البوتاجاز",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 12 (تابع)، 21 مارس 2024، ص. 2-3 ; en vigueur le 22/3/2024 ; fac-similé",
+  "URL": "https://manshurat.org/content/thdyd-sr-lgz-lsyl-lbwtjz-zyd-sr-stwnt-lgz-wtn-lgz-lsb"
+ },
+ {
+  "id": "pm-dec715-2026",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 715 لسنة 2026 بشأن تحديد سعر بيع الغاز السائل (البوتاجاز) ...",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية 10/3/2026 ; texte reproduit par Dostor ; 275/550 EGP",
+  "URL": "https://www.dostor.org/5451939"
+ },
+ {
+  "id": "pm-dec1012-2018",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 1012 لسنة 2018 بشأن تطبيق تعريفة مياه الشرب والصرف الصحي وقيمة مقابل استدامة الخدمة وهيكل فئات وأنشطة العملاء",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     31
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 22 (تابع)، 31 مايو 2018, tableau 1 p. 3 ; fac-similé",
+  "URL": "https://manshurat.org/node/44211"
+ },
+ {
+  "id": "pm-dec1553-2019",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 1553 لسنة 2019 بتحديد سعر بيع السائل البوتاجاز",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     4
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 27 (تابع), 4/7/2019 ; reproduction laweg.net",
+  "URL": "https://www.laweg.net/"
+ },
+ {
+  "id": "masrawy-eau-2018",
+  "type": "article-newspaper",
+  "title": "بزيادات تتعدى 100%.. رحلة أسعار مياه الشرب في 3 سنوات",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     2
+    ]
+   ]
+  },
+  "note": "Masrawy ; presse",
+  "URL": "https://www.masrawy.com/news/news_egypt/details/2018/6/2/1368905/"
+ },
+ {
+  "id": "masrawy-butane-2025",
+  "type": "article-newspaper",
+  "title": "من 5 جنيهات إلى 225 جنيها.. رحلة ارتفاع أسطوانة البوتاجاز منذ 2012",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     17
+    ]
+   ]
+  },
+  "note": "Masrawy ; presse",
+  "URL": "https://www.masrawy.com/news/news_economy/details/2025/10/17/2874010/"
+ },
+ {
+  "id": "elmuashir-gaz-menages-2025",
+  "type": "article-newspaper",
+  "title": "بعد الزيادة الجديدة.. أسعار شرائح الغاز الطبيعي للمنازل 2025",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     31
+    ]
+   ]
+  },
+  "note": "El-Mu'ashir ; presse ; 4/5/7 EGP",
+  "URL": "https://www.elmuashir.com/27631"
+ },
+ {
+  "id": "elaosboa-gaz-menages-2026",
+  "type": "article-newspaper",
+  "title": "بعد تحريك أسعار البنزين والسولار.. هل ارتفعت أسعار شرائح الغاز الطبيعي للمنازل؟",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     10
+    ]
+   ]
+  },
+  "note": "Al-Osboa ; presse ; 6/8/12 EGP ; butane 300/600",
+  "URL": "https://www.elaosboa.com/3049624/"
+ },
+ {
+  "id": "masrawy-gaz-menages-2019",
+  "type": "article-newspaper",
+  "title": "بزيادة تصل إلى 34%.. الحكومة ترفع أسعار الغاز الطبيعي للمنازل",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     5
+    ]
+   ]
+  },
+  "note": "Masrawy ; presse ; T1 2,35",
+  "URL": "https://www.masrawy.com/news/news_economy/details/2019/7/5/1595771/"
+ },
+ {
+  "id": "egypte-loi-10-2018-droits-handicapes",
+  "type": "legislation",
+  "title": "قانون رقم 10 لسنة 2018 بإصدار قانون حقوق الأشخاص ذوي الإعاقة",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     2,
+     19
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "issue": "7 مكرر (ج)",
+  "URL": "https://manshurat.org/node/25895",
+  "note": "Read on the facsimile of the Official Gazette No. 7 bis (c) of 19 February 2018, pp. 2-30."
+ },
+ {
+  "id": "egypte-decision-pm-2733-2018-reglement-handicapes",
+  "type": "legislation",
+  "title": "اللائحة التنفيذية لقانون حقوق الأشخاص ذوي الإعاقة (قرار رئيس مجلس الوزراء رقم 2733 لسنة 2018)",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://manshurat.org/node/48195"
+ },
+ {
+  "id": "egypte-loi-93-2018-logement-social",
+  "type": "legislation",
+  "title": "قانون رقم 93 لسنة 2018 بإصدار قانون الإسكان الاجتماعي ودعم التمويل العقاري",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     11
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "issue": "23 مكرر (أ)",
+  "URL": "https://manshurat.org/sites/default/files/93_14.pdf",
+  "note": "fac-similé manshurat (numéro du JO à confirmer sur le scan) ; articles lus sur reproduction lawhub.info/eg/?p=11434"
+ },
+ {
+  "id": "egypte-conseil-ministres-hazma-himaya-2025-02",
+  "type": "webpage",
+  "title": "وزير المالية يعلن تفاصيل حزمة الحماية الاجتماعية الجديدة",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/78727",
+  "note": "copie Wayback 2025 ; jour exact non relevé"
+ },
+ {
+  "id": "loi10-2019",
+  "type": "legislation",
+  "title": "Law No. 10 of 2019 amending some provisions of the Income Tax Law No. 91 of 2005",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     2,
+     20
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 7 مكرر (أ) of 20 February 2019, p. 4-5; in force on 21 February 2019. Art. 1: last paragraph of art. 58 (yields on Treasury bills and bonds form a tax base separate from other revenues; their costs are not deductible against other revenues). Copy published by the Egyptian Tax Authority.",
+  "URL": "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.10-2019.pdf"
+ },
+ {
+  "id": "loi128-2008",
+  "type": "legislation",
+  "title": "Law No. 128 of 2008 on the general State budget for fiscal year 2008/09 (art. 58, paragraph 2, of the Income Tax Law: Treasury bills at 20%)",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     6,
+     19
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 25 تابع of 19 June 2008; in force on 1 July 2008. Known only from the notes of the Egyptian Tax Authority's 2018 compilation of the Income Tax Law (p. 131); Gazette not consulted — TODO verify.",
+  "URL": "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.91-2005.pdf"
+ },
+ {
+  "id": "egypte-bce-circulaire-2021-07-13-initiative-immobiliere",
+  "type": "legislation",
+  "title": "تعليمات البنك المركزي المصري بشأن مبادرة التمويل العقاري لمحدودي ومتوسطي الدخل (100 مليار جنيه، عائد 3%)",
+  "author": [
+   {
+    "literal": "البنك المركزي المصري"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     7,
+     13
+    ]
+   ]
+  },
+  "URL": "https://www.cbe.org.eg/-/media/project/cbe/listing/circulars/july/13-july-20_21_ar.pdf",
+  "note": "accès direct refusé (403) ; lue via web.archive.org/web/2023/ ; copie corpus/egypte/cbe-circulaire-2021-07-13-initiative-3pct-wayback-ar.pdf"
+ },
+ {
+  "id": "egypte-iskan-ijtimai-decision-4-35-2026",
+  "type": "webpage",
+  "title": "قرار مجلس إدارة صندوق الإسكان الاجتماعي ودعم التمويل العقاري رقم (4/35/2026) بتاريخ 17/2/2026 بشأن تعديل حدود الدخل الشهري والدعم النقدي (اعتمده مجلس الوزراء)",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.almasdar.com/167999",
+  "note": "presse (almasdar) ; texte de la décision non lu"
+ },
+ {
+  "id": "marsadomran-skan-7-kurrasat-2025",
+  "type": "webpage",
+  "title": "إعلان سكن لكل المصريين (7) – إيه الفرق بين كراسات الشروط الثلاثة؟",
+  "author": [
+   {
+    "literal": "مرصد العمران"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     25
+    ]
+   ]
+  },
+  "URL": "https://marsadomran.info/2025/07/3988/",
+  "note": "reproduction d'un cahier des charges du Fonds ; plafonds 2025"
+ },
+ {
+  "id": "almasdar-bce-hausse-initiatives-immobilieres-2025-10",
+  "type": "webpage",
+  "title": "البنك المركزي يعلن رفع فائدة مبادرة التمويل العقاري لمتوسطي ومحدودي الدخل",
+  "author": [
+   {
+    "literal": "المصدر"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     16
+    ]
+   ]
+  },
+  "URL": "https://www.almasdar.com/162334",
+  "note": "presse ; circulaire CBE d'octobre 2025 non lue"
+ },
+ {
+  "id": "worldbank-egypt-per-human-development-2022",
+  "type": "report",
+  "title": "Egypt Public Expenditure Review for the Human Development Sectors",
+  "author": [
+   {
+    "literal": "World Bank"
+   }
+  ],
+  "publisher": "World Bank",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     9
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Chapter 3: NOSI finances 2019/20-2020/21 (Tables 3.1, 3.3, 3.5) from NOSI Annual Report 2020/21; HIECS 2017/18 and 2019/20 incidence. International-organisation study.",
+  "URL": "https://documents1.worldbank.org/curated/en/099445109262214705/pdf/P1759070aeb0780aa086f90926669758dba.pdf"
+ },
+ {
+  "id": "worldbank-egypt-ccdr-people-centered-2022",
+  "type": "report",
+  "title": "Egypt CCDR background note: A people-centered green transformation",
+  "author": [
+   {
+    "family": "Cortes Rodriguez",
+    "given": "Camila"
+   },
+   {
+    "family": "Genoni",
+    "given": "Maria Eugenia"
+   },
+   {
+    "family": "Lozano Gracia",
+    "given": "Nancy"
+   },
+   {
+    "family": "Sanchez Hernandez",
+    "given": "Tania Evelyn"
+   }
+  ],
+  "publisher": "World Bank",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "language": "en",
+  "URL": "https://documents1.worldbank.org/curated/en/099222103142327400/pdf/P1772920918bba08e086cb028764b0d93b1.pdf"
+ },
+ {
+  "id": "worldbank-pwp8824-2019",
+  "type": "report",
+  "title": "Impact of Fiscal Policy on Inequality and Poverty in the Arab Republic of Egypt",
+  "author": [
+   {
+    "family": "Lara Ibarra",
+    "given": "Gabriel"
+   },
+   {
+    "family": "Sinha",
+    "given": "Nistha"
+   },
+   {
+    "family": "Fayez",
+    "given": "Rana"
+   },
+   {
+    "family": "Jellema",
+    "given": "Jon"
+   }
+  ],
+  "collection-title": "Policy Research Working Paper",
+  "number": "8824",
+  "publisher": "World Bank",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     4
+    ]
+   ]
+  },
+  "language": "en",
+  "URL": "https://documents1.worldbank.org/curated/en/617221555617293604/pdf/Impact-of-Fiscal-Policy-on-Inequality-and-Poverty-in-the-Arab-Republic-of-Egypt.pdf"
+ },
+ {
+  "id": "capmas-social-services-bulletin-2022",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاء الخدمات الاجتماعية 2022 (Annual Bulletin of Social Services Statistics 2022)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Summary table 2017-2022, p. 20: NOSI pensions paid and beneficiaries."
+ },
+ {
+  "id": "capmas-social-services-bulletin-2024",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاء الخدمات الاجتماعية 2024",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Summary table 2023-2024, p. 20."
+ },
+ {
+  "id": "mof-financial-statement-2024-25",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2024/2025",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "language": "ar",
+  "note": "Item (4): Treasury contribution to pension funds, Law 148/2019 art. 111: EGP 214,228 m, of which bonds EGP 71,577 m."
+ },
+ {
+  "id": "mof-financial-statement-2022-23",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2022/2023",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "language": "ar",
+  "note": "Annuity EGP 190,600 m, of which bonds EGP 63,600 m."
+ },
+ {
+  "id": "mof-financial-statement-2023-24",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2023/2024",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "language": "ar",
+  "note": "Annuity EGP 202,055 m, of which bonds EGP 67,352 m."
+ },
+ {
+  "id": "capmas-poverty-announcement-2020",
+  "type": "webpage",
+  "title": "Egypt's poverty rate declines to 29.7%: CAPMAS",
+  "author": [
+   {
+    "literal": "Ahram Online"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     3
+    ]
+   ]
+  },
+  "note": "Press report of the CAPMAS announcement (HIECS 2019/20). Press, not an official document.",
+  "URL": "https://english.ahram.org.eg/NewsContent/3/12/396107/Business/Economy/Egypt%E2%80%99s-poverty-rate-declines-to--CAPMAS.aspx"
+ },
+ {
+  "id": "dostor-2024-05-30-decision-pain",
+  "type": "webpage",
+  "title": "قرار وزير التموين بشأن أسعار الخبز المدعم",
+  "author": [
+   {
+    "literal": "Al-Dostour"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     30
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Reproduction de presse de la décision ministérielle ; numéro et publication aux Waqai' non trouvés.",
+  "URL": "https://www.dostor.org/4723596"
+ },
+ {
+  "id": "dostor-2024-10-15-decision-157-pain",
+  "type": "webpage",
+  "title": "وزير التموين يصدر قرارا وزاريا لضبط تطبيق منظومة الخبز البلدي المدعم (décision 157/2024)",
+  "author": [
+   {
+    "literal": "Al-Dostour"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     15
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Résumé de presse.",
+  "URL": "https://www.dostor.org/4837877"
+ },
+ {
+  "id": "usda-gain-eg2024-0013",
+  "type": "report",
+  "title": "Egypt Increases Price for Subsidized Bread for First Time in 36 Years (GAIN EG2024-0013)",
+  "author": [
+   {
+    "literal": "USDA Foreign Agricultural Service, Cairo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     13
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Source non nationale.",
+  "URL": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Egypt+Increases+Price+for+Subsidized+Bread+for+First+Time+in+36+Years_Cairo_Egypt_EG2024-0013.pdf"
+ },
+ {
+  "id": "amwal-alghad-2026-11-04-cash-pilot",
+  "type": "webpage",
+  "title": "مجلس الوزراء: تطبيق تجريبي للدعم النقدي بالبحيرة اعتبارًا من يناير المقبل",
+  "author": [
+   {
+    "literal": "Amwal Al-Ghad"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     4
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Déclaration du porte-parole du Conseil des ministres, rapportée par la presse.",
+  "URL": "https://amwalalghad.com/2026/11/04/"
+ },
+ {
+  "id": "aleqaria-2026-subsidy-budget",
+  "type": "webpage",
+  "title": "178 مليار جنيه للخبز والسلع.. التموين تكشف خريطة الدعم الجديدة",
+  "author": [
+   {
+    "literal": "Al-Eqaria"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Chiffres du ministre rapportés par la presse ; jour non lu.",
+  "URL": "https://www.aleqaria.com.eg/post/details/355263/"
+ },
+ {
+  "id": "cnn-arabic-2026-07-13-ration-cards",
+  "type": "webpage",
+  "title": "مصر: حذف 850 ألف مستفيد من بطاقات التموين وطلبات إحاطة بشأن الضوابط",
+  "author": [
+   {
+    "literal": "CNN Arabic"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     13
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Propos du porte-parole du ministère.",
+  "URL": "https://arabic.cnn.com/middle-east/article/2026/07/13/egypt-cairo-economy-government-sisi"
+ },
+ {
+  "id": "ifpri-2024-bread-price",
+  "type": "webpage",
+  "title": "Higher wheat prices push Egypt to increase price of subsidized bread for first time since 1989",
+  "author": [
+   {
+    "literal": "IFPRI Egypt SSP"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     9
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Extrait de recherche seulement (page non lue) ; non national.",
+  "URL": "https://egyptssp.ifpri.info/2024/09/09/higher-wheat-prices-push-egypt-to-increase-price-of-subsidized-bread-for-first-time-since-1989/"
+ },
+ {
+  "id": "president-decision-187-2023",
+  "type": "legislation",
+  "title": "Presidential decision No. 187 of 2023 increasing pensions from 1 April 2023",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     5,
+     9
+    ]
+   ]
+  },
+  "note": "Reproduced text; 15 % increase, floor EGP 170. Official Gazette publication to be confirmed.",
+  "URL": "https://mksegypt.org/ar/decisions/16525"
+ },
+ {
+  "id": "president-decision-183-2024",
+  "type": "legislation",
+  "title": "Presidential decision No. 183 of 2024 increasing pensions from 1 March 2024",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     25
+    ]
+   ]
+  },
+  "note": "Reproduced text; 15 % increase, floor EGP 195.",
+  "URL": "https://mksegypt.org/ar/decisions/21979"
+ },
+ {
+  "id": "nosi-pension-increase-2026",
+  "type": "webpage",
+  "title": "Pension increase of 15 % from July (press release)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     25
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Maximum increase EGP 2,505; 11.5 million beneficiaries; about EGP 70 billion a year.",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/2026-06-25.aspx"
+ },
+ {
+  "id": "nosi-pension-increase-2022",
+  "type": "webpage",
+  "title": "Pension increase of 13 % from April 2022 (press release)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     3,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Floor EGP 120, ceiling EGP 1,222 (search extract; page body to be re-captured).",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/21-3-2022.aspx"
  }
 ]

@@ -34,6 +34,10 @@ Taxes on products and the subsidies that lower prices: what is levied on sales a
 
   Law No. 67 of 2016, the computation of the tax, its rates and the table of goods taxed at their own rates (tobacco and others), 2016-2026.
 
+- [Other taxes](./other-taxes/)
+
+  Stamp duty (Law No. 111 of 1980), the tax on built real estate (Law No. 196 of 2008), the State resources development duty (Law No. 147 of 1984) and customs duties: texts, rates and revenue.
+
 - [Subsidies, grants and social benefits](./subsidies/)
 
   "Chapter 4" of the budget, item by item, from 2011/12 to 2024/25: fuels, electricity, bread and ration goods, pension funds, assistance.
@@ -47,6 +51,10 @@ Current taxes on income and social contributions: what households pay, and the c
 - [Personal income tax](./income-tax/)
 
   The schedule of Law No. 91 of 2005 and its reforms from 2011 to 2024, the turnover regime of small firms and the provisions amended in 2026.
+
+- [Corporate income tax](./corporate-tax/)
+
+  The tax on the profits of legal persons under Law No. 91 of 2005: the general rate (20 %, then 22.5 % since 2015), the rates of the Suez Canal, the petroleum authority, the Central Bank and oil companies, and the tax withheld on Treasury bills and bonds.
 
 - [Social contributions](./social-contributions/)
 

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "egypte-loi-10-2018-droits-handicapes",
+  "type": "legislation",
+  "title": "قانون رقم 10 لسنة 2018 بإصدار قانون حقوق الأشخاص ذوي الإعاقة",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     2,
+     19
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "issue": "7 مكرر (ج)",
+  "URL": "https://manshurat.org/node/25895",
+  "note": "Read on the facsimile of the Official Gazette No. 7 bis (c) of 19 February 2018, pp. 2-30."
+ },
+ {
+  "id": "egypte-decision-pm-2733-2018-reglement-handicapes",
+  "type": "legislation",
+  "title": "اللائحة التنفيذية لقانون حقوق الأشخاص ذوي الإعاقة (قرار رئيس مجلس الوزراء رقم 2733 لسنة 2018)",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "URL": "https://manshurat.org/node/48195"
+ },
+ {
+  "id": "egypte-loi-93-2018-logement-social",
+  "type": "legislation",
+  "title": "قانون رقم 93 لسنة 2018 بإصدار قانون الإسكان الاجتماعي ودعم التمويل العقاري",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     11
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "issue": "23 مكرر (أ)",
+  "URL": "https://manshurat.org/sites/default/files/93_14.pdf",
+  "note": "fac-similé manshurat (numéro du JO à confirmer sur le scan) ; articles lus sur reproduction lawhub.info/eg/?p=11434"
+ },
+ {
+  "id": "egypte-conseil-ministres-hazma-himaya-2025-02",
+  "type": "webpage",
+  "title": "وزير المالية يعلن تفاصيل حزمة الحماية الاجتماعية الجديدة",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     27
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/78727",
+  "note": "copie Wayback 2025 ; jour exact non relevé"
+ }
+]

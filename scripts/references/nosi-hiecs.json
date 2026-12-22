@@ -1,0 +1,190 @@
+[
+ {
+  "id": "worldbank-egypt-per-human-development-2022",
+  "type": "report",
+  "title": "Egypt Public Expenditure Review for the Human Development Sectors",
+  "author": [
+   {
+    "literal": "World Bank"
+   }
+  ],
+  "publisher": "World Bank",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     9
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Chapter 3: NOSI finances 2019/20-2020/21 (Tables 3.1, 3.3, 3.5) from NOSI Annual Report 2020/21; HIECS 2017/18 and 2019/20 incidence. International-organisation study.",
+  "URL": "https://documents1.worldbank.org/curated/en/099445109262214705/pdf/P1759070aeb0780aa086f90926669758dba.pdf"
+ },
+ {
+  "id": "worldbank-egypt-ccdr-people-centered-2022",
+  "type": "report",
+  "title": "Egypt CCDR background note: A people-centered green transformation",
+  "author": [
+   {
+    "family": "Cortes Rodriguez",
+    "given": "Camila"
+   },
+   {
+    "family": "Genoni",
+    "given": "Maria Eugenia"
+   },
+   {
+    "family": "Lozano Gracia",
+    "given": "Nancy"
+   },
+   {
+    "family": "Sanchez Hernandez",
+    "given": "Tania Evelyn"
+   }
+  ],
+  "publisher": "World Bank",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "language": "en",
+  "URL": "https://documents1.worldbank.org/curated/en/099222103142327400/pdf/P1772920918bba08e086cb028764b0d93b1.pdf"
+ },
+ {
+  "id": "worldbank-pwp8824-2019",
+  "type": "report",
+  "title": "Impact of Fiscal Policy on Inequality and Poverty in the Arab Republic of Egypt",
+  "author": [
+   {
+    "family": "Lara Ibarra",
+    "given": "Gabriel"
+   },
+   {
+    "family": "Sinha",
+    "given": "Nistha"
+   },
+   {
+    "family": "Fayez",
+    "given": "Rana"
+   },
+   {
+    "family": "Jellema",
+    "given": "Jon"
+   }
+  ],
+  "collection-title": "Policy Research Working Paper",
+  "number": "8824",
+  "publisher": "World Bank",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     4
+    ]
+   ]
+  },
+  "language": "en",
+  "URL": "https://documents1.worldbank.org/curated/en/617221555617293604/pdf/Impact-of-Fiscal-Policy-on-Inequality-and-Poverty-in-the-Arab-Republic-of-Egypt.pdf"
+ },
+ {
+  "id": "capmas-social-services-bulletin-2022",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاء الخدمات الاجتماعية 2022 (Annual Bulletin of Social Services Statistics 2022)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Summary table 2017-2022, p. 20: NOSI pensions paid and beneficiaries."
+ },
+ {
+  "id": "capmas-social-services-bulletin-2024",
+  "type": "report",
+  "title": "النشرة السنوية لإحصاء الخدمات الاجتماعية 2024",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Summary table 2023-2024, p. 20."
+ },
+ {
+  "id": "mof-financial-statement-2024-25",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2024/2025",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "language": "ar",
+  "note": "Item (4): Treasury contribution to pension funds, Law 148/2019 art. 111: EGP 214,228 m, of which bonds EGP 71,577 m."
+ },
+ {
+  "id": "mof-financial-statement-2022-23",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2022/2023",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "language": "ar",
+  "note": "Annuity EGP 190,600 m, of which bonds EGP 63,600 m."
+ },
+ {
+  "id": "mof-financial-statement-2023-24",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2023/2024",
+  "author": [
+   {
+    "literal": "Ministry of Finance (Egypt)"
+   }
+  ],
+  "language": "ar",
+  "note": "Annuity EGP 202,055 m, of which bonds EGP 67,352 m."
+ },
+ {
+  "id": "capmas-poverty-announcement-2020",
+  "type": "webpage",
+  "title": "Egypt's poverty rate declines to 29.7%: CAPMAS",
+  "author": [
+   {
+    "literal": "Ahram Online"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     3
+    ]
+   ]
+  },
+  "note": "Press report of the CAPMAS announcement (HIECS 2019/20). Press, not an official document.",
+  "URL": "https://english.ahram.org.eg/NewsContent/3/12/396107/Business/Economy/Egypt%E2%80%99s-poverty-rate-declines-to--CAPMAS.aspx"
+ }
+]

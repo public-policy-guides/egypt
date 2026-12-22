@@ -85,6 +85,19 @@ parties:
     - {topic: "Tax revenue by type and its share of State revenue", volume: budget}
     - {topic: "The personal income tax", volume: income-tax}
     - {topic: "Fuel prices and the petroleum product subsidy", volume: subsidies}
+  - slug: other-taxes
+    titre: Other taxes
+    resume: 'Stamp duty (Law No. 111 of 1980), the tax on built real estate (Law No. 196 of 2008),
+      the State resources development duty (Law No. 147 of 1984) and customs duties: texts, rates
+      and revenue.'
+    chapitres:
+    - index.qmd
+    - _other_taxes.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "Tax revenue by type and its share of State revenue", volume: budget}
+    - {topic: "Value added tax, which took over the tax on advertising in 2022", volume: vat}
   - slug: subsidies
     titre: Subsidies, grants and social benefits
     resume: '"Chapter 4" of the budget, item by item, from 2011/12 to 2024/25: fuels,
@@ -116,6 +129,19 @@ parties:
     - {topic: "Tax revenue by type and its share of State revenue", volume: budget}
     - {topic: "The social contributions levied on the same wages", volume: social-contributions}
     - {topic: "Value added tax", volume: vat}
+  - slug: corporate-tax
+    titre: Corporate income tax
+    resume: 'The tax on the profits of legal persons under Law No. 91 of 2005: the general rate
+      (20 %, then 22.5 % since 2015), the rates of the Suez Canal, the petroleum authority, the
+      Central Bank and oil companies, and the tax withheld on Treasury bills and bonds.'
+    chapitres:
+    - index.qmd
+    - _corporate_tax.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: "The personal income tax, under the same Law No. 91 of 2005", volume: income-tax}
+    - {topic: "Tax revenue by type and its share of State revenue", volume: budget}
   - slug: social-contributions
     titre: Social contributions
     resume: 'Social insurance rates and contribution wage limits since 2020, the financing by the

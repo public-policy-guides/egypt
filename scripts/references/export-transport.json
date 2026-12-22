@@ -1,0 +1,136 @@
+[
+ {
+  "id": "eg-loi-155-2002",
+  "type": "legislation",
+  "title": "قانون رقم 155 لسنة 2002 بشأن تنمية التصدير",
+  "issued": {
+   "date-parts": [
+    [
+     2002,
+     6,
+     18
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 24 مكرر، 18 يونية 2002 ; texte lu en reproduction (lawyeregypt.net)",
+  "URL": "https://lawyeregypt.net/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1/"
+ },
+ {
+  "id": "mof-bayan-maly-2026-27",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2026/2027",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "note": "tableau 7 ; دعم تنشيط الصادرات ; دعم نقل الركاب ; دعم المزارعين"
+ },
+ {
+  "id": "mof-bayan-maly-2025-26",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2025/2026",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "note": "مبادرات رد أعباء الصادرات ; 68,5 مليار جنيه"
+ },
+ {
+  "id": "mof-bayan-maly-2022-23",
+  "type": "report",
+  "title": "البيان المالي عن مشروع الموازنة العامة للدولة للسنة المالية 2022/2023",
+  "author": [
+   {
+    "literal": "وزارة المالية"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "note": "دعم تنشيط الصادرات ; دعم نقل الركاب"
+ },
+ {
+  "id": "eg-waqai-70-tabi-2026-cairo-4691",
+  "type": "legislation",
+  "title": "قرار محافظ القاهرة رقم 4691 لسنة 2026 بشأن تعديل تعريفة خطوط هيئة النقل العام وشركات النقل الجماعي",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     30
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية، العدد 70 (تابع), 30/3/2026 ; connu par almasdar.com (presse) ; texte JO non lu",
+  "URL": "https://www.almasdar.com/168625"
+ },
+ {
+  "id": "youm7-metro-tarifs-2026",
+  "type": "article-newspaper",
+  "title": "تعرف على أسعار تذاكر المترو الجديدة بعد تعديل أول شريحتين",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     27
+    ]
+   ]
+  },
+  "note": "Youm7 ; presse ; 10/12/15/20 EGP",
+  "URL": "https://www.youm7.com/story/2026/3/27/7355148"
+ },
+ {
+  "id": "almanassa-metro-tarifs-2024",
+  "type": "article-newspaper",
+  "title": "للمرة الثانية في 2024.. الحكومة ترفع أسعار تذاكر المترو",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     1
+    ]
+   ]
+  },
+  "note": "Almanassa ; presse ; historique 2017-2024",
+  "URL": "https://almanassa.com/news/18750"
+ },
+ {
+  "id": "youm7-export-rates-2026",
+  "type": "article-newspaper",
+  "title": "خريطة نسب المساندة التصديرية وفق برنامج رد الأعباء الجديد",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "note": "Youm7 ; presse ; taux de 40 à 70 %",
+  "URL": "https://www.youm7.com/story/2026/11/24/7630515"
+ }
+]

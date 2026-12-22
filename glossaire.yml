@@ -323,3 +323,487 @@ entries:
         laboratory tests, up to 750 EGP per case; 5 % of a hospital stay, up to 300 EGP each time.
         Chronic diseases and tumours are exempt.
       synonymes: [user charge, cost sharing]
+
+  - id: carte-rationnement
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: usda-gain-eg2024-0013, locator: "p. 1"}
+    references: [aleqaria-2026-subsidy-budget]
+    voir_aussi: [points-pain, farine-depot]
+    fr:
+      terme: Carte de rationnement
+      definition: >
+        Carte à puce (بطاقات التموين) qui porte le droit au pain subventionné et une allocation
+        mensuelle par personne inscrite, que le titulaire dépense en denrées de son choix chez des
+        épiciers partenaires et dans les points de vente de l'État.
+      synonymes: [carte à puce de rationnement, بطاقة التموين]
+    en:
+      terme: Ration card
+      definition: >
+        Smart card (بطاقات التموين) that carries the entitlement to subsidised bread and a monthly
+        allocation per registered person, which the holder spends on goods of their choice at
+        partner grocers and State outlets.
+      synonymes: [smart card, ration smart card]
+
+  - id: points-pain
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: dostor-2024-05-30-decision-pain, locator: "art. 2"}
+    references: [usda-gain-eg2024-0013]
+    voir_aussi: [carte-rationnement, farine-depot]
+    fr:
+      terme: Points de pain
+      definition: >
+        Incitation à économiser le pain (حافز توفير الخبز) : les galettes non retirées sont
+        créditées en points sur la carte, à 0,01 EGP le point, utilisables pour d'autres biens
+        (décision de mai 2024, art. 2, au titre de la directive 24/2017).
+      synonymes: [حافز توفير الخبز]
+    en:
+      terme: Bread points
+      definition: >
+        Bread-saving incentive (حافز توفير الخبز): loaves not taken are credited as points on the
+        ration card, at 0.01 EGP a point, and spent on other goods (decision of May 2024, art. 2,
+        under directive No. 24 of 2017).
+      synonymes: [bread-saving incentive, bread-saving points]
+
+  - id: farine-depot
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: dostor-2024-05-30-decision-pain, locator: "art. 1"}
+    voir_aussi: [carte-rationnement, points-pain]
+    fr:
+      terme: Farine de dépôt
+      definition: >
+        Farine (دقيق المستودعات) à laquelle chaque inscrit a droit, à la place du pain, par sac de
+        10 kg et par mois, au prix de 20 EGP depuis le 1er juin 2024.
+      synonymes: [دقيق المستودعات]
+    en:
+      terme: Depot flour
+      definition: >
+        Flour (دقيق المستودعات) to which each registered person is entitled, instead of bread, as a
+        10-kilogram bag a month, priced at 20 EGP from 1 June 2024.
+      synonymes: [depot-flour bag]
+
+  - id: age-vieillesse
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 1"}
+    voir_aussi: [salaire-liquidation, pension-minimale]
+    fr:
+      terme: Âge légal de la vieillesse
+      definition: >
+        Âge (سن الشيخوخة) défini par catégorie d'assuré : 60 ans pour les salariés et les Égyptiens
+        qui travaillent à l'étranger, 65 ans pour les employeurs, les indépendants, les professions
+        libérales et les travailleurs irréguliers (loi 148/2019, art. 1).
+      synonymes: [سن الشيخوخة, âge légal]
+    en:
+      terme: Statutory old age
+      definition: >
+        Age (سن الشيخوخة) defined by category of insured person: 60 for employees and Egyptians
+        working abroad, 65 for employers, the self-employed, liberal professions and irregular
+        workers (Law No. 148 of 2019, art. 1).
+      synonymes: [statutory age, statutory retirement age]
+
+  - id: salaire-liquidation
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 22"}
+    voir_aussi: [salaire-cotisation, pension-minimale]
+    fr:
+      terme: Salaire de liquidation
+      definition: >
+        Salaire ou revenu mensuel (أجر التسوية) sur lequel la pension est liquidée ; la pension
+        des périodes depuis 2020 est limitée à 80 % de ce salaire (loi 148/2019, art. 22 et 24).
+      synonymes: [أجر التسوية, salaire de règlement]
+    en:
+      terme: Settlement wage
+      definition: >
+        Monthly wage or income (أجر التسوية) on which the pension is settled; the pension for
+        periods from 2020 is capped at 80 % of it (Law No. 148 of 2019, arts 22 and 24).
+      synonymes: [pensionable wage]
+
+  - id: pension-minimale
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 24"}
+    voir_aussi: [salaire-cotisation, salaire-liquidation]
+    fr:
+      terme: Pension minimale
+      definition: >
+        Plancher (الحد الأدنى للمعاش) de toute pension due au titre des points 1 à 5 de l'art. 21 :
+        65 % du salaire de cotisation minimal à la date du droit (loi 148/2019, art. 24).
+      synonymes: [الحد الأدنى للمعاش, minimum de pension]
+    en:
+      terme: Minimum pension
+      definition: >
+        Floor (الحد الأدنى للمعاش) of every pension due under points 1 to 5 of art. 21: 65 % of the
+        minimum contribution wage on the date of entitlement (Law No. 148 of 2019, art. 24).
+      synonymes: [pension floor]
+
+  - id: indemnite-forfaitaire
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 26"}
+    voir_aussi: [salaire-liquidation]
+    fr:
+      terme: Indemnité forfaitaire
+      definition: >
+        Somme unique (تعويض الدفعة الواحدة) versée à l'assuré qui quitte l'assurance sans droit à
+        pension : 15 % du salaire de liquidation annuel par année de cotisation (loi 148/2019,
+        art. 26).
+      synonymes: [تعويض الدفعة الواحدة, prime unique]
+    en:
+      terme: Lump-sum compensation
+      definition: >
+        Single payment (تعويض الدفعة الواحدة) to an insured person who leaves insurance without a
+        right to a pension: 15 % of the annual settlement wage for each year of contribution (Law
+        No. 148 of 2019, art. 26).
+      synonymes: [single-payment compensation]
+
+  - id: impot-societes
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi91-2005, locator: "art. 47-48"}
+    voir_aussi: [retenue-source-bons-tresor]
+    fr:
+      terme: Impôt sur les bénéfices des sociétés
+      definition: >
+        Impôt annuel sur le bénéfice net total des personnes morales (الضريبة على أرباح الأشخاص
+        الاعتبارية), quel que soit leur objet : sociétés, banques, organismes publics pour leur activité
+        imposable (loi 91/2005, art. 47-48).
+      synonymes: [impôt sur les sociétés]
+    en:
+      terme: Corporate income tax
+      definition: >
+        Annual tax on the total net profits of legal persons (الضريبة على أرباح الأشخاص الاعتبارية),
+        whatever their object: companies, banks, public bodies for their taxable activity (Law No. 91
+        of 2005, arts 47-48).
+      synonymes: [tax on the profits of legal persons]
+
+  - id: bons-obligations-tresor
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi91-2005, locator: "art. 58"}
+    voir_aussi: [retenue-source-bons-tresor]
+    fr:
+      terme: Bons et obligations du Trésor
+      definition: >
+        Titres émis par le ministère des Finances : bons du Trésor (أذون الخزانة), à court terme, et
+        obligations du Trésor (سندات الخزانة), à plus long terme. Leurs rendements sont taxés par
+        l'art. 58 de la loi 91/2005.
+      synonymes: [أذون الخزانة, سندات الخزانة]
+    en:
+      terme: Treasury bills and bonds
+      definition: >
+        Securities issued by the Ministry of Finance: Treasury bills (أذون الخزانة), short-term, and
+        Treasury bonds (سندات الخزانة), longer-term. Their yields are taxed under art. 58 of Law
+        No. 91 of 2005.
+      synonymes: [T-bills and T-bonds]
+
+  - id: retenue-source-bons-tresor
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi91-2005, locator: "art. 58"}
+    references: [dl101-2012, loi10-2019, loi30-2023]
+    voir_aussi: [bons-obligations-tresor, impot-societes]
+    fr:
+      terme: Retenue à la source sur les bons et obligations du Trésor
+      definition: >
+        Impôt retenu par le payeur sur le rendement brut des bons et obligations du Trésor, sans
+        déduction de frais : 32 % sur les obligations émises au profit des banques, 20 % sur les
+        bons et obligations du Trésor. Depuis la loi 10/2019, il forme une assiette distincte
+        (وعاء مستقل) des autres revenus imposables.
+      synonymes: [assiette séparée, وعاء مستقل]
+    en:
+      terme: Tax withheld at source on Treasury bills and bonds
+      definition: >
+        Tax withheld by the payer on the gross yield of Treasury bills and bonds, with no deduction
+        of costs: 32 % on bonds issued in favour of banks, 20 % on Treasury bills and bonds. Since
+        Law No. 10 of 2019 it forms a separate tax base (وعاء مستقل) from the other taxable
+        revenues.
+      synonymes: [separate tax base, withholding tax on Treasury securities]
+
+  - id: droit-timbre
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: eg-loi-111-1980, locator: "art. 1-2"}
+    fr:
+      terme: Droit de timbre
+      definition: >
+        Impôt (ضريبة الدمغة) sur des actes, contrats, opérations et paiements énumérés par la loi
+        111/1980 : un droit spécifique (دمغة نوعية), de montant fixe par acte, ou un droit
+        proportionnel (دمغة نسبية), à taux appliqué à la valeur de l'opération.
+      synonymes: [ضريبة الدمغة, timbre]
+    en:
+      terme: Stamp duty
+      definition: >
+        Tax (ضريبة الدمغة) on documents, contracts, operations and payments listed by Law No. 111 of
+        1980: either a specific duty (دمغة نوعية), a fixed amount per document, or a proportional
+        duty (دمغة نسبية), a rate applied to the value of the operation.
+      synonymes: [stamp tax, specific stamp duty, proportional stamp duty]
+
+  - id: droit-developpement-ressources
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: eg-loi-147-1984, locator: "art. 1-5"}
+    fr:
+      terme: Droit de développement des ressources de l'État
+      definition: >
+        Ensemble de prélèvements (رسم تنمية الموارد المالية للدولة) créés par la loi 147/1984 : un
+        droit de 2 % sur les revenus élevés et des droits fixes sur des actes administratifs, perçus en
+        sus des impôts existants et versés en totalité au Trésor.
+      synonymes: [رسم تنمية الموارد المالية للدولة]
+    en:
+      terme: State resources development duty
+      definition: >
+        Set of levies (رسم تنمية الموارد المالية للدولة) created by Law No. 147 of 1984: a 2 % duty on
+        high incomes and fixed fees on administrative acts, levied on top of existing taxes and paid
+        in full to the Treasury.
+      synonymes: [development duty]
+
+  - id: impot-immeubles-batis
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi196-2008, locator: "art. 3-4, 12"}
+    references: [dl117-2014]
+    voir_aussi: [valeur-locative-annuelle]
+    fr:
+      terme: Impôt sur les immeubles bâtis
+      definition: >
+        Impôt annuel (الضريبة على العقارات المبنية) dû par les propriétaires de bâtiments quel que soit
+        leur usage ; il est de 10 % de la valeur locative annuelle après un abattement de 30 % ou 32 %
+        (loi 196/2008, art. 12).
+      synonymes: [ضريبة المبانى, impôt sur les bâtiments]
+    en:
+      terme: Tax on built real estate
+      definition: >
+        Annual tax (الضريبة على العقارات المبنية) due by the owners of buildings whatever their use: 10 %
+        of the annual rental value after an allowance of 30 % or 32 % (Law No. 196 of 2008, art. 12).
+      synonymes: [tax on buildings, property tax on buildings]
+
+  - id: valeur-locative-annuelle
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi196-2008, locator: "art. 4-5"}
+    voir_aussi: [impot-immeubles-batis]
+    fr:
+      terme: Valeur locative annuelle
+      definition: >
+        Base (القيمة الإيجارية السنوية) de l'impôt sur les immeubles bâtis, fixée par des comités
+        d'évaluation pour cinq ans (loi 196/2008, art. 4).
+      synonymes: [القيمة الإيجارية السنوية]
+    en:
+      terme: Annual rental value
+      definition: >
+        Base (القيمة الإيجارية السنوية) of the tax on built real estate, set by valuation committees
+        for five years (Law No. 196 of 2008, art. 4).
+      synonymes: [rental value]
+
+  - id: fonds-developpement-exportations
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: eg-loi-155-2002, locator: "art. 2-3"}
+    voir_aussi: [soutien-promotion-exportations]
+    fr:
+      terme: Fonds de développement des exportations
+      definition: >
+        Personne publique (صندوق تنمية الصادرات) créée par la loi 155/2002 pour accroître les
+        exportations et alléger les charges des exportateurs ; ses ressources comprennent les
+        crédits que le budget de l'État lui affecte.
+      synonymes: [صندوق تنمية الصادرات, fonds de soutien aux exportations]
+    en:
+      terme: Export Development Fund
+      definition: >
+        Public legal person (صندوق تنمية الصادرات) created by Law No. 155 of 2002 to increase exports
+        and ease the burdens of exporters; its resources include the appropriations the State budget
+        allocates to it.
+      synonymes: [export support fund]
+
+  - id: soutien-promotion-exportations
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: mof-bayan-maly-2022-23, locator: "p. 105"}
+    references: [mof-bayan-maly-2026-27]
+    voir_aussi: [fonds-developpement-exportations]
+    fr:
+      terme: Soutien à la promotion des exportations
+      definition: >
+        Ligne du chapitre 4 (دعم تنشيط الصادرات) : ce que l'État supporte pour soutenir les
+        exportations, transféré au fonds qui rembourse une partie des charges des exportateurs et
+        règle ses arriérés envers eux (initiative de « paiement comptant immédiat »,
+        السداد النقدي الفوري).
+      synonymes: [دعم تنشيط الصادرات, soutien aux exportations]
+    en:
+      terme: Export promotion subsidy
+      definition: >
+        Chapter 4 line (دعم تنشيط الصادرات): what the State bears to support exports, transferred to
+        the fund that refunds part of exporters' costs and pays its arrears to them (the "immediate
+        cash payment" initiative, السداد النقدي الفوري).
+      synonymes: [export support, export arrears]
+
+  - id: soutien-transport-voyageurs
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: mof-bayan-maly-2026-27, locator: "pp. 131-132"}
+    fr:
+      terme: Soutien au transport de voyageurs
+      definition: >
+        Ligne du chapitre 4 (دعم نقل الركاب) qui finance les déficits des autorités de transport du
+        Caire et d'Alexandrie, les abonnements d'étudiants, les tarifs réduits (الامتيازات) et les
+        lignes ferroviaires non rentables (الخطوط غير الاقتصادية).
+      synonymes: [دعم نقل الركاب]
+    en:
+      terme: Passenger transport subsidy
+      definition: >
+        Chapter 4 line (دعم نقل الركاب) that funds the deficits of the Cairo and Alexandria transport
+        authorities, student passes, reduced fares (concessions, الامتيازات) and uneconomic railway
+        lines (الخطوط غير الاقتصادية).
+      synonymes: [uneconomic railway lines, concessions, student passes]
+
+  - id: fonds-logement-social
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: egypte-loi-93-2018-logement-social, locator: "art. 1 (promulgation)"}
+    voir_aussi: [soutien-especes-logement, logement-pour-tous]
+    fr:
+      terme: Fonds du logement social et du soutien au financement immobilier
+      definition: >
+        Fonds public (صندوق الإسكان الاجتماعي ودعم التمويل العقاري) créé par la loi 93/2018, qui
+        construit et attribue des logements et accorde aux acquéreurs un soutien en espèces.
+      synonymes: [صندوق الإسكان الاجتماعي ودعم التمويل العقاري]
+    en:
+      terme: Social Housing and Mortgage Finance Support Fund
+      definition: >
+        Public fund (صندوق الإسكان الاجتماعي ودعم التمويل العقاري) created by Law No. 93 of 2018,
+        which builds and allocates dwellings and grants buyers a cash support.
+      synonymes: [Social Housing Fund]
+
+  - id: soutien-especes-logement
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: egypte-loi-93-2018-logement-social, locator: "art. 13 (ج)"}
+    voir_aussi: [fonds-logement-social]
+    fr:
+      terme: Soutien en espèces au logement social
+      definition: >
+        Aide (الدعم النقدي) que le fonds du logement social déduit du prix du logement de l'acquéreur
+        ; son barème par tranche de revenu relève de décisions du conseil du fonds.
+      synonymes: [الدعم النقدي]
+    en:
+      terme: Social housing cash support
+      definition: >
+        Aid (الدعم النقدي) that the Social Housing Fund deducts from the price of the dwelling bought;
+        its scale by income bracket is set by decisions of the Fund's board.
+      synonymes: [cash support]
+
+  - id: taux-solde-degressif
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: egypte-bce-circulaire-2021-07-13-initiative-immobiliere, locator: "p. 1"}
+    voir_aussi: [fonds-logement-social]
+    fr:
+      terme: Taux sur solde dégressif
+      definition: >
+        Taux d'intérêt (سعر عائد متناقص) calculé sur le capital restant dû ; l'initiative de la
+        Banque centrale du 13 juillet 2021 prête à 3 % de cette façon, les banques étant compensées
+        de l'écart de taux.
+      synonymes: [سعر عائد متناقص]
+    en:
+      terme: Declining-balance rate
+      definition: >
+        Interest rate (سعر عائد متناقص) computed on the outstanding capital; the Central Bank
+        initiative of 13 July 2021 lends at 3 % on this basis, banks being compensated for the
+        interest differential.
+      synonymes: [reducing-balance rate]
+
+  - id: logement-pour-tous
+    acronyme: null
+    statut: provisoire
+    voir_aussi: [fonds-logement-social]
+    fr:
+      terme: Logement pour tous les Égyptiens
+      definition: >
+        Initiative présidentielle (سكن لكل المصريين) dont les appels successifs attribuent des
+        logements sociaux et moyens, sur la base de cahiers des charges fixant plafonds de revenu et
+        soutien en espèces.
+      synonymes: [سكن لكل المصريين]
+    en:
+      terme: Housing for All Egyptians
+      definition: >
+        Presidential initiative (سكن لكل المصريين) whose successive calls allocate social and
+        middle-income dwellings under booklets that set income ceilings and cash support.
+      synonymes: [Sakan Likol Al-Masriyyin]
+
+  - id: nosi
+    acronyme: NOSI
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 1"}
+    voir_aussi: [annuite-tresor]
+    fr:
+      terme: Organisme national d'assurance sociale
+      definition: >
+        Organisme public (الهيئة القومية للتأمين الاجتماعي) qui perçoit les cotisations, reçoit
+        l'annuité du Trésor et verse les pensions d'assurance sociale.
+      synonymes: [الهيئة القومية للتأمين الاجتماعي, l'Autorité]
+    en:
+      terme: National Organization for Social Insurance
+      definition: >
+        Public body (الهيئة القومية للتأمين الاجتماعي) that collects social insurance contributions,
+        receives the Treasury annuity and pays the pensions.
+      synonymes: [NOSI, the Authority]
+
+  - id: annuite-tresor
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 111"}
+    voir_aussi: [nosi]
+    fr:
+      terme: Annuité du Trésor à l'organisme d'assurance sociale
+      definition: >
+        Versement annuel (القسط السنوي المستحق للهيئة) que le Trésor doit à l'organisme : 160,5
+        milliards de livres la première année, majorés de 5,7 % par an pendant cinquante ans (loi
+        148/2019, art. 111).
+      synonymes: [القسط السنوي المستحق للهيئة]
+    en:
+      terme: Treasury annuity
+      definition: >
+        Annual payment (القسط السنوي المستحق للهيئة) that the Treasury owes the Organization: 160.5
+        billion EGP in the first year, increased by 5.7 % a year for fifty years (Law No. 148 of
+        2019, art. 111).
+      synonymes: [annuity under art. 111]
+
+  - id: hiecs
+    acronyme: HIECS
+    statut: provisoire
+    references: [capmas-poverty-announcement-2020]
+    voir_aussi: [ligne-pauvrete]
+    fr:
+      terme: Enquête sur le revenu, les dépenses et la consommation des ménages
+      definition: >
+        Enquête par sondage (بحث الدخل والإنفاق والاستهلاك) du CAPMAS dont sont tirés le taux officiel
+        de pauvreté et, dans les études, la répartition des prestations par décile de revenu.
+      synonymes: [بحث الدخل والإنفاق والاستهلاك]
+    en:
+      terme: Household Income, Expenditure and Consumption Survey
+      definition: >
+        Sample survey (بحث الدخل والإنفاق والاستهلاك) of CAPMAS from which the official poverty rate
+        and, in studies, the distribution of benefits by income decile are drawn.
+      synonymes: [HIECS]
+
+  - id: ligne-pauvrete
+    acronyme: null
+    statut: provisoire
+    references: [capmas-poverty-announcement-2020]
+    voir_aussi: [hiecs]
+    fr:
+      terme: Seuil de pauvreté national
+      definition: >
+        Seuil (خط الفقر) mesuré sur l'enquête auprès des ménages, en dessous duquel un ménage est
+        compté pauvre ; la part de la population en dessous est de 29,7 % en 2019/20.
+      synonymes: [خط الفقر]
+    en:
+      terme: National poverty line
+      definition: >
+        Threshold (خط الفقر) measured on the household survey, below which a household counts as
+        poor; the share of the population below it is 29.7 % in 2019/20.
+      synonymes: [poverty line]
