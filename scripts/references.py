@@ -592,9 +592,14 @@ for mois, num, url in [
                  "title": f"Monthly bulletin of the consumer price index, {num}",
                  "language": "ar" if mois == "2025-12" else "en",
                  "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[a, m]]},
-                 "note": "Table \"Urban Egypt (Fiscal years)\", fiscal-year indices and inflation rates (base 2018/19 = 100)"
+                 "note": "Tables \"Urban Egypt (Fiscal years)\" and \"Urban Egypt (Calendar years)\", indices and inflation rates (base 2018/19 = 100)"
                          + ("; annex 5 \"Inflation Rates Series\"." if mois == "2025-12" else "."),
                  "URL": url})
+REFS.append({"id": "capmas-ipc-2022", "type": "report",
+             "title": "Monthly bulletin of the consumer price index, 2022",
+             "language": "ar", "author": [{"literal": "CAPMAS"}], "issued": {"date-parts": [[2022]]},
+             "note": "Table \"Urban Egypt (Calendar years)\", annex 3/1, indices and inflation rates 2018-2022 (base 2018/19 = 100).",
+             "URL": "https://www.capmas.gov.eg:8080/api/Publication/SearchPublicationDetail?PublicationId=32&Year=2022"})
 for annee, tab in [(2012, "19-1"), (2021, "18-2"), (2024, "17-2")]:
     REFS.append({"id": f"capmas-annuaire-{annee}", "type": "report",
                  "title": f"الكتاب الإحصائي السنوي {annee} (statistical yearbook {annee})",
@@ -729,6 +734,13 @@ REFS.append({"id": "eta-recueil-2018", "type": "report",
                      "a footnote giving the amending text and the former wording. Compilation by the Authority, not "
                      "the Gazette. Internet Archive copy (21 September 2018).",
              "URL": "http://web.archive.org/web/20180921143955/http://www.incometax.gov.eg:80/inst/law91/law91-exts-v2.pdf"})
+
+# Références versées depuis les notes documentaires (blocs ```json, contrôlés par
+# ppg-references-merge-check) : un fichier par note dans scripts/references/.
+for _f in sorted((Path(__file__).resolve().parent / "references").glob("*.json")):
+    REFS += json.loads(_f.read_text(encoding="utf-8"))
+_ids = [r["id"] for r in REFS]
+assert len(_ids) == len(set(_ids)), sorted({i for i in _ids if _ids.count(i) > 1})
 
 SORTIE.write_text(json.dumps(REFS, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 print(len(REFS), "références →", SORTIE.relative_to(SORTIE.parent.parent))

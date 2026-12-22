@@ -1,0 +1,154 @@
+[
+ {
+  "id": "dostor-2024-05-30-decision-pain",
+  "type": "webpage",
+  "title": "قرار وزير التموين بشأن أسعار الخبز المدعم",
+  "author": [
+   {
+    "literal": "Al-Dostour"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     30
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Reproduction de presse de la décision ministérielle ; numéro et publication aux Waqai' non trouvés.",
+  "URL": "https://www.dostor.org/4723596"
+ },
+ {
+  "id": "dostor-2024-10-15-decision-157-pain",
+  "type": "webpage",
+  "title": "وزير التموين يصدر قرارا وزاريا لضبط تطبيق منظومة الخبز البلدي المدعم (décision 157/2024)",
+  "author": [
+   {
+    "literal": "Al-Dostour"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     15
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Résumé de presse.",
+  "URL": "https://www.dostor.org/4837877"
+ },
+ {
+  "id": "usda-gain-eg2024-0013",
+  "type": "report",
+  "title": "Egypt Increases Price for Subsidized Bread for First Time in 36 Years (GAIN EG2024-0013)",
+  "author": [
+   {
+    "literal": "USDA Foreign Agricultural Service, Cairo"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     13
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Source non nationale.",
+  "URL": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Egypt+Increases+Price+for+Subsidized+Bread+for+First+Time+in+36+Years_Cairo_Egypt_EG2024-0013.pdf"
+ },
+ {
+  "id": "amwal-alghad-2026-11-04-cash-pilot",
+  "type": "webpage",
+  "title": "مجلس الوزراء: تطبيق تجريبي للدعم النقدي بالبحيرة اعتبارًا من يناير المقبل",
+  "author": [
+   {
+    "literal": "Amwal Al-Ghad"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     4
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Déclaration du porte-parole du Conseil des ministres, rapportée par la presse.",
+  "URL": "https://amwalalghad.com/2026/11/04/"
+ },
+ {
+  "id": "aleqaria-2026-subsidy-budget",
+  "type": "webpage",
+  "title": "178 مليار جنيه للخبز والسلع.. التموين تكشف خريطة الدعم الجديدة",
+  "author": [
+   {
+    "literal": "Al-Eqaria"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Chiffres du ministre rapportés par la presse ; jour non lu.",
+  "URL": "https://www.aleqaria.com.eg/post/details/355263/"
+ },
+ {
+  "id": "cnn-arabic-2026-07-13-ration-cards",
+  "type": "webpage",
+  "title": "مصر: حذف 850 ألف مستفيد من بطاقات التموين وطلبات إحاطة بشأن الضوابط",
+  "author": [
+   {
+    "literal": "CNN Arabic"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     13
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Propos du porte-parole du ministère.",
+  "URL": "https://arabic.cnn.com/middle-east/article/2026/07/13/egypt-cairo-economy-government-sisi"
+ },
+ {
+  "id": "ifpri-2024-bread-price",
+  "type": "webpage",
+  "title": "Higher wheat prices push Egypt to increase price of subsidized bread for first time since 1989",
+  "author": [
+   {
+    "literal": "IFPRI Egypt SSP"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     9
+    ]
+   ]
+  },
+  "language": "en",
+  "note": "Extrait de recherche seulement (page non lue) ; non national.",
+  "URL": "https://egyptssp.ifpri.info/2024/09/09/higher-wheat-prices-push-egypt-to-increase-price-of-subsidized-bread-for-first-time-since-1989/"
+ }
+]

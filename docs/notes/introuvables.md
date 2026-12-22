@@ -41,8 +41,18 @@ de la nature de la copie), au registre `sources-mena` et ici.
   cotisations de l'Autorité (NOSI) : comptes non publiés ; seules pistes, la presse (masrawy.com
   6/10/2026 « 1250 مليار جنيه اشتراكات » ?, youm7 12/5/2024 budget de l'Autorité 639 Md, ahram
   gate n° 4703325 : compte final 2022/23 approuvé en Conseil des ministres) — non publiables.
+- **F1-age-65 — Pensions, âge légal** : décision du Premier ministre prise en application de
+  l'art. 41 de la loi 148/2019 (unification progressive à 65 ans à partir du 1/7/2040 ; calendrier
+  annuel 60 → 65). Pistes : nosi.gov.eg/NOSIlibrary, manshurat.org, JO 2020-2026 (fiche F1 de
+  `doc-prestations-148-2019.md`). Décisions de revalorisation 371/2020, 260/2021, 139/2022, 325/2025,
+  271/2026 : connues par la presse ou l'Autorité seulement (publiées avec mention).
 - **IR** : population couverte (contribuables salariés, part exonérée).
 - **Budget** : origine des « autres recettes » 2023/24 ; réalisé 2008/09-2014/15.
+- **Logement social** (`introuvable-egypte-iskan-bareme-dawm-naqdi`, 2026-12-22) : décisions du conseil du
+  Fonds fixant plafonds de revenu et دعم نقدي par tranche (2018-2026), dont 4/35/2026 ; shmff.gov.eg et
+  cabinet.gov.eg inaccessibles, rien sur Wayback ; presse seule. À rejouer : cahiers des charges de
+  cservices.shmff.gov.eg/shmff-reg/. Règlement d'exécution de 93/2018 (hors décisions 575 et 576/2021) :
+  non cherché dans la *Gazette* (détail : `doc-logement-social.md`).
 
 ## Sites et accès
 

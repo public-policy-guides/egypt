@@ -1,0 +1,260 @@
+[
+ {
+  "id": "egypt-loi-111-1980-timbre",
+  "type": "legislation",
+  "title": "قانون رقم 111 لسنة 1980 بإصدار قانون ضريبة الدمغة (نص معدل)",
+  "issued": {
+   "date-parts": [
+    [
+     1980
+    ]
+   ]
+  },
+  "note": "Reproduction manshurat.org ; JO d'origine non trouvé ; scan non lu",
+  "URL": "https://www.manshurat.org/node/11789"
+ },
+ {
+  "id": "egypt-loi-147-1984-developpement-ressources",
+  "type": "legislation",
+  "title": "قانون رقم 147 لسنة 1984 بفرض رسم تنمية الموارد المالية للدولة",
+  "issued": {
+   "date-parts": [
+    [
+     1984
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، تابع (أ) ؛ n° et date à relire sur le scan manshurat",
+  "URL": "https://manshurat.org/node/11817"
+ },
+ {
+  "id": "egypt-loi-3-2026-immeubles-batis",
+  "type": "legislation",
+  "title": "قانون رقم 3 لسنة 2026 بتعديل بعض أحكام قانون الضريبة على العقارات المبنية الصادر بالقانون رقم 196 لسنة 2008",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     2
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 14 تابع (أ) ; reproduction, PDF du JO non trouvé",
+  "URL": "https://mksegypt.org/ar/laws/24663"
+ },
+ {
+  "id": "egypt-loi-207-2020-douanes",
+  "type": "legislation",
+  "title": "قانون رقم 207 لسنة 2020 بإصدار قانون الجمارك",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     11,
+     11
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 45 مكرر (د) ; consolidation sur customs.gov.eg",
+  "URL": "https://customs.gov.eg/Legislations/Manshorat?categoryId=2"
+ },
+ {
+  "id": "andersen-loi-196-2008-property-tax-2025",
+  "type": "report",
+  "title": "Law No. 196 of 2008 on Real Estate Tax on Built Properties (English translation)",
+  "author": [
+   {
+    "literal": "Andersen Egypt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     9
+    ]
+   ]
+  },
+  "note": "Traduction consolidée, source secondaire",
+  "URL": "https://eg.andersen.com/wp-content/uploads/2025/09/Law-No.-196-of-2008.pdf"
+ },
+ {
+  "id": "adsero-real-estate-tax-2026",
+  "type": "webpage",
+  "title": "Egypt's 2026 Real Estate-Related Tax Reforms: What Property Owners Need to Know",
+  "author": [
+   {
+    "literal": "ADSERO"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     6
+    ]
+   ]
+  },
+  "note": "Cabinet d'avocats ; indice",
+  "URL": "https://adsero.me/egypts-2026-real-estate-related-tax-reforms-what-property-owners-need-to-know/"
+ },
+ {
+  "id": "dailynewsegypt-property-tax-2026-02",
+  "type": "article-newspaper",
+  "title": "Only 2 million of Egypt's 55 million properties liable for tax after amendments: RTA",
+  "container-title": "Daily News Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     15
+    ]
+   ]
+  },
+  "note": "Presse ; propos du chef de l'Autorité de l'impôt foncier",
+  "URL": "https://www.dailynewsegypt.com/2026/02/15/only-2-million-of-egypts-55-million-properties-liable-for-tax-after-amendments-rta/"
+ },
+ {
+  "id": "pwc-egypt-other-taxes",
+  "type": "webpage",
+  "title": "Egypt — Corporate — Other taxes (stamp tax)",
+  "author": [
+   {
+    "literal": "PwC"
+   }
+  ],
+  "container-title": "Worldwide Tax Summaries",
+  "note": "Cabinet ; indice (0,4 % sur crédits)",
+  "URL": "https://taxsummaries.pwc.com/egypt/corporate/other-taxes"
+ },
+ {
+  "id": "ahg-stamp-tax-law-2023",
+  "type": "webpage",
+  "title": "Amending the stamp tax law in Egypt 2023",
+  "author": [
+   {
+    "literal": "AHG Egypt"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "note": "Cabinet ; indice ; n° de la loi absent",
+  "URL": "https://www.a-h-g.net/en/the-stamp-tax-law-egypt/"
+ },
+ {
+  "id": "eg-loi-111-1980",
+  "type": "legislation",
+  "title": "قانون رقم 111 لسنة 1980 بإصدار قانون ضريبة الدمغة",
+  "container-title": "الجريدة الرسمية",
+  "issue": "22 مكرر (أ)",
+  "issued": {
+   "date-parts": [
+    [
+     1980,
+     5,
+     31
+    ]
+   ]
+  },
+  "page": "3-42",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-147-1984",
+  "type": "legislation",
+  "title": "قانون رقم 147 لسنة 1984 بفرض رسم تنمية الموارد المالية للدولة",
+  "container-title": "الجريدة الرسمية",
+  "issue": "40 تابع (أ)",
+  "issued": {
+   "date-parts": [
+    [
+     1984,
+     10,
+     4
+    ]
+   ]
+  },
+  "page": "10-14",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-3-2022",
+  "type": "legislation",
+  "title": "قانون رقم 3 لسنة 2022 بتعديل بعض أحكام قانون الضريبة على القيمة المضافة وقانون ضريبة الدمغة",
+  "container-title": "الجريدة الرسمية",
+  "issue": "3 مكرر (هـ)",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     1,
+     26
+    ]
+   ]
+  },
+  "page": "7-17",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-196-2008",
+  "type": "legislation",
+  "title": "قانون رقم 196 لسنة 2008 بإصدار قانون الضريبة على العقارات المبنية",
+  "container-title": "الجريدة الرسمية",
+  "issue": "25 مكرر (ج)",
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     6,
+     23
+    ]
+   ]
+  },
+  "page": "7-12",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-dl-117-2014",
+  "type": "legislation",
+  "title": "قرار بقانون رقم 117 لسنة 2014 بتعديل بعض أحكام قانون الضريبة على العقارات المبنية",
+  "container-title": "الجريدة الرسمية",
+  "issue": "33 مكرر (أ)",
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     8,
+     17
+    ]
+   ]
+  },
+  "page": "3-7",
+  "jurisdiction": "EG"
+ },
+ {
+  "id": "eg-loi-31-2023",
+  "type": "legislation",
+  "title": "قانون رقم 31 لسنة 2023 بتعديل بعض أحكام قانون ضريبة الدمغة والقانون 147 لسنة 1984 والقانون 24 لسنة 1999",
+  "container-title": "الجريدة الرسمية",
+  "issue": "24 (تابع)",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     15
+    ]
+   ]
+  },
+  "note": "à vérifier au JO",
+  "jurisdiction": "EG"
+ }
+]

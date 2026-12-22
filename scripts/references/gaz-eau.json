@@ -1,0 +1,146 @@
+[
+ {
+  "id": "pm-dec917-2024",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 917 لسنة 2024 بتحديد سعر بيع الغاز السائل البوتاجاز",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 12 (تابع)، 21 مارس 2024، ص. 2-3 ; en vigueur le 22/3/2024 ; fac-similé",
+  "URL": "https://manshurat.org/content/thdyd-sr-lgz-lsyl-lbwtjz-zyd-sr-stwnt-lgz-wtn-lgz-lsb"
+ },
+ {
+  "id": "pm-dec715-2026",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 715 لسنة 2026 بشأن تحديد سعر بيع الغاز السائل (البوتاجاز) ...",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية 10/3/2026 ; texte reproduit par Dostor ; 275/550 EGP",
+  "URL": "https://www.dostor.org/5451939"
+ },
+ {
+  "id": "pm-dec1012-2018",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 1012 لسنة 2018 بشأن تطبيق تعريفة مياه الشرب والصرف الصحي وقيمة مقابل استدامة الخدمة وهيكل فئات وأنشطة العملاء",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     5,
+     31
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 22 (تابع)، 31 مايو 2018, tableau 1 p. 3 ; fac-similé",
+  "URL": "https://manshurat.org/node/44211"
+ },
+ {
+  "id": "pm-dec1553-2019",
+  "type": "legislation",
+  "title": "قرار رئيس مجلس الوزراء رقم 1553 لسنة 2019 بتحديد سعر بيع السائل البوتاجاز",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     4
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية، العدد 27 (تابع), 4/7/2019 ; reproduction laweg.net",
+  "URL": "https://www.laweg.net/"
+ },
+ {
+  "id": "masrawy-eau-2018",
+  "type": "article-newspaper",
+  "title": "بزيادات تتعدى 100%.. رحلة أسعار مياه الشرب في 3 سنوات",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     2
+    ]
+   ]
+  },
+  "note": "Masrawy ; presse",
+  "URL": "https://www.masrawy.com/news/news_egypt/details/2018/6/2/1368905/"
+ },
+ {
+  "id": "masrawy-butane-2025",
+  "type": "article-newspaper",
+  "title": "من 5 جنيهات إلى 225 جنيها.. رحلة ارتفاع أسطوانة البوتاجاز منذ 2012",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     17
+    ]
+   ]
+  },
+  "note": "Masrawy ; presse",
+  "URL": "https://www.masrawy.com/news/news_economy/details/2025/10/17/2874010/"
+ },
+ {
+  "id": "elmuashir-gaz-menages-2025",
+  "type": "article-newspaper",
+  "title": "بعد الزيادة الجديدة.. أسعار شرائح الغاز الطبيعي للمنازل 2025",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     31
+    ]
+   ]
+  },
+  "note": "El-Mu'ashir ; presse ; 4/5/7 EGP",
+  "URL": "https://www.elmuashir.com/27631"
+ },
+ {
+  "id": "elaosboa-gaz-menages-2026",
+  "type": "article-newspaper",
+  "title": "بعد تحريك أسعار البنزين والسولار.. هل ارتفعت أسعار شرائح الغاز الطبيعي للمنازل؟",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     10
+    ]
+   ]
+  },
+  "note": "Al-Osboa ; presse ; 6/8/12 EGP ; butane 300/600",
+  "URL": "https://www.elaosboa.com/3049624/"
+ },
+ {
+  "id": "masrawy-gaz-menages-2019",
+  "type": "article-newspaper",
+  "title": "بزيادة تصل إلى 34%.. الحكومة ترفع أسعار الغاز الطبيعي للمنازل",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     5
+    ]
+   ]
+  },
+  "note": "Masrawy ; presse ; T1 2,35",
+  "URL": "https://www.masrawy.com/news/news_economy/details/2019/7/5/1595771/"
+ }
+]

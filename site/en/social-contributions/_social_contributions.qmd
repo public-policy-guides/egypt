@@ -1,5 +1,14 @@
 # Social contributions {#sec-social-contributions}
 
+```{python}
+#| echo: false
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path.cwd().parents[1]))  # site/ : series_eg.py
+from IPython.display import Markdown
+import series_eg as s
+```
+
 ::: {.callout-note appearance="simple"}
 ## Sources and dating
 
@@ -8,7 +17,9 @@ Social Insurance and Pensions Law No. 148 of 2019 [@loi148-2019] and its impleme
 No. 2 of 2018 [@loi2-2018]; health insurance of students and young children: Law No. 99 of 1992
 [@loi99-1992], Decree-law No. 86 of 2012 [@dl86-2012] and Law No. 3 of 2017 [@loi3-2017]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
 wage limits after 2020: annual notices of the National Organization for Social Insurance
-[@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Law No. 8 of 2024 [@loi8-2024] is read
+[@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Yearly increases of pensions: decisions
+of the President of the Republic, read in a reproduction, in notices of the Authority or in the
+press (@tbl-sc-increases). Law No. 8 of 2024 [@loi8-2024] is read
 in a retyped copy with the pagination of the *Gazette*; no image of the *Gazette* was found. Rates in % of the contribution wage; amounts in current
 Egyptian pounds (EGP) per month.
 :::
@@ -38,16 +49,20 @@ laws have rebuilt the system since 2018 (@tbl-sc-breaks).
   seven years, shared equally between employer and employee, up to 26 % (art. 19).
 - **The limits of the contribution wage rise by 15 % a year** from 1,000 and 7,000 EGP a month in
   2020, for seven years, then with inflation (regulations, art. 53).
-- **The Treasury pays the Authority a fixed annuity**, 160.5 billion EGP in the first year,
+- **The Treasury pays the Authority a fixed [annuity](#g-annuite-tresor)**, 160.5 billion EGP in the first year,
   increased by 5.7 % a year for fifty years (art. 111).
 
-<!-- TODO (donnees) : recettes de cotisations de l'Autorité (الهيئة القومية للتأمين الاجتماعي) et
-de l'assurance santé universelle — comptes hors du champ du volume (budget de l'État), à
-réunir. -->
+<!-- TODO (donnees) : recettes de cotisations de l'Autorité (الهيئة القومية للتأمين الاجتماعي) hors
+2019/20-2020/21 (voir @sec-sc-nosi-accounts) et de l'assurance santé universelle — comptes hors
+du champ du volume (budget de l'État), à réunir. -->
 
 The chapter sets out the contribution wage (@sec-sc-wage), the rates by risk (@sec-sc-rates),
 the financing by the Treasury (@sec-sc-treasury), the health insurance contributions
 (@sec-sc-uhi) and the former health insurance of students and young children (@sec-sc-students).
+The pensions paid by the [National Organization for Social Insurance](#g-nosi) and what is known of its
+accounts are set out in @sec-sc-nosi-accounts.
+The benefits that the social insurance contributions finance — pensions, their yearly increase,
+the shares of survivors and lump-sum payments — are set out in @sec-sc-benefits.
 
 ## The contribution wage {#sec-sc-wage}
 
@@ -59,29 +74,31 @@ Art. 53 of the regulations sets $w_{\min} = 1{,}000$ EGP and $w_{\max} = 7{,}000
 2020, raised by 15 % each 1 January for seven years, then according to inflation, and rounded to
 the hundred pounds. The Authority publishes the limits each year (@tbl-sc-limits).
 
-| 1 January | Floor (EGP per month) | Ceiling (EGP per month) |
-|:---------:|------:|-------:|
-| 2020 | 1,000 | 7,000 |
-| 2021 | 1,200 | 8,100 |
-| 2022 | 1,400 | 9,400 |
-| 2023 | 1,700 | 10,900 |
-| 2024 | 2,000 | 12,600 |
-| 2025 | 2,300 | 14,500 |
-| 2026 | 2,700 | 16,700 |
+A fixed 15 % a year is not an indexation on prices. Measured in pounds of 2025, the floor rises
+from about 2,350 EGP in 2020 to 2,740 EGP in 2022, then falls back to 2,280 EGP in 2024, when
+urban consumer prices rise by 33.9 % in 2023 and 28.3 % in 2024; the ceiling follows the same
+path, from 16,440 to 18,410, then 14,370 EGP [@capmas-ipc-2025-12, pp. 81 and 95].
 
-: Limits of the monthly contribution wage, 2020-2026 {#tbl-sc-limits}
+```{python}
+#| label: tbl-sc-limits
+#| tbl-cap: "Limits of the monthly contribution wage on 1 January, 2020-2026, in current EGP and in EGP of 2025"
+t = s.bornes_salaire()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('center',) + ('right',) * 4))
+```
 
 Source: 2020, regulations of Law No. 148 of 2019, art. 53 [@dec2437-2021]; 2021-2026, notices of
 the National Organization for Social Insurance [@nosi-bornes-2022; @nosi-bornes-2024;
 @nosi-bornes-2026]. Each year's limits equal those of the previous year raised by 15 % and
-rounded up to the hundred pounds.
+rounded up to the hundred pounds. Amounts in EGP of 2025: computed, current amount divided by the
+urban consumer price index of CAPMAS, calendar-year average, 2025 = 100 (indices published with
+base 2018/19 = 100) [@capmas-ipc-2019-12, p. 69; @capmas-ipc-2022, p. 70; @capmas-ipc-2025-12,
+p. 81], rounded to ten pounds; 2026 awaits the yearly average of 2026.
 
 For a wage of 20,000 EGP a month in 2026, the old-age contribution is levied on the ceiling:
 $C = 21\,\% \times 16{,}700 = 3{,}507$ EGP, of which 2,004 EGP by the employer (12 %) and
 1,503 EGP by the employee (9 %).
 
-<!-- TODO (redacteur) : bornes en monnaie constante (indice des prix calendaire à réunir) ;
-bornes de 2021-2026 à lire dans un texte publié (arrêté ou JO), les communiqués étant de la
+<!-- TODO (redacteur) : bornes de 2021-2026 à lire dans un texte publié (arrêté ou JO), les communiqués étant de la
 doctrine administrative. -->
 
 ## The rates by risk {#sec-sc-rates}
@@ -161,17 +178,504 @@ introduced the twenty-year review has not been identified. The contributions are
 <!-- TODO (juriste) : texte qui a remplacé « بعد ثلاثين عاماً » (2019) par « كل عشرين عاماً »
 (art. 112), avant la loi 8/2024. -->
 
-The budget does not pay this annuity in a single line. According to the financial statement for
-2026/27, the Treasury bears 254,232 million EGP under art. 111 in the draft budget: 169,211 million
-in appropriations of Chapter 4, under "contributions to pension funds" (مساهمات فى صناديق
-المعاشات), and the remainder by an issue of bonds at the market rate [@bayan2026]. These are
-budget estimates. In the actual accounts, the Chapter 4 line amounts to 55 billion EGP in
+The budget does not pay this annuity in a single line. Each year, the
+[financial statement](#g-expose-financier) (البيان المالي) attached to the draft budget states the
+amount due to the Authority under art. 111 and how the Treasury meets it. One part is entered among
+the appropriations of [Chapter 4](#g-chapitre-4), "subsidies, grants and social benefits", under
+"contributions to pension funds" (مساهمات فى صناديق المعاشات); the other is settled by an issue of
+bonds at the prevailing market rate, entered among the appropriations of Chapter 8, "repayment of
+loans" (سداد القروض). The Ministry of Finance presents the sum as the instalment due to the
+Authority "in return for the cancellation of all amounts owed by the Treasury to the Authority
+before the date on which the law came into force" (مقابل إسقاط كافة المبالغ على الخزانة العامة
+لصالح الهيئة قبل تاريخ العمل بأحكام القانون), and, from 2022/23 to 2024/25, as representing "all
+the obligations due from the Treasury" [@mof-financial-statement-2022-23, p. 104;
+@mof-financial-statement-2023-24, p. 112; @mof-financial-statement-2024-25, p. 114].
+
+From 2022/23 to 2024/25, the financial statement gives both parts: in each of these three years,
+one third of the annuity is settled in bonds and two thirds in Chapter 4 appropriations
+(@tbl-sc-annuity). For 2025/26 and 2026/27, it gives the total and the Chapter 4 part, and states
+only that the remainder is paid by an issue of bonds [@bayan2025, p. 103; @bayan2026, p. 135]; the
+bond part shown for these two years is computed as the difference. The amounts entered grow by
+about 6 % a year up to 2025/26, close to the yearly increase of 5.7 % set by art. 111; the amount
+entered for 2026/27, 254,232 million EGP, is 12.0 % above that of 2025/26, and the financial
+statement does not set out the reason for the difference.
+
+```{python}
+#| label: tbl-sc-annuity
+#| tbl-cap: "Treasury annuity to the National Organization for Social Insurance under art. 111 of Law No. 148 of 2019, by mode of payment, draft budgets 2022/23-2026/27 (million current EGP)"
+t = s.nosi_annuite()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('left',) + ('right',) * 6 + ('left',)))
+```
+
+*Reading note*: amounts of the draft budget, stated in the section "social benefits (contribution
+of the Treasury to pension funds)" of each year's financial statement; they are estimates, not
+actual payments. "Computed": total less the Chapter 4 part, the financial statement giving no
+amount for the bonds. Share of bonds = bonds ÷ annuity. The annuity is also shown as a share of the
+actual expenditure of the State and of GDP at market prices of the same fiscal year (computed); these
+ratios compare a budgeted amount with actual totals, and are not given for years without actual
+accounts.
+
+For the first two years of the law, the split is known only at second hand. A World Bank study,
+compiled from the Authority's annual report for 2020/21, gives an annuity of 160.5 billion EGP in
+2019/20, of which 70.1 billion was paid in Treasury bonds issued at the market rate and 90.4
+billion in cash, and of 170.0 billion in 2020/21, of which 70.8 billion in bonds and 99.2 billion
+in cash — values as reported by a World Bank study citing the Authority's annual report
+[@worldbank-egypt-per-human-development-2022, para. 174 and table 3.3].
+
+<!-- TODO (donnees) : décomposition de l'annuité 2021/22 (البيان المالي 2021/22 : ligne ch. 4
+« مساهمات في صناديق المعاشات » = 130 000 M EGP, partie en obligations non lue). -->
+
+These are budget estimates. In the actual accounts, the Chapter 4 line amounts to 55 billion EGP in
 2019/20, 99 billion in 2020/21, 120 billion in 2021/22, 127 billion in 2022/23, 135 billion in
 2023/24 and 143 billion in 2024/25 ([Subsidies, grants and social benefits](../subsidies/_subsidies.html#sec-subventions)); the part of the annuity paid in bonds is
 not published for these years.
 
 <!-- TODO (donnees) : part de l'annuité de l'art. 111 réglée en obligations, par exercice
 (réalisé) ; recettes de cotisations de l'Autorité (comptes de la NOSI, hors budget de l'État). -->
+
+## The benefits of Law No. 148 of 2019 {#sec-sc-benefits}
+
+The contributions of @sec-sc-rates buy rights. Law No. 148 of 2019 grants the insured person a
+pension in old age, on total disability or on early exit from work, and grants the family a
+pension on death; it adds lump-sum payments, the balance of the gratuity account and, for higher
+wages, a supplementary pension. Since [1 January 2020](#r-sc-ben-2020), one formula settles all
+these pensions for every category of insured person: employees, employers and the self-employed,
+Egyptians working abroad and irregular workers (art. 2). The law also provides cash benefits for
+work injury, sickness and maternity and unemployment, financed by the contributions of
+@tbl-sc-rates (art. 45-62, 70-84 and 85-93) [@loi148-2019]. This section sets out who is entitled
+to a pension and when, how the pension is computed between a floor and a ceiling, how it is
+increased each year, how it is shared among survivors, and the other cash benefits paid on
+retirement and death. The articles are read in the *Official Gazette* No. 33 bis (a) of
+19 August 2019; the yearly increases are read in decisions of the President of the Republic, some
+of them only in a reproduction or in the press, as stated under @tbl-sc-increases.
+
+<!-- TODO (juriste) : relire sur le fac-similé du JO les articles des prestations en espèces
+d'accident du travail (45-62), de maladie et de maternité (70-84) et de chômage (85-93), lus
+seulement en traduction non officielle, avant d'en publier les taux, durées et conditions. -->
+
+The law replaces four laws — Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980
+(@tbl-sc-breaks) — each of which had its own pension rules for its own group of insured persons.
+It does not start the careers of 2020 from zero: periods of contribution before 1 January 2020
+are settled with the same age coefficient as later periods, on the [settlement wage](#g-salaire-liquidation) defined for
+those earlier periods by art. 156, and within the same ceiling of 80 % (art. 24, para. 2)
+[@loi148-2019, *Gazette* p. 26].
+
+<!-- TODO (juriste) : art. 156 (salaire de liquidation des périodes antérieures à 2020 : salaire
+de base et salaire variable, revalorisés de l'inflation) lu seulement en traduction non
+officielle ; relire sur le fac-similé avant d'en publier la règle. Règles de pension des lois
+79/1975, 108/1976, 50/1978 et 112/1980 (âge, durée, taux d'annuité, minimum) à documenter pour
+l'antécédent. -->
+
+### Entitlement to an old-age pension
+
+The law defines the [*statutory old age*](#g-age-vieillesse) (سن الشيخوخة) by category of insured person: 60 for
+employees (first category of art. 2) and for Egyptians working abroad (third category), 65 for
+employers, the self-employed and members of the liberal professions (second category) and for
+irregular workers (fourth category) (art. 1) [@loi148-2019, *Gazette* p. 6]. These ages are not
+meant to last. Art. 41 provides that a decision of the Prime Minister, on the proposal of the
+minister in charge of social insurance, shall unify the statutory age at 65 "gradually" from
+[1 July 2040](#r-sc-ben-2040) [@loi148-2019, art. 41, *Gazette* p. 37]. The law itself sets no
+year-by-year timetable for the move from 60 to 65; the timetable is left to that decision, which
+is not identified here.
+<!-- RECHERCHE F1-age-65 : décision du Premier ministre prise en application de l'art. 41 de la loi 148/2019 (calendrier 60 → 65 ans) (voir docs/notes/introuvables.md) -->
+
+<!-- TODO (juriste) : calendrier annuel du relèvement de 60 à 65 ans (décision du Premier
+ministre, art. 41) ; ne publier aucun calendrier sans ce texte. Âge abaissé pour les métiers
+pénibles (art. 21, fin, JO p. 25) et exceptions à la condition de 3 ou 6 mois (fonctionnaires,
+accord collectif, accident du travail) : relire sur le fac-similé. -->
+
+Reaching that age is not enough. To draw a pension at the statutory age, the insured person must
+have at least 120 months of effective contribution, a threshold raised to 180 months five years
+after the law came into force, that is from [1 January 2025](#r-sc-ben-2025) (art. 21, point 1).
+The same thresholds apply when an insured person who left work more than a year earlier becomes
+totally disabled or dies (art. 21, point 5) [@loi148-2019, *Gazette* p. 23]. An insured person
+who dies or becomes totally disabled while in work, or within a year of leaving it, is entitled
+to a pension after three consecutive months of contribution, or six months that are not
+consecutive, save for exceptions listed by the law (art. 21, points 2 to 4) [@loi148-2019,
+*Gazette* p. 24].
+
+The law also opens an *early exit* before the statutory age (art. 21, point 6). The insured person
+must stop working and meet four conditions together: (a) the rights acquired give a pension of at
+least 50 % of the last settlement wage, and at least the [minimum pension](#g-pension-minimale) of art. 24; (b) the
+effective period of contribution is at least 240 months, raised to 300 months after five years;
+(c) the insured person applies for it; (d) the insured person is no longer subject to old-age
+insurance [@loi148-2019, *Gazette* p. 24]. The pension is due from the first day of the month of
+the event that opens the right; on early exit, from the month of the application (art. 25)
+[@loi148-2019, *Gazette* p. 27].
+
+An insured person who leaves insurance without a right to a pension receives a single
+[*lump-sum compensation*](#g-indemnite-forfaitaire) (تعويض الدفعة الواحدة) of 15 % of the annual settlement wage (the
+monthly settlement wage times twelve) for each year of contribution (art. 26) [@loi148-2019,
+*Gazette* p. 27].
+
+<!-- TODO (juriste) : cas ouvrant la prime unique de l'art. 26 (départ définitif d'un étranger,
+émigration, détention, invalidité, décès, âge atteint…) et majoration au taux des bons du Trésor :
+lus seulement en traduction non officielle ; relire sur le fac-similé. -->
+
+### Computing the pension
+
+The pension rests on the *settlement wage* (أجر التسوية), the monthly wage or income on which the
+pension is settled, defined by art. 22 for periods from 2020. For each year of contribution from
+1 January 2020, the law settles the pension "at the rate of one part of the coefficient
+corresponding to the age of the insured person" set by table No. 5 annexed to the law, up to 80 %
+of the settlement wage or income (art. 24, para. 1) [@loi148-2019, *Gazette* p. 26]. The
+coefficient depends on two ages: the age at which the pension falls due and the statutory age of
+the insured person (@tbl-sc-coefficient). When the two coincide, it is 45.0 for a statutory
+age of 60 as for one of 65; it is higher when the pension falls due earlier.
+
+| Age at which the pension falls due | Coefficient, statutory age 60 | Coefficient, statutory age 65 |
+|:------------------|------:|------:|
+| 50 or less | 81.8 | 150.0 |
+| 55 | 60.0 | … |
+| 58 | 50.0 | … |
+| 59 | 47.4 | … |
+| 60 | 45.0 | 60.0 |
+| 65 | – | 45.0 |
+
+: Coefficient for computing the pension by age, extract of table No. 5 of Law No. 148 of 2019 {#tbl-sc-coefficient}
+
+Source: Law No. 148 of 2019, table No. 5 (معامل حساب المعاش) [@loi148-2019, *Gazette* p. 152].
+The table crosses every age from 50 or less to 65 with every statutory age from 60 to 65; "…"
+marks a value of the table not given in this extract, "–" a case that does not arise. Age is
+counted in whole years, fractions being dropped (note 1 of the table). A pension due on
+disability or death is settled as if the insured person had reached the statutory age (note 2).
+
+<!-- TODO (juriste) : arithmétique de « جزء واحد من المعامل » : le règlement (art. 6-7,
+traduction non officielle) écrit pension = salaire de liquidation × durée ÷ coefficient, soit
+1/45 par an à l'âge légal ; à relire sur l'arabe du règlement 2437/2021 avant de publier un taux
+d'annuité ou une formule en symboles. Art. 22 (définition du salaire de liquidation : moyenne des
+salaires cotisés depuis 2020 revalorisée de l'inflation) : relire sur le fac-similé. Valeurs
+manquantes du tableau 5 (âges 51-64 × âges légaux 61-65) à reporter. -->
+
+The law bounds the result on both sides. All the pensions of one person together may not exceed
+80 % of the highest settlement wage, nor 80 % of the maximum contribution wage on the date of
+entitlement (art. 24, para. 3 and 5) [@loi148-2019, *Gazette* pp. 26-27]. Below, a pension due on
+death or total disability in work (cases 2 to 4 of art. 21) that falls short of 65 % of the
+highest settlement wage is raised to 65 % (art. 24, para. 4). Every pension due under points 1
+to 5 of art. 21 is at least the *minimum pension* (الحد الأدنى للمعاش), 65 % of the minimum
+contribution wage on the date of entitlement (art. 24, last paragraph) [@loi148-2019, *Gazette*
+p. 27]. Both bounds therefore move with the limits of the contribution wage (@sec-sc-wage), which
+rise by 15 % a year from 2020 to 2026 (@tbl-sc-pension-bounds).
+
+```{python}
+#| label: tbl-sc-pension-bounds
+#| tbl-cap: "Minimum and maximum old-age pension at the date of entitlement, 2020-2026, in current EGP and in EGP of 2025"
+t = s.bornes_pension()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('center',) + ('right',) * 4))
+```
+
+Source: Law No. 148 of 2019, art. 24 [@loi148-2019]; limits of the contribution wage of
+@tbl-sc-limits [@dec2437-2021; @nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Minimum
+pension: 65 % of the floor of the contribution wage; maximum pension: 80 % of its ceiling, both
+on 1 January of the year; amounts computed, not observed; EGP of 2025 as in @tbl-sc-limits. A
+pension already in payment moves afterwards with the yearly increases (@tbl-sc-increases).
+
+<!-- TODO (redacteur) : série du nombre de pensionnés et de la pension moyenne (rapports de l'Autorité) à construire. -->
+
+### The yearly increase of pensions
+
+A pension settled once would lose its value with prices. Art. 35 provides that the pensions due on
+30 June are increased from 1 July of each year "at the rate of inflation, at most 15 %": the
+rate follows inflation and 15 % is a ceiling, not a fixed rate. The increase of a pension may not
+exceed the same proportion of the maximum monthly contribution wage on 30 June. It is added to the
+base of later increases; the fund bears it for the part of the pension it owes, the Treasury for
+the rest; after the increase, no pension falls below the minimum of art. 24. Pensions for partial
+disability that did not end the employment are excluded [@loi148-2019, art. 35, *Gazette*
+pp. 34-35]. The same article adds a *disability allowance* (إعانة العجز) of 20 % of the pension,
+increases included, for a pensioner totally and permanently disabled, or a child unable to earn a
+living, whom the health authority finds in need of permanent help [@loi148-2019, *Gazette*
+p. 35].
+
+<!-- TODO (juriste) : autorité qui fixe la hausse de l'art. 35 (le texte arabe lu évoque une
+décision prise sur rapports d'un comité d'experts ; la traduction non officielle dit « décret
+présidentiel » ; les hausses 2020-2026 sont des décisions du Président de la République) : relire
+l'alinéa sur le fac-similé. -->
+
+Each year since 2020, a decision of the President of the Republic sets the increase
+(@tbl-sc-increases). It applies to pensions under Law No. 148 of 2019 and to the exceptional
+pensions of Law No. 71 of 1964; it is computed on the pension and the increases already added to
+it, excluding the disability allowance. The decisions of 2022, 2023 and 2024 also set a minimum
+increase in pounds. In 2023 and 2024, the increase is 15 % or the amount that brings the pension, allowances
+and increases up to the minimum pension of art. 24, whichever is greater, but not less than
+170 EGP (2023) or 195 EGP (2024), and not more than 15 % of the maximum monthly contribution wage
+[@president-decision-187-2023, art. 1; @president-decision-183-2024, art. 1].
+
+**Between [July 2020](#r-sc-inc-2020) and [July 2026](#r-sc-inc-2026)**, the increase is 14 % in
+2020 and 13 % in 2021 and 2022, then 15 %, the ceiling of art. 35, in each year from 2023 to
+2026. The date does not always follow the 1 July of art. 35. The increase of 2022 runs from
+[1 April 2022](#r-sc-inc-2022), that of 2023 from [1 April 2023](#r-sc-inc-2023) and that of 2024
+from [1 March 2024](#r-sc-inc-2024); the increases of
+[2025](#r-sc-inc-2025) and 2026 return to 1 July. The decision of 2023, signed on 9 May 2023 and
+thus after the date from which it applies, refers to Law No. 166 of 2022, which grants pensioners
+an exceptional grant, and to Law No. 18 of 2023, which increases civil and military pensions and
+amends some provisions of Law No. 148 of 2019 [@president-decision-187-2023]. The decision of 2024,
+signed on 25 May 2024, refers to Law No. 9 of 2024 [@president-decision-183-2024]. According to
+the Authority, the increase of 2026 reaches 11.5 million pensioners and beneficiaries and costs
+about 70 billion EGP a year [@nosi-pension-increase-2026].
+
+<!-- TODO (juriste) : dispositions de la loi 18/2023 modifiant la loi 148/2019 (articles
+modifiés) et objet de la loi 9/2024 visée par la décision 183/2024 : à lire au JO. -->
+<!-- TODO (donnees) : coût de la hausse de 2026 (70 Md EGP) en part des dépenses de l'État et du
+PIB ; coût des hausses antérieures. -->
+
+| Year | Rate | From | Decision of the President | Minimum increase<br>(EGP per month) | Maximum increase<br>(EGP per month) |
+|:----:|-----:|:-----|:--------------------------|------:|------:|
+| 2020 | 14 % | [1 July 2020]{.insecable} | No. 371 of 2020 | … | … |
+| 2021 | 13 % | [1 July 2021]{.insecable} | No. 260 of 2021 | … | … |
+| 2022 | 13 % | [1 April 2022]{.insecable} | No. 139 of 2022 | 120 | 1,222 |
+| 2023 | 15 % | [1 April 2023]{.insecable} | No. 187 of 2023, [9 May 2023]{.insecable} | 170 | 1,635 |
+| 2024 | 15 % | [1 March 2024]{.insecable} | No. 183 of 2024, [25 May 2024]{.insecable} | 195 | 1,890 |
+| 2025 | 15 % | [1 July 2025]{.insecable} | No. 325 of 2025 | … | … |
+| 2026 | 15 % | [1 July 2026]{.insecable} | No. 271 of 2026 | … | 2,505 |
+
+: Yearly increases of pensions under Law No. 148 of 2019, 2020-2026 {#tbl-sc-increases}
+
+Source and reading of each line: 2020, 2021 and 2025, rate, date and number of the decision
+reported in the press (2025: decision published in the *Gazette* No. 25 bis (d) of 24 June 2025,
+according to the press); 2022, rate, date and bounds of the increase from a notice of the
+Authority of 21 March 2022 [@nosi-pension-increase-2022], number of the decision from the press;
+2023 and 2024, decisions read in a retyped reproduction of their full text, not in the *Gazette*
+[@president-decision-187-2023; @president-decision-183-2024]; 2026, rate and maximum increase from
+a notice of the Authority of 25 June 2026 [@nosi-pension-increase-2026], number of the decision
+from the press. Maximum increase: 2022 and 2026 as published by the Authority; 2023 and 2024
+computed as 15 % of the maximum monthly contribution wage on the day before the increase (10,900 and
+12,600 EGP, @tbl-sc-limits). The maximum increases of 2022 and 2026 equal
+the rate of the year times the maximum contribution wage of that year (13 % of 9,400 EGP; 15 % of
+16,700 EGP). "…" marks an amount not available.
+
+<!-- TODO (bibliographe) : références des décisions 371/2020, 260/2021, 139/2022, 325/2025 et
+271/2026 (JO) et des articles de presse qui les rapportent ; aucune clé n'existe encore. -->
+<!-- TODO (juriste) : lire au JO les décisions 371/2020, 260/2021, 139/2022, 325/2025, 271/2026
+(planchers et plafonds de la hausse) et confronter 187/2023 et 183/2024 au fac-similé. -->
+
+### Survivors' pensions
+
+When an insured person or a pensioner dies, the pension passes to the survivors, settled as if
+the insured person had reached the statutory age (@tbl-sc-coefficient, note 2) and within the
+same minimum and ceiling (art. 24). Art. 98 shares it among them following table No. 7 annexed to
+the law: the share of each group depends on which other groups survive (@tbl-sc-survivors)
+[@loi148-2019, *Gazette* p. 60].
+
+| Case | Survivors | Widow or widower | Children | Parents | Brothers and sisters |
+|:-:|:--|:-:|:-:|:-:|:-:|
+| 1 | Spouse and one child or more | 1/2 | 1/2 | – | – |
+| 2 | Spouse and parents | 2/3 | – | 1/3 | – |
+| 3 | Spouse and brothers or sisters | 3/4 | – | – | 1/4 |
+| 4 | Spouse alone | 3/4 | – | – | – |
+| 5 | Spouse, children and parents | 1/3 | 1/2 | 1/6 | – |
+| 6 | One child | – | 2/3 | – | – |
+| 7 | Several children | – | whole pension | – | – |
+| 8 | One child and parents | – | 2/3 | 1/3 | – |
+| 9 | Several children and parents | – | 5/6 | 1/6 | – |
+| 10 | Parents alone | – | – | 1/2 | – |
+| 11 | Brothers and sisters alone | – | – | – | 1/2 |
+| 12 | Parents and brothers and sisters | – | – | 1/2 | 1/4 |
+
+: Shares of the pension among survivors, Law No. 148 of 2019, table No. 7 {#tbl-sc-survivors}
+
+Source: Law No. 148 of 2019, art. 98 and table No. 7 [@loi148-2019, *Gazette* p. 154], read on
+the image of the *Gazette*. Shares of the pension of the deceased; a share given to a group
+(children, parents, brothers and sisters) is divided equally among its members.
+
+The law defines who counts as a survivor. A daughter is entitled while she is unmarried. A son is
+entitled until 21, or beyond if he is unable to earn a living; a student until 26, at a level up
+to the first university degree and without work; a son holding a final diploma and without work
+until 26 (university degree) or 24 (other diplomas) (art. 100). Brothers and sisters must prove
+that the deceased supported them (art. 101) [@loi148-2019, *Gazette* p. 61]. A survivor entitled
+to several pensions receives one, in an order of priority set by art. 102; the pension is
+suspended while the survivor works for a net income at least equal to it, or practises a
+regulated profession for more than five years (art. 103) [@loi148-2019, *Gazette* pp. 61-62].
+
+<!-- TODO (juriste) : conditions du conjoint survivant (art. 99 : mariage officiel ou jugement),
+exceptions et cumul jusqu'au minimum (art. 104), art. 105-107 : lus seulement en traduction non
+officielle ; relire sur le fac-similé. Vérifier sur l'image la règle du reliquat non réparti
+(art. 98). -->
+
+### Lump-sum benefits on death, the gratuity and the supplementary pension
+
+On death, the law adds payments to the pension. *Funeral expenses* (نفقات الجنازة) equal three
+months of pension; they are paid within three days to the widow or widower, failing whom to the
+eldest child, failing whom to whoever proves to have paid them (art. 32). A *death grant* equal to
+the wage or pension of the month of death and of the two following months is paid by the employer
+or the paying fund (art. 33) [@loi148-2019, *Gazette* p. 33]. When an insured person goes missing,
+the family receives from the month of disappearance an allowance equal to the pension that would
+be due on death; after four years, the date of disappearance counts as the end of service
+(art. 34) [@loi148-2019, *Gazette* p. 34]. On death or total disability, an additional
+compensation of a percentage of the annual wage, decreasing with age (art. 31 and table No. 6), is
+raised by 50 % when the event is a work injury and doubled when the deceased leaves no survivor
+[@loi148-2019, *Gazette* pp. 32-33].
+
+<!-- TODO (juriste) : barème de l'indemnité complémentaire de l'art. 31 (tableau 6 : pourcentages
+selon l'âge) lu seulement en traduction non officielle ; relire sur le fac-similé avant de le
+publier. -->
+
+The *end-of-service gratuity* (نظام المكافأة) covers employees: the contributions of 1 % of the
+employee and 1 % of the employer (@tbl-sc-rates) go to a personal account, credited with its
+return, whose balance is paid when a pension falls due or a lump-sum compensation is paid
+(art. 36-37) [@loi148-2019, *Gazette* pp. 35-36]. The
+[*supplementary pension*](#g-pension-complementaire), open to wages above the maximum contribution
+wage (@sec-sc-rates), is also built on a personal account: the part of the wage above the
+maximum, counted up to the maximum itself, is credited with the contributions; on entitlement,
+the balance is divided by a life annuity factor, revised every five years, to give the pension
+(art. 38-40) [@loi148-2019, *Gazette* pp. 36-37].
+
+<!-- TODO (juriste) : gratification des périodes antérieures à 2020 (art. 157 : un mois de salaire
+par année) et majoration de l'art. 163 (pension relevée de la différence entre 450 EGP et 33 % de
+la pension, plancher 900 EGP) : lus seulement en traduction non officielle ; relire sur le
+fac-similé. Facteur de rente viagère de l'art. 40 (valeurs) à trouver. -->
+
+::: {.chronologie-repliable titre="Benefits of Law No. 148 of 2019: entitlement rules and yearly increases of pensions, 2020-2040"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| 1 January 2020 []{#r-sc-ben-2020} | break | Law No. 148 of 2019, art. 21-41 and 98-103, tables 5 and 7 [@loi148-2019] | Pension rules of Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980 → one formula: age coefficient for each year, ceiling 80 %, minimum 65 % of the minimum contribution wage; 120 months for an old-age pension |
+| 1 July 2020 []{#r-sc-inc-2020} | adjustment | Decision of the President No. 371 of 2020 (press) | Pensions +14 % |
+| 1 July 2021 []{#r-sc-inc-2021} | adjustment | Decision of the President No. 260 of 2021 (press) | Pensions +13 % |
+| 1 April 2022 []{#r-sc-inc-2022} | adjustment | Decision of the President No. 139 of 2022 [@nosi-pension-increase-2022] | Pensions +13 %, increase between 120 and 1,222 EGP |
+| 1 April 2023 []{#r-sc-inc-2023} | adjustment | Decision of the President No. 187 of 2023, art. 1 [@president-decision-187-2023] | Pensions +15 %, increase at least 170 EGP |
+| 1 March 2024 []{#r-sc-inc-2024} | adjustment | Decision of the President No. 183 of 2024, art. 1 [@president-decision-183-2024] | Pensions +15 %, increase at least 195 EGP |
+| 1 January 2025 []{#r-sc-ben-2025} | step | Law No. 148 of 2019, art. 21, points 1, 5 and 6 [@loi148-2019] | Old-age pension: 120 → 180 months of contribution; early exit: 240 → 300 months |
+| 1 July 2025 []{#r-sc-inc-2025} | adjustment | Decision of the President No. 325 of 2025 (press) | Pensions +15 % |
+| 1 July 2026 []{#r-sc-inc-2026} | adjustment | Decision of the President No. 271 of 2026 [@nosi-pension-increase-2026] | Pensions +15 %, increase at most 2,505 EGP |
+| 1 July 2040 []{#r-sc-ben-2040} | step | Law No. 148 of 2019, art. 41 [@loi148-2019] | Statutory age of 60 → unified at 65, gradually, by decision of the Prime Minister |
+
+: Benefits of Law No. 148 of 2019, texts date by date, 2020-2040 {#tbl-sc-benefits-registre}
+
+:::
+
+## Pensions paid and the accounts of the Authority {#sec-sc-nosi-accounts}
+
+The National Organization for Social Insurance (الهيئة القومية للتأمين الاجتماعي) collects the
+contributions of @sec-sc-rates, receives the Treasury annuity of @sec-sc-treasury and pays the
+pensions of @sec-sc-benefits. Two kinds of figures describe its activity. The statistical office,
+CAPMAS, publishes each year the value of the pensions it pays and the number of pension files; the
+accounts of the Authority — contributions collected, investment income, reserves — are known only
+for 2019/20 and 2020/21, through a World Bank study. This section sets out the first, then the
+second.
+
+### Pensions paid, 2019/20-2023/24 (CAPMAS)
+
+The annual bulletin of social services statistics of CAPMAS gives, in its summary table, the value
+of the pensions paid by the Authority to pensioners of the public and business sector and of the
+private sector, and the number of pension files, living pensioners and heirs together. From
+2019/20 to 2023/24, the pensions paid rise from 100,790 million EGP to 212,205 million, while the
+number of files rises from 5.02 million to 5.26 million (@tbl-sc-nosi-pensions). Heirs' pensions
+account for about half of the value in each year, between 48.6 % and 52.5 %
+[@capmas-social-services-bulletin-2022, p. 20; @capmas-social-services-bulletin-2024, p. 20].
+
+```{python}
+#| label: tbl-sc-nosi-pensions
+#| tbl-cap: "Pensions paid by the National Organization for Social Insurance to pensioners of the public and business sector and of the private sector, 2019/20-2023/24 (million current EGP and number)"
+t = s.nosi_pensions()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('left',) + ('right',) * 6))
+```
+
+*Source*: CAPMAS, annual bulletin of social services statistics, summary table: 2022 edition for
+2019/20-2021/22 [@capmas-social-services-bulletin-2022, p. 20], 2024 edition for 2022/23-2023/24
+[@capmas-social-services-bulletin-2024, p. 20]. *Reading note*: the bulletin labels its columns by
+calendar year (2020 to 2024); each column is read as the fiscal year ending in June of that year.
+The count of files covers living pensioners and heirs; that of heirs counts persons, several of
+whom may share one file, so the two counts are not added or compared. For years up to 2019, the
+bulletin counts the beneficiaries of the month of June only, and its values are those of one
+month; they are not comparable with the annual values and are not shown. The last two columns
+relate the pensions paid to the actual expenditure of the State and to GDP at market prices of the
+same fiscal year (computed); the pensions are paid by the Authority, not from the State budget.
+
+The value of pensions paid doubles between 2019/20 and 2023/24 (×2.1), while the number of files
+rises by 4.7 %. Over the same years, the yearly increases of pensions range from 13 % to 15 %
+([1 July 2020](#r-sc-inc-2020), [1 July 2021](#r-sc-inc-2021), [1 April 2022](#r-sc-inc-2022),
+[1 April 2023](#r-sc-inc-2023), [1 March 2024](#r-sc-inc-2024); @tbl-sc-increases). The rise of
+2023/24, +33.9 % over 2022/23, is larger than any one of these increases; the summary table does
+not break it down.
+
+<!-- TODO (donnees) : expliquer la hausse de +33,9 % des pensions NOSI en 2023/24 (tableaux
+détaillés du bulletin CAPMAS 2024, ou source de l'Autorité) ; pensions 2024/25 : ni bulletin 2025, ni annuaire 2025 (s'arrête à 2022/23), ni « Misr fi
+arqam » 2026 (s'arrête à 2023/24, valeur marquée « * ») — attendre l'annuaire 2026 ou une source NOSI ;
+assurés cotisants (tableau « عدد المؤمن عليهم », à lire sur image). -->
+
+The same summary table shows, on a separate line, the pensions of former government employees,
+living pensioners and heirs, with a wider scope: pensions, grants, gratuities, lump-sum
+compensation and other insurance benefits. Their value rises from 116,080 million EGP in 2019/20 to
+123,268 million in 2020/21, 151,051 million in 2021/22, 175,431 million in 2022/23 and 219,704
+million in 2023/24, for 4.67 million beneficiaries in 2023/24
+[@capmas-social-services-bulletin-2022, p. 20; @capmas-social-services-bulletin-2024, p. 20].
+
+### Accounts of the Authority, 2019/20-2020/21 (World Bank study)
+
+The annual report and the final account of the Authority are not published online. Its accounts
+are therefore known for 2019/20 and 2020/21 only, as reported by a World Bank study citing the Authority's annual report for 2020/21 [@worldbank-egypt-per-human-development-2022,
+tables 3.3 and 3.5]. They show that the Treasury annuity, not contributions, is the first resource
+of the Authority: 160.5 billion EGP out of 322.0 billion of revenue in 2019/20, and 170.0 billion
+out of 357.9 billion in 2020/21, against 113.8 billion and 128.4 billion of insurance contributions
+(@tbl-sc-nosi-finances). Revenue exceeds expenditure by 93.7 billion EGP in 2019/20 and 98.7
+billion in 2020/21. The study puts the return on the investment of reserves at close to 13 % of
+revenue in 2020/21, and states that close to 70 % of the Authority's assets are government bonds
+and Treasury bills [@worldbank-egypt-per-human-development-2022, para. 175 and 199].
+
+<!-- RECHERCHE R-NOSI-1 : rapport annuel et compte définitif de la NOSI, 2015/16-2024/25 (voir
+docs/notes/doc-nosi-hiecs.md, § A6) -->
+
+| Item<br>(billion EGP) | 2019/20 | 2020/21 |
+|:--|--:|--:|
+| Insurance contributions | 113.8 | 128.4 |
+| Treasury annuity (art. 111) | 160.5 | 170.0 |
+|  of which cash | 90.4 | 99.2 |
+|  of which bonds | 70.1 | 70.8 |
+| Investment return | 39.7 | 45.9 |
+| Other revenue | 8.0 | 13.6 |
+| **Total revenue** | **322.0** | **357.9** |
+| Insurance expenditure | 222.7 | 249.7 |
+| Administrative expenditure | 2.5 | 3.2 |
+| Charges and losses | 3.1 | 6.3 |
+| **Total expenditure** | **228.3** | **259.2** |
+| Surplus | 93.7 | 98.7 |
+| Financial reserves, end of year | 419.7 | 497.9 |
+
+: Revenue, expenditure and reserves of the National Organization for Social Insurance, 2019/20-2020/21, as reported by a World Bank study citing the Authority's annual report (billion current EGP) {#tbl-sc-nosi-finances}
+
+*Source*: World Bank, compilation from the Authority's annual report for 2020/21
+[@worldbank-egypt-per-human-development-2022, tables 3.3 and 3.5]. *Reading note*: values of a
+study by an international organisation, not an official account of the Authority; they are
+reproduced as printed. Other revenue includes overdue contributions (4.7 and 9.7 billion EGP) and
+permits (3.3 and 3.9 billion EGP).
+
+A review of the social protection system by the UN Economic and Social Commission for Western Asia
+(ESCWA) publishes the revenue and expenditure of the Authority for 2020/21 to 2022/23, from data
+provided by the Authority (@tbl-sc-nosi-finances-escwa). Revenue rises from 357.9 billion EGP to
+435.9 billion, and the Treasury obligations remain the first resource, ahead of contributions:
+190.7 billion against 160.6 billion in 2022/23. Old age, disability and death pensions reach
+332.1 billion EGP in 2022/23 [@escwa-social-protection-egypt-2025, tables 22 and 24].
+
+```{python}
+#| label: tbl-sc-nosi-finances-escwa
+#| tbl-cap: "Revenue and expenditure of the National Organization for Social Insurance, 2020/21-2022/23, as published by ESCWA from data provided by the Authority (million current EGP)"
+t = s.nosi_comptes_escwa()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('left',) + ('right',) * 3))
+```
+
+*Source*: ESCWA, comprehensive national review of the social protection system of Egypt, tables 24
+(revenue, p. 101) and 22 (expenditure, p. 95) [@escwa-social-protection-egypt-2025]. *Reading
+note*: values of an international organisation, from data provided by the Authority, reproduced as
+printed; they are kept apart from the World Bank figures of @tbl-sc-nosi-finances and are not
+chained with them. For 2020/21 the two sources give the same revenue (357.9 billion EGP) but
+different expenditure (255.0 billion here, 259.2 billion in the World Bank study). The pensions of
+this table are not comparable with the pensions paid counted by the statistical office
+(@tbl-sc-nosi-pensions), 158.5 billion EGP in 2022/23; no published document reconciles the two.
+
+A later World Bank note, drawing on the Authority's annual reports for 2022/23 and 2023/24, gives
+its membership at two dates. At 30 June 2023, 13.72 million insured persons contribute (4.08 million
+in government and 9.64 million in the public and private sectors); at 30 June 2024, 13.63 million
+(3.85 and 9.78 million). Old-age and disability pensioners rise over the same year from 4.54 to 4.67
+million, survivors' pensioners from 6.50 to 6.67 million [@worldbank-reform-national-pension-system-egypt-2025,
+table 1]. These are persons, not the pension files counted by the statistical office
+(@tbl-sc-nosi-pensions), and the two counts are not comparable.
+
+<!-- TODO (donnees) : pensions moyennes du tableau 1 de la note Banque mondiale 2025 non reprises
+(moyenne « survivants » 2023 incohérente avec ses composantes ; tableau 2 non additif). -->
+
+<!-- TODO (donnees) : comptes de l'Autorité 2015/16-2018/19 et 2021/22-2024/25 (cotisations,
+revenus de placement, réserves) ; vérifier les tableaux 3.3 et 3.5 sur le rapport annuel 2020/21
+lui-même. -->
 
 ## Comprehensive health insurance {#sec-sc-uhi}
 

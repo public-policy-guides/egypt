@@ -45,6 +45,10 @@ changes profoundly over the period:
 Relative to State expenditure, Chapter 4 weighs between 16 % and 27 % depending on the year
 ([The actual State budget](../budget/_budget.html#sec-budget)).
 
+Bread and ration cards (@sec-sub-bread), bottled gas, natural gas and water
+(@sec-sub-gas-water), export support, passenger transport and fertilisers
+(@sec-sub-export-transport), and social housing (@sec-sub-housing) have their own sections below.
+
 Three of these breaks have a dated legal text:
 
 - **Fuels, 2014-2026**: until 2018, pump prices are set by decision of the Prime Minister,
@@ -223,6 +227,785 @@ registre sources-mena mais non publiés ; 1558/2019 (extension du mécanisme, n�
 l'art. 111 de la ligne « contributions aux caisses de retraite » sans décomposition publiée
 (publiée pour le seul projet 2026/27 : 169 211 M au chapitre 4 sur 254 232 M, reste en
 obligations ; voir cotisations.qmd). -->
+
+## Bread and ration cards {#sec-sub-bread}
+
+Egypt's food subsidy has two components carried on the same smart card: subsidised *baladi* bread
+(رغيف الخبز البلدي المدعم), sold at a fixed price by licensed bakeries to every person registered on
+a [ration card](#g-carte-rationnement), and the monthly ration allocation (بطاقات التموين), a sum per registered person that
+the holder spends on a choice of goods at partner grocers and State outlets [@usda-gain-eg2024-0013].
+Both are financed by the line "ration goods and bread" (السلع التموينية) of [Chapter
+4](#g-chapitre-4), which grows from 30.3 billion EGP in 2011/12 to 165.4 billion in 2024/25
+(@tbl-chapitre4). Four dated rules are presented here: the price and quota of the loaf, the
+[bread-saving points](#g-points-pain), the ration allocation, and the review of entitlements in 2026; the
+announced move to cash support closes the section.
+
+### The legal basis and the price of the loaf
+
+The bread system rests on texts older than the smart card. The ministerial decision of May 2024
+that sets the current price cites, in its preamble, decree-law No. 95 of 1945 on supply affairs
+(شئون التموين), adopted under the monarchy, and decree-law No. 163 of 1950 on compulsory pricing
+(التسعير الجبري); then the presidential decree No. 1189 of 1968 establishing the General Authority for Supply
+Commodities (الهيئة العامة للسلع التموينية), which settles the production cost with the bakeries;
+and five rules of the Ministry of Supply: decision No. 712 of 1987 on wheat and its products,
+decision No. 224 of 2017 on the quantities and prices of [depot flour](#g-farine-depot), directive No. 24 of 2017
+"organising the procedures for applying the new bread system", and directives No. 28 and No. 36
+of 2020 on the production cost of the loaf and on its specifications and weight
+[@dostor-2024-05-30-decision-pain].
+
+Until May 2024, the loaf sold for 5 piastres (100 piastres = 1 EGP). The price had not moved since
+the late 1980s: the US Department of Agriculture describes the 2024 increase as "the first increase
+in the price of subsidized bread in Egypt in 36 years" [@usda-gain-eg2024-0013, p. 1], the
+International Food Policy Research Institute as the first "since 1989", which it attributes to
+"higher wheat prices" [@ifpri-2024-bread-price].
+<!-- TODO (juriste) : texte fixant le prix de 5 piastres (1988 ou 1989 selon les sources tierces) ;
+contexte de 1977 non sourcé ici. -->
+
+On 30 May 2024, the Minister of Supply and Internal Trade, Ali al-Moselhi, raises the price of the
+90-gram loaf to 20 piastres from 1 June 2024, "in the light of the decisions of the meeting of the
+Council of Ministers on the review of the prices of subsidised *baladi* bread". The quota is kept
+"at the same shares": five loaves per registered person per day, with the same weight and
+specifications. The same article sets at 20 EGP the price of the 10-kilogram bag of depot flour
+(دقيق المستودعات) to which each registered person is entitled every month instead of bread
+[@dostor-2024-05-30-decision-pain, art. 1]. The decision is known from its reproduction in the
+press; its number and its publication in the *Waqā'i' Miṣriyya* have not been found. According to
+the government figures relayed by the US Department of Agriculture, the consumer paid 4 % of the
+production cost of a loaf before 1 June 2024 and pays 16 % after, the State bearing the remaining
+84 %; the government presents the saving as a means "to improve the utilization of bread and
+reduce waste" [@usda-gain-eg2024-0013, p. 1]. In October 2026, the ministry puts the production
+cost of a loaf at 1.68 EGP, of which the consumer pays 20 piastres [@aleqaria-2026-subsidy-budget].
+<!-- RECHERCHE eg-pain-decision-2024-waqai : numéro et publication aux Waqa'i de la décision du
+30/5/2024 (voir docs/notes/doc-pain-rationnement.md, § 6) -->
+
+The State does not buy the bread: it pays the bakeries the difference between the production cost
+and the selling price. The General Authority for Supply Commodities settles this difference "for
+each loaf sold on the system" into the bakery's bank account; the smart-card operator (شركة
+البطاقات الذكية, "Smart") computes the sums due each day and settles with the bakeries each week
+[@dostor-2024-05-30-decision-pain, art. 2]. A ministerial decision No. 157 of 15 October 2024 then
+lays down the obligations of *baladi* bakeries (use of the flour delivered for the licensed type
+of bread, weights and specifications, visit register), the acts prohibited to them (selling
+subsidised bread without the smart card, mixing ration flour with other flour), the offences and
+their penalties, among them the collection of smart cards without justification, and a grievance
+committee in each supply directorate [@dostor-2024-10-15-decision-157-pain]; it is known from a
+press summary and does not change the price.
+
+### Bread points
+
+A beneficiary who takes fewer loaves than the quota does not lose the difference: the unused bread
+is credited as points on the smart card, one point being worth 0.01 EGP, and the points are spent
+on 32 other food and non-food items at about 40,000 partner grocers and 1,300 State outlets. The
+2024/25 budget provides about 2.0 billion EGP for this purpose [@usda-gain-eg2024-0013, p. 1].
+The decision of May 2024 keeps the "bread-saving incentive" (حافز توفير الخبز) for the quantities
+saved, under directive No. 24 of 2017 [@dostor-2024-05-30-decision-pain, art. 2]. The system dates
+from the introduction of the smart card for bread in 2014, with a ceiling of 150 loaves per person
+a month.
+<!-- TODO (bibliographe) : clé pour l'annonce d'avril 2014 (Reuters ar., « مصر تحدد 150 رغيف خبز
+للفرد شهريا », ministre Khaled Hanafi) et pour le règlement de mars 2016 (10 piastres par galette
+non retirée ; Youm7, Al-Masry Al-Youm 10/3/2016) ; numéro de la décision de 2014 non trouvé. -->
+<!-- TODO (juriste) : valeur de la galette non retirée — 10 piastres (presse 2016) contre 1 point =
+0,01 EGP (USDA 2024) : nombre de points par galette non établi. -->
+
+### The ration allocation
+
+The ration card no longer delivers fixed quantities: it carries a monthly amount per registered
+person, which the holder converts into goods of their choice (oil, sugar, rice, pasta and others)
+[@usda-gain-eg2024-0013, p. 1]. The allocation is 50 EGP per person and per month in 2024
+[@usda-gain-eg2024-0013, p. 1]; in October 2026, the ministry gives it as 50 EGP per person up to
+the fourth member of the family and 25 EGP for each member beyond the fourth
+[@aleqaria-2026-subsidy-budget]. This amount dates from July 2017, when it rose from 21 to 50 EGP
+on a presidential instruction of 20 June 2017; no ministerial decision setting it has been
+identified. The fiscal year 2017/18, the first with the new amount, is also the year in which the
+"ration goods and bread" line of Chapter 4 rises from 47.5 to 80.5 billion EGP (@tbl-chapitre4).
+<!-- TODO (bibliographe) : clés pour l'instruction présidentielle du 20/6/2017 (Reuters ar.,
+Youm7 20 et 23/6/2017) et pour le passage à 21 EGP en novembre 2016 (Al-Arabiya 21/6/2017). -->
+<!-- TODO (juriste) : allocation à l'origine (2014) : 15 EGP (IFPRI ar., 2018) ou 14 EGP (Al-Watan,
+13/1/2025) — contradiction à trancher ; étape à 18 EGP (2016) non établie ; plafond de 4 personnes
+par carte (2017) et supplément exceptionnel de 100/200/300 EGP par carte (sept. 2022-juin 2023) :
+presse seule, sans clé. -->
+<!-- RECHERCHE eg-ration-criteres-exclusion : décision fixant 50 EGP (2017), plafond de 4 personnes et
+critères d'exclusion (voir docs/notes/doc-pain-rationnement.md, § 6) -->
+
+In October 2026, the ministry describes the monthly basket of a family of four as 600 loaves of
+*baladi* bread, four 1-kilogram bags of sugar, four bottles of oil and four bags of pasta, with
+about 30 goods available on the card [@aleqaria-2026-subsidy-budget].
+
+### Who is covered: announced figures and the review of entitlements, 2024-2026
+
+The number of cards and beneficiaries is known only from statements, which do not agree. According
+to the government figures relayed by the US Department of Agriculture, nearly 71 million people
+take part in the bread programme and 62 million in the ration goods system in 2024
+[@usda-gain-eg2024-0013, p. 1]. In October 2026, the ministry announces 24.2 million cards (or
+families), 57.5 million beneficiaries of ration goods and 64.5 million of bread, and a production
+of 250 to 260 million loaves a day [@aleqaria-2026-subsidy-budget]. The two sets of figures come
+from different statements and are not reconciled here.
+<!-- TODO (statisticien) : série du nombre de cartes et de bénéficiaires 2014-2026 à constituer
+depuis une source homogène (البيان المالي, chapitre « الدعم », ou note du ministère des Finances) ;
+autres déclarations à rapprocher (66 M pain / 61 M marchandises, Al-Masry Al-Youm ; 69,5 M,
+« حصاد 2024 »). -->
+
+In 2026, the ministry removes from the cards households it considers ineligible. Its spokesman
+states in July 2026 that the criteria are set by the ministerial committee for social
+justice (اللجنة الوزارية للعدالة الاجتماعية) and combine indicators of income, spending, holdings
+and ownership: owning high-value cars or more than one car, importing a car, an agricultural
+holding of more than ten *feddans*, owning companies with a paid-up capital above 1.75 million EGP,
+and certain indicators of spending on education. Exclusion never rests on a single criterion. About
+850,000 beneficiaries are removed in June 2026; those who consider themselves wrongly excluded
+update their data on the "Digital Egypt" platform and file a grievance with their supply office,
+examined within one to two weeks [@cnn-arabic-2026-07-13-ration-cards]. These criteria are
+announced, not published as a regulation; members of the House of Representatives asked the
+government to review some of them, a request reported by the same source.
+<!-- TODO (juriste) : critères de consommation d'électricité (> 1 000 kWh) et de revenu (> 56 000 EGP
+par mois) cités par la presse, non lus ; aucun texte réglementaire des critères. -->
+
+### The announced move to cash support, 2026
+
+The government has announced, without a published decision, that it will replace the in-kind
+support with cash. In July 2026, the ministry's spokesman says that the details "will be announced
+in an official conference after the reviews are completed" [@cnn-arabic-2026-07-13-ration-cards].
+On 4 November 2026, after a meeting chaired by the Prime Minister, the spokesman of the Council of
+Ministers announces that the governorate of Beheira will be a pilot "from next January". He
+presents the change as making the system "more transparent, fairer and more flexible", says that it
+"does not aim at reducing the number of beneficiaries or the value of the support", and that the
+amount will take account of inflation; the current system, he recalls, provides fixed quantities of
+bread and four ration goods [@amwal-alghad-2026-11-04-cash-pilot]. No amount per person has been
+announced by the government at the end of December 2026.
+<!-- TODO (juriste) : montant non officiel de 325 EGP par personne (225 pain + 100 marchandises),
+1,5 EGP par galette non retirée et report après l'Aïd al-Fitr 2027 (banker.news 19/12/2026,
+masrawy 20/12/2026, « source informée ») : ne pas publier avant décision. -->
+
+### What the budget line covers
+
+The ministry puts the 2026/27 budget of bread and ration goods at 178 billion EGP (142 billion for
+bread, 36 billion for goods), against 160 billion in the 2025/26 budget
+[@aleqaria-2026-subsidy-budget]. These are budget allocations; the "ration goods and bread" line of
+@tbl-chapitre4 gives actual expenditure, which reaches 165.4 billion EGP in 2024/25 after a dip to
+87.0 billion in 2018/19 and 80.4 billion in 2019/20. Relative to GDP, the line declines slowly from
+1.8 % to 1.2 % over the period (@tbl-chapitre4-pib).
+
+: Subsidised bread and ration allocation, rules before and after 1 June 2024 {#tbl-pain}
+
+| Element | Before 1/6/2024 | From 1/6/2024 | Source |
+|---|--:|--:|---|
+| Price of a 90 g loaf (piastres) | 5 | 20 | (a) [@dostor-2024-05-30-decision-pain; @usda-gain-eg2024-0013] |
+| Quota (loaves per registered person per day) | 5 | 5 | (a) [@dostor-2024-05-30-decision-pain] |
+| Depot flour, 10 kg bag per person per month (EGP) | – | 20 (b) | (a) [@dostor-2024-05-30-decision-pain] |
+| Share of the production cost paid by the consumer (%) | 4 | 16 | (c) [@usda-gain-eg2024-0013] |
+| Ration allocation, per person per month, up to the 4th member (EGP) | 50 | 50 | (c) [@usda-gain-eg2024-0013; @aleqaria-2026-subsidy-budget] |
+| Ration allocation, per person per month, beyond the 4th member (EGP) | – | 25 (d) | [@aleqaria-2026-subsidy-budget] |
+
+– : not given by the sources cited. (a) Decision of the Minister of Supply and Internal Trade of
+30 May 2024, art. 1, as reproduced in the press; the decision has not been found in the
+*Waqā'i' Miṣriyya*. (b) The US Department of Agriculture report gives 30 EGP for the 10 kg bag of
+flour [@usda-gain-eg2024-0013, p. 1]. (c) Government figures as relayed by the US Department of
+Agriculture (June 2024). (d) Ministry statement of October 2026.
+
+::: {.callout-note collapse="true"}
+## Texts cited in the preamble of the bread price decision of 30 May 2024
+
+Ministerial directive No. 18 of 2024 (30 May 2024); decree-law No. 95 of 1945 on supply affairs;
+decree-law No. 163 of 1950 on compulsory pricing; presidential decree No. 1189 of 1968 establishing
+the General Authority for Supply Commodities; ministerial decision No. 712 of 1987 on wheat and its
+products; ministerial decision No. 224 of 2017 on the quantities and prices of depot flour;
+ministerial directive No. 24 of 2017 on the new bread system; ministerial directives No. 28 of 2020
+(production cost and official price of *baladi* bread) and No. 36 of 2020 (specifications and
+weights); decisions of the Council of Ministers on the prices of subsidised bread
+[@dostor-2024-05-30-decision-pain].
+:::
+
+## Bottled gas, natural gas and water {#sec-sub-gas-water}
+
+Three household services carry prices set or announced by the State: liquefied petroleum gas
+(butane, البوتاجاز) sold in cylinders, piped natural gas, and drinking water with its sewerage
+charge. Butane and water prices rest on dated decisions of the Prime Minister; household
+natural gas tariffs have no published text.
+
+### Bottled gas (butane), 2013-2026
+
+Butane cylinders are the main cooking fuel of households not connected to the gas network. Their
+price is set by decision of the Prime Minister, on the basis of decree-law No. 163 of 1950 on
+compulsory pricing and Law No. 20 of 1976 on the Egyptian General Petroleum Corporation; the price
+is that of the cylinder "delivered at the distribution depot to the consumer", stamp duty
+included [@pm-dec917-2024, art. 1]. The decisions since 2019 rest on the decision of the Council of
+Ministers at its session No. 46 of 27 June 2019 "on implementing measures to rationalise the
+subsidy of petroleum products and natural gas", which delegates to the Prime Minister and the
+Minister of Petroleum the necessary measures [@pm-dec917-2024]. Butane is left out of the
+quarterly automatic pricing mechanism extended in 2019 to the other petroleum products
+(@sec-subventions, "Fuels, 2014-2026"); its price changes by separate decisions, announced on the
+same days as the fuel revisions by the Ministry of Petroleum [@mop-2019-07; @mop-comite-2025-04].
+
+The domestic cylinder of 12.5 kg goes from 8 EGP in 2013 to 15 EGP in 2016, 30 in 2017 and 50 in
+2018, according to the press [@masrawy-butane-2025]. Decision No. 1553 of 2019 sets it at 65 EGP
+from 5 July 2019, the commercial cylinder of 25 kg at 130 EGP and bulk gas at 5,200 EGP per tonne
+[@pm-dec1553-2019, art. 1; @mop-2019-07]. **Between 2019 and 2024**, the price moves twice, to 70 EGP
+in 2021 and 75 EGP in 2022 [@masrawy-butane-2025]. Decision No. 917 of 2024 then raises it to
+100 EGP from 22 March 2024, the 25 kg cylinder to 200 EGP and bulk gas to 8,000 EGP per tonne
+[@pm-dec917-2024, arts 1 and 3]. Five revisions follow in less than three years: 150 EGP in
+September 2024 [@pm-dec3001-2024], 200 EGP on 11 April 2025 [@mop-comite-2025-04], 225 EGP on
+17 October 2025 [@masrawy-butane-2025], 275 EGP on 10 March 2026 [@pm-dec715-2026] and 300 EGP in
+December 2026, according to the press [@elaosboa-gaz-menages-2026; @pm-dec3945-2026]. Over the whole period, the
+domestic cylinder is multiplied by 37.5 in current pounds, from 8 to 300 EGP (@tbl-butane).
+
+: Selling prices of butane cylinders, 2013-2026 (EGP per cylinder, delivered at the distribution depot; bulk gas in EGP per tonne; dates day/month/year) {#tbl-butane}
+
+| Text (publication) | In force | Domestic<br>(12.5 kg) | Commercial<br>(25 kg) | Bulk<br>(per tonne) |
+|---|---|--:|--:|--:|
+| press (a) [@masrawy-butane-2025] | 2013 | 8 | – | – |
+| press (a, b) [@masrawy-butane-2025] | 2016 | 15 | – | – |
+| press (a, b) [@masrawy-butane-2025] | 2017 | 30 | – | – |
+| press (a, b) [@masrawy-butane-2025] | 2018 | 50 | – | – |
+| No. 1553 of 2019 (*Gazette* No. 27 تابع of 4/7/2019) (c) [@pm-dec1553-2019; @mop-2019-07] | 5/7/2019 | 65 | 130 | 5,200 |
+| press (a) [@masrawy-butane-2025] | 2021 | 70 | – | – |
+| No. 1056 of 2022 (*Gazette* No. 11 تابع of 17/3/2022) (d) [@pm-dec1056-2022] | 18/3/2022 | 75 | 150 | 6,000 |
+| No. 917 of 2024 (*Gazette* No. 12 تابع of 21/3/2024) (e) [@pm-dec917-2024] | 22/3/2024 | 100 | 200 | 8,000 |
+| No. 3001 of 2024 (a, h) [@pm-dec3001-2024] | 18/9/2024 | 150 | 300 | 12,000 |
+| committee statement of 11/4/2025 (f) [@mop-comite-2025-04] | 11/4/2025 | 200 | 400 | 16,000 |
+| No. 3752 of 2025 (a, g) [@masrawy-butane-2025] | 17/10/2025 | 225 | 450 | – |
+| No. 715 of 2026 (*Gazette* of 10/3/2026) (c) [@pm-dec715-2026] | 10/3/2026 | 275 | 550 | 22,000 |
+| No. 3945 of 2026 (*Gazette* No. 49 مكرر (د) of 9/12/2026) (a) [@elaosboa-gaz-menages-2026; @pm-dec3945-2026] | Dec. 2026 | 300 | 600 | 24,000 |
+
+– : not given by the source cited. Prices include stamp duty; bulk gas excludes transport.
+(a) Price as reported in the press; the corresponding decision has not been found in the
+*Gazette*. The 2025 chronology of the press lists one price per year and omits the March 2024
+price; it gives 5 EGP for 2012 [@masrawy-butane-2025]. (b) The preamble of decision No. 1553 of
+2019 cites Prime Minister's decisions No. 1208 of 2016, No. 1436 of 2017 and No. 1131 of 2018,
+without stating their object [@pm-dec1553-2019]. (c) Text as reproduced by a third-party website
+(2019) or in the press (2026); the facsimile of the *Gazette* has not been read; the 2019 prices
+are confirmed by the statement of the Ministry of Petroleum of 5/7/2019. (d) Decision "setting
+the selling prices of butane" cited in the preamble of No. 917 of 2024 [@pm-dec917-2024]; its text
+is known from the press, which reproduces the *Gazette* [@pm-dec1056-2022]; the facsimile has not
+been read. (e) Read from the facsimile of the *Gazette*. (f) Statement of the Ministry of
+Petroleum; the corresponding decision has not been found. (g) The press describes it as a
+decision of the Minister of Petroleum; the preamble of No. 715 of 2026, as reproduced in the press,
+cites it as a decision of the Prime Minister. (h) Number and prices as quoted from the text by the
+press; part of the press prints the number as 300 and the 25 kg price as 200 EGP, figures
+corrected by a later press notice [@pm-dec3001-2024].
+
+<!-- TODO (juriste) : butane — fac-similés de 1553/2019 (laweg seulement), 1056/2022, 3752/2025,
+715/2026 (Dostor seulement) ; décisions de nov. 2016 (série 2807-2809/2016 ? ou 1208/2016 visée par
+1553/2019 : objet non établi), 1436/2017, 1131/2018, déc. 2021 (70/140 EGP, presse Al-Watan et
+Masrawy 4/12/2021 sans clé), 3001/2024 (et non 300 ; 150/300/12 000 d'après le texte cité par la
+presse, 2026-12-22), 1287/2025 (avril 2025, numéro d'après un communiqué de gouvernorat), 3945/2026
+(JO 49 مكرر (د) du 9/12/2026, presse) ; pistes : Wayback TashTxt d'alamiria (10-15/3/2026). Les visas de 243/2026 (1161/2014,
+2810/2016, 1438/2017…) sont la série du GNC, pas du butane. -->
+<!-- RECHERCHE recherche-eg-butane-decisions-pm : décisions de prix du butane (voir
+docs/notes/doc-gaz-eau.md, § 4) -->
+
+### Piped natural gas
+
+Households connected to the network pay for natural gas by monthly consumption bracket. No
+published decision setting these tariffs has been identified; the prices by bracket are known only
+from announcements reported in the press [@elmuashir-gaz-menages-2025; @elaosboa-gaz-menages-2026],
+and are not given here.
+<!-- TODO (juriste) : gaz naturel des ménages — tarifs par tranche (0-30, 31-60, > 60 m³/mois) de
+presse seule : 2,35 / 3,10 / 4,50 EGP en juillet 2019 (Masrawy 5/7/2019), 4 / 5 / 7 en juin 2025
+(El-Mu'ashir), 6 / 8 / 12 au 10/12/2026 (Al-Osboa) ; au moins une révision non datée entre juin
+2025 et 2026 ; aucune décision ni communiqué officiel (EGAS, Conseil des ministres). -->
+<!-- RECHERCHE recherche-eg-gaz-menages-tarifs : tarifs officiels du gaz naturel ménager (voir
+docs/notes/doc-gaz-eau.md, § 4) -->
+<!-- TODO (juriste) : engrais — prix administré du sac d'urée de 50 kg (carte du fellah) : 290 EGP
+(banker.news 2026) ou 269 EGP (Al-Watan 8375084) ; aucun texte officiel ; ne pas publier. -->
+
+### Drinking water and sewerage, 2016-2018
+
+The drinking water and sewerage tariff is set by decision of the Prime Minister
+[@pm-dec1012-2018]. Before 2018, the press
+reports two increases: in January 2016, by the Holding Company (+25 %, lowest bracket 0.30 EGP per
+m³), then in August 2017, by decision of the Council of Ministers, with a lowest bracket at
+0.45 EGP and a sewerage charge of 63 % of the water bill. The newspaper presents these increases as annual
+steps towards "the real cost" in 2019 [@masrawy-eau-2018].
+
+Prime Minister's decision No. 1012 of 2018 (*Gazette* No. 22 تابع of 31 May 2018) sets the
+"tariff of drinking water and sewerage for the fiscal year 2018/2019", applied from the bill of
+June 2018 on May 2018 consumption. Household consumption is billed by monthly bracket, from
+0.65 EGP per m³ for the first 10 m³ to 3.15 EGP above 40 m³; the sewerage charge of households is
+75 % of the water tariff, that of non-domestic users 98 % [@pm-dec1012-2018, table 1]
+(@tbl-eau). No later decision changing the household tariff has been identified at the end of 2026.
+
+: Drinking water tariff for households, 2017 and 2018/19 (EGP per m³; monthly consumption brackets in m³) {#tbl-eau .tableau-prose}
+
+| Monthly consumption | August 2017 (a) | From June 2018 (b) |
+|---|--:|--:|
+| 0-10 m³ | 0.45 | 0.65 |
+| 11-20 m³ | 1.20 | 1.60 |
+| 21-30 m³ | 1.65 | 2.25 |
+| Up to 40 m³ (c) | 2.00 | 2.75 |
+| Over 40 m³ (c) | 2.15 | 3.15 |
+| Sewerage charge (% of the water bill) | 63 | 75 |
+
+(a) As reported in the press [@masrawy-eau-2018]; the decision has not been found in the
+*Gazette*. (b) Prime Minister's decision No. 1012 of 2018, table 1, read from the facsimile of the
+*Gazette* [@pm-dec1012-2018]. (c) The schedule prints these two brackets as "from 0 to 40" and
+"from 0 to more than 40" m³; whether the price applies to the whole consumption once 30 m³ is
+exceeded, or only to the cubic metres of the bracket, is not settled by the table.
+
+<!-- TODO (juriste) : eau — relire sur l'image la 4e tranche et le tarif frontalier de 1012/2018
+(« 13,00 » EGP/m³ imprimé, « 13 piastres » selon Masrawy) ; annexe p. 4 (compteur unique,
+forfaits 20/30 m³, +1 piastre EWRA, redevance de durabilité, tableaux 2-5) lue par OCR seulement ;
+décisions postérieures à 2018 (ewra.gov.eg en 502) ; loi 172/2025 sur la régulation de l'eau (JO
+non lu) ; grille de 2016 (4 tranches, bornes incertaines). La ligne « Other goods (farmers,
+medicines, water) » du chapitre 4 n'isole pas l'eau dans le tableau ; à décomposer. -->
+<!-- RECHERCHE recherche-eg-eau-tarifs-post2018 : tarifs de l'eau après 2018 (voir
+docs/notes/doc-gaz-eau.md, § 4) -->
+
+## Export support, passenger transport and fertilisers {#sec-sub-export-transport}
+
+Three smaller lines of [Chapter 4](#g-chapitre-4) support producers and users rather than household
+consumption. The **[export promotion subsidy](#g-soutien-promotion-exportations)** (دعم تنشيط الصادرات) is a transfer to the fund that
+refunds part of the costs borne by exporters; the **[passenger transport subsidy](#g-soutien-transport-voyageurs)** (دعم نقل الركاب)
+covers part of the deficit of the public transport authorities of Cairo and Alexandria, the
+reduced fares of students and other groups on the railways and the Cairo metro, and the loss-making
+railway lines of the governorates; the **farmers' subsidy** (دعم المزارعين) is mainly an interest
+subsidy on agricultural production loans. They sit in different groups of the published table:
+export support among "economic activities", passenger transport among "social services", the
+farmers' line among the subsidies on goods (@tbl-export-transport-serie). Export support is the
+only one of the three that rests on a law; it is also the one whose budget grows fastest, from
+2.0 billion EGP actual in 2022/23 to 48.0 billion in the 2026/27 draft budget.
+
+### Export support: the Export Development Fund, Law No. 155 of 2002
+
+Law No. 155 of 2002 on export development (قانون تنمية التصدير), published in the *Official
+Gazette* No. 24 مكرر of 18 June 2002 and in force three months later (art. 10), is the legal basis
+of the subsidy; its text is read here on the facsimile of the *Gazette*, pp. 5-9
+[@eg-loi-155-2002]. The law creates an **[Export Development Fund](#g-fonds-developpement-exportations)** (صندوق تنمية الصادرات), a public
+legal person attached to the minister in charge of foreign trade, whose purpose is to increase the
+volume of exports, widen their fields, raise the competitiveness of exported goods and services and
+"reduce the burdens of export operations" (خفض أعباء عمليات التصدير); among its means, the law lists
+"easing the financing burdens of exporters so that they are on an equal footing with competitors in
+world markets" [@eg-loi-155-2002, art. 2]. The fund has its own budget, on the State's fiscal year;
+its resources include voluntary contributions of exporters, its fees, the proceeds of definitive
+countervailing measures and "the appropriations allocated to it in the general budget of the
+State"; its board decides its spending, with the approval of the Prime Minister, and its statute is
+set by presidential decree [@eg-loi-155-2002, art. 3].
+
+The fund replaces an older instrument. Article 8 abolishes the price equalisation fund (صندوق
+موازنة الأسعار) of the General Organisation for Export and Import Control, created by presidential
+decree No. 1770 of 1971, and transfers its rights and obligations to the new fund
+[@eg-loi-155-2002, art. 8]. The same law sets up, at the Ministry of Finance, a central unit for
+temporary admission and the refund of customs duties (السماح المؤقت ورد الضرائب الجمركية), which
+are tax relief on imported inputs rather than budget spending [@eg-loi-155-2002, art. 4]. The law
+sets no rate of support: the Minister of Foreign Trade, with the Supreme Council for Exports, lays
+down the rules and procedures of export promotion [@eg-loi-155-2002, art. 1].
+
+The budget makes the link between its line and the law. The 2022/23 financial statement describes
+the export promotion subsidy as "what the State bears to support Egyptian exports", part of which
+is provided through the transfers to the export support fund by the Ministry of Trade and Industry
+and the export and import control authority, "in accordance with article 3" of the 2002 law
+(printed in the statement as "No. 15 of 2002") [@mof-bayan-maly-2022-23, p. 105].
+<!-- TODO (juriste) : loi 155/2002 — fac-similé lu le 2026-12-22 (art. 1-4, 7-10 ; art. 5-6 non lus ;
+concorde avec la reproduction lawyeregypt) ; lois modificatrices non relevées ; règlement d'exécution (art. 9)
+et décret présidentiel portant statut du fonds (art. 3) non cherchés. -->
+
+### Export support programmes and the payment of arrears, 2019-2026
+
+The fund pays exporters under successive support programmes (برامج رد أعباء الصادرات), approved
+by its board and by the Council of Ministers; no programme regulation published in the *Gazette*
+has been identified, and the rates of support are therefore not given here.
+<!-- RECHERCHE recherche-eg-export-programmes-textes : règlements des programmes de soutien de 2016,
+2019 et 2024 et taux par secteur (voir docs/notes/doc-export-transport.md, § 6) -->
+The press reports that the rules issued for the programme launched in 2024 by the Ministry of
+Investment and Foreign Trade set rates of support differentiated by sector, from 40 % to 70 %
+[@youm7-export-rates-2026].
+<!-- TODO (juriste) : taux par secteur (70 % produits agricoles, cosmétiques, artisanat ; 60 %
+agroalimentaire, chimie ; 50 % emballage, médicaments, cuir, confection, textiles ; 40 % industries
+d'ingénierie : Youm7 24/11/2026, liste tronquée) : assiette du taux non établie ; document source
+du ministère à trouver (goeic.gov.eg, edf.gov.eg, mti.gov.eg) avant tout tableau. -->
+
+From 2019, the budget also finances the payment of the fund's **arrears** to exporters. The
+2020/21 draft budget raises the export promotion subsidy to about 7,000 million EGP, 1,000 million
+(16.7 %) more than the 6,000 million of 2019/20 [@bayan2020, p. 87]. The 2021/22 draft brings it
+back to about 4,200 million EGP, against 7,000 million in the revised 2020/21 budget, "as a result of
+the Ministry of Finance paying accumulated amounts of export support" of about 21.0 to 25.0 billion
+EGP over the two previous fiscal years [@bayan2021, p. 111]. According
+to the 2024/25 financial statement, the Council of Ministers approved in October 2019 the launch of
+six initiatives to repay the dues of exporters to the Export Development Fund; at the beginning of
+2024, a seventh phase, the "immediate cash payment" initiative (السداد النقدي الفوري), was opened
+"in response to the export sector", after about 12 billion EGP had been paid to 1,558 companies
+during the sixth phase. In April 2023, the Council of Ministers approved a new export support
+programme for three years. The statement places these measures within the aim of reaching
+100 billion dollars of exports a year by 2030, and puts the allocations of the export support
+programme in the 2024/25 budget at about 23 billion EGP [@bayan2024, p. 37].
+
+The next statement takes stock of the payments. About 5 billion EGP were paid under the immediate
+payment initiative in July-August 2024, "bringing the total paid to 68.5 billion EGP". A
+"mechanism for paying the arrears of exporters" pays 50 % in cash over four consecutive fiscal
+years from the current one, an estimated 60 billion EGP, and the other 50 % through settlements and
+offsetting against the obligations of these companies to government bodies. Under the 2024/25
+programme, 3 billion EGP had been paid on that year's shipments; the 2025/26 budget allocates
+44.5 billion EGP to the programme, against 21 billion in the expected outturn of 2024/25. The
+government also adopts "a programme to pay all the arrears of export support and export burden
+refund allocations over the next four years" [@mof-bayan-maly-2025-26, p. 25]. The 2026/27 draft
+budget raises the export promotion subsidy to 48,043 million EGP, 3.543 billion more than the
+44.5 billion of the 2025/26 budget [@mof-bayan-maly-2026-27, p. 139].
+
+The budget line and the payments to exporters are two different quantities. The actual line
+records the State's transfer of the year; the fund has its own budget and pays part of the arrears
+by offsetting, so the cumulative 68.5 billion EGP cannot be compared with the sum of the actual
+line. The actual line stays between 2.3 and 5.7 billion EGP from 2011/12 to 2021/22, falls to
+2.0 billion in 2022/23, against 6.0 billion in the draft budget [@mof-bayan-maly-2022-23, p. 105],
+then reaches 12.8 billion in 2023/24 and 18.0 billion in 2024/25, against about 23 billion
+budgeted (@tbl-export-transport-serie).
+<!-- TODO (rédacteur) : budget 2023/24 (≈ 28 125 M, البيان التحليلي 2023/24) à confirmer sur
+l'image ; budgets 2019/20 (6 000), 2020/21 (7 000) et 2021/22 (4 200) lus sur l'image (bayan2020
+p. 87, bayan2021 p. 111) : colonne « budget » à ajouter ; part de la dépense de l'État et du PIB de la ligne à construire. -->
+<!-- TODO (statisticien) : montants versés par le fonds, par exercice et par secteur (comptes des
+fonds spéciaux, rapport annuel du fonds) ; rapprocher le cumul officiel de 68,5 Md EGP (août 2024)
+du chiffre de 70 Md EGP (presse, 2025). -->
+
+### Passenger transport: four budget items
+
+The financial statement presents the passenger transport subsidy "to the public transport
+authorities, the railways and the metro" in four items [@mof-bayan-maly-2026-27, pp. 131-132]:
+
+- the subsidy to the passenger transport authorities of **Cairo and Alexandria**, which covers "part
+  of the current deficit" of each, "resulting from providing passenger transport below its
+  economic cost": 2.7 billion EGP in the 2026/27 draft budget;
+- the subsidy to **student travel passes** on the railways and the metro, which covers the
+  difference between the commercial value of the pass and the reduced value paid by pupils and
+  students, Al-Azhar included: 1.075 billion EGP in 2026/27 (275 million on the lines of the
+  Egyptian National Railways, 800 million on the Greater Cairo metro), 13.2 % more than the
+  950 million of 2025/26;
+- the subsidy to **concessions** (الامتيازات), reductions on tickets and passes for certain groups
+  (people with disabilities, the injured of the revolution and of military operations, families of
+  martyrs, veterans), granted "in accordance with the protocols signed between the Ministry of
+  Finance and the Ministry of Transport": 975 million EGP (125 million for the railways, 850 million
+  for the metro);
+- the subsidy to the **uneconomic railway lines** of the governorates, "in the framework of
+  reforming the imbalance in the financing structure" of the Egyptian National Railways: the
+  Treasury bears the difference between the standard cost set by the protocol signed between the
+  ministries of Finance, Transport and Local Development and the revenue collected, 5.2 billion EGP
+  in 2026/27. With the other two items, the railways receive 5.6 billion EGP.
+
+The last item marks the main break of the series. Until 2020/21, the uneconomic lines receive
+between 0.4 and 0.9 billion EGP a year; from 2021/22, the line stays at 5.2 billion, the amount
+based on the standard cost of the protocol (@tbl-export-transport-serie). The date and text of the
+protocol have not been identified.
+<!-- TODO (juriste) : protocole Finances-Transports-Développement local (date, formule du coût
+standard) et décision du Conseil des ministres citée par l'édition 2022/23 (« 1/20/12/13 », forme à
+vérifier) ; fiche de recherche à ouvrir (docs/notes/doc-export-transport.md, § 5). -->
+These amounts are transfers from the State budget; they are not the full cost of operating the
+railways or the metro, whose operators have deficits of their own financed elsewhere.
+
+```{python}
+#| label: tbl-transport-detail
+#| tbl-cap: "Export support, passenger transport and farmers' lines of Chapter 4, actual, expected and budgeted, 2022/23-2026/27 (million current EGP)"
+t = s.transport_detail()
+Markdown(t.to_markdown(disable_numparse=True, colalign=('left',) + ('right',) * 6))
+```
+
+*Source*: Ministry of Finance, financial statement 2026/27, table 7 "الدعم والمنح والمزايا
+الاجتماعية" [@mof-bayan-maly-2026-27, p. 127]. "Expected": outturn expected by the statement for
+the current year. The first five rows are social services; export promotion belongs to economic
+activities, the farmers' line to the subsidies on goods. The last three rows add up the seven lines and
+relate their sum to the actual expenditure of the State and to GDP at market prices (computed, actual
+years only).
+
+### Fares: the Cairo metro and buses
+
+The users of the metro pay a fare by number of stations travelled, set by the Ministry of Transport
+and the National Authority for Tunnels. No decision setting these fares has been identified in the
+*Official Gazette* or the *Waqā'i' Miṣriyya*; the fares are known from announcements reported in
+the press (@tbl-metro).
+<!-- RECHERCHE recherche-eg-metro-tarifs-textes : décisions de tarif du métro du Caire (voir
+docs/notes/doc-export-transport.md, § 6) -->
+The single ticket of 1 EGP becomes 2 EGP in March 2017; from May 2018, the fare depends on the
+number of stations, in three then four bands; the price of the shortest journey goes from 3 EGP in
+2018 to 6 EGP in January 2024, 8 EGP in August 2024 [@almanassa-metro-tarifs-2024] and 10 EGP on
+27 March 2026, when the ministry raises the first two bands after an increase in fuel prices
+[@youm7-metro-tarifs-2026]. Over the period, the shortest journey goes from 1 to 10 EGP in current
+pounds; the reduced fares of students and concession holders appear in the budget as the items of
+@tbl-transport-detail.
+
+: Cairo metro fares by number of stations, 2017-2026 (EGP per journey; dates day/month/year) {#tbl-metro .tableau-prose}
+
+| In force | Up to 9 stations | 10 to 16 | 17 to 23 | Over 23 | Source |
+|---|--:|--:|--:|--:|---|
+| before 24/3/2017 | 1 | 1 | 1 | 1 | (a) [@almanassa-metro-tarifs-2024] |
+| 24/3/2017 | 2 | 2 | 2 | 2 | (a) [@almanassa-metro-tarifs-2024] |
+| 11/5/2018 | 3 | 5 | 7 (b) | 7 (b) | (a) [@almanassa-metro-tarifs-2024] |
+| January 2024 | 6 | 8 | 12 | 15 | (a, c) [@almanassa-metro-tarifs-2024] |
+| 1/8/2024 | 8 | 10 | 15 | 20 | (a) [@almanassa-metro-tarifs-2024] |
+| 27/3/2026 | 10 | 12 | 15 | 20 | (a) [@youm7-metro-tarifs-2026] |
+
+(a) Fare as reported in the press; no corresponding decision has been found in the *Gazette* or
+the *Waqā'i'*. Full single ticket; reduced tickets and passes are not shown. (b) In 2018, one band
+covers all journeys of more than 16 stations. (c) Revisions between 2018 and January 2024, among
+them one in 2019, are not detailed in the source.
+
+<!-- TODO (juriste) : métro — décisions de la NAT / du ministre des Transports (numéros, JO) ; hausse
+de 2019 et étape à 5/7/10 EGP non datées ; « métro subventionné à 40 % » (responsable de la NAT,
+presse) non publié ; concessions d'exploitation des lignes 1 et 2 « Cost Plus Fee » (manshurat
+74746-7) non lues. -->
+<!-- TODO (juriste) : chemins de fer — barème officiel des billets introuvable ; hausses de 2020,
+2023, août 2024 (20-40 %), 27/3/2026 (+12,5 % grandes lignes) : presse sans clé ; ne pas publier. -->
+
+Bus fares of the Cairo Public Transport Authority are set by decision of the governor of Cairo.
+The latest, decision No. 4691 of 2026 "amending the tariff of the lines of the Public Transport
+Authority and of the mass transport companies", is published in the *Waqā'i' Miṣriyya* No. 70
+تابع of 30 March 2026; it is known from a press report of its publication, and its schedule is not
+given here [@eg-waqai-70-tabi-2026-cairo-4691].
+<!-- TODO (juriste) : texte du JO du 30/3/2026 (tableau des tarifs) ; tarifs de presse 13 EGP (bus
+ordinaire) et 25 EGP (climatisé), Youm7 10/3/2026, sans clé ; décisions du gouverneur visées en
+préambule (11748/2016, 6708/2017, 5019/2018, 5499/2019, 4513/2022, 2224/2024, 4998/2024, 7116/2024,
+9422/2025, 19057/2025) à retrouver. -->
+
+### Fertilisers and the farmers' line
+
+The price at which farmers buy subsidised fertilisers through the agricultural cooperatives is not
+set by any published text identified; it is not given here.
+<!-- RECHERCHE recherche-eg-engrais-prix-texte : prix et quotas officiels des engrais subventionnés
+(voir docs/notes/doc-export-transport.md, § 6) -->
+The budget does not isolate fertilisers. The 2026/27 financial statement lists, among the aims of
+the farmers' subsidy, support for agricultural inputs "of fertilisers, seeds and pesticides", part
+of the cost of fighting pests, lower seed prices and soft loans, without an amount for each input.
+The 1,072 million EGP of the line in the 2026/27 draft budget consist of the interest rate
+differential on agricultural production loans (dues of the Agricultural Bank of Egypt), 1,000
+million; the State's contribution to the cost of fighting cotton pests, 50 million; and support to
+the agricultural stabilisation fund (صندوق الموازنة الزراعية), 22 million
+[@mof-bayan-maly-2026-27, p. 129]. The actual line varies widely from year to year: 1.7 billion EGP in
+2015/16, 41 million in 2016/17, between 0.1 and 0.7 billion from 2018/19 to 2023/24, then
+3.2 billion in 2024/25 (@tbl-export-transport-serie).
+<!-- TODO (statisticien) : expliquer le pic de 2024/25 (3 198 M) par le compte définitif ; le TODO
+« engrais » de la section précédente (prix du sac d'urée, presse) reste à trancher par le juriste. -->
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-export-transport-serie
+#| tbl-cap: "Actual export support, passenger transport and farmers' lines of Chapter 4, 2011/12-2024/25 (million current EGP)"
+import pandas as pd
+lignes = {
+    "Export promotion": ["promotion_exportations"],
+    "Passenger transport (Cairo and Alexandria)": ["transport_voyageurs"],
+    "Student passes (railways and metro)": [
+        "abonnements_etudiants", "abonnements_etudiants_rail", "abonnements_etudiants_metro"],
+    "Concessions (railways and metro)": ["privileges_rail_metro"],
+    "Uneconomic railway lines": ["lignes_non_rentables_rail"],
+    "Farmers": ["agriculteurs"],
+}
+p = s.chapitre4_long().pivot(index="annee", columns="code", values="millions_egp")
+t = pd.DataFrame({k: p[[c for c in v if c in p]].sum(axis=1, min_count=1)
+                  for k, v in lignes.items()}).T
+t.columns.name = None
+Markdown(t.map(lambda x: s.fmt(x, 0)).to_markdown(disable_numparse=True))
+```
+:::
+
+*Source*: Ministry of Finance, financial statements, editions 2015/16 to 2026/27, table
+"الدعم والمنح والمزايا الاجتماعية" (actual columns; each year from the latest edition that gives
+it). – : item not shown in the edition retained. Student passes are a single line in 2011/12, then
+split between railways and metro. The rows are a selection; they do not add up to a group of
+@tbl-chapitre4.
+
+## Social housing: Law No. 93 of 2018 {#sec-sub-housing}
+
+The State supports the purchase and rental of housing by low- and middle-income households through
+a public fund, the **[Social Housing and Mortgage Finance Support Fund](#g-fonds-logement-social)** (صندوق الإسكان الاجتماعي
+ودعم التمويل العقاري), which builds and allocates dwellings and grants buyers a **[cash support](#g-soutien-especes-logement)**
+(الدعم النقدي) deducted from the price. Two other instruments sit beside it: the mortgage finance
+initiatives of the Central Bank of Egypt, which lend to the same households at a reduced interest
+rate, and a line of [Chapter 4](#g-chapitre-4) through which the Treasury finances part of the
+programme. The law sets the institution, its resources and the principles of allocation; the
+amounts (income ceilings, cash support, prices) are left to decisions of the Fund's board.
+
+### Before 2018: two funds and decree-law No. 33 of 2014
+
+Before 2018, the programme rests on two separate funds: the **Social Housing Finance Fund**
+(صندوق تمويل الإسكان الاجتماعي) and the **Fund for the Guarantee and Support of Mortgage Finance
+Activity** (صندوق ضمان ودعم نشاط التمويل العقاري). Law No. 93 of 2018 merges them: all their
+appropriations, funds and assets pass to the new Fund, which takes on their obligations and
+acquires their rights; the land and buildings allocated to social housing for low-income
+households also pass to it "without consideration", as does the land on which dwellings for
+middle-income households stand [@egypte-loi-93-2018-logement-social, art. 2]. The same law
+repeals **decree-law No. 33 of 2014 on social housing** (القرار بقانون رقم 33 لسنة 2014 في شأن
+الإسكان الاجتماعي) and articles 5, 35, 36, 36 bis and 48 bis of the Mortgage Finance Law issued by
+Law No. 148 of 2001 [@egypte-loi-93-2018-logement-social, art. 4].
+<!-- TODO (juriste) : décret-loi 33/2014 — JO d'origine et texte non lus (création du صندوق تمويل
+الإسكان الاجتماعي à confirmer) ; articles 5, 35, 36, 36 bis, 48 bis de la loi 148/2001 (objet :
+fonds de garantie ?) non lus ; programme « un million de logements » (2014) sans source primaire ;
+antécédents antérieurs à 2001 (logement populaire, période coloniale comprise) non traités. -->
+
+### Law No. 93 of 2018: the Fund and its resources
+
+Law No. 93 of 2018 "issuing the Law on Social Housing and Mortgage Finance Support" (قانون رقم 93
+لسنة 2018 بإصدار قانون الإسكان الاجتماعي ودعم التمويل العقاري) is promulgated on 11 June 2018 and
+published in the *Official Gazette* No. 23 مكرر (أ) of the same day; it enters into force on the
+day after its publication [@egypte-loi-93-2018-logement-social, arts 1 and 6]. It consists of six
+promulgating articles and an annexed law of twenty articles. The *Gazette* is available only as a
+facsimile without a text layer: articles 1 to 6 of the promulgating law and articles 13 and 15 of
+the annexed law are read here on the facsimile; the other articles are read on an unofficial
+reproduction.
+
+The Fund is created "to manage the affairs of social housing and mortgage finance support"; it is
+attached to the minister in charge of housing, utilities and urban communities and is a **public
+service authority** (هيئة عامة خدمية) with legal personality [@egypte-loi-93-2018-logement-social,
+art. 1]. The minister issues the implementing decisions "after the approval of the board of the
+Fund" [@egypte-loi-93-2018-logement-social, art. 5]. According to the reproduction, the annexed
+law defines the programme as dwellings for low-income households and, for middle-income
+households, plots of up to 400 m² and dwellings of up to 120 m² in the new cities, allocated
+directly or by lottery; it limits the benefit to one dwelling per person or family (spouses and
+minor children), requires personal occupation for at least five years and forbids any transfer
+without the approval of the Fund's board (annexed law, arts 2-4). The Fund has an independent
+budget, on the model of service authorities, annexed to the State budget; false declarations are
+punished by imprisonment and a fine of 50,000 to 100,000 EGP, with restitution of the dwelling and
+of the support (annexed law, arts 17 and 19).
+
+Article 15 of the annexed law lists the resources of the Fund. They include 1 % of the proceeds of
+sales of land owned by the State and public authorities, other than local units and the New Urban
+Communities Authority; 25 % of the proceeds of sales of land owned by local units and 10 % of the
+proceeds of sales of units and land of the New Urban Communities Authority not allocated to the
+social housing programme, "with a minimum of 3.67 billion EGP a year", any amount above being
+agreed between the ministers of Finance and Housing; the proceeds of sale, rental and use of the
+Fund's own land and buildings; and a subscription of mortgage lenders and investors, of at most
+2 % of the instalment or rent, to guarantee the instalments of defaulting borrowers
+[@egypte-loi-93-2018-logement-social, annexed law, art. 15 (a)-(d)]. Allocations from the State
+budget are another resource, according to the reproduction (art. 15 (e)).
+
+### What the law leaves to the Fund's board: income ceilings and cash support
+
+The law fixes no amount. Under the reproduction of article 8 (ز) of the annexed law, the annual
+income of eligible low- and middle-income households must not exceed a ceiling "set by decision of
+the board of the Fund", taking into account prices, incomes and inflation; under article 8 (ح),
+the board also sets the selling prices, which may not be lower than the estimated or actual cost
+or the market price, except in border and remote areas. Article 13 (ج), read on the facsimile,
+gives the board the power to set "the value of the support and its rate", as a share of the total
+value of the dwelling, of the mortgage instalment or of the rent, "within limits appropriate to low
+incomes" and up to a ceiling decided by the board [@egypte-loi-93-2018-logement-social, annexed
+law, art. 13 (ج)]. The income ceilings and the scale of the cash support are therefore matters
+for decisions of the Fund's board, not for the law; they are applied through the booklets of
+conditions (كراسات الشروط) of each call for applications.
+
+No decision of the board fixing the ceilings and the cash support by income bracket has been
+identified; the scale of the cash support is therefore not given here.
+<!-- RECHERCHE introuvable-egypte-iskan-bareme-dawm-naqdi : décisions du conseil du Fonds (plafonds
+de revenu et دعم نقدي par tranche, 2018-2026) (voir docs/notes/doc-logement-social.md, § 8) -->
+<!-- TODO (juriste) : montants du دعم نقدي de presse sans clé (« 15 000 à 160 000 EGP selon le
+revenu », Skan 8 ; « jusqu'à 180 000 EGP », 2026) : ne pas publier ; lire le tableau par tranche
+dans les cahiers des charges PDF du Fonds (cservices.shmff.gov.eg/shmff-reg/). -->
+
+### The Central Bank's mortgage finance initiatives, 2019-2025
+
+Beside the Fund, the Central Bank of Egypt finances the purchase of housing by the same households
+through banks, at a reduced rate. On 13 July 2021, its board launches an initiative of 100 billion
+EGP for low- and middle-income households. The circular presents it as a continuation of earlier
+mortgage finance initiatives at reduced rates, which provided "suitable housing" for these groups
+and supported the real estate sector, "given its great importance in supporting the economy and
+driving production", and states its aim: "to support more segments of society from the low- and
+middle-income groups to obtain suitable housing at low interest rates"
+[@egypte-bce-circulaire-2021-07-13-initiative-immobiliere, p. 1].
+
+Loans bear a rate of 3 %, computed on a **[declining balance](#g-taux-solde-degressif)** (متناقص, on the outstanding capital),
+fixed for the life of the loan, over at most 30 years. Banks are compensated for the interest
+differential on the basis "credit and discount rate + 3 % − 3 %", and the compensation may in no
+case be lower than 5 %. Borrowers under the initiative of December 2019 for middle-income
+households, at 8 % on a declining balance, may move to the new terms if they meet them
+[@egypte-bce-circulaire-2021-07-13-initiative-immobiliere, p. 1, items 1-6]. Eligibility depends on
+**net monthly income** (صافي الدخل الشهري) and on the price of the dwelling (@tbl-housing-cbe-2021);
+the annex adds administrative fees of 0.5 % (low income) and 1 % (middle income), a single dwelling
+per borrower and a minimum downpayment of 40 % for retired borrowers
+[@egypte-bce-circulaire-2021-07-13-initiative-immobiliere, annex 1].
+
+: Central Bank mortgage finance initiative of 13 July 2021, conditions by income group (EGP; net monthly income) {#tbl-housing-cbe-2021}
+
+| Income group | Maximum net monthly income<br>(EGP) | Maximum price of the dwelling<br>(EGP, maintenance deposit excluded) | Minimum downpayment<br>(% of the price) |
+|---|---|---|--:|
+| Low income (محدودو الدخل) | single: 4,500<br>family: 6,000 | as set by the Fund | 10 |
+| Middle income (متوسطو الدخل) | single: 10,000<br>family: 14,000 | up to 1.1 million | 15 |
+| Middle income (متوسطو الدخل) | single: 10,000<br>family: 14,000 | over 1.1 and up to 1.4 million | 20 |
+
+*Source*: Central Bank of Egypt, circular of 13 July 2021, item 7, read on the document of the
+issuer [@egypte-bce-circulaire-2021-07-13-initiative-immobiliere, p. 2]. Rate: 3 % on a declining
+balance, fixed, for at most 30 years. "Single": unmarried individual (الفرد الأعزب). The circular
+states that the income ceilings are "amended according to what the Social Housing and Mortgage
+Finance Support Fund issues".
+
+The rates rise in October 2025. According to the press, the Central Bank raises the rate of the
+initiatives from 3 % to 8 % for low-income households and from 8 % to 12 % for middle-income
+households from 15 October 2025 [@almasdar-bce-hausse-initiatives-immobilieres-2025-10]; the
+circular itself has not been identified, and the new terms are not given in a table.
+<!-- TODO (juriste) : circulaires de la Banque centrale de décembre 2019 (8 %), de 2014 (initiative
+initiale) et d'octobre 2025 (Wayback, même motif d'URL que juillet 2021) ; instruction de janvier
+2026 (3 %/8 % maintenus pour les familles de martyrs, presse sans clé). -->
+<!-- TODO (statisticien) : coût de la compensation des banques (rapports annuels de la Banque
+centrale) ; il n'apparaît pas comme une ligne du chapitre 4. -->
+
+### Income ceilings, 2021-2026
+
+Income ceilings appear in the conditions of the Central Bank initiative, which the circular ties
+to those issued by the Fund, and, from 2025, in the booklets of conditions of the calls for applications reported by third parties
+(@tbl-housing-ceilings). Between 2021 and 2025, the ceiling of a low-income family goes from
+6,000 to 15,000 EGP of net monthly income, and that of a middle-income family from 14,000 to
+25,000 EGP, according to the booklet of the seventh call of "[Housing for All Egyptians](#g-logement-pour-tous)" (سكن لكل
+المصريين) as reproduced by an urban observatory [@marsadomran-skan-7-kurrasat-2025]. A decision of
+the Fund's board, No. 4/35/2026 of 17 February 2026, approved by the Council of Ministers on 11
+March 2026, "amends the monthly income limits and the values of cash support"
+[@egypte-iskan-ijtimai-decision-4-35-2026]; its text and values are not given here.
+
+: Income ceilings for social housing, 2021-2026 (EGP of net monthly income) {#tbl-housing-ceilings}
+
+| In force | Low income:<br>single | Low income:<br>family | Middle income:<br>single | Middle income:<br>family | Source |
+|---|--:|--:|--:|--:|---|
+| 13/7/2021 | 4,500 | 6,000 | 10,000 | 14,000 | (b) [@egypte-bce-circulaire-2021-07-13-initiative-immobiliere] |
+| July 2025 | 3,500-12,000 | 3,500-15,000 | 12,000-20,000 | 12,000-25,000 | (a) [@marsadomran-skan-7-kurrasat-2025] |
+| 17/2/2026 | – | – | – | – | (c) [@egypte-iskan-ijtimai-decision-4-35-2026] |
+
+– : not given by the source cited. (a) Booklet of conditions of the seventh call of "Housing for
+All Egyptians" (25 July 2025), as reproduced by a third-party website; no decision of the Fund's
+board setting these ranges has been identified. (b) Central Bank circular, read on the document of
+the issuer (@tbl-housing-cbe-2021). (c) Decision of the Fund's board amending the income limits and
+the cash support, known from a press report of its approval by the Council of Ministers.
+<!-- TODO (juriste) : plafonds de 2024 (10 000 individu / 13 000 famille, presse sans clé :
+almasryalyoum 3261255, aleqaria 230302) et de 2026 après la décision 4/35/2026 (15 000 / 19 000,
+presse sans clé : cairomubasher 256128) ; à publier marqués (a) une fois la clé versée
+(bibliographe), ou d'après la décision elle-même. Plafonds en EGP constants à construire. -->
+
+### The budget line, 2011/12-2024/25
+
+The Treasury finances part of the programme through a line of Chapter 4, counted among the
+"subsidies and grants to development" of the published table. Its title changes three times. In
+the 2015/16 financial statement, it is "support to the social housing programme" (دعم برنامج
+الإسكان الاجتماعي) [@bayan2015, p. 73]; in the 2017/18 edition, "support to housing for those with
+limited income" (دعم إسكان محدودي الدخل) [@bayan2017, p. 80]; in the 2019/20 edition, the same
+title adds "against what is collected under the Social Housing Law" (مقابل المحصل وفقاً لقانون
+الإسكان الاجتماعي) [@bayan2019, p. 61]; since the 2021/22 edition, it reads "social housing
+support: cash support / utilities support" (دعم الإسكان الاجتماعي دعم نقدي / دعم مرافق)
+[@bayan2021, p. 105; @bayan2026, p. 131]. The line does not separate the cash support from the
+support to utilities.
+
+The actual line is irregular before 2018: 1.5 billion EGP in 2011/12, 2.0 billion in 2015/16 and
+nothing in 2014/15, 2016/17 and 2017/18. **Between 2018/19 and 2021/22**, after Law No. 93 of
+2018, it stays between 1.3 and 2.0 billion EGP, about 0.1 % of actual State expenditure. It then
+reaches 7.6 billion in 2022/23, 10.2 billion in 2023/24 and 10.0 billion in 2024/25, between 0.25 %
+and 0.35 % of State expenditure and 1.5 % to 1.8 % of Chapter 4 (@tbl-housing-serie).
+<!-- TODO (statisticien) : expliquer le saut de 2022/23 (×3,7) : compte définitif, البيان المالي
+2022/23-2023/24 (texte d'analyse), dotation du Fonds ; ventilation دعم نقدي / دعم مرافق. -->
+This line is neither the spending of the Fund, which has its own budget fed by the resources of
+article 15, nor the cost of the Central Bank initiatives.
+<!-- TODO (statisticien) : dépenses propres du Fonds (budget autonome annexé, compte de clôture) ;
+recoupement de la ligne dans la série البيان المالي 2018/19-2021/22. -->
+
+::: {.column-page-right}
+```{python}
+#| label: tbl-housing-serie
+#| tbl-cap: "Actual social housing line of Chapter 4, 2011/12-2024/25 (million current EGP and shares, computed values)"
+import pandas as pd
+p = s.chapitre4_long().pivot(index="annee", columns="code", values="millions_egp")
+l = p["logement_social"]
+dep = s.budget().loc["Expenditure"].reindex(l.index) * 1000
+t = pd.DataFrame({
+    "Social housing (million EGP)": l.map(lambda x: s.fmt(x, 0)),
+    "% of Chapter 4": (l / p["total_chapitre4"] * 100).map(lambda x: s.fmt(x, 2)),
+    "% of State expenditure": (l / dep * 100).map(lambda x: s.fmt(x, 2)),
+    "% of GDP": s.en_part_du_pib(pd.DataFrame([l / 1000])).iloc[0].map(lambda x: s.fmt(x, 3)),
+}).T
+t.columns.name = None
+Markdown(t.to_markdown(disable_numparse=True))
+```
+:::
+
+*Source*: Ministry of Finance, financial statements, editions 2015/16 to 2026/27, table
+"الدعم والمنح والمزايا الاجتماعية" (actual columns; each year from the latest edition that gives
+it). State expenditure: actual, as in [The actual State budget](../budget/_budget.html#sec-budget).
+GDP: as for @tbl-chapitre4-pib, with the same caveats on its bases (base 2021/22 from 2022/23).
+**Computed values**.
 
 ## Composition, 2011/12-2024/25
 

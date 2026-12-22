@@ -1,0 +1,16 @@
+exercice,poste,valeur_m_egp,statut,source,page,note
+2022/23,annuite_art111,190600,lu,mof-financial-statement-2022-23,104,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2022/23,chapitre4_contributions_caisses,127000,lu,mof-financial-statement-2022-23,104,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2022/23,obligations_chapitre8,63600,lu,mof-financial-statement-2022-23,104,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2023/24,annuite_art111,202055,lu,mof-financial-statement-2023-24,112,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2023/24,chapitre4_contributions_caisses,134703,lu,mof-financial-statement-2023-24,112,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2023/24,obligations_chapitre8,67352,lu,mof-financial-statement-2023-24,112,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2024/25,annuite_art111,214228,lu,mof-financial-statement-2024-25,114,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2024/25,chapitre4_contributions_caisses,142651,lu,mof-financial-statement-2024-25,114,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2024/25,obligations_chapitre8,71577,lu,mof-financial-statement-2024-25,114,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2025/26,annuite_art111,227082,lu,bayan2025,103,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2025/26,chapitre4_contributions_caisses,153388,lu,bayan2025,103,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2025/26,obligations_chapitre8,73694,calcule,bayan2025,103,annuité moins part du chapitre 4 (le البيان ne donne pas la part en obligations)
+2026/27,annuite_art111,254232,lu,bayan2026,135,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2026/27,chapitre4_contributions_caisses,169211,lu,bayan2026,135,"البيان المالي, section « الدعم والمنح والمزايا الاجتماعية (مساهمة الخزانة في صناديق المعاشات) » ; montants du projet de budget"
+2026/27,obligations_chapitre8,85021,calcule,bayan2026,135,annuité moins part du chapitre 4 (le البيان ne donne pas la part en obligations)

@@ -1,0 +1,45 @@
+[
+ {
+  "id": "capmas-hiecs-2023-24-vol4-expenditure",
+  "type": "report",
+  "title": "بحث الدخل والإنفاق والاستهلاك 2023/2024 — المجلد الرابع : متوسط الإنفاق (HIECS 2023/24, volume IV)",
+  "author": [
+   {
+    "literal": "CAPMAS"
+   }
+  ],
+  "publisher": "Central Agency for Public Mobilization and Statistics",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "363 p., 80.5 MB, sha256 6ad92883…37946. Ration-card transfer (imputed, EGP per year) by expenditure group: Table 1-10 p. 48 (per household), Table 2-10 p. 199 (per person).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/8854732a-640c-49fa-a22e-b27b1a440e4f.pdf"
+ },
+ {
+  "id": "escwa-egypt-mpi-policy-brief-2022",
+  "type": "report",
+  "title": "الفقر المتعدّد الأبعاد في مصر: تحليل مُعمَّق (Multidimensional poverty in Egypt: an in-depth analysis, policy brief)",
+  "author": [
+   {
+    "literal": "ESCWA"
+   }
+  ],
+  "publisher": "United Nations Economic and Social Commission for Western Asia",
+  "number": "E/ESCWA/CL2.GPID/2023/TP.8/Rev.1/Policy brief.1",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "10 p. Prepared with CAPMAS, Ministry of Planning, Ministry of Social Solidarity, UNICEF, OPHI. Year of data: 2022 (survey not named). Hosted by CAPMAS. Issue year 2024 unconfirmed (PDF created 2024-11-20).",
+  "URL": "https://www.capmas.gov.eg:8080/Publication/Pdf/b2e140a8-a8d9-440b-a273-c563a3bf1a40.pdf"
+ }
+]

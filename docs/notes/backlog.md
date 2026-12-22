@@ -5,7 +5,7 @@
 
 ## Publication
 
-- [ ] Socle (2026-12-16) : `ppg-check-jargon` sans argument contrôle 0 fichier ; passer `site/*.qmd` en attendant. À signaler au développeur du socle.
+- [x] (réglé au socle, constaté le 2026-12-22 : sans argument, 14 pages contrôlées) Socle (2026-12-16) : `ppg-check-jargon` sans argument contrôle 0 fichier ; passer `site/*.qmd` en attendant. À signaler au développeur du socle.
 - [x] 2026-12-08 : dépôt GitHub public `benjello/reperes-socio-fiscaux-egypte`, commit 1b37b0c,
       Pages « workflow », clé « CI repère Égypte (lecture) » (id 172491428) sur `socle-socio-fiscal`,
       secret `SOCLE_DEPLOY_KEY` ; action verte, https://benjello.github.io/reperes-socio-fiscaux-egypte/
@@ -27,7 +27,7 @@
       `CSL_PAR_LANGUE` ; `[rendu] langue = "en"` dans `socle.toml`, lu par `ppg-render` ;
       `site/precis.csl` retiré ; `socle.chiffres_arabes` (٠-٩ → 0-9). Socle non commité : le
       `pyproject.toml` pointe vers `../../socle-socio-fiscal` (path) — revenir au git après push.
-- [ ] À remonter au socle (traduction anglaise) : `glossaire.rendre_qmd` écrit en dur « Glossaire »,
+- [x] (réglé au socle, constaté le 2026-12-22 : « Glossary », « See also ») À remonter au socle (traduction anglaise) : `glossaire.rendre_qmd` écrit en dur « Glossaire »,
       « Synonymes : », « Voir aussi : » (restent en français dans l'annexe ; glossaire.py en cours
       de modification par une autre session le 2026-12-09) ;
       `ppg-check-jargon` n'a aucun motif anglais (contrôle vide en `--langue en`) ;
@@ -53,6 +53,219 @@
       de 2/2018 à relire).
 - [ ] Ancres de registre `#r-…` pour les dates de réforme (règle 18a), lignée
       `dispositifs/takaful-karama.yml` (socle.dispositif).
+
+## Plan d'extension (2026-12-22, décidé par l'humain : suivre les recommandations)
+
+Ordre : (1) pain et rationnement, section du volume subsidies [O+J+K] ; (2) prestations de la loi
+148/2019 dans social-contributions [A] ; (3) impôt sur les sociétés (volume propre) + retenue sur les
+intérêts des bons du Trésor + ventilation de la recette d'IR [E+F+I] ; (4) « Other taxes » (timbre 111/1980,
+foncier bâti 196/2008, douane) [G+H] ; (5) gaz/butane/eau [P], engrais, export, transport [Q] ;
+(6) handicap 10/2018 [L], aides exceptionnelles 2020-2024 [M], logement social [N] ; (7) comptes de la NOSI
+[C], incidence HIECS [S]. Monnaie constante [U] : FAIT 2026-12-22 (voir « Monnaie constante (r. 8-9) »). RETIRÉ du guide (décision humaine 2026-12-22) :
+cas types [T] — un cas type est une simulation, pas la loi ; renvoi au simulateur individuel (gabarit
+`openfisca-policy-app`, chantier du socle) et lien depuis le guide quand il existera. Dans le guide, seulement les
+exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section concernée.
+- [x] (1) Pain et rationnement — 2026-12-22 : section « Bread and ration cards » {#sec-sub-bread}
+      (tbl-pain) dans subsidies ; (5) en partie : « Bottled gas, natural gas and water »
+      {#sec-sub-gas-water} (tbl-butane, tbl-eau). Valeurs de presse publiées et marquées (notes des
+      tableaux) ; restent en TODO : allocation 2014 (14/15), points 2014 et 2016 (clés), 50 EGP de
+      2017 (clé Reuters/Youm7 à verser), critères électricité/revenu, montant du pilote en espèces,
+      gaz naturel ménager (presse seule), urée 269/290, eau après 2018 et tranche 4 de 1012/2018.
+      Glossaire proposé : galette subventionnée (رغيف الخبز البلدي المدعم), carte de rationnement
+      (بطاقة التموين), points du pain (حافز توفير الخبز), farine de dépôt (دقيق المستودعات),
+      bouteille de butane (prix « au dépôt »), redevance d'assainissement.
+- [x] (2) Prestations 148/2019 — RÉDIGÉ 2026-12-22 (#sec-sc-benefits, social-contributions ; note docs/notes/doc-prestations-148-2019.md)
+- [ ] (3) Impôt sur les sociétés, bons du Trésor — rédigé le 2026-12-22 : volume corporate-tax
+      (`_corporate_tax.qmd` : revenue par composante fig/tbl, taux art. 49 tbl-ct-rates, art. 58
+      tbl-ct-bills, état du droit juillet 2026 ; `index.qmd` : objet et plan). Reports (TODO en page) :
+      fin de la majoration de 5 % de 44/2014 (« année fiscale en cours » de 96/2015 art. 3) et son
+      application aux entités de l'art. 49 al. 2 ; zéro puis disparition de la ligne Banque centrale
+      (2017/18-2019/20, puis absente) ; saut Suez 2021/22→2022/23 et bons 2023/24→2024/25 ; zones
+      franches, ZES et loi 72/2017 (antécédent 8/1997) ; loi 157/1981 et régime antérieur (14/1939) ;
+      JO de 128/2008 (art. 58 al. 2 lu sur le recueil ETA 2018) et de 182/2020 (+ clé) ; date d'effet
+      du nouvel art. 58 (19/5/2013) sur le JO de 11/2013 ; texte arabe consolidé de l'art. 58 ;
+      art. 51-55 (bénéfice net des personnes morales) ; exposés des motifs (101/2012, 44/2014,
+      96/2015, 10/2019) ; nombre de sociétés imposées ; figure « What … weighs » de l'index.
+      Glossaire proposé : corporate income tax (الضريبة على أرباح الأشخاص الاعتبارية), tax withheld at
+      source (الضريبة المستقطعة من المنبع), Treasury bills (أذون الخزانة), Treasury bonds (سندات
+      الخزانة), Treasury Single Account (حساب الخزانة الموحد), separate tax base (وعاء مستقل),
+      temporary additional tax (الضريبة المؤقتة). Glossaire du volume engendré par
+      `socle.glossaire.synchroniser_volume` (ppg-structure non relancé).
+- [x] (4) « Other taxes » — 2026-12-22 : volume rédigé (`site/en/other-taxes/_other_taxes.qmd`, index) :
+      recettes 2008/09-2024/25 (fig-other-taxes-shares, tbl-other-taxes-revenue, -shares), timbre (taux
+      d'origine 1980, publicité → TVA 3/2022), foncier bâti (196/2008, 117/2014 ; 3/2026 : presse, marquée),
+      droit de développement (147/1984 d'origine), douane (bref). `_glossaire.qmd` du volume engendré par
+      `synchroniser_volume`.
+- [ ] (4) suite « Other taxes » — reports : modifications de 111/1980 (taux actuels : crédit 0,4 %,
+      assurances, salaires, publicité 20 % avant 2022 ; DL 53/2014) et de 147/1984 (billets d'avion, duty
+      free, départ 100 EGP, carrières) ; JO de la loi 31/2023 ; JO de la loi 3/2026 (seuil art. 18) ;
+      antécédents (224/1951 et avant, régime foncier avant 2008, douane avant 207/2020) ; tarif douanier
+      (décrets présidentiels) ; causes des ruptures 2018/19 (timbre salaires) et 2020/21 (droit de
+      développement) ; 3 ‰ de l'art. 79 au-delà de 10 000 £ ; ancres de registre `#r-…` (dispositifs) ;
+      figure « What … weighs » de l'index. Glossaire proposé : stamp duty, specific/proportional stamp duty,
+      State resources development duty, tax on built real estate, annual rental value, customs tariff,
+      ad valorem customs duties.
+- [x] (5) fin : engrais, export, transport [Q] (rédigé 2026-12-22, reports ci-dessous ouverts) — note docs/notes/doc-export-transport.md (2026-12-22),
+      registre +2 (loi 155/2002 en reproduction ; presse transport/CTA), 8 références
+      (scripts/references/export-transport.json). Section #sec-sub-export-transport en rédaction. Reports :
+      fac-similé JO n° 24 مكرر/2002 et lois modificatrices de 155/2002 ; communiqués cabinet.gov.eg
+      (75377, 75597, 75936, 76109, 77370, 77480, 78123, par Wayback) et règlements des programmes d'export
+      2016/2019/2024 (taux 70/60/50/40 % : Youm7 seul) ; ~~montants altérés des البيان 2020/21 et 2021/22~~
+      (FAIT 2026-12-22 : lus sur image — 7 000/6 000 M p. 87, 4 200 M et arriérés 21-25 Md p. 111 ; les
+      « 5 000 » et « 12,5-14,5 » étaient faux ; publiés dans #sec-sub-export-transport) ; décisions de tarif métro/rail/CTA (JO n° 70 تابع du 30/3/2026, décision 4691/2026) ;
+      protocole « coût standard » des lignes non économiques ; 68,5 Md (officiel) / 70 Md (CNBC) ; pic
+      2024/25 de دعم المزارعين (3 198 M) ; ~~provenance de la copie lawyeregypt de 155/2002~~ (FAIT
+      2026-12-22 : fac-similé manshurat JO 24 مكرر p. 5-9 au corpus et au registre, art. 1-4 et 7-10 lus
+      sur image, concorde ; page passe « read on the facsimile »). Reste 155/2002 : art. 5-6, lois
+      modificatrices, règlement (art. 9), décret portant statut du fonds (provenance
+      consignée dans l'entrée du registre ; aucun manshurat-provenance.csv n'existe dans sources-mena).
+- [x] (6) fin : logement social [N] — RÉDIGÉ 2026-12-22 (reports ci-dessous restent ouverts) — note docs/notes/doc-logement-social.md (2026-12-22), registre +2
+      (fac-similé 93/2018 manshurat, circulaire BCE 13/7/2021 via Wayback), 4 références + clé
+      egypte-loi-93-2018-logement-social remplacée (fac-similé, JO 23 مكرر (أ)). À rédiger : section dans
+      subsidies (ligne logement_social du ch. 4) + renvoi depuis le TODO de cash-transfers (l. ~333).
+      RÉDIGÉ le 2026-12-22 : #sec-sub-housing (tbl-housing-cbe-2021 vérifié à l'image p. 1-2 ;
+      tbl-housing-ceilings : 2025 presse (a), 2026 vide ; tbl-housing-serie) ; JO 23 مكرر (أ), art. 4 promulg.,
+      13-ج, 15 (3,67 Md) lus sur fac-similé ; 8-ز sur reproduction ; renvoi depuis cash-transfers fait.
+      Reste : libellé du groupe « Other social services (… housing …) » trompeur (la ligne logement est
+      comptée dans « Development ») ; ventilation دعم نقدي / دعم مرافق ; dépenses propres du Fonds ; coût
+      pour la Banque centrale ; plafonds 2024 et 2026 (clés). Glossaire proposé : Social Housing and
+      Mortgage Finance Fund (صندوق الإسكان الاجتماعي ودعم التمويل العقاري), cash support (الدعم النقدي),
+      declining-balance rate (سعر عائد متناقص), net monthly income (صافي الدخل الشهري), Housing for All
+      Egyptians (سكن لكل المصريين).
+      Reports : numéro du JO, art. 4 et 15 à relire sur le scan (pas de couche texte) ; cahiers des
+      charges (shmff.gov.eg inaccessible) et décision du Fonds 4/35/2026 ; règlement d'exécution
+      (décisions 575 et 576/2021 signalées par lawhub) ; DL 33/2014 ; circulaires BCE 2019 et oct. 2025 ;
+      programme « un million de logements » ; saut de la ligne budgétaire en 2022/23 (2 048 → 7 608 M) ;
+      البيان المالي non rouvert.
+- [x] Contrôle « tableaux » de ppg-verify-all en échec (2026-12-22) — RÉGLÉ le même jour : tbl-sc-annuity,
+      tbl-sc-nosi-pensions, tbl-transport-detail en séries (data/series/nosi-annuite-art111.csv,
+      nosi-pensions-versees.csv, chapitre4-transport-2026-27.csv ← sources-mena/sources/series/egypte-*) ;
+      .tableau-prose sur tbl-ct-rates, tbl-ct-bills, tbl-stamp-wages-1980, tbl-eau, tbl-sc-pension-bounds,
+      tbl-metro (à relire). Glossaire : 11 entrées provisoires ancrées (export, transport, logement, NOSI,
+      annuité, HIECS, seuil de pauvreté) ; annexes resynchronisées. Ancien libellé : : 6 tableaux bruts au-delà du cliquet
+      (corporate-tax l. 269, 375 « serie » ; other-taxes l. 268 « bareme » ; social-contributions 4 « serie »
+      dont tbl-sc-annuity, tbl-sc-nosi-pensions ; subsidies « bareme », « parametre_date », 2 « serie ») :
+      passer les séries en data/series (via sources-mena/sources/series) + series_eg.py. « golden » : à
+      recapturer (décision 3).
+- [x] (7) comptes NOSI [C] et incidence HIECS [S] — RÉDIGÉ 2026-12-22 ; glossaire +11 entrées (provisoire) toutes ancrées ; rendu rc=0, verify-all vert sauf golden (décision 3) ; reports ci-dessous restent ouverts — note docs/notes/doc-nosi-hiecs.md (2026-12-22),
+      registre +2, 9 références (scripts/references/nosi-hiecs.json) ; rédaction en cours
+      (#sec-sc-treasury complétée, #sec-sc-nosi-accounts, #sec-ct-incidence). Reports : rapport annuel et
+      compte définitif NOSI introuvables (nosi.gov.eg et Wayback non tentés) ; réalisé de la part en
+      obligations (comptes définitifs 2023/24-2024/25 scannés non OCRisés) ; annuité 2021/22 non
+      décomposée ; taux de pauvreté à lire sur CAPMAS (2021/22 et 2023/24 : un seul article de presse) ;
+      déciles des figures Banque mondiale à lire sur image ; catalogue HIECS CAPMAS 747 fermé ; FMI
+      Article IV/revues, Central Auditing Organization, IFPRI (Breisinger et al.) non traités ; bond de
+      +34 % des pensions NOSI en 2023/24 inexpliqué ; total 2026/27 de l'annuité (254,2 Md) au-dessus de la
+      formule +5,7 % ; provenance des 3 PDF Banque mondiale à verser.
+      RÉDIGÉ le 2026-12-22 : tbl-sc-annuity (#sec-sc-treasury), #sec-sc-nosi-accounts (tbl-sc-nosi-pensions,
+      tbl-sc-nosi-finances « World Bank study »), #sec-ct-incidence ; chiffres vérifiés à l'image (البيان
+      2022/23 p. 108, 2023/24 p. 116, 2024/25 p. 118, 2025/26 p. 108, 2026/27 p. 139 ; CAPMAS 2022 et 2024
+      p. 20) ; Banque mondiale sur couche texte seulement. ~~Reste : taux de pauvreté 2021/22-2023/24 et 84 %
+      des cartes~~ (FAIT 2026-12-22, docs/notes/doc-reports-nosi-pauvrete-2026-12-22.md : documents CAPMAS
+      via l'API capmas.gov.eg:8080 ; 29,7/33,5/36,6 %, 46,9 % sans subventions, lignes 2019/20 et 2023/24,
+      cartes 84 % (91,1/74,9 ; 90,6 → 72,7 par dixième) publiés dans #sec-ct-incidence ; 33,5/36,6 et 84 %
+      revus sur image ; glossaire hiecs et ligne-pauvrete sourcés CAPMAS). Restent : cartes 2021/22 et
+      2023/24 (volumes I-V HIECS) ; pauvreté multidimensionnelle 2021/22 (PDF au corpus, non lu) ;
+      NOSI : rapport annuel toujours introuvable (nosi.gov.eg 404, Wayback CDX : rapport 2009 seul) ;
+      ESCWA 2025 (tableaux 22 et 24, « données fournies par la NOSI ») donne recettes/dépenses
+      2020/21-2022/23 — (TRANCHÉ ET FAIT 2026-12-22 : tbl-sc-nosi-finances-escwa) QUESTION : l'ajouter à tbl-sc-nosi-finances comme source distincte de la Banque
+      mondiale (dépenses 2020/21 : 255,0 contre 259,2 Md) ? reco : oui, colonne/source séparée, sans
+      chaîner les deux ; pensions 2024/25 : bulletin CAPMAS 2025 (scripts/capmas.py lister 59) ;
+      Banque mondiale P507129 (2025) non ouverte ; figures 2.12 et 3.6 Banque mondiale sur image ; OCR du
+      chapitre 8 du compte définitif ; pensions NOSI 2024/25 ; +33,9 % en 2023/24. Glossaire proposé :
+      NOSI, Treasury annuity (القسط السنوي المستحق للهيئة), loan repayment (سداد القروض), HIECS, poverty line
+      (خط الفقر). Export/transport : export development fund, export promotion subsidy, export arrears,
+      immediate cash payment, passenger transport subsidy, uneconomic railway lines, concessions, student
+      passes, farmers' subsidy, interest differential (arabe dans le compte rendu du rédacteur, repris
+      dans docs/notes/doc-export-transport.md § glossaire).
+- [x] (6) Handicap [L] et aides exceptionnelles [M] — 2026-12-22 : sections « Persons with disabilities:
+      Law No. 10 of 2018 » {#sec-ct-disability} et « Exceptional support, 2020-2026 »
+      {#sec-ct-exceptional} (tbl-ct-packages) dans cash-transfers ; plan de l'index complété. Loi
+      10/2018 lue sur image : JO n° 7 مكرر (ج) du 19/2/2018, promulgation p. 2, art. 4 p. 8, art. 5
+      p. 10, art. 9 p. 12, art. 12 p. 13, art. 22-23 p. 18, art. 24-25 p. 19, art. 26 p. 20, art. 30-31
+      p. 21-22 (fac-similé = PDF p. n → JO p. n+1).
+- [ ] (6) suite — reports : clé `egypte-loi-10-2018-droits-handicapes` à corriger (note « numéro du JO
+      d'après reproductions » → « lu sur fac-similé, JO n° 7 مكرر (ج), p. 2-30 ») ; date de
+      `egypte-conseil-ministres-hazma-himaya-2025-02` : 27/2/2025 (lue sur la capture) ; clés de presse
+      à verser pour l'allocation 2020 (almasryalyoum 1937386, youm7 2020/4/7 et 4/27, 2020/12/4,
+      elwatannews 4997962 et 6846541, maspero/amwalalghad 17/4/2025) et pour les paquets 2022, 2024,
+      2026 et leurs coûts (youm7 2022/10/26, 2023/3/10, 2026/2/16 ; CNN Arabic 2024/02/07 ; aljarida
+      53246 ; dostor 4981568) ; loi 99/2018 (art. 25 al. 2) ; loi 39/1975 (antécédent) ; règlement
+      2733/2018 (66 p., non lu) ; décision PM 2183/2020 ; logement social 93/2018 [N] (JO et montants)
+      non rédigé (TODO en page) ; séries : cartes délivrées, coût fiscal des exonérations.
+      Glossaire proposé : carte de preuve du handicap et des services intégrés (بطاقة إثبات الإعاقة
+      والخدمات المتكاملة), quota d'emploi des personnes handicapées (5 %), travailleurs irréguliers
+      (العمالة غير المنتظمة), paquet de protection sociale (حزمة الحماية الاجتماعية), directive
+      présidentielle (توجيهات رئاسية).
+- [ ] Socle (worktree benjello/egypte-outils) : `ppg-registry-merge` n'ajoute que des entrées ; il ne sait
+      pas MONTER le statut d'une entrée existante (a_verifier → verifie après lecture sur image). Fait à la
+      main le 2026-12-22 pour 111/1980, 147/1984, 3/2022 (champ `lecture_2026_12_22`). Option `--update`
+      (appariement par url/fichier) à ajouter.
+- [ ] Reports traités le 2026-12-22 (3e passe, 3 sous-agents ; notes doc-reports-{p507129,capmas,butane-wayback}-2026-12-22.md) :
+      FAIT — Banque mondiale P507129 (note FY25-01, fév. 2025, corpus worldbank-p507129-…-2025-en.pdf) : pas de
+      série NOSI ; annuité 160,5/170 concordante ; tableau 1 (assurés et pensionnés au 30/6/2023 et 2024, vérifié
+      sur image) publié dans social-contributions après tbl-sc-nosi-finances (clé
+      worldbank-reform-national-pension-system-egypt-2025) ; pensions moyennes et tableau 2 NON repris
+      (incohérences internes, TODO en page). FAIT — CAPMAS : bulletin « 2025 » inexistant (API pdfUrl null 2025-2026 ;
+      dernier = 2024, p. 20 relue sur image, identique au CSV) → pensions 2024/25 indécidables par ce moyen ; piste :
+      annuaire statistique 2025 (publication 166). HIECS 2023/24 vol. I-II téléchargés : ni carte ni Takaful par
+      décile ; vol. III-V (48-80 Mo) non examinés (absence non prouvée). Déciles 2019/20 reconfirmés sur image
+      (90,6…72,7 ; 6e > 5e). Hausse +34 % 2023/24 : non expliquée (Takaful +34,7 %, Karama +39,3 % à effectifs
+      stables, calcul non publié). Références +2 (volumes I-II HIECS 2023/24) ; 252 au total.
+      INDÉCIDABLE — butane par Wayback TashTxt (fenêtres 9/2024, 10/2025, 3/2026, 12/2026) : 95 % des captures
+      sont des 302 non archivées ; abandon de la piste ; reste : « بوابة التشريعات » alamiria par navigateur humain.
+      Presse : 25 kg sept. 2024 = 200 (almasdar 146645, vetogate 5240939) contre 300 — déjà couvert par la note (h)
+      de tbl-butane ; 3945/2026 décision du PM (cairo24 2544371), conforme à la page.
+      Provenance des PDF capturés : consignée dans les notes, à verser à capture.txt de sources-mena (fait pour
+      P507129, à vérifier pour CAPMAS).
+- [x] Décisions 1-8 tranchées le 2026-12-22 (humain : « je suis tes recos ») : 1 valeurs presse/reproduction
+      marquées gardées ; 2 bornes 65/80 % gardées ; 3 commit unique gardé, rebase sur origin (PR #4, #5) et golden
+      recapturé (36 pages) ; 4 push socle + PR ; 5 glossaire provisoire gardé ; 6 .tableau-prose gardé ; 7 parts
+      d'annuité gardées ; 8 FAIT : tbl-sc-nosi-finances-escwa (série data/series/nosi-comptes-escwa.csv ←
+      sources-mena egypte-nosi-comptes-escwa.csv ; tableaux 22 p. 95 et 24 p. 101 relus sur image), source séparée
+      de la Banque mondiale, non chaînée ; registre ESCWA passé « verifie ». .gitignore : contribute.html.
+- [ ] Reports traités le 2026-12-22 (4e passe, 3 sous-agents ; notes doc-reports-{annuaire-2025,hiecs-3-5,
+      pauvrete-multidim}-2026-12-22.md ; références scripts/references/reports-annuaire-hiecs-mpi-2026-12-22.json, 254) :
+      INDÉCIDABLE — pensions NOSI 2024/25 : annuaire statistique 2025 (pub. 166, tableau 15-10 p. 459, s'arrête
+      à 2022/23 ; corpus capmas-kitab-ihsai-2025-ar.pdf) ; « Misr fi arqam » 2026 p. 154 s'arrête à 2023/24
+      (212 205, « * » non expliqué) ; TODO de social-contributions mis à jour. Reste : annuaire 2026, source NOSI,
+      note « * » p. 154. FAIT 2026-12-22 (sources-mena, non commité) : `capmas.py` lit les fichiers joints
+      (`publicationDetailsFiles`, via SearchPublicationDetail) ; `lister 166` montre l'annuaire 2025.
+      FAIT — HIECS 2023/24 vol. III-V (corpus, capture.txt et SHA256SUMS consignés) : ni détention de carte ni
+      Takaful/Karama par décile (microdonnées seules ; questions au vol. I section 9). Publié dans
+      #sec-ct-incidence : transfert « carte de rationnement » imputé, 430 EGP/personne/an, 988,5 → 224,2 par
+      tranche de dépense (vol. IV tableau 2-10 p. 199, revu sur image). Restent : vol. V p. 133 et vol. III non
+      revus sur image. Brochure « subventions » 2023/24 : ABSENTE (2026-12-22, API CAPMAS : id 111 s'arrête en
+      2020 ; bulletin, note, vol. I-II sans tableau par décile) ; publié à la place le « ~70 % des bénéficiaires
+      Takaful/Karama parmi les plus pauvres » et « ~10 points » (note explicative p. 3). Reste : microdonnées.
+      FAIT — pauvreté multidimensionnelle : le PDF est une note ESCWA (E/ESCWA/CL2.GPID/2023/TP.8/Rev.1), pas
+      CAPMAS ; 2022 : H 21,2 %, A 36,5 %, M0 0,077, rural 28,0 / urbain 11,9 (p. 4-5, revu sur image) publié dans
+      #sec-ct-incidence ; glossaire pauvrete-multidimensionnelle (provisoire). FAIT 2026-12-22 : rapport complet
+      ESCWA/OPHI 2024 capturé (corpus escwa-ophi-egypt-mpi-rapport-2024-en.pdf, registre verifie, clé
+      escwa-egypt-mpi-report-2024) : enquête HIECS, datée 2021/22 (p. 46) et 2020/21 (p. 41) ; CAPMAS 21,3 %
+      (p. 22, revu sur image : texte 2020/21, graphique 2021/22) publié avec 23,8 % en 2023/24. Restent : écart
+      21,2/21,3 non expliqué (publié : dans l'IC à 95 % 20,2-22,3 du rapport, p. 22) ; nom de fichier
+      trompeur de la note (inchangé). FAIT 2026-12-22 : p. 41/46 relues sur image (p. imprimées 31/36 :
+      annexe « 2020/2021 » ; sources « 2021/2022 » puis « The 2020/2021 survey… 26,000 households »).
+      Note méthodologique CAPMAS : NON TROUVÉE (recherche web courte 2026-12-22 ; OPHI egypt-mpi dit
+      « 2021/2022 », résumé du rapport ; Ahram Online 586491 : 21,3 % = 2021/22, extrait seul). Pistes non
+      suivies : capmas.gov.eg en direct, mpi.unescwa.org, unescwa.org/publications/multidimensional-poverty-egypt,
+      version arabe du rapport, censusinfo.capmas.gov.eg catalog/747, Wayback ; en dernier recours, CAPMAS.
+- [ ] Reports des notes du 2026-12-22 (détail dans docs/notes/doc-*.md) :
+      pain/rationnement — aucune décision numérotée aux Waqai' (prix 2024, points 2014, 50 EGP 2017,
+      directives 24/2017, 28 et 36/2020) ; allocation 2014 (14 ou 15 EGP) ; série du nombre de cartes
+      (piste : البيان المالي) ; sites bloqués (almasryalyoum, alwafd, masrawy, cabinet.gov.eg) ;
+      provenance des 5 HTML capturés par curl à consigner.
+      gaz/eau — fac-similés butane 2016-2018, 2021, 1056/2022, 3001/2024 (et non 300), 3752/2025,
+      3945/2026 (2026-12-22 : numéros/JO de 1056, 3001, 3945 relevés par presse et publiés marqués dans
+      tbl-butane ; 25 kg sept. 2024 = 300 ; piste : Wayback TashTxt alamiria 10-15/3/2026, voir
+      docs/notes/doc-reports-facsimiles-2026-12-22.md) ; eau
+      après 2018 (EWRA en 502), loi 172/2025 ; gaz ménager sans texte (EGAS) ; urée 269/290 ;
+      provenance des 2 PDF manshurat à verser à manshurat-provenance.csv.
+      prestations 148/2019 — chômage, maladie, AT, rachat, art. 22 et 163 lus sur traduction seule
+      (relire sur fac-similé) ; calendrier 60→65 ans (décision du PM) ; coefficient du tableau 5
+      (règlement non OCRisé) ; JO des décisions de revalorisation 2020, 2021, 2025, 2026 ; capture
+      NOSI 2022 vide.
 
 ## Budget (budget.qmd)
 - [x] 2026-12-08 : IPC urbain de CAPMAS en moyenne d'exercice, vérifié (registre sources-mena,
@@ -345,6 +558,22 @@
 - [ ] Décomposition de la ligne « contributions aux caisses de retraite » vs versement de
       l'art. 111.
 - [x] 2026-12-08 : EGP constants (voir Budget).
+- [ ] 2026-12-22, section « Export support, passenger transport and fertilisers »
+      (`#sec-sub-export-transport`, note `doc-export-transport.md`) — reports :
+      (1) loi 155/2002 : fac-similé du JO n° 24 مكرر (18/6/2002), lois modificatrices, règlement
+      d'exécution, statut du fonds ; (2) règlements des programmes de soutien 2016/2019/2024 et taux par
+      secteur (Youm7 : 40-70 %, assiette inconnue ; seule la fourchette est publiée) ; (3) budgets
+      export 2019/20, 2020/21 (couche texte altérée) et 2023/24 (≈ 28 125 M, تحليلي) à confirmer à
+      l'image ; (4) protocole Finances–Transports–Développement local (coût standard) et décision du
+      Conseil des ministres « 1/20/12/13 » ; ouvrir une fiche RECHERCHE ; (5) décisions officielles des
+      tarifs du métro, du rail et du CTA (JO n° 70 تابع du 30/3/2026, décision 4691/2026, tarifs non
+      publiés) ; (6) pic de دعم المزارعين en 2024/25 (3 198 M) par le compte définitif ; (7) prix
+      officiel des engrais (269/290 EGP, presse) ; (8) parts de la dépense de l'État et du PIB des
+      lignes export/transport ; série catalog `eg_ch4_passenger_transport_detail` ; (9) glossaire :
+      export development fund, export promotion subsidy, export arrears, immediate cash payment
+      initiative, passenger transport subsidy, uneconomic railway lines, concessions, student passes,
+      farmers' subsidy (ancres `#g-…` non créées). Montants vérifiés à l'image : بيان 2026/27 pp. 127,
+      129, 131, 132, 139 ; بيان 2025/26 p. 25 ; بيان 2024/25 p. 37 ; بيان 2022/23 p. 105.
 
 ## Takāful et Karāma (takaful-karama.qmd)
 - [x] 2026-12-08 : décision 540/2015 lue sur fac-similé (الجريدة الرسمية n° 10 مكرر (د) du
@@ -439,10 +668,16 @@
 - [ ] Impôts : (TVA, douanes et autres impôts de l'édition 2025/26 : transcrits depuis l'image
       dans sources-mena, versés le 2026-12-11) ; lois de règlement 2011/12-2014/15 pour recouper
       les totaux (aujourd'hui recoupés par le tableau d'évolution de l'édition 2017/18).
-- [ ] Socle : `ppg-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
+- [x] (réglé au socle, constaté le 2026-12-22 : sans argument, 14 pages contrôlées) Socle : `ppg-check-jargon` sans argument contrôle 0 fichier dans ce dépôt (passer
       `site/*.qmd`) — à corriger dans le socle.
-- [ ] Monnaie constante (r. 8-9) : bornes de cotisation et montants fixes du tabac — il faut un
-      indice des prix calendaire (l'instantané n'a que des moyennes d'exercice, jusqu'à 2024/25).
+- [x] Monnaie constante (r. 8-9) : FAIT 2026-12-22 [U]. Indice calendaire : IPC urbain CAPMAS en
+      année civile, indices publiés 2016-2025 (base 2018/19, ann. 3/1 : bulletins 2019-12 p. 69, 2022 p. 70
+      — capturé, capmas-ipc-bulletin-2022-ar.pdf, mois non lu —, 2025-12 p. 81) et taux 2011-2025 (p. 95) →
+      data/series/ipc-urbain-annee-civile.csv (`series_eg.ipc_civil`, base 2025). Bornes de cotisation →
+      data/series/nosi-bornes-salaire-cotisation.csv ; tbl-sc-limits et tbl-sc-pension-bounds passés en
+      cellules avec EGP de 2025 (2026 en attente de la moyenne annuelle 2026) ; tabac : paragraphe en page
+      TVA (5,25 EGP de 2016 ≈ 20,90 EGP de 2025). Reste : 2026 dès le bulletin de décembre 2026 ;
+      indices 2011-2015 en base 2018/19 non publiés (chaîner les taux si besoin, en le signalant).
 - [x] 2026-12-10 : IR — classes de la loi 175/2023 relevées sur l'image du JO (n° 43 مكرر (ج),
       p. 2-3, filigrane « صورة إلكترونية ») : 600-700 000 dès 10 % (-45 000), 700-800 000 dès 15 %,
       800-900 000 dès 20 %, 900 000-1 200 000 dès 22,5 % (en-tête imprimé « 1 000 000 », lu comme
@@ -783,10 +1018,48 @@
       autre loi ne modifie 2/2018 (seule source : consolidation alhasswalawfirm) ;
       arrêtés du ministre des Finances pris en application (art. 3, 60 jours).
 - [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `ppg-generate`).
+- [x] 2026-12-22 : section « The benefits of Law No. 148 of 2019 » (`#sec-sc-benefits`, cotisations) :
+      ouverture du droit (art. 1, 21, 25, 26), tableau 5 (extrait), bornes de pension 2020-2026
+      (calculées : 65 % du plancher, 80 % du plafond), revalorisations 2020-2026 (`tbl-sc-increases`),
+      tableau 7 (survivants, relu sur image), prestations au décès, gratification, pension
+      complémentaire ; registre replié `r-sc-ben-*`, `r-sc-inc-*`. Source : `doc-prestations-148-2019.md`.
+- [ ] Prestations 148/2019 — juriste : relire sur fac-similé les articles lus en traduction seule
+      (22, 26 cas, 31 tableau 6, 44, 45-62, 70-84, 85-93, 99, 104-107, 156, 157, 163, fin de l'art. 21) ;
+      arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
+      tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
+      et objet de la loi 9/2024 ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
+- [ ] Prestations 148/2019 — documentaliste/bibliographe : textes JO des décisions 371/2020,
+      260/2021, 139/2022, 325/2025, 271/2026 (clés à créer) ; fac-similé de 187/2023 et 183/2024 ;
+      décision du PM de l'art. 41 (calendrier 60 → 65, fiche F1-age-65 d'`introuvables.md`) ; recapture
+      NOSI 21/3/2022 ; facteur de rente viagère (art. 40).
+- [ ] Prestations 148/2019 — données : nombre de pensionnés et pension moyenne (série) ; coût des
+      revalorisations en part des dépenses de l'État et du PIB (bornes de pension en monnaie constante : FAIT 2026-12-22).
+- [ ] Prestations 148/2019 — terminologue : glossaire proposé (statutory old age, settlement wage,
+      minimum pension, pension increase, early exit, lump-sum compensation, disability allowance,
+      end-of-service gratuity, survivors' pension) ; ancres à poser dans la section.
 - [ ] Lacunes documentaires : (décret-loi 96/2015 trouvé et lu le 2026-12-16) ; JO
       d'origine de la loi 11/1991 (celui de 91/2005 trouvé le 2026-12-10) ; fin de l'impôt temporaire de 44/2014.
 - [x] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) — faits le
       2026-12-10 (salaire-cotisation, tableau-tva, classes-revenu).
+
+## Tableaux bruts (ppg-check-tables, 2026-12-22)
+
+Cliquet tenu sans hausse (8 admis) : `tbl-sc-annuity`, `tbl-sc-nosi-pensions`, `tbl-transport-detail`
+passés en séries (`data/series/nosi-annuite-art111.csv`, `nosi-pensions-versees.csv`,
+`chapitre4-transport-2026-27.csv`, recopiées de `sources-mena`) avec % de la dépense réalisée et % du
+PIB ; six tableaux marqués `.tableau-prose`. Reports :
+
+- [ ] Séries `sources-mena` créées sans entrée au registre (`source` = clé de référence) : rattacher
+      au registre (fichiers PDF, statut) par l'analyste des sources.
+- [x] `tbl-sc-limits` et `tbl-sc-pension-bounds` : séries en monnaie constante (FAIT 2026-12-22, cliquet consigné).
+- [ ] `tbl-ct-rates`, `tbl-ct-bills` (exemptés : comparaison de textes, cellules textuelles) : escalier
+      riche des taux (`tableau_valeurs` + `escalier: true`) à envisager.
+- [ ] `tbl-stamp-wages-1980`, `tbl-eau` (exemptés) : `figure_escalier` quand le mode d'application des
+      tranches (par tranche ou sur le tout) sera établi au texte.
+- [ ] `tbl-metro` (exempté : tarifs de presse seulement) : série en monnaie constante si une décision
+      publiée est trouvée.
+- [ ] Annuité art. 111 : dénominateur = dépense *réalisée* pour un montant *budgété* ; remplacer par
+      la dépense du projet de budget ou par l'annuité réalisée (compte définitif) quand disponibles.
 
 ## Corrections faites en route
 

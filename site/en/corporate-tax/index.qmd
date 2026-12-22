@@ -1,0 +1,25 @@
+# Overview {#sec-corporate-tax-presentation}
+
+This volume covers the tax that Egypt levies on the profits of companies and other legal persons
+under title III of the Income Tax Law No. 91 of 2005, and the tax withheld at source on the yields
+of Treasury bills and bonds (art. 58 of the same law), which falls mainly on banks. It gives the
+rates since 2005, the texts that changed them, the law in force and the revenue of both taxes by
+component since 2008/09. The tax on the income of natural persons, under the same law, has a
+volume of its own.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure “What … weighs” (yield or spending as a share of GDP and revenue), after the map of policies, when a series exists -->
+
+## How this volume is organised {#sec-corporate-tax-plan}
+
+- @sec-corporate-tax — The chapter establishes the revenue of the corporate profits tax by
+  component (Suez Canal Authority, petroleum, Central Bank, other companies) and of the tax on
+  Treasury bills and bonds, 2008/09-2024/25 (@sec-ct-revenue); the rates of article 49, 20 % then
+  22.5 % since August 2015, with 40 % and 40.55 % for three public entities and the oil and gas
+  companies (@sec-ct-rates); the withholding on Treasury bills and bonds and its separate base since
+  2019 (@sec-ct-bills); and the law in force (@sec-ct-state-of-law).
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

@@ -11,6 +11,9 @@ The [cash transfers](_cash_transfers.html) chapter ties each amount to its sourc
 ## How this volume is organised {#sec-cash-transfers-plan}
 
 - @sec-takaful — Takāful, a monthly transfer to poor households with children, and Karāma, an individual allowance for persons aged 65 and over, persons with disabilities and other vulnerable categories, created by decision No. 540 of 2015 and given a legislative basis by Law No. 12 of 2025, which repeals Law No. 137 of 2010 on the social security pension and merges the pension with the programme. The chapter gives the amounts since 2015, the budget appropriations and households covered from 2022/23, and the payments of the Ministry of Social Solidarity, which grow from 0.5 billion EGP in 2014/15 to 32.6 billion in 2023/24.
+- @sec-ct-disability — Law No. 10 of 2018 on the rights of persons with disabilities: the card of proof of disability and integrated services, the monthly assistance it refers to, the combination of pensions at the Treasury's expense, the increase of the income tax personal exemption, customs and VAT exemptions, and the quotas in employment, housing and transport.
+- @sec-ct-exceptional — exceptional support since 2020: the grant to irregular workers and the social protection packages of 2023 to 2026, with the legal form and the status of each source.
+- @sec-ct-incidence — who receives: the official poverty rate drawn from the household income, expenditure and consumption survey of CAPMAS, and the distribution of Takāful and Karāma, food subsidies and contributory pensions across households, as estimated by World Bank studies.
 
 {{< include _gen/overview-families.md >}}
 
