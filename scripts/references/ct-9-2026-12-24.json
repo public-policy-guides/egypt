@@ -1,0 +1,22 @@
+[
+ {
+  "id": "loi174-1951-jo",
+  "type": "legislation",
+  "title": "Law No. 174 of 1951 amending certain provisions of Law No. 14 of 1939 imposing a tax on the revenues of movable capital, on industrial and commercial profits and on earnings from work",
+  "jurisdiction": "Egypt",
+  "issued": {"date-parts": [[1951, 10, 15]]},
+  "language": "ar",
+  "note": "الوقائع المصرية No. 96 of 20 October 1951, p. 2-3 (art. 1: rate of articles 7, 15 and 37 of Law No. 14 of 1939 set at 16 % from 1 January 1951; art. 5: in force from publication). Scanned copy of the Gazette, Manshurat.",
+  "URL": "https://manshurat.org/node/35733"
+ },
+ {
+  "id": "loi155-1950-jo",
+  "type": "legislation",
+  "title": "Law No. 155 of 1950 imposing an additional tax on the tax on industrial and commercial profits for the benefit of the municipal and rural councils",
+  "jurisdiction": "Egypt",
+  "issued": {"date-parts": [[1950, 9, 3]]},
+  "language": "ar",
+  "note": "الوقائع المصرية No. 89 of 11 September 1950, p. 6 (art. 1: additional annual tax of 10 % of the tax of the second book of Law No. 14 of 1939). Scanned copy of the Gazette, Manshurat.",
+  "URL": "https://manshurat.org/node/34517"
+ }
+]
