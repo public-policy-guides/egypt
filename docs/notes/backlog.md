@@ -464,6 +464,18 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       par la session). Règle : après ce message, NE PAS relancer ; attendre et surveiller les fichiers du dépôt
       (find -newermt) ; noms de fragments uniques par agent.
 
+## Passe du 2026-12-24, vague 8 (2 juristes ; notes doc-ir-paquet-2024, doc-ct-4-2026-12-24.md)
+
+- [x] IR : « limite d'exonération » 45 000 → 60 000 de la presse de 2024 = deux montants de la loi 7/2024 (tranche à taux
+      zéro 40 000, art. 8 ; exonération personnelle 20 000, art. 13/1 ; exposé des motifs sur reproduction) ; somme écrite
+      seulement par une association d'experts (indice) ; renvoi depuis cash-transfers.
+- [x] IS : loi 182/2020 lue sur l'image du JO (clé loi182-2020-jo, « verifie ») ; 10/2019 relue (art. 58 et 148) ; décision
+      126/2006 items 1-2 (titrisation, crédit-bail) sur reproduction.
+- [ ] Vague 8, reste : communiqué du ministère des Finances de février 2024 (almasryalyoum 3095009, Cloudflare) ; rapport
+      de la commission du Plan et du Budget sur 7/2024 ; image du JO de 7/2024 ; origine des 5 Md EGP ; décision de juin
+      2020 (financement à la consommation) et base de l'exclusion du financement immobilier (absent de 126/2006) ; Waqa'i
+      de 126/2006 (loi182-2020 n’est plus citée).
+
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
 Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.

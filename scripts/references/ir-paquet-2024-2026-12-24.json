@@ -1,0 +1,22 @@
+[
+ {
+  "id": "youm7-2024-02-11-ir-bill",
+  "type": "article-newspaper",
+  "title": "نص قانون رفع حد الإعفاء الضريبى للقطاعين العام والخاص",
+  "container-title": "Youm7",
+  "issued": {"date-parts": [[2024, 2, 11]]},
+  "language": "ar",
+  "note": "Press; reproduces the explanatory memorandum of the Ministry of Finance bill amending Law No. 91 of 2005: zero-rate band raised by 10,000 EGP to 40,000 EGP (art. 8) and personal exemption raised from 15,000 to 20,000 EGP (art. 13, item 1).",
+  "URL": "https://www.youm7.com/story/2024/2/11/%D9%86%D8%B5-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%81%D8%B9-%D8%AD%D8%AF-%D8%A7%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%89-%D9%84%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B5/6476169"
+ },
+ {
+  "id": "dostor-2026-04-03-tax-experts-exemption",
+  "type": "article-newspaper",
+  "title": "«خبراء الضرائب» تُطالب برفع حد الإعفاء الشخصي إلى 40 ألف جنيه",
+  "container-title": "Al-Dostor",
+  "issued": {"date-parts": [[2026, 4, 3]]},
+  "language": "ar",
+  "note": "Press; statement of the founder of the Egyptian Tax Experts Association: the total exemption limit of 60,000 EGP includes the 20,000 EGP personal exemption and the 40,000 EGP zero-rate band.",
+  "URL": "https://www.dostor.org/5487903"
+ }
+]

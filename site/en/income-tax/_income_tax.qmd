@@ -792,6 +792,16 @@ pagination of the *Gazette*; no image of the *Gazette* was found. The heading of
 reads "not exceeding 1,200,000 EGP". Total annual net income is rounded down to the nearest ten
 pounds.
 
+The press announcing the February 2024 package speaks of an "exemption limit" raised from 45,000 to
+60,000 EGP, at 5 billion EGP a year [@almasdar-2024-02-07-package; @cnn-arabic-2024-02-07-package].
+The law has no such single figure: it raises two amounts, the zero-rate band (art. 8, from 30,000 to
+40,000 EGP) and the personal exemption (art. 13, para. 1, from 15,000 to 20,000 EGP), as the
+explanatory memorandum of the bill, reproduced by the press, puts them [@youm7-2024-02-11-ir-bill].
+The press figures are the total of the two, according to a tax experts' association
+[@dostor-2026-04-03-tax-experts-exemption]; no legal text or ministry statement read here gives that total.
+
+<!-- TODO (juriste) : rapprochement « حد الإعفاء الضريبي » 45 000 → 60 000 = tranche à taux zéro + exonération personnelle (art. 8 et 13/1) : exposé des motifs lu sur reproduction presse (Youm7 11/2/2024, deux montants séparés) ; somme écrite seulement par l'Association des experts fiscaux (Dostor 3/4/2026, indice). À confirmer par le communiqué du ministère des Finances (al-Masry al-Youm 3095009, bloqué Cloudflare) ou le rapport de la commission du Plan et du Budget. -->
+
 <!-- TODO (donnees) : population couverte (contribuables salariés, part exonérée) : source à trouver. -->
 
 ## Firms with a turnover up to 20 million EGP {#sec-it-small-firms}
