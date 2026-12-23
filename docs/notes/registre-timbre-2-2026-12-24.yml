@@ -1,0 +1,65 @@
+# Candidats au registre (sources-mena/sources/registre.yml), ligne « timbre 111/1980 », sous-liste imbriquée — à fusionner par la session principale.
+# Statut : verifie = lu sur image du JO republiée par manshurat.org (reproduction du JO imprimé, pas le fichier de l'autorité). Aucune de ces lois ne modifie les art. 50, 57, 60, 79.
+- texte: "loi 115/1980 (timbre)"
+  jo: "n° 26 du 26/6/1980, p. 942"
+  effet: "consumption of March 1980 (art. 2)"
+  fichier: "manshurat-loi-115-1980-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/115_25.pdf, sha256 b9d0ad77efb8e7b7a3f0fe26cef8c59138298d1917ec160122d4dc8b52165195
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1: household electricity consumption exempt."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 95/1986 (timbre)"
+  jo: "n° 27 (تابع) du 3/7/1986, p. 3"
+  effet: "art. 1 the day after publication; art. 2 from 1 January 1979 (art. 3)"
+  fichier: "manshurat-loi-95-1986-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012530.pdf, sha256 5307b801a628c0c26f7a678f7baca1a76622eec6c9d195b0a1e20b15f2c108a9
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1 replaces art. 97(a); art. 2 exempts government consumption."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 11/1995 (timbre)"
+  jo: "n° 12 (تابع ج) du 23/3/1995, p. 4"
+  effet: "art. 83-86 repealed from 1 January 1996 (art. 1); the day after publication (art. 3)"
+  fichier: "manshurat-loi-11-1995-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012534.pdf, sha256 bd5cd1fbc738f1ee36c526effcac6210baf534ea0717fcb4763790bf54292906
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1-2 repeal art. 83-88."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 92/1996 (timbre)"
+  jo: "n° 25 مكرر du 30/6/1996, p. 7"
+  effet: "the day after publication (art. 2)"
+  fichier: "manshurat-loi-92-1996-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012535.pdf, sha256 4c60f78aec6401bbc48bd69f830fec3ce13808e089fe1255f88c24ce1812f964
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1 adds point (e) to art. 98 (electricity for land reclamation)."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 2/1998 (timbre)"
+  jo: "n° 2 (تابع) du 8/1/1998, p. 4"
+  effet: "the day after publication (art. 2)"
+  fichier: "manshurat-loi-2-1998-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012536.pdf, sha256 06f892c49a86bcf54c207d89aadec36d4d28e1f38b544a63005a9b7e778aed78
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1 repeals art. 41, 42, 43, 71, 72, 73 and 102."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 169/1998 (timbre)"
+  jo: "n° 29 مكرر du 18/7/1998, p. 2-3"
+  effet: "the day after publication (art. 3)"
+  fichier: "manshurat-loi-169-1998-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012537.pdf, sha256 05e5da35d2c213938a635523eeee4a7f86c106f116181c6bb09b6d95dde40b5e
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1 exempts art. 75(a) proportional duty; art. 2 exempts the development fee of Law No. 147 of 1984."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 10/2000 (timbre)"
+  jo: "n° 14 مكرر du 12/4/2000, p. 3"
+  effet: "the day after publication (art. 2)"
+  fichier: "manshurat-loi-10-2000-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/10_25.pdf, sha256 f3edfb55629c219eaa2730028017172714af0222f3c782887c876e232e0ddfdb
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1 replaces art. 38 (late-payment charge of 1 % per month)."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 156/2004 (timbre)"
+  jo: "n° 28 مكرر (أ) du 14/7/2004, p. 16-18"
+  effet: "from the date of the cheque provisions of Law No. 158 of 2003 (art. 7)"
+  fichier: "manshurat-loi-156-2004-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012539.pdf, sha256 678df9569addbf95afa7f8647967675d04d036686e344e6483e8beccbc2a31f2
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 6 replaces art. 52 of the Stamp Duty Law (bills of exchange, three pounds); art. 1-5 amend the Commercial Law."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"
+- texte: "loi 138/2019 (timbre)"
+  jo: "n° 30 مكرر (ب) du 30/7/2019, p. 3"
+  effet: "the day after publication (art. 3)"
+  fichier: "manshurat-loi-138-2019-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/284880.pdf, sha256 987fbe00cc120118a666d783ff4d0b376b5273ae342169a563dc123ca622f13f
+  statut: "verifie"   # lu sur image le 2026-12-24
+  valeurs: "Art. 1 replaces art. 83 bis, second paragraph, point 3 (1.50 per thousand buyer, 0.50 seller, 1 June 2019 to 16 May 2020)."
+  remarque: "ne modifie pas les art. 50, 57, 60, 79"

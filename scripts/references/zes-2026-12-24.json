@@ -1,0 +1,61 @@
+[
+ {
+  "id": "dec1625-2002",
+  "type": "legislation",
+  "title": "Prime Minister's Decision No. 1625 of 2002 issuing the executive regulation of the Law on Special Economic Zones (Law No. 83 of 2002)",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2002,
+     9,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 38 مكرر of 21 September 2002; in force on 22 September 2002 (art. 2). Arts. 8, 18, 19 read on the Gazette facsimile.",
+  "URL": "https://manshurat.org/node/454"
+ },
+ {
+  "id": "sczone-faq",
+  "type": "webpage",
+  "title": "Frequently asked questions",
+  "author": [
+   {
+    "literal": "Suez Canal Economic Zone Authority"
+   }
+  ],
+  "container-title": "SCZONE",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "Statement of the zone authority, not a legal text.",
+  "URL": "https://sczone.eg/faq/"
+ },
+ {
+  "id": "gafi-incentives-2026",
+  "type": "report",
+  "title": "Investment Incentives in Egypt, September 2026",
+  "author": [
+   {
+    "literal": "General Authority for Investment and Free Zones"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9
+    ]
+   ]
+  },
+  "note": "Administrative guide, not a legal text.",
+  "URL": "https://gafiadmin.gafi.gov.eg/style-library/ExtractedVirtualLibraries/4479/de1ad55f24414b37998cc06d761bbccf/inv%20invcentives%20en/En%20Investment%20Incentives%20-%20Sep%202026.pdf"
+ }
+]

@@ -552,6 +552,7 @@ that built them; the paragraphs below give the state of the law as amended by La
 |:--|:--|:--|:--|
 | Law No. 8 of 1997 (investment guarantees and incentives) | No. 19 *makarrar*, 11 May 1997 | issued 11 May 1997 | Tax holidays of 5, 10 or 20 years (arts. 16-17); repealed on 1 June 2017 |
 | Law No. 83 of 2002 (special economic zones) | No. 22 *makarrar* (أ), 5 Jun 2002 | 6 Jun 2002 | Rates of 10 % (profits) and 5 % (salaries) in the zone (arts. 37-38) |
+| Executive regulation, Prime Minister's Decision No. 1625 of 2002 | No. 38 *makarrar*, 21 Sep 2002 | 22 Sep 2002 | No rate of its own: tax laws apply where the zone law is silent (art. 8) |
 | Decree-Law No. 27 of 2015 | No. 25 *makarrar* (د), 23 Jun 2015 | 24 Jun 2015 | Arts. 37-38 cease to apply to zones, companies and projects set up or renewed under the regime (art. 38 *bis*) |
 | Law No. 72 of 2017 (Investment Law) | No. 21 *makarrar* (ج), 31 May 2017 | 1 Jun 2017 | Investment incentive (art. 11); free-zone charges instead of tax (art. 41) |
 | Executive regulation, Prime Minister's Decision No. 2310 of 2017 | No. 43 *makarrar* (أ), 28 Oct 2017 | 29 Oct 2017 | Starts the three-year window of art. 12 |
@@ -645,8 +646,33 @@ and incentives to labour-intensive projects, projects deepening local content, a
 logistics, renewable energy, agriculture and transport. It did not replace articles 37, 38
 or 41 [@dl27-2015].
 
-<!-- TODO (juriste) : après le DL 27/2015 (art. 38 bis), quel régime fiscal s'applique aux sociétés des zones économiques de nature spéciale (droit commun de 91/2005 ? incitations de 72/2017 art. 11 et 11 bis ?) : lire le règlement d'exécution de 83/2002 et les décisions du Premier ministre ; deux lectures de l'art. 38 bis (toutes les entités créées ou renouvelées depuis le 24/6/2015, ou seulement les nouvelles) à trancher sur la jurisprudence ou la doctrine de l'Autorité fiscale. -->
-<!-- TODO (juriste) : lois modificatives de 72/2017 et de 83/2002 postérieures à juillet 2023 : le catalogue de manshurat.org ne liste que 141/2019, 160/2023 (72/2017) et 27/2015 (83/2002), à confirmer par le JO 2024-2026 (aucune lecture directe au-delà de 160/2023). -->
+**Tax regime of zone companies since 24 June 2015.** The executive regulation of Law No. 83 of 2002
+(Prime Minister's Decision No. 1625 of 2002, *Gazette* No. 38 *makarrar*, 21 September 2002, in force
+22 September 2002) sets no rate. Its article 8 applies the tax and customs laws to everything the zone
+law does not regulate (*Gazette* p. 5), and articles 18 and 19 leave the tax administration of each zone
+to a special system issued by the zone authority with the Minister of Finance's approval, under a
+supervising committee (*Gazette* p. 7) [@dec1625-2002]. Since article 38 *bis* switches off
+articles 37 and 38 for entities set up or renewed under the regime, the ten per cent rate no longer
+applies to them; articles 37 and 38 remain in the text, and no provision read replaces them
+[@dl27-2015]. For such companies the tax on profits is therefore that of Law No. 91 of 2005, at the
+general rate of 22.5 % (art. 49, as set by Decree-Law No. 96 of 2015; see
+[August 2015: 22.5 %](#sec-ct-rates-2015)). The investment incentive of article 11 of Law No. 72 of 2017 is not
+excluded for them, since article 9 as restated in 2023 excepts only free-zone projects
+[@loi160-2023]. The Suez Canal Economic Zone Authority and the General Authority for Investment state
+the same result for the Suez Canal zone, which they place in sector A (22.5 % rate, with a deduction of 50 % of
+investment costs for seven years); this is the authorities' own statement, not a text read in the
+*Gazette* [@sczone-faq; @gafi-incentives-2026].
+
+Two readings of article 38 *bis* coexist for companies licensed before 24 June 2015: either the
+ten per cent rate ended for all of them on that date, or only for companies set up or renewed from
+that date. The text speaks of companies "set up or renewed" and of effect "from the date of this
+article", and contains no saving clause for earlier licences; neither reading is confirmed by a text
+or a decision read for this guide.
+
+<!-- TODO (juriste) : art. 38 bis : lecture « société antérieure à 2015 conservant 10 % jusqu'au renouvellement » déduite du seul texte (pas de clause de sauvegarde ; art. 37 non abrogé) ; chercher doctrine de l'Autorité fiscale ou jurisprudence ; sens de « تجديدها » (renouvellement de la licence ?) à établir. -->
+<!-- TODO (juriste) : régime fiscal propre de la zone du canal de Suez : ni décision du Premier ministre ni décret présidentiel fiscal lu sur le JO ; le « système fiscal spécial » des art. 18-19 du règlement (décision du président de l'Autorité avec accord du ministre des Finances) n'a pas été retrouvé ; 22,5 % et 50 % pendant 7 ans (secteur A) ne reposent que sur la FAQ de l'Autorité de la zone et le guide des incitations de la GAFI (statut annonce) ; vérifier l'art. 11 de 72/2017 sur les listes de secteurs A (décision du Premier ministre) pour la zone. -->
+<!-- TODO (juriste) : modifications du règlement 1625/2002 (arrêtés ultérieurs) non recherchées ; seule la version d'origine est lue. -->
+<!-- TODO (juriste) : lois modificatives de 72/2017 et de 83/2002 postérieures à juillet 2023 : aucune trouvée jusqu'au 23/12/2026 dans la presse ni dans le guide des incitations de la GAFI (septembre 2026) ; aucune lecture du JO 2024-2026 (liste manshurat.org par année non interrogeable). Pistes : proposition de loi modifiant l'art. 41 de 72/2017 (taux des zones franches), approuvée seulement dans son principe par la commission des affaires économiques le 27/1/2025, issue inconnue ; loi 2/2024 (hydrogène vert, loi distincte qui ne modifie pas 72/2017 d'après le guide GAFI) ; projet de loi sur les douanes (21-22/12/2026) visant les zones franches et ZES, non fiscal sur les bénéfices ; loi 165/2026 (agence de garantie des exportations) hors sujet. -->
 <!-- TODO (juriste) : décisions du Conseil des ministres prévues par l'art. 12 (prorogation du délai de trois ans, plafond de neuf ans) et par l'art. 11 bis (secteurs, taux de 35-55 %, durée) : à chercher au JO ; une consolidation de l'Autorité de l'investissement cite des décisions 2731/2019, 2467/2020, 910/2021, 2300/2022, 4426/2022, 2140/2023 pour le règlement, textes non lus. -->
 <!-- TODO (juriste) : régime fiscal des zones franches avant 72/2017 (chapitre de 8/1997 sur les zones franches, art. 63, 65, 66, 66 bis, 68-70 modifiés par le DL 17/2015) : texte à lire dans le JO n° 19 مكرر du 11/5/1997 (pages au-delà de la p. 10) ; 8/1997 : date d'entrée en vigueur non lue ; modifications de 8/1997 (lois 4/2012, 2000, 2002, 2004, 2005, 2007) non lues. -->
 <!-- TODO (juriste) : application de l'incitation de l'art. 11 à l'impôt sur les sociétés : articulation avec les art. 51-55 de 91/2005 (bénéfice net des personnes morales), décision du Premier ministre sur les sous-secteurs A et B, texte du règlement d'exécution (coûts d'investissement) : non lus. -->

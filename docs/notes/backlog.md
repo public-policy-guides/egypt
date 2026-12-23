@@ -391,6 +391,22 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       90/2004 et 15/2023 sur image (introuvables sur manshurat et cc.gov.eg) ; grilles complètes des tableaux 3-4 ;
       décision du président de l'Autorité (art. 55 dernier al.).
 
+## Passe du 2026-12-24, vague 5 (2 sous-agents ; notes doc-zes, doc-timbre-2-2026-12-24.md)
+
+- [x] ZES : règlement de la loi 83/2002 = décision du PM 1625/2002 (JO 38 مكرر, 21/9/2002 ; art. 8, 18-19, aucun taux) ;
+      art. 38 bis (DL 27/2015) relu : depuis le 24/6/2015, taux général 22,5 % pour les entités constituées ou
+      renouvelées sous le régime ; FAQ SCZONE et guide GAFI (secteur A, 50 % sur 7 ans) cités comme déclarations des
+      autorités (annonce). Sociétés agréées avant 2015 : deux lectures exposées, aucune tranchée (la session a retiré
+      la préférence de l'agent pour « 10 % jusqu'au renouvellement », faute de texte ou de doctrine).
+- [x] Timbre : 9 lois modificatives (115/1980, 95/1986, 11/1995, 92/1996, 2/1998, 169/1998, 10/2000, 156/2004,
+      138/2019) lues sur images : aucune ne touche les art. 50, 57, 60, 79 (tbl-stamp-other).
+- [ ] Vague 5, reste : doctrine de l'Autorité fiscale ou jurisprudence sur l'art. 38 bis pour les sociétés antérieures
+      à 2015 ; « système fiscal spécial » des art. 18-19 du règlement 1625/2002 et décisions fiscales de la zone du canal
+      de Suez ; modifications du règlement 1625/2002 ; lois 2024-2026 modifiant 72/2017 ou 83/2002 : aucune trouvée
+      au 23/12/2026, mais aucun JO de ces années parcouru (manshurat ne répond pas par année) ; listes de secteur A.
+- [ ] Pi (outil, hors guide) : une notification « Agent is already processing » au lancement d'un sous-agent est
+      FAUSSE : l'agent tourne. Avant de relancer, lire get_subagent_result (deux doublons les 23 et 24/12).
+
 ## Budget (budget.qmd)
 - [x] 2026-12-08 : IPC urbain de CAPMAS en moyenne d'exercice, vérifié (registre sources-mena,
       entrée « CAPMAS — bulletin mensuel de l'IPC ») → `data/series/ipc-urbain-exercice.csv`
