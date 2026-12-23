@@ -1021,8 +1021,8 @@ all sources (annual equivalents 180,000 and 228,000 EGP for low income, 300,000 
 middle income); the lower bound is the minimum net monthly income of the applicant for the
 mortgage. "Single" covers unmarried, divorced and widowed persons without dependants. The booklets
 do not cite the board decision behind these ceilings, nor the amount of cash support.
-<!-- TODO (juriste) : plafonds de 2024 : la presse sans clé (10 000/13 000, almasryalyoum 3261255, aleqaria 230302)
-n'est pas confirmée ; la presse du cinquième appel donne (nov. 2024 : bas revenus 12 000 individu / 15 000 famille,
+<!-- TODO (juriste) : plafonds de 2024 : la presse (10 000/13 000 : almasryalyoum 3261255 du 16/9/2024, versé au corpus, annonce
+prospective avant le cahier ; aleqaria 230302) n'est pas confirmée ; la presse du cinquième appel donne (nov. 2024 : bas revenus 12 000 individu / 15 000 famille,
 youm7 2024/11/27 ; almasryalyoum 3288260 ; non lue sur le cahier, absent du portail et de Wayback) ;
 10 000/14 000 = juillet 2021 (circulaire BCE) et déc. 2020 (youm7 2020/12/3). Ne rien publier pour 2024
 sans le cahier ; plafonds de 2026 : 15 000 / 19 000 publiés le 24/12/2026 d'après les

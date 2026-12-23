@@ -5333,6 +5333,42 @@
   "URL": "https://egyptssp.ifpri.info/2024/09/09/higher-wheat-prices-push-egypt-to-increase-price-of-subsidized-bread-for-first-time-since-1989/"
  },
  {
+  "id": "almasryalyoum-2020-04-12-irregular-grant",
+  "type": "article-newspaper",
+  "title": "وزير القوى العاملة: غدًا بدء صرف الإعانة للعمالة غير المنتظمة بقيمة 500 جنيه",
+  "container-title": "Al-Masry Al-Youm",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     4,
+     12
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; payments from 13 April 2020, about 1.5 million workers after checking of about 2 million registrations.",
+  "URL": "https://www.almasryalyoum.com/news/details/1937386"
+ },
+ {
+  "id": "aljarida-2024-02-07-package",
+  "type": "article-newspaper",
+  "title": "السيسي يرفع الحد الأدنى للأجور في مصر إلى 6000 جنيه",
+  "container-title": "Al-Jarida (Kuwait)",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; presidential spokesman's statement: 180 billion EGP package from 1 March 2024; Takaful and Karama +15 % (5.5 billion EGP), 41 billion EGP in 2024/25; pensions +15 % for 13 million (74 billion EGP); exemption limit 45,000 to 60,000 EGP (5 billion EGP a year).",
+  "URL": "https://www.aljarida.com/article/53246"
+ },
+ {
   "id": "president-decision-187-2023",
   "type": "legislation",
   "title": "Presidential decision No. 187 of 2023 increasing pensions from 1 April 2023",
