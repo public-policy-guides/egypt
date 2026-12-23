@@ -1,0 +1,48 @@
+# Candidats au registre (sources-mena/sources/registre.yml), sous `textes:` de la ligne « développement des ressources 147/1984 » — schéma imbriqué.
+# Lecture : « image » = fac-similé du JO (manshurat.org). Aucun nouveau PDF au corpus dans cette passe (relectures de PDF déjà au corpus).
+# complète : loi 114/2008, art. 7 (développement : pt 17 véhicules neufs, ajoute pt 18 et 19)   [CORRECTION : l'art. 7, première partie, remplace le pt 8/a (voitures particulières), pas le pt 17]
+- texte: "loi 114/2008, art. 7 (développement : remplace le pt 8/a ; ajoute pt 18 et 19)"
+  jo: "n° 18 (مكرر) du 5/5/2008, p. 8-9"
+  effet: "5/5/2008 (art. 14 selon la référence déjà au registre)"
+  fichier: "jo-18-mukarrar-2008-05-05-loi-114-2008-manshurat-ar.pdf"   # déjà au registre ; art. 7 relu à l'image le 2026-12-24
+  statut: "verifie"
+  valeurs: "pt 8/a (remplacé) : 116 £ (≤ 1 030 cm³), 143 £ (1 030-1 330), 175 £ (1 330-1 630), 1 000 £ avec minimum de 200 £ (1 630-2 030), réduit de 5 % par année suivant le millésime ; au-delà de 2 030 cm³ : 2 % du prix, minimum 1 000 £, réduit de 10 % par année suivant le millésime ; prix = valeur fiscale + taxes (importées), listes du ministre des Finances avec le ministre du Commerce (locales)"
+  remarque: "le pt 17 n'est PAS touché par 114/2008 : barème du pt 17 = loi 90/2004 seule (aucun texte lu ne le modifie)"
+# complète : loi 153/2018 (développement : pt 2, 3, 4, 6, 8, 19 ; ajoute pt 20 ; art. 3 : 5 % du produit aux familles de martyrs)
+- texte: "loi 153/2018, art. 1 pt 8 (barème complet des licences de véhicules et de conduite)"
+  jo: "n° 25 مكرر (ع) du 27/6/2018, p. 4-6"
+  effet: "28/6/2018 (art. 4)"
+  fichier: "manshurat-loi-153-2018-developpement-ar.pdf"   # relu à l'image page par page le 2026-12-24 (4 p.)
+  statut: "verifie"
+  valeurs: "8/a/1 véhicule neuf : 0,25 % du prix (≤ 1 330 cm³), 1 % (1 330-1 630), 1,75 % (1 630-2 030), 2,5 % (> 2 030) ; prix des importées = valeur en douane + droit de douane + TVA + autres taxes et droits, locales = listes du ministre des Finances avec le ministre du Commerce ; 8/a/2 renouvellement : 225 £ (≤ 1 030), 350 £ (1 030-1 330), 750 £ (1 330-1 630), 3 000 £ minimum 800 £ (1 630-2 030), 2,5 % du prix minimum 2 000 £ (> 2 030), réduit de 10 % par année suivant le millésime, de moitié pour les voitures de plus de 15 ans de fabrication ; 8/b permis : privé 300 £ (10 ans), professionnel 200 £, moniteur / élève / essai 100 £, tracteur agricole 50 £, permis temporaire d'apprentissage 100 £ ; 8/c duplicata 100 £"
+  remarque: "le pt 17 (voitures neuves, 90/2004) n'est pas dans la liste des points remplacés (2, 3, 4, 6, 8, 19)"
+# complète : loi 5/1986 (développement : ajoute les points 12 à 16 ; remplace 2 et 8 ; abroge la loi 101/1985 sur les billets d'avion)
+- texte: "loi 5/1986, art. 1 pt 13, 14 (affectation), 16 ; art. 2 pt 8"
+  jo: "n° 15 (تابع) du 10/4/1986, p. 4-6"
+  effet: "11/4/1986"
+  fichier: "manshurat-loi-5-1986-developpement-ar.pdf"   # relu à l'image le 2026-12-24
+  statut: "verifie"
+  valeurs: "pt 13 ventes aux enchères : 5 % de la valeur de la vente, à la charge du vendeur ; pt 16 chalets, cabines et kiosques des stations d'été et d'hiver, de tout type : 20 % de la valeur locative annuelle ou de la valeur locative retenue pour l'impôt sur les immeubles bâtis, minimum 50 £ par an, perçu par le propriétaire ; pt 14 : 25 % du produit affecté au plan du ministère du Tourisme (zones touristiques, hôtels, aéroports, sites archéologiques) et aux projets contre la pollution, selon des règles fixées par le Premier ministre sur proposition du ministre des Finances (p. 5) ; pt 8/a 1986 : 16 £ (≤ 1 000 cm³), 23 £, 25 £, 120 £, 280 £, 350 £ (≥ 2 500 cm³, avant 1980), dernière tranche (1980 et après) ambiguë à l'image"
+  remarque: "aucun texte lu ne modifie les pt 13 et 16 depuis 1986 (la loi 4/1997 modifie seulement leur recouvrement)"
+# complète : loi 25/1994 (développement : pt 14 billets d'avion)
+- texte: "loi 25/1994, art. 1 (portée exacte)"
+  jo: "n° 12 du 24/3/1994, p. 611"
+  effet: "24/3/1994"
+  fichier: "manshurat-loi-25-1994-developpement-ar.pdf"
+  statut: "verifie"
+  valeurs: "ne remplace que l'intitulé et le premier alinéa du pt 14 (25 % du billet, voyages au départ de l'Égypte, à la charge du bénéficiaire, plafond 150 £ / 100 £, billets gratuits assujettis) et remplace « شركات الطيران » par « الجهات » au dernier alinéa : l'alinéa d'affectation de 25 % du produit (loi 5/1986) subsiste"
+  remarque: "la loi 90/2004 (transcription) remplace ensuite le pt 14 en entier, sans alinéa d'affectation"
+# complète : loi 31/2023, art. 2 et 3 (développement : pt 5, 12, 29)
+- texte: "loi 31/2023, art. 3 (pt 29 : liste des produits)"
+  jo: "n° 24 (تابع) du 15/6/2023, p. 24-25"
+  effet: "16/6/2023 (art. 9)"
+  fichier: "manshurat-loi-31-2023-timbre-ar.pdf"   # relu à l'image le 2026-12-24 (mutool)
+  statut: "verifie"
+  valeurs: "pt 29 : 10 % de la valeur de facture en douane plus droit de douane ; produits : saumons et filets, crevettes et crabes, truites, poissons de la 16.04, crustacés et mollusques, fruits frais ou secs (08.01 à 08.13), café torréfié et chocolat (09.01, 18.06), moulins, mixeurs, sèche-cheveux et appareils électroménagers (85.09, 85.16), écouteurs, montres, jouets d'enfants, briquets (96.13) — position tarifaire exacte à relire sur le JO pour tout usage fin"
+  remarque: "le texte lu ne crée pas de pt 30 ni 31 : aucun texte créant ces points n'a été trouvé"
+# complète : loi 90/2004 et loi 15/2023 (statut annonce maintenu)
+- texte: "lois 90/2004 et 15/2023 : image du JO recherchée"
+  jo: "n° 21 (مكرر) du 22/5/2004 ; n° 10 (تابع) du 9/3/2023"
+  fichier: ""
+  statut: "annonce"   # transcription cc.gov.eg seulement ; image introuvable
+  remarque: "essais : manshurat.org (notice 11817 et relations ; recherche par titre) sans notice pour ces deux lois ; cc.gov.eg (id 123034, 426862 : 404, pas de PDF archivé) ; dspace.id.com.eg (PDF 15/2023 : 401) ; ETA (liste des lois : seulement 147/1984 et 148/2026) ; laweg.net (texte seulement)"

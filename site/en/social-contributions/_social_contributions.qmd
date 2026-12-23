@@ -265,7 +265,16 @@ disability and death (art. 45) [@loi148-2019, *Gazette* p. 39]. After an earlier
 compensation takes the earlier one into account, the 35 % threshold applying to the disability left
 by all injuries together (art. 56); the partial disability is rated by table No. 2 or, failing that,
 by the loss of earning capacity shown in the medical certificate (art. 55) [@loi148-2019, *Gazette*
-p. 43]. No compensation is due for a self-inflicted injury, serious misconduct, an act done under
+pp. 42-43]. Where the disability ends the employment because the employer has no other work for the insured
+person, the pension is raised as in the last paragraph of art. 51 (art. 52). An insured person who draws no
+wage (the groups of items 1 to 4 of art. 45) receives for death or total disability at least the minimum
+pension of art. 24 and not less than the fixed minimum of art. 163; the rules for partial disability apply
+to him in the same way (art. 54). The percentages of table No. 2 are shares of total disability; where the
+table has no entry, the degree is rated by the loss of earning capacity shown in the medical certificate,
+and where the disability bears specially on the person's main trade, the work done must be described so
+as to raise the degree (art. 55, points 1 to 3). The president of the Authority may, on a proposal of the
+board, raise the percentages or add cases by a decision that fixes its date of effect (art. 55, last
+paragraph). No compensation is due for a self-inflicted injury, serious misconduct, an act done under
 alcohol or drugs, or a plain breach of safety notices posted at the workplace, unless the injury
 causes death or a permanent disability above 25 % of total disability (art. 57). The degree of
 disability may be reassessed every six months in the first year and once a year for the next three
@@ -327,7 +336,8 @@ selected lines, not the whole table.
 <!-- TODO (juriste) : art. 46 (cotisations accident du travail) relu : le taux de 0,5 % à 1 % selon le
 risque renvoie au règlement (voir le TODO sur les classes de risque). Tableaux 1 et 2 relus au
 fac-similé (2026-12-24) : codes du tableau 1 non reproduits (une centaine de lignes) ; articles qui
-renvoient à ces tableaux (art. 52 et suivants) à citer précisément après relecture. -->
+renvoient à ces tableaux : art. 52-55 relus (24/12) et cités dans le texte ; décision éventuelle du président de
+l'Autorité (art. 55, dernier alinéa) : à chercher au JO. -->
 
 The law replaces four laws — Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980
 (@tbl-sc-breaks) — each of which had its own pension rules for its own group of insured persons.
@@ -392,11 +402,27 @@ service that fall after the age at which he became subject to the law, precede h
 contribution and are not covered by social insurance; the cost is set by table No. 3 and is paid
 either in one payment within a year of the request and before the end of service, or by instalments
 under table No. 4, the person being insured only once the first instalment is paid (art. 20)
-[@loi148-2019, *Gazette* p. 22].
+[@loi148-2019, *Gazette* p. 22]. Under the notes to table No. 4, the monthly instalment is the total
+of the instalments due divided by the number of whole months between the start of payment and the
+date the insured person reaches *the age of sixty*; a fraction of a year counts as a whole year, and
+the instalment is rounded to the nearest pound [@loi148-2019, *Gazette* p. 151]. The notes make no
+separate rule for insured persons whose statutory age is above sixty. The implementing
+regulations add that the request can never be withdrawn and that, in counting age, a fraction of a
+year counts as a whole year (art. 87); that the instalments stop when the person no longer earns a
+wage or a replacement income, and resume with the wage, the instalment period being lengthened by
+as much (art. 86); and that the instalments still to fall due lapse when a disability or death
+pension becomes payable (art. 85) [@dec2437-2021, *Gazette* pp. 61-62]. A purchased period counts
+in the length of contribution but not in the average wage on which the pension is settled
+(regulations, art. 103) [@dec2437-2021, *Gazette* p. 72].
 
-<!-- TODO (juriste) : valeurs des tableaux 3 et 4 (art. 20) NON publiables : le tableau 3 donne un « pourcentage » sans dire
-de quoi (notes : montant estimé sur l'âge à la demande et la moyenne mensuelle des salaires cotisés ; pas de « par année »).
-Note 2 du tableau 4 : division par les mois entiers jusqu'à « سن الستين » sans condition, y compris pour les âges légaux 61-65. -->
+The percentages of table No. 3 apply to the average monthly wage on which contributions were paid under the law,
+up to the end of the month before the request, and to each year bought: the model request form annexed to the
+implementing regulations (form No. 8 and its instructions) gives the cost of a one-payment purchase as that
+average wage times the number of years times the age factor of table No. 3; art. 87 of the regulations sets the
+procedure [@dec2437-2021, art. 87 and form No. 8, *Gazette* pp. 63 and 216-217]. Table No. 3 gives, for
+instance, a factor of 671 % for an insured person aged 40 whose statutory age is 60 [@loi148-2019, table No. 3].
+
+<!-- TODO (juriste) : grilles des tableaux 3 et 4 (art. 20) non reportées en entier (Gazette p. 143 et 145-150) ; seule la cellule 40 ans / âge légal 60 (671 %) est lue. Pas d'exemple chiffré calculé (règle : seuls les exemples publiés par un texte). -->
 
 An insured person who leaves insurance without a right to a pension receives a single
 [*lump-sum compensation*](#g-indemnite-forfaitaire) (تعويض الدفعة الواحدة) of 15 % of the annual settlement wage (the
@@ -425,7 +451,12 @@ corresponding to the age of the insured person" set by table No. 5 annexed to th
 of the settlement wage or income (art. 24, para. 1) [@loi148-2019, *Gazette* p. 26]. The
 coefficient depends on two ages: the age at which the pension falls due and the statutory age of
 the insured person (@tbl-sc-coefficient). When the two coincide, it is 45.0 for a statutory
-age of 60 as for one of 65; it is higher when the pension falls due earlier.
+age of 60 as for one of 65; it is higher when the pension falls due earlier. The implementing
+regulations write the rule as a formula (art. 105): the pension equals the settlement wage, times
+the months of contribution divided by twelve, times one divided by the age coefficient of table
+No. 5, age being counted in whole years, up to 80 % of the settlement wage
+[@dec2437-2021, *Gazette* p. 75]. With a coefficient of 45.0, each year of contribution thus
+gives 1/45 of the settlement wage, about 2.2 % (our computation).
 
 | Age at which the pension falls due | Coefficient, statutory age 60 | Coefficient, statutory age 65 |
 |:------------------|------:|------:|
@@ -444,12 +475,10 @@ a case that does not arise. Age is
 counted in whole years, fractions being dropped (note 1 of the table). A pension due on
 disability or death is settled as if the insured person had reached the statutory age (note 2).
 
-<!-- TODO (juriste) : arithmétique de « جزء واحد من المعامل » : le règlement (art. 6-7,
-traduction non officielle) écrit pension = salaire de liquidation × durée ÷ coefficient, soit
-1/45 par an à l'âge légal ; à relire sur l'arabe du règlement 2437/2021 avant de publier un taux
-d'annuité ou une formule en symboles. Autres
-valeurs du tableau 5 (lues en entier sur l'image, p. 152) à reporter seulement si l'on publie la
-grille complète. -->
+<!-- Juriste 2026-12-24 : formule relue sur l'image du règlement 2437/2021, art. 105 (JO n° 38 مكرر (ب), p. 75) :
+أجر التسوية × مدة الاشتراك بالشهور ÷ ١٢ × ١ ÷ معامل السن الاكتوارى من الجدول رقم (٥) (ويهمل كسر السنة فى حساب السن),
+plafond 80 %. Autres valeurs du tableau 5 (lues en entier sur l'image, p. 152) à reporter seulement si l'on publie
+la grille complète. -->
 
 The law bounds the result on both sides. All the pensions of one person together may not exceed
 80 % of the highest settlement wage, nor 80 % of the maximum contribution wage on the date of
