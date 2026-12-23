@@ -67,3 +67,26 @@ Ce qui changerait l'ordre :
 - Al-Amiria : `curl -k` sur alamiria.com ; le moteur laalaws reste hors de portée de l'automate.
 - manshurat : chercher le nœud par moteur de recherche (titre arabe exact de la loi, numéro et année) ; le PDF est
   en `/file/N`, souvent à faible résolution : contrôler à l'image (`pdftoppm -r 300`).
+
+## 5. Précisions du 2026-12-24 (VPN de Firefox, coût des abonnements)
+
+- **VPN intégré de Firefox** (gratuit, Firefox 149 et suivants ; données illimitées jusqu'en janvier 2027 ; choix du pays
+  de sortie depuis le 19/5/2026 pour les utilisateurs en France) : les pays de sortie sont ceux où le service est
+  lancé (Australie, Europe de l'Ouest, Japon, Afrique du Sud, Singapour, États-Unis…). **Pas l'Égypte.** Il ne donne
+  donc pas d'IP égyptienne. En revanche, c'est un **test gratuit** : si cabinet.gov.eg s'ouvre depuis un autre pays
+  (États-Unis, Afrique du Sud…), le blocage vise des plages d'IP et non « tout ce qui n'est pas égyptien », et le
+  VPN de Firefox suffit. Limite : il ne couvre que Firefox (mandataire du navigateur), pas curl. L'usage passe par
+  l'humain (rang 3) ou par un Firefox piloté (WebDriver BiDi : `firefox --remote-debugging-port`), comme au rang 4.
+  Mozilla VPN (payant, serveurs Mullvad) n'a pas non plus de sortie en Égypte, à notre connaissance.
+- **Al-Amiria (abonnement)** : prix **non publié** en ligne. La page `alamiria.com/Sec/Subscribe.aspx` (lue le 24/12)
+  ne donne que les modalités : abonnement annuel à compter du 1er janvier ou du 1er juillet, payé en espèces ou par
+  carte au siège (Imbaba, Gizeh), par mandat postal égyptien (code 2521) ou par virement sur un compte de la Banque
+  centrale ou du Trésor ; téléphones 02 3311 4381 et suivants. Depuis l'étranger, cela suppose un appel et un virement
+  international. Une presse de 2026 évoque aussi un achat au numéro en PDF par carte, montant non indiqué.
+- **eastlaws** : prix sur devis (formulaire de contact). Un message de 2024 cite 1 237 SAR par an + 14 % de TVA
+  (≈ 330 €) pour la recherche dans les textes ; il n'est pas établi que ce chiffre porte sur eastlaws et non sur une
+  plateforme concurrente : **non vérifié**.
+- **MELES** (egyptlaws.com/subscription) : bulletin annuel des lois et décrets économiques de l'année, **en traduction
+  anglaise**, à **5 000 EGP par an** (≈ 90-100 € ; date de la page inconnue). Ce sont des traductions, pas les
+  fac-similés de la *Gazette*, et ce n'est pas l'accès aux archives du dépôt DSpace (Waqa'i 2021-2022), dont le prix
+  n'est pas affiché.
