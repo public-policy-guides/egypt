@@ -90,3 +90,17 @@ Ce qui changerait l'ordre :
   anglaise**, à **5 000 EGP par an** (≈ 90-100 € ; date de la page inconnue). Ce sont des traductions, pas les
   fac-similés de la *Gazette*, et ce n'est pas l'accès aux archives du dépôt DSpace (Waqa'i 2021-2022), dont le prix
   n'est pas affiché.
+
+### Test du 2026-12-24 (Firefox piloté par Selenium/geckodriver, instance sans affichage)
+
+- L'IP de sortie de la machine est **tunisienne** (197.10.57.151, selon ifconfig.co).
+- **asa.gov.eg s'ouvre** (page d'accueil du Central Auditing Organization) : l'échec TLS d'avant était passager.
+- **cabinet.gov.eg** : connexion réinitialisée (`netReset`), dans Firefox comme dans curl et curl_cffi.
+- Pays de sortie offerts par le VPN de Firefox (liste lue dans le navigateur) : GB, SG, NZ, KR, AR, AT, SE, ES, JP,
+  BG, MX, BR, MY, DE, ZA, DK, NO, BE, NL, PH, GH, IT, PE, TH, CL, FR, CO, AU, CA, FI, US, IE, PT. **Pas l'Égypte.**
+- Le VPN n'a **pas pu être activé** dans l'instance de test : sur une copie minimale du profil, le compte Mozilla
+  n'est pas reconnu (état « unauthenticated »). Copie supprimée aussitôt. Il reste deux moyens d'achever le test :
+  (a) l'humain, dans son Firefox : choisir une sortie États-Unis, ouvrir cabinet.gov.eg (30 s) ; (b) relancer son
+  Firefox avec `MOZ_REMOTE_ALLOW_SYSTEM_ACCESS=1 firefox --marionette` pour que l'agent le pilote (code prêt :
+  `IPPProxyManager.start(true, false, "US")` dans le contexte chrome).
+
