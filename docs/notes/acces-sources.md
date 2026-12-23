@@ -167,3 +167,10 @@ non versionné). Pour les guides :
 - étude 10375 (juillet 2024, 40 p.) : évaluation de la protection sociale au regard de l'initiative « حياة كريمة » ;
 - sondage 4875 (2020) : opinion sur l'initiative « ما يغلاش عليك » de soutien aux consommateurs ;
 - aucun texte juridique. Intérêt faible à moyen ; outil prêt si un chapitre en a besoin.
+
+**laalaws, résultat (2026-12-24)** : Turnstile franchi par l'humain dans le profil dédié (cookie `cf_clearance` valable
+un an). Derrière : page de connexion de « بوابة التشريعات والأحكام », avec création de compte (abonnements et
+ventes : 01200444496, 01060099678). Elle porte un avertissement : « يُحظر استخدام الأدوات الآلية ومساعدات الذكاء
+الاصطناعي داخل المتصفح لاستخراج المحتوى (البند الخامس عشر) ». **Pilotage par l'agent exclu** (conditions
+d'utilisation, clause 15), même avec un compte. Seule voie conforme : recherche manuelle par l'humain, puis capture
+par l'agent des pages publiques `TashTxt` d'alamiria.com qu'il désigne. Prix de l'abonnement inconnu (à demander).
