@@ -886,12 +886,41 @@ for decisions of the Fund's board, not for the law; they are applied through the
 conditions (كراسات الشروط) of each call for applications.
 
 No decision of the board fixing the ceilings and the cash support by income bracket has been
-identified; the scale of the cash support is therefore not given here.
+identified; the scale of the cash support is therefore not given here. Nor has a separate
+executive regulation of the law, issued by the Prime Minister, been identified: the law itself
+provides for implementing decisions of the minister, after the approval of the Fund's board
+(promulgating law, art. 5). The two such decisions identified, Nos. 575 and 576 of 2021 of the
+Minister of Housing, approved by the Fund's board on 20 June 2021, are read in an unofficial
+reproduction: the first sets the financial rules of the Fund (its budget and accounts), the second
+the rules of its procurement contracts, which do not apply to the allocation of land and dwellings
+to the programme's beneficiaries; neither sets eligibility, income ceilings or amounts of support
+[@decision-575-2021-fund-finance; @decision-576-2021-fund-contracts]. A bank's description of the Central Bank initiative, which is
+secondary evidence, confirms the mechanism: the Fund "grants a cash support per dwelling to the
+low-income group (set according to the Fund's announcement of the time)", and sets the maximum
+income and the price of the unit [@hdb-programme-credits-immobiliers].
+
+On the amounts, the only statements found are from the press. The chief executive of the Fund is
+reported to have announced, on 10 July 2025, that the cash support of the dwellings of "Housing
+for All Egyptians" is raised to 160,000 EGP instead of 120,000 EGP, for low-income applicants only,
+because of the rise in prices; she adds that the total support, counting the interest, land and
+utilities, reaches about 60 % of the cost of a unit [@cairo24-2025-07-10-dawm-naqdi-160]. For the
+eighth call, the press reports a cash support of "between 15,000 and 160,000 EGP according to
+income levels", deducted from the price of the unit [@egyin-skan8-dawm-naqdi]; in 2026, other
+reports speak of "up to 180,000 EGP" [@elwatan-dawm-naqdi-180]. These reports do not give the
+scale by income bracket, and the booklets of the eighth call read on the Fund's portal do not
+state the amount.
 <!-- RECHERCHE introuvable-egypte-iskan-bareme-dawm-naqdi : décisions du conseil du Fonds (plafonds
 de revenu et دعم نقدي par tranche, 2018-2026) (voir docs/notes/doc-logement-social.md, § 8) -->
-<!-- TODO (juriste) : montants du دعم نقدي de presse sans clé (« 15 000 à 160 000 EGP selon le
-revenu », Skan 8 ; « jusqu'à 180 000 EGP », 2026) : ne pas publier ; lire le tableau par tranche
-dans les cahiers des charges PDF du Fonds (cservices.shmff.gov.eg/shmff-reg/). -->
+<!-- TODO (juriste) : tableau par tranche du دعم نقدي et décision du conseil du Fonds qui le fixe
+(2018-2026) toujours non lus. Établi en 2026-12-24 : le portail du Fonds (cservices.shmff.gov.eg/shmff-reg)
+ne met en ligne que 2 cahiers (Skan 8), sans montant ; les cahiers 2024-2025 ne sont ni sur le portail
+ni sur Wayback (hors service) ; shmff.gov.eg répond par intermittence (chromium sans tête, accueil
+seul ; pages « شروط الحصول على الدعم » et FAQ en erreur 500 le 24/12). Pas de règlement d'exécution de
+93/2018 (décision du Premier ministre) trouvé : l'art. 5 de promulgation renvoie à des décisions du ministre
+après accord du conseil ; 575 et 576/2021 (lawhub) lues sur reproduction : finances et contrats, sans
+critère ni montant ; numéro des الوقائع المصرية à trouver. Les « 120 000 → 160 000 » (10/7/2025, déclaration de la directrice générale,
+presse) et « 15 000 à 160 000 » (Skan 8, presse) sont publiés avec clé et dits « presse » ; à remplacer
+par le texte de la décision ou le cahier. -->
 
 ### The Central Bank's mortgage finance initiatives, 2019-2025
 
@@ -933,9 +962,25 @@ The rates rise in October 2025. According to the press, the Central Bank raises 
 initiatives from 3 % to 8 % for low-income households and from 8 % to 12 % for middle-income
 households from 15 October 2025 [@almasdar-bce-hausse-initiatives-immobilieres-2025-10]; the
 circular itself has not been identified, and the new terms are not given in a table.
-<!-- TODO (juriste) : circulaires de la Banque centrale de décembre 2019 (8 %), de 2014 (initiative
-initiale) et d'octobre 2025 (Wayback, même motif d'URL que juillet 2021) ; instruction de janvier
-2026 (3 %/8 % maintenus pour les familles de martyrs, presse sans clé). -->
+
+The earlier initiatives are known only from the press and from the Central Bank's own later
+texts. The first mortgage finance initiative of the bank is issued in February 2014
+[@almasryalyoum-bce-initiative-2014-02]. The initiative for middle-income households at 8 % on a
+declining balance is issued on 19 December 2019, with 50 billion EGP allocated through the banks;
+a decision of the Central Bank's board of 31 May 2022 refers to it by this date
+[@albawab-bce-2022-06-05-initiative-8]. On 4 October 2021, the Central Bank amends it: maximum price
+of the unit raised to 2.5 million EGP from 2.25 million, ceiling of 150 m² removed, maximum duration
+raised to 25 years from 20; a federation of banks reports a net monthly income ceiling of 40,000 EGP
+(single) and 50,000 EGP (family) [@febanks-bce-2021-10-04-initiative-8]. The two circulars
+themselves (19 December 2019, 4 October 2021) are listed on the Central Bank's site, but their
+text could not be read.
+<!-- TODO (juriste) : lire les circulaires de la Banque centrale du 19/12/2019 (8 %) et du 4/10/2021
+(URL repérées, 403 « Request Rejected » en direct, Wayback hors service le 2026-12-24 :
+cbe.org.eg/-/media/project/cbe/listing/circulars/dec/19-decembe_103_ar.pdf et …/oct/4-october_15_ar.pdf) ;
+circulaire de février 2014 (jour, 19/2/2014 d'après la presse, et texte) ; circulaire d'octobre 2025
+(adresse inconnue) ; instruction de janvier 2026 (3 %/8 % maintenus pour les familles de martyrs, presse
+sans clé). Le plafond 40 000/50 000 de 2019 est de presse (fédération des banques) : à confirmer
+sur le texte. -->
 <!-- TODO (statisticien) : coût de la compensation des banques (rapports annuels de la Banque
 centrale) ; il n'apparaît pas comme une ligne du chapitre 4. -->
 
@@ -976,8 +1021,11 @@ all sources (annual equivalents 180,000 and 228,000 EGP for low income, 300,000 
 middle income); the lower bound is the minimum net monthly income of the applicant for the
 mortgage. "Single" covers unmarried, divorced and widowed persons without dependants. The booklets
 do not cite the board decision behind these ceilings, nor the amount of cash support.
-<!-- TODO (juriste) : plafonds de 2024 (10 000 individu / 13 000 famille, presse sans clé :
-almasryalyoum 3261255, aleqaria 230302) et de 2026 : 15 000 / 19 000 publiés le 24/12/2026 d'après les
+<!-- TODO (juriste) : plafonds de 2024 : la presse sans clé (10 000/13 000, almasryalyoum 3261255, aleqaria 230302)
+n'est pas confirmée ; la presse du cinquième appel donne (nov. 2024 : bas revenus 12 000 individu / 15 000 famille,
+youm7 2024/11/27 ; almasryalyoum 3288260 ; non lue sur le cahier, absent du portail et de Wayback) ;
+10 000/14 000 = juillet 2021 (circulaire BCE) et déc. 2020 (youm7 2020/12/3). Ne rien publier pour 2024
+sans le cahier ; plafonds de 2026 : 15 000 / 19 000 publiés le 24/12/2026 d'après les
 cahiers des charges du Fonds (ligne « Dec. 2026 ») ; texte de la décision 4/35/2026 et montants du دعم
 نقدي toujours non lus (absents des cahiers). Les « 16 000 » de la presse (matnnews, dostor
 5723348) sont le plafond familial de l'appel « Housing for All Egyptians 9 », à la LOCATION (aide au

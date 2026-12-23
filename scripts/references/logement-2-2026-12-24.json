@@ -1,0 +1,123 @@
+[
+ {
+  "id": "cairo24-2025-07-10-dawm-naqdi-160",
+  "type": "article-newspaper",
+  "title": "صندوق الإسكان يرفع الدعم النقدي لوحدات سكن لكل المصريين لـ 160 ألف جنيه لأصحاب الدخل المنخفض",
+  "container-title": "Cairo24",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     10
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; statement of the chief executive of the Fund: cash support 160,000 EGP instead of 120,000, low income only; total support about 60 %.",
+  "URL": "https://www.cairo24.com/2242719"
+ },
+ {
+  "id": "egyin-skan8-dawm-naqdi",
+  "type": "article-newspaper",
+  "title": "دعم نقدي يصل إلى 160 ألف جنيه.. تفاصيل حجز شقق سكن لكل المصريين 8",
+  "container-title": "Egy In",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; cash support between 15,000 and 160,000 EGP according to income, Skan 8 (Port Said). Date approximate (December 2026), page not dated in the extract.",
+  "URL": "https://www.egyin.com/article/164886/"
+ },
+ {
+  "id": "elwatan-dawm-naqdi-180",
+  "type": "article-newspaper",
+  "title": "دعم نقدي حتى 180 ألف جنيه للإسكان الاجتماعي.. كيف تتحدد قيمته في الطرح القادم؟",
+  "container-title": "Al-Watan",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; cash support up to 180,000 EGP. Read as a search extract only (site blocked by Cloudflare); date approximate.",
+  "URL": "https://www.elwatannews.com/news/details/8389136"
+ },
+ {
+  "id": "almasryalyoum-bce-initiative-2014-02",
+  "type": "article-newspaper",
+  "title": "«المركزي» يصدر ضوابط جديدة لمبادرة التمويل العقاري (التفاصيل)",
+  "container-title": "Al-Masry Al-Youm",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     1,
+     1
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; refers to the Central Bank mortgage initiative issued in February 2014. Extract only; article date to be checked.",
+  "URL": "https://www.almasryalyoum.com/news/details/1372321"
+ },
+ {
+  "id": "albawab-bce-2022-06-05-initiative-8",
+  "type": "article-newspaper",
+  "title": "البنك المركزي يُدخل تعديلات جديدة لمبادرة التمويل العقاري لمتوسطي الدخل",
+  "container-title": "Al-Bawaba News",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     6,
+     5
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press, read in full; quotes the Central Bank: initiative of 19 December 2019, 50 billion EGP, 8 % declining; board decision of 31 May 2022 (maintenance deposit up to 10 %).",
+  "URL": "https://www.albawabhnews.com/4591889"
+ },
+ {
+  "id": "febanks-bce-2021-10-04-initiative-8",
+  "type": "article-newspaper",
+  "title": "بالتفاصيل.. البنك المركزي ينشر تعديل شروط مبادرة التمويل العقاري لمتوسطي الدخل",
+  "container-title": "Federation of Egyptian Banks",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     10,
+     4
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Secondary (federation of banks), read in full; amendments of 4 Oct 2021 to the 19 Dec 2019 initiative: price 2.5 m, 25 years; income 40,000 single / 50,000 family (monthly).",
+  "URL": "https://febanks.com/46076/"
+ },
+ {
+  "id": "hdb-programme-credits-immobiliers",
+  "type": "document",
+  "title": "برامج قروض التمويل العقاري (1) مبادرة البنك المركزي المصري",
+  "author": [
+   {
+    "literal": "بنك التعمير والإسكان"
+   }
+  ],
+  "language": "ar",
+  "note": "Secondary (bank product sheet, undated, after Law 148/2019): the Fund grants a cash support per dwelling to low-income households, set according to its announcement; maximum income and price set by the Fund's board.",
+  "URL": "https://www.hdb-egy.com/uploads/files/169Mortgage-A.pdf"
+ }
+]
