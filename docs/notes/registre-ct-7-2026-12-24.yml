@@ -1,0 +1,15 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot ct-7 du 2026-12-24 (impôt sur les sociétés : lignée de l'art. 112, 1998-2004 ; loi 14/1939).
+# Fichier téléchargé laissé dans /tmp/ct7/a-verser/ : à copier dans corpus/egypte/ sous le nom indiqué.
+- nom: "Égypte — loi 14/1939 (impôt sur les valeurs mobilières, les bénéfices industriels et commerciaux, le travail), JO Waqa'i' n° 10 غير اعتيادي du 26/1/1939"
+  url: "https://manshurat.org/node/71313"
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-jo-10-ghayr-i3tiyadi-1939-01-26-loi-14-1939-ir-ar.pdf"
+  notes: "Fac-similé du JO (11 p., scan), fichier manshurat /file/83039 (identique à /file/80650 du nœud 68955, sha256 identique). sha256 b6109b02a3d636373dbd1d283f817f09f9b134d3bb91d9ec7468c8c58971c75d. PDF p. n = JO p. n. Loi du 23/1/1939 (Farouk Ier). Lu à l'image : p. 2, art. 7 : taux 10 % des revenus assujettis ; à titre temporaire, impôt perçu pour 1938 et 1939 à 7 %, puis 8 % dès 1940, 9 % dès 1941, 10 % dès 1942 ; p. 5, art. 37 : le taux sur les bénéfices commerciaux et industriels est celui de l'art. 7. Date d'effet du livre II non lue (art. 1 : revenus du livre I échus à partir du 1/9/1938). Texte d'origine ; la fiche manshurat 68955 est marquée « معدل »."
+- nom: "Égypte — recherche négative : lois modifiant la loi 157/1981, art. 112, 1998-2004 (manshurat)"
+  url: "https://manshurat.org/search"
+  pilier: "jo"
+  statut: "a_verifier"
+  verifie_le: "2026-12-24"
+  notes: "Recherche par titre (champ année officielle 1998 à 2004 ; mots : الضرائب على الدخل ; 157 لسنة 1981 ; تعديل بعض أحكام قانون الضرائب على الدخل ; الضرائب ; الدخل ; الضريبة ; أرباح ; شركات). Seule loi modificative de 157/1981 trouvée dans la période : 90/2000 (nœud 27509, déjà lue, ne touche pas l'art. 112). Non exhaustif : pas de plein texte, lois sans l'impôt dans le titre non vues. Lois de 1993 (nœud 29992) et 226/1996 (nœud 29407) non lues."
