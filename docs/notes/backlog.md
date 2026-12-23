@@ -1460,7 +1460,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - Lois modificatives 2024-2026 éventuelles de 72/2017 et 83/2002 (JO non parcouru).
 
 ## Chaîne de capture avec repli (2026-12-24) : reports
-- [ ] Porter `recuperer.py` (curl_cffi → Wayback id_ → archive.today) au socle, en commande générique (`ppg-recuperer`,
+- [x] FAIT 2026-12-24 : socle PR #44 (fusionnée sur contrôles locaux, pas de CI ; suite complète verte) →
+      commande `ppg-recover` (nom anglais imposé par la table des commandes), module `socle.recuperer`, extra
+      `[capture]` (curl_cffi), doc `docs/ppg-recover.md`, 5 tests sans réseau ; essai réel elwatannews OK. Reste :
+      faire appeler `ppg-recover` par capturer.sh à la place de scripts/recuperer.py quand sources-mena montera le socle.
+      Ancien libellé : porter `recuperer.py` (curl_cffi → Wayback id_ → archive.today) au socle, en commande générique (`ppg-recuperer`,
       avec tests à `fetch` injectable comme `socle.wayback`) pour les autres dépôts de sources ; aujourd'hui dans
       sources-mena seulement, en option (`CAPTURER_REPLI`), sans effet pour qui ne la pose pas.
 - [ ] Repli automatique (sans variable) : non fait, pour ne pas changer le comportement de la capture dans les blocs
