@@ -100,7 +100,12 @@ Ce qui changerait l'ordre :
   BG, MX, BR, MY, DE, ZA, DK, NO, BE, NL, PH, GH, IT, PE, TH, CL, FR, CO, AU, CA, FI, US, IE, PT. **Pas l'Égypte.**
 - Le VPN n'a **pas pu être activé** dans l'instance de test : sur une copie minimale du profil, le compte Mozilla
   n'est pas reconnu (état « unauthenticated »). Copie supprimée aussitôt. Il reste deux moyens d'achever le test :
-  (a) l'humain, dans son Firefox : choisir une sortie États-Unis, ouvrir cabinet.gov.eg (30 s) ; (b) relancer son
-  Firefox avec `MOZ_REMOTE_ALLOW_SYSTEM_ACCESS=1 firefox --marionette` pour que l'agent le pilote (code prêt :
+  (a) l'humain, dans son Firefox : choisir une sortie États-Unis, ouvrir cabinet.gov.eg (30 s) ; (b) un **profil Firefox dédié** (`firefox -P ppg-agent -no-remote`), sans mots de passe ni historique, connecté
+  à un compte Mozilla créé pour l'agent ; seul ce profil est lancé en mode pilotable (code prêt :
   `IPPProxyManager.start(true, false, "US")` dans le contexte chrome).
+
+**Règle de sécurité (utilisateur, 2026-12-24)** : ne jamais piloter le profil personnel de l'humain, ni en copier
+les fichiers. Le mode pilotable (Marionette, CDP) avec accès système donne accès aux mots de passe, aux cookies et
+au compte. Pilotage seulement sur des profils dédiés, vides (Firefox `-P ppg-agent`, Chromium
+`--user-data-dir=~/.ppg-navigateur`), où l'humain ne saisit que ce qui sert à l'agent.
 
