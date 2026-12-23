@@ -531,13 +531,15 @@ for Takāful, the child pension and the pioneers [@youm7-2026-02-16-package]. Fo
 February 2024, the presidential spokesman's statement reproduced by the press gives 180 billion EGP
 from 1 March 2024, of which 5.5 billion EGP for the 15 % increase of Takāful and Karāma, and
 41 billion EGP for Takāful and Karāma in 2024/25 [@cnn-arabic-2024-02-07-package]; the 15 % pension
-increase concerns about 13 million people, at 74 billion EGP [@cnn-arabic-2024-02-08-package]. These
-values come from the press; none is read in a legal act.
+increase concerns about 13 million people, at 74 billion EGP [@cnn-arabic-2024-02-08-package]. The
+press also gives the income tax exemption limit as raised from 45,000 to 60,000 EGP, at 5 billion EGP
+a year [@almasdar-2024-02-07-package]; in the law these are two separate amounts, the zero-rate band
+(40,000 EGP) and the personal exemption (20,000 EGP), see the income tax chapter
+([The law in force](../income-tax/_income_tax.html#sec-it-state-of-law)). These values come from the
+press; none is read in a legal act.
 
-<!-- TODO (juriste) : paquet de février 2024, la presse parle d'un « حد الإعفاء الضريبي » porté de 45 000 à
-60 000 EGP (5 Md EGP par an, al-Masdar 7/2/2024, clé almasdar-2024-02-07-package) ; le tableau donne la tranche
-à taux zéro portée à 40 000 EGP (loi 7/2024) : rapprocher les deux notions dans le chapitre de l'impôt sur le
-revenu avant de publier le chiffre de la presse. Salaire minimum de 6 000 EGP : secteur public seulement. Le coût « 35-40 Md EGP » du paquet de février
+<!-- TODO (juriste) : rapprochement « حد الإعفاء الضريبي » (45 000 → 60 000) fait au chapitre IR (somme écrite
+seulement par une association d'experts ; communiqué du ministère à lire). Salaire minimum de 6 000 EGP : secteur public seulement. Le coût « 35-40 Md EGP » du paquet de février
 2025 vient de la presse (al-Masdar, al-Dostor), non du communiqué du Conseil des ministres lu. Textes d'exécution à lire :
 décisions du Conseil national des salaires, décision PM 2183/2020 (non trouvée). --><!-- RECHERCHE introuvable-egypte-paquets-2022-2024-communiques : communiqués de la présidence et du
 Conseil des ministres sur les paquets 2022-2024 (voir docs/notes/doc-handicap-aides.md, § 2.2) -->
