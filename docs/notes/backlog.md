@@ -359,6 +359,20 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       art. 56 bis de 151/2026 vise les ZES) : à publier dans corporate-tax après relecture sur image de 30/2023 et
       151/2026, et compléments au registre (entrée 91/2005, 30/2023, 151/2026).
 
+## Décisions de l'utilisateur du 2026-12-24
+
+- [ ] (piste humaine, NON poursuivie : décision de l'utilisateur du 24/12 — « ils ne répondront pas, ou trop
+      tard ; à garder si un jour j'ai le courage ») Écrire à la NOSI pour connaître la base des pourcentages du
+      tableau 3 de la loi 148/2019. Pistes documentaires restantes : règlement 2437/2021.
+- [x] Tableau 4 de la loi 148/2019, note 2 : VÉRIFIÉ sur image le 2026-12-24 (JO n° 33 مكرر (أ), p. 151 = PDF
+      p. 150) : « لحساب القسط الشهرى تقسم مجموع الأقساط المفروض أداؤها على عدد الأشهر الكاملة بين تاريخ بدء
+      السداد وتاريخ بلوغ سن الستين » — le versement mensuel = total des versements dus ÷ nombre de mois complets
+      entre le début du paiement et l'âge de SOIXANTE ans. Le texte est littéral et sans réserve pour les
+      sous-tableaux 61-65 ; note 1 : fractions d'année comptées pour une année ; note 3 : arrondi à la livre
+      supérieure (« إلى أقرب جنيه »). À l'inverse, le tableau 5 (p. 152 : coefficients de calcul de la pension, âges
+      légaux 60-65) dit en note 1 que les fractions d'année sont négligées. Publication possible comme lecture du
+      texte (« the law says sixty »), sans juger d'une coquille ; reste la base du tableau 3.
+
 ## Budget (budget.qmd)
 - [x] 2026-12-08 : IPC urbain de CAPMAS en moyenne d'exercice, vérifié (registre sources-mena,
       entrée « CAPMAS — bulletin mensuel de l'IPC ») → `data/series/ipc-urbain-exercice.csv`
