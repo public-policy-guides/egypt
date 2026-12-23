@@ -243,10 +243,36 @@ to issue the implementing regulations within six months of entry into force
 issued by Prime Minister's decision No. 2733 of 2018
 [@egypte-decision-pm-2733-2018-reglement-handicapes].
 
-<!-- TODO (juriste) : contenu de la loi 39/1975 (quota d'emploi, avantages) pour dire ce que la loi
-10/2018 reprend et ce qu'elle écarte ; règlement 2733/2018 (fac-similé, 66 p.) : procédure de la
-carte, de la majoration d'exonération d'IR et de l'exonération des véhicules ; date et JO du
-règlement. -->
+The earlier law, promulgated on [24 June 1975]{.insecable} and published in the *Official Gazette*
+No. 27 of 3 July 1975, defined the "disabled" (المعوق) as a person unable to rely on himself or
+herself to practise work or to stay in it because of an organic, mental or sensory impairment or
+a congenital incapacity. It gave every such person a right to rehabilitation, provided by the
+State free of charge within the limits of the budget, and a rehabilitation certificate issued
+free of charge [@egypte-loi-39-1975-rehabilitation-handicapes, art. 2, 3 and 7, *Gazette*
+pp. 516-517]. Its core was an employment quota: employers with **fifty workers or more** had to
+hire disabled persons nominated by the labour offices, up to **5 %** of their workforce, and the
+State and public bodies had to reserve **5 %** of their posts of the third level to holders of a
+rehabilitation certificate; a breach was punishable by a fine, and the court could order the
+employer to pay the person's wage monthly for up to one year
+[@egypte-loi-39-1975-rehabilitation-handicapes, art. 9, 10 and 16, *Gazette* pp. 517-518]. The
+rate of 5 % is thus carried over by Law No. 10 of 2018, which lowers the employer threshold to
+twenty workers (see below). The 1975 law provides for no cash benefit of its own.
+
+The regulations were issued by Prime Minister's Decision No. 2733 of 2018, dated
+[23 December 2018]{.insecable} and published in the *Official Gazette* No. 51 مكرر of the same
+day; the decision applies three months after its publication
+[@egypte-decision-pm-2733-2018-reglement-handicapes, decision, art. 1 and 5, *Gazette* p. 4].
+Until then, Law No. 10 of 2018 left in force the earlier regulations and decisions not
+contradicting it [@egypte-loi-10-2018-droits-handicapes, promulgation law, art. 2, *Gazette*
+p. 2].
+
+The regulations grade the disability in three levels, set from the medical and the functional
+assessment: in the first, the person has difficulty with basic activities but can perform them
+without help; in the second, only with help; in the third, not even with help
+[@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 2 and 3, *Gazette* p. 7].
+
+<!-- TODO (juriste) : date d'effet de la carte : trois mois après le
+JO du 23/12/2018, soit le 24/3/2019 (à confirmer par un texte sur l'application effective). -->
 
 ### The card of proof of disability and integrated services
 
@@ -260,6 +286,21 @@ unless the disability changes in the meantime. A person with a disability who is
 health insurance is entitled, on the card, to all the health services of the law
 [@egypte-loi-10-2018-droits-handicapes, art. 5, *Gazette* p. 10].
 
+The regulations make the card a general condition of every service of the law, together with
+Egyptian nationality or, for a resident foreigner, reciprocity. The applicant files a medical
+report from a hospital of the Ministry of Health, a university, the armed forces or the police
+(form No. 1) and registers at the social rehabilitation office of his or her residence; the
+office assesses the disability by a functional assessment of daily activities (form No. 2), sets
+the degree among the three levels of the regulations, and records the services granted. The
+Ministry of Social Solidarity and its directorates issue the card, renewed every seven years for
+stable cases without repeating the procedure; a refusal may be appealed, electronically, by mail
+or in person, to the directorate or the Ministry
+[@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 10-12, *Gazette* pp. 19-20].
+A national database of persons with disabilities, built by the Ministry of Health with the
+Ministry of Social Solidarity and the National Council, requires every public or private body
+to deal with the person through the card [@egypte-decision-pm-2733-2018-reglement-handicapes,
+regulation, art. 13, *Gazette* p. 20].
+
 ### Cash and tax advantages
 
 The law sets no amount of cash benefit. It refers instead to the social security law then in
@@ -269,7 +310,11 @@ social security, the implementing regulations setting the conditions of entitlem
 assistance has been paid alongside the Karāma allowance, created for persons with disabilities
 among others, and Law No. 12 of 2025 repeals Law No. 137 of 2010 and merges the two. Since April
 2025, Karāma and social security aid amount to 884 EGP a month for a person with a disability
-[@bayan2025] (@sec-takaful).
+[@bayan2025] (@sec-takaful). Under the regulations, an adult with a disability living in a
+household below the minimum poverty line is entitled to the monthly cash support when his or her
+inability to work is established by a functional medical assessment tool; the Karāma and social
+security monthly aids may not be combined, as they are the same type of support
+[@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 64, *Gazette* p. 53].
 
 The other advantages of the law are of four kinds; all were read on the *Gazette*.
 
@@ -285,7 +330,13 @@ The other advantages of the law are of four kinds; all were read on the *Gazette
   with a disability, or for whoever effectively cares for a person with a disability. An employer
   who employs persons with disabilities beyond the quota of 5 % is entitled to raise the same
   personal exemption by **5 % for each worker beyond the quota**
-  [@egypte-loi-10-2018-droits-handicapes, art. 23, *Gazette* p. 18].
+  [@egypte-loi-10-2018-droits-handicapes, art. 23, *Gazette* p. 18]. The regulations add
+conditions for the first increase: the person with a disability must be a permanent worker,
+proved by an official document or one issued by the National Social Insurance Authority, the
+employer must need the job and pay a fair wage; a carer must actually care for a person with a
+disability, and the same status cannot be counted twice; the person who withholds the tax must
+file a quarterly return with these data
+[@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 63, *Gazette* p. 53].
 - **Customs duty and VAT.** Equipment, devices, educational and medical materials, assistive
   devices, prostheses, technical aids and their spare parts for persons with disabilities are
   exempt from **customs duty** when imported by a person with a disability for personal use, or
@@ -300,16 +351,32 @@ The other advantages of the law are of four kinds; all were read on the *Gazette
   [@egypte-loi-10-2018-droits-handicapes, art. 31, items 3 and 4, *Gazette* pp. 21-22].
   Persons with disabilities are also exempt from the fees of the medical commission that
   certifies entitlement to the exempt vehicle [@egypte-loi-10-2018-droits-handicapes, art. 9,
-  *Gazette* p. 12].
+  *Gazette* p. 12]. The regulations require, for the exemption from customs duty and value-added
+  tax, the card; a medical report of a specialised medical council, or of the medical council of
+  the customs district, stating the capacity to drive alone or through another person; a vehicle
+  imported directly in the name of the person; an engine capacity of **at most 1,600 cc**, the
+  person paying the duty difference of the higher bracket above it; a declaration of no exemption
+  in the previous five years; no combination with another exemption; and no power of attorney
+  to drive registered in the real-estate register. The vehicle must carry the signs set by the
+  Ministry of the Interior [@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 75-76, *Gazette* pp. 61-62].
 - **Fees.** Building permits for premises dedicated to serving persons with disabilities, and
   permits to adapt existing buildings (up to the value of the adaptation), are exempt from fees;
   a person with a disability, as claimant or defendant, is exempt from court fees in cases brought
   under this law or any other law protecting the rights of persons with disabilities
   [@egypte-loi-10-2018-droits-handicapes, art. 31, items 1, 2 and 5, *Gazette* pp. 21-22].
 
-<!-- TODO (juriste) : art. 25 al. 2 modifié par la loi 99/2018 (mention du régime militaire, loi
-90/1975) selon une reproduction ; texte et JO de 99/2018 à lire avant de publier la version
-modifiée. Montant de la majoration de l'exonération personnelle par année (15 000 EGP d'exonération
+The wording of the pension-combining rule changed within four months. Law No. 99 of 2018,
+promulgated on [23 June 2018]{.insecable} and published in the *Official Gazette* No. 25 (مكرر) of
+the same day, raised by 15 % from 1 July 2018 the pensions due before that date under the social
+insurance laws, and, in its art. 4, replaced the words "by exception to the provisions of the
+Social Insurance Law (Law No. 79 of 1975) and of the Law on Retirement, Insurance and Pensions of
+the Armed Forces (Law No. 90 of 1975)" with "by exception to the provisions of the Social
+Insurance Law (Law No. 79 of 1975)" in art. 25, para. 2 of Law No. 10 of 2018. The reference to
+the military regime was thus removed; the article applies from the day after the publication,
+while the rest of the law applies from 1 July 2018
+[@egypte-loi-99-2018-pensions-handicapes, art. 1, 4 and 5, *Gazette* pp. 8 and 10].
+
+<!-- TODO (juriste) : Montant de la majoration de l'exonération personnelle par année (15 000 EGP d'exonération
 depuis juillet 2023 d'après le volume impôt sur le revenu ; valeur après la loi 7/2024 à établir). -->
 
 ### Quotas in employment, housing and transport
@@ -318,7 +385,11 @@ The law also reserves shares of jobs and services. Every public or non-governmen
 every employer with **twenty workers or more**, in one place or several, must employ at least
 **5 %** of its workforce from persons with disabilities nominated by the ministry in charge of
 labour from its register; the employer must notify the competent authority of each hire within
-the first month [@egypte-loi-10-2018-droits-handicapes, art. 22, *Gazette* p. 18]. Working hours
+the first month [@egypte-loi-10-2018-droits-handicapes, art. 22, *Gazette* p. 18]. Government bodies and
+companies must report each year to the central statistics-and-administration agency or to the
+ministry in charge of labour the number of their staff with and without disabilities, within three
+months of the regulation's publication for the first time
+[@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 54-56, *Gazette* p. 50]. Working hours
 are reduced by **one paid hour a day** for workers with disabilities and for workers who
 effectively care for a relative with a disability up to the second degree
 [@egypte-loi-10-2018-droits-handicapes, art. 24, *Gazette* p. 19]. At least **5 %** of the

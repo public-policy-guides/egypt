@@ -19,4 +19,9 @@ Repères socio-fiscaux de l'Égypte, sur le socle `socle-socio-fiscal`. Conventi
 - **Publié** : ni nom de fichier interne, ni récit de recherche (`ppg-check-jargon`), ni modèle
   OpenFisca (`ppg-check-model`) ; manques en `<!-- TODO (rôle) : … -->`.
 - **Backlog** : `docs/notes/backlog.md`, tenu dans le même changement que les pages.
-- **Ne committe pas** sans relecture humaine, sauf consigne explicite.
+- **Commits, push, PR et fusion** : autorisés en mode autonome (consignes utilisateur, 2026-12-24) ; choix de fond notés au relais.
+- **Mode par défaut pour enrichir le guide** (consigne du 2026-12-23) : handoff et autonomie maximale
+  (règle « Mode handoff autonome » des consignes utilisateur) ; travail délégué à des sous-agents
+  bornés, aux fichiers disjoints (une page ou un volume chacun ; registre et références en fragments
+  `docs/notes/` / `scripts/references/<lot>.json`, fusionnés par la session principale) ; **questions
+  rassemblées à la fin**, chacune avec options, avantages, inconvénients et recommandation.

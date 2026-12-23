@@ -246,7 +246,7 @@ natural persons, not of companies.
 ### 2014-2015: a temporary additional tax of 5 % {#sec-ct-rates-2014}
 
 From [5 June 2014](#r-ct-2014), Decree-law No. 44 of 2014 imposes, for three years from the
-current tax year, a temporary additional tax of 5 % on the part of income above 1 million EGP.
+current tax year, a [temporary additional tax](#g-impot-additionnel-temporaire) of 5 % on the part of income above 1 million EGP.
 It applies to natural persons and to legal persons alike [@dl44-2014, *Gazette* p. 2]. For a
 company taxed at the general rate, the part of annual profit above 1 million EGP thus bears
 20 % plus 5 %. At the end of the same month, Decree-law No. 53 of 2014 adds article 49 bis, which taxes at
@@ -264,7 +264,15 @@ three years to one year from the current tax year [@dl96-2015, art. 3, *Gazette*
 article 2 suspends for two years the tax on capital gains on listed securities [@dl96-2015,
 art. 2].
 
-<!-- TODO (documentaliste) : fin de la majoration de 5 % de 44/2014 : l'« année fiscale en cours » de l'art. 3 de 96/2015 (exercice 2014/15 ? année civile 2015 ? exercice de chaque société ?) reste à fixer sur le texte du JO ; ne pas dater la fin avant. -->
+The text of 2014 imposes the surcharge for three years "from the current tax period"
+(الفترة الضريبية الحالية) [@dl44-2014, art. 1, *Gazette* p. 2]. Article 3 of the decree-law of
+2015 replaces that wording by one year "from the current tax year" (السنة الضريبية الحالية)
+[@dl96-2015, art. 3, *Gazette* p. 6]; neither text names the year concerned, and the decree-law of
+2015 came into force on 21 August 2015 (art. 4). The two texts levy the surcharge on the
+"profits of legal persons" under the Income Tax Law and contain no exception for any category
+of legal person.
+
+<!-- TODO (juriste) : date de fin de la majoration de 5 % : ni 44/2014 ni 96/2015 ne définissent « l'année fiscale en cours » (année de la publication, 2014 ou 2015 ? exercice de chaque société ?). Lire la doctrine de l'Autorité fiscale (circulaire ou note de 2014-2015) avant de dater la fin ; ne pas la dater avant. -->
 
 | Profits of | 2005<br>(Law 91/2005) | June 2014<br>(Decree-law 44/2014) | August 2015<br>(Decree-law 96/2015) |
 |:-----------|----:|----:|----:|
@@ -283,7 +291,7 @@ of 5 % on the part of income above 1 million EGP, for the period in which that t
 (b) Plus, where it applies, the temporary additional tax of 5 % on the part of income above
 1 million EGP.
 
-<!-- TODO (documentaliste) : application de la majoration de 5 % (44/2014) aux entités de l'art. 49 al. 2 (Suez, EGPC, Banque centrale, sociétés pétrolières) : exceptions éventuelles à lire au JO. -->
+<!-- TODO (juriste) : application effective de la majoration aux entités de l'art. 49 al. 2 (Suez, EGPC, Banque centrale, sociétés pétrolières) : le texte du JO n'en exclut aucune, mais la pratique de l'administration n'est pas lue ; à corroborer par la doctrine fiscale. -->
 
 ::: {.chronologie-repliable titre="Rate of the tax on the profits of legal persons (art. 47-49 bis), text by text, 2005-2026"}
 
@@ -329,7 +337,7 @@ deduction of any costs; the payer withholds the tax and pays it the following da
 paragraph is known from the notes of the Tax Authority's compilation of the law, not from the
 *Gazette* [@loi128-2008; @eta-recueil-2018, PDF p. 130-131].
 
-<!-- TODO (documentaliste) : JO de la loi 128/2008 (n° 25 تابع du 19/6/2008) : lire l'art. 2 sur l'image du JO et remplacer la mention du recueil. -->
+<!-- TODO (juriste) : JO de la loi 128/2008 (n° 25 تابع du 19/6/2008) : image du JO non trouvée par recherche web (non cherchée dans les recueils ETA) ; lire l'art. 2 sur l'image avant de retirer la mention du recueil. -->
 
 ### 2012-2013: Treasury bonds at 20 % and a credit against the tax on profits {#sec-ct-bills-2012}
 
@@ -357,20 +365,29 @@ be counted among the costs needed to earn the other revenues when the tax on tho
 computed, as the implementing regulations provide (وعاء مستقل). The new rule applies to the bills
 and bonds subscribed from its entry into force, the day after publication (art. 3-4); the rate of
 20 % does not change [@loi10-2019, art. 1, 3 and 4, *Gazette* p. 4]. The credit of 2012 thus gives
-way to a separate base: the yields bear their own tax, and the cost of financing them no longer
+way to a [separate base](#g-retenue-source-bons-tresor): the yields bear their own tax, and the cost of financing them no longer
 reduces the profits taxed at 22.5 %.
 
 ### 2023: the Treasury Single Account {#sec-ct-bills-2023}
 
 From [16 June 2023](#r-ct-2023), Law No. 30 of 2023 rewrites the second paragraph of article 58:
 the yields of Treasury bills and the interest paid to the entities that are creditors of the
-Treasury Single Account (حساب الخزانة الموحد) are taxed at 20 %, without deduction of any costs,
+[Treasury Single Account](#g-compte-unique-tresor) (حساب الخزانة الموحد) are taxed at 20 %, without deduction of any costs,
 and the tax is paid the following day [@loi30-2023, art. 1, *Gazette* p. 15]. Its article 9
 repeals the second paragraph of article 1 of Law No. 182 of 2020, a law whose title cancels the
 exemption of the yields of Treasury bills and bonds and of the capital gains on dealings in them
 [@loi30-2023, art. 9].
 
-<!-- TODO (documentaliste) : loi 182/2020 (contenu de l'art. 1, al. 2 : qui était exonéré — non-résidents ?) à lire au JO ; clé de référence à verser. -->
+Law No. 182 of 2020 (*Gazette* No. 36 مكرر of 5 September 2020), whose first article repeals the
+laws exempting the yields of Treasury bills and bonds, exempted in its second paragraph the yields
+of the Treasury bills and bonds in which the National Organization for Social Insurance invests its
+funds from 65 % of the amount of income tax, a share to be reviewed every three years; the
+exemption therefore covered the Organization and not non-residents [@loi182-2020, art. 1]. Law
+No. 3 of 2021 (*Gazette* No. 8 مكرر (هـ) of 3 March 2021, p. 3) adds a paragraph exempting from
+all taxes and fees the yields and capital gains on bonds issued by the Government and offered on
+international markets with the guarantee of the Treasury [@loi3-2021, art. 1].
+
+<!-- TODO (juriste) : loi 182/2020 lue sur des reproductions du JO n° 36 مكرر du 5/9/2020 (texte intégral, pas l'image) ; lire l'image du JO pour le verser en « vérifié ». -->
 
 | Yields | 2005<br>(Law 91/2005) | July 2008<br>(Law 128/2008) (a) | May 2013<br>(Decree-law 101/2012) | February 2019<br>(Law 10/2019) | June 2023<br>(Law 30/2023) |
 |:-------|----:|----:|----:|----:|----:|
@@ -441,5 +458,56 @@ turnover instead of the tax on profits since March 2025
 Law No. 151 of 2026 also amends the ceiling on deductible interest of legal persons (art. 52) and
 the tax on dividends ([Provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)).
 
-<!-- TODO (documentaliste) : régimes de la loi d'investissement 72/2017, zones franches et zones économiques spéciales (exonérations, taux propres, impôt sur le chiffre d'affaires des zones franches) : non instruits ; antécédent : loi 8/1997 (articles abrogés par le DL 17/2015). -->
+### Investment Law of 2017, free zones and special economic zones {#sec-ct-investment}
+
+Three regimes sit outside the ordinary tax on the profits of legal persons. The state of law below is
+that of the texts as published in the *Gazette*.
+
+**Investment incentive (Law No. 72 of 2017).** Law No. 72 of 2017 promulgating the Investment Law was
+issued on 31 May 2017 (*Gazette* No. 21 *makarrar* (ج), 31 May 2017) and has been in force since
+1 June 2017 (art. 10 of the promulgating law, *Gazette* p. 4). It repeals the earlier law on investment
+guarantees and incentives, Law No. 8 of 1997 (art. 8 of the promulgating law, *Gazette* p. 4)
+[@loi72-2017]. Article 11 gives investment projects set up after its entry into force, in line with the
+investment map, an "investment incentive" deducted from the net profit subject to tax: 50 % of the
+investment costs in sector A (the areas most in need of development) and 30 % in sector B (the rest of
+the country, for a list of project types such as labour-intensive, small and medium, renewable-energy,
+export and several manufacturing projects). The deduction may not exceed 80 % of the capital paid up to
+the start of activity, nor run for more than seven years from that date, under the Income Tax Law
+(*Gazette* p. 13-14). The incentive goes to new companies or establishments only, set up within three
+years of the date of the executive regulation, a period the Council of Ministers may extend once
+(art. 12, *Gazette* p. 15). It does not apply to projects in free zones (art. 9, *Gazette* p. 12)
+[@loi72-2017].
+
+**Free zones (Law No. 72 of 2017, art. 41).** Projects inside free zones, and the profits they
+distribute, are not subject to the tax laws and charges in force in Egypt. They pay instead a
+charge, as published in 2017 (*Gazette* p. 33) [@loi72-2017]:
+
+| Zone | Project | Charge |
+|:--|:--|--:|
+| Public free zone | storage | 2 % of the value of goods on entry (CIF) |
+| Public free zone | manufacturing, assembly | 1 % of the value of goods on exit (FOB) |
+| Public free zone | no movement of goods | 1 % of total revenue |
+| Private free zone | manufacturing, assembly | 1 % of total revenue on exports; 2 % of total revenue on goods entering the country |
+| Private free zone | other projects | 2 % of total revenue |
+
+: Charges on free-zone projects, Law No. 72 of 2017, art. 41 {#tbl-ct-free-zones}
+
+Transit trade with a set destination is exempt. The proceeds of the public-zone charges go to the
+General Authority for Investment and Free Zones; those of the private-zone charges are shared equally
+between the Ministry of Finance and the Authority. An annual service fee of at most 0.1 % of capital,
+capped at EGP 100,000, is also due (*Gazette* p. 33-34) [@loi72-2017].
+
+**Special economic zones (Law No. 83 of 2002).** Law No. 83 of 2002 on special economic zones
+(*Gazette* No. 22 *makarrar* (أ), 5 June 2002) has been in force since 6 June 2002 (art. 3). Under
+article 37, "without prejudice to exemptions in the tax law", the rate of the tax on the profits of
+capital companies in a zone is 10 %, as is that on the operating surplus of the zone authority, on the
+unified tax on the income of natural persons and on income from non-residential land and buildings;
+article 38 sets a unified tax of 5 % on salaries earned in the zone. Article 41 excludes the zone from
+the sales tax, stamp duty and the state-resources development fee (*Gazette* p. 17) [@loi83-2002].
+These rates are those of the 2002 text.
+
+<!-- TODO (juriste) : lois modificatives de 72/2017 (dont 160/2018 ?) et de 83/2002 (art. 37 : taux de 10 % toujours en vigueur ?) : texte en vigueur à lire au JO avant de dire l'état actuel de ces régimes. -->
+<!-- TODO (juriste) : art. 12 de 72/2017 : une reproduction du texte consolidé ajoute un alinéa sur les agrandissements de projets existants, absent du JO de 2017 (loi modificative à identifier) ; date du règlement d'exécution (point de départ des trois ans) et éventuelle prolongation par le Conseil des ministres, à lire. -->
+<!-- TODO (juriste) : régime fiscal des zones franches avant 72/2017 (loi 8/1997, chapitre abrogé de fait par l'art. 8 de 72/2017 ; les art. 63, 65, 66, 66 bis, 68-70 par le DL 17/2015) : texte de 8/1997 à lire au JO (n° 21 مكرر du 11/5/1997 ?, à vérifier). -->
+<!-- TODO (juriste) : application de l'incitation de l'art. 11 à l'impôt sur les sociétés (déduction du bénéfice net : articulation avec les art. 51-55 de 91/2005 sur le bénéfice net des personnes morales, décision du Premier ministre sur les sous-secteurs A et B, règlement d'exécution). -->
 <!-- TODO (donnees) : nombre de sociétés imposées et répartition par taux (Autorité fiscale) : source à trouver. -->

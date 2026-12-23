@@ -249,22 +249,75 @@ retirement and death. The articles are read in the *Official Gazette* No. 33 bis
 19 August 2019; the yearly increases are read in decisions of the President of the Republic, some
 of them only in a reproduction or in the press, as stated under @tbl-sc-increases.
 
-<!-- TODO (juriste) : relire sur le fac-similé du JO les articles des prestations en espèces
-d'accident du travail (45-62), de maladie et de maternité (70-84) et de chômage (85-93), lus
-seulement en traduction non officielle, avant d'en publier les taux, durées et conditions. -->
+The cash benefits other than pensions, read on the facsimile of the *Gazette*, are as follows.
+*Work injury* (art. 49): during the absence caused by the injury, the compensation equals the full
+contribution wage; a total disability or a death caused by work injury gives a pension of 80 % of
+the settlement wage of art. 22, increased by 1 % a year until the insured person reaches the age
+of 60, in fact or by deeming (art. 51); a permanent partial disability of 35 % or more gives
+the same share of that pension (art. 52); below 35 %, a single payment of four years of that
+share (art. 53) [@loi148-2019, *Gazette* pp. 41-42]. A *work injury* (art. 2, item 15) is an
+occupational disease listed in table No. 1, an accident that occurs during or because of the work, or
+an accident on the way to or from work, provided the journey is not interrupted or diverted
+[@loi148-2019, *Gazette* p. 7]. The cover reaches all employees of art. 2 and also private-sector
+workers under 18, apprentices and industrial pupils, students in summer employment, persons doing
+public service and persons employed after retirement age, who are not covered for old age,
+disability and death (art. 45) [@loi148-2019, *Gazette* p. 39]. After an earlier injury, the new
+compensation takes the earlier one into account, the 35 % threshold applying to the disability left
+by all injuries together (art. 56); the partial disability is rated by table No. 2 or, failing that,
+by the loss of earning capacity shown in the medical certificate (art. 55) [@loi148-2019, *Gazette*
+p. 43]. No compensation is due for a self-inflicted injury, serious misconduct, an act done under
+alcohol or drugs, or a plain breach of safety notices posted at the workplace, unless the injury
+causes death or a permanent disability above 25 % of total disability (art. 57). The degree of
+disability may be reassessed every six months in the first year and once a year for the next three
+years, never after four years (art. 58); the pension is adjusted from the next month, and stopped
+with a single payment under art. 53 if the disability falls below 35 % (art. 59); it is stopped if
+the insured person does not attend a requested examination (art. 60) [@loi148-2019, *Gazette*
+pp. 44-45]. *Sickness* (art. 73-77): the insured person
+must have contributed for three consecutive months, or six months not consecutive of which the last
+two are consecutive; the compensation is 75 % of the daily wage for ninety days, then 85 %, for at most
+180 days in a calendar year, and never below the legal minimum wage; in the case of a chronic
+disease it equals the contribution wage for the whole illness (art. 76); maternity leave is paid
+at 75 % of the wage, after at least ten months of contribution (art. 77) [@loi148-2019,
+*Gazette* pp. 50-52]. *Unemployment* (art. 85-93): it covers only two of the groups of employees listed in the first clause
+of art. 2: workers of public-sector and public-business-sector units and their affiliated economic units
+(item 2), and private-sector workers under the Labour Law whose employment relationship is regular
+(item 3). Civil servants (item 1), domestic workers (item 4) and the employer's family members
+(item 5) are outside it, as are employers and the self-employed. Workers in casual or temporary work
+are excluded, notably contracting workers, itinerant day-labour gangs (*tarahil*), seasonal workers
+and those in loading and unloading, road transport, farming and fishing; the insured person must not
+be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54]. It is financed by 1 % of
+wages paid by the employer (art. 86); it requires a year of contribution, of which the six months
+before each spell of unemployment are continuous, no resignation, and registration at the
+employment office (art. 87); it is paid from the eighth day for twelve weeks, or twenty-eight
+weeks for a first spell after more than 36 months of contribution (art. 88), at 75 %, 65 % and 55 % of the last
+contribution wage for each period of four weeks, then 45 % (art. 89), and at 40 % when the
+dismissal is due to one of the faults listed in art. 90 (serious loss caused to the employer,
+breach of posted safety rules, failure of essential duties, disclosure of work secrets, drunkenness
+or drugs at work, assault on the employer or a superior). The right lapses if the insured person
+refuses a suitable job (paid at least 75 % of the wage on which the allowance is based, fitting his
+skills and in the same governorate), works on his own account or for others at a wage at least equal to the
+allowance, draws a pension at least equal to it, emigrates or reaches retirement age (art. 91); the
+payment stops, and resumes when the cause ceases, if he fails to report to the employment office or
+refuses the training it orders (art. 92). When the cause of the end of service is disputed, 40 % of
+the last wage is paid for four weeks while the labour office gives its opinion, and sums wrongly paid
+are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58].
+
+<!-- TODO (juriste) : tableaux 1 et 2 de la loi 148/2019 (maladies professionnelles ; taux d'invalidité
+partielle) non relus ; art. 46 (cotisations accident du travail) relu : le taux de 0,5 % à 1 % selon le risque
+renvoie au règlement (voir le TODO sur les classes de risque). -->
 
 The law replaces four laws — Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980
 (@tbl-sc-breaks) — each of which had its own pension rules for its own group of insured persons.
 It does not start the careers of 2020 from zero: periods of contribution before 1 January 2020
 are settled with the same age coefficient as later periods, on the [settlement wage](#g-salaire-liquidation) defined for
 those earlier periods by art. 156, and within the same ceiling of 80 % (art. 24, para. 2)
-[@loi148-2019, *Gazette* p. 26].
+[@loi148-2019, *Gazette* p. 26]. Art. 156 settles the basic wage and the variable wage of those
+periods separately, under the former law, and raises the settlement wage by the average rate of
+inflation for each year from 1 January 2020 until the pension falls due [@loi148-2019,
+*Gazette* p. 88].
 
-<!-- TODO (juriste) : art. 156 (salaire de liquidation des périodes antérieures à 2020 : salaire
-de base et salaire variable, revalorisés de l'inflation) lu seulement en traduction non
-officielle ; relire sur le fac-similé avant d'en publier la règle. Règles de pension des lois
-79/1975, 108/1976, 50/1978 et 112/1980 (âge, durée, taux d'annuité, minimum) à documenter pour
-l'antécédent. -->
+<!-- TODO (juriste) : règles de pension des lois 79/1975, 108/1976, 50/1978 et 112/1980 (âge,
+durée, taux d'annuité, minimum) à documenter pour l'antécédent (art. 156 relu sur le fac-similé). -->
 
 ### Entitlement to an old-age pension
 
@@ -279,10 +332,16 @@ year-by-year timetable for the move from 60 to 65; the timetable is left to that
 is not identified here.
 <!-- RECHERCHE F1-age-65 : décision du Premier ministre prise en application de l'art. 41 de la loi 148/2019 (calendrier 60 → 65 ans) (voir docs/notes/introuvables.md) -->
 
+The age may be lowered for insured persons in arduous or hazardous work, by a decision of the Prime
+Minister on the proposal of the head of the Authority; the decision must set the age for each type of
+work, raise the rates on which the pension is computed to the extent that compensates for the
+lower age, and raise the contributions of the employer (art. 21, end) [@loi148-2019, *Gazette* p. 25].
+
 <!-- TODO (juriste) : calendrier annuel du relèvement de 60 à 65 ans (décision du Premier
-ministre, art. 41) ; ne publier aucun calendrier sans ce texte. Âge abaissé pour les métiers
-pénibles (art. 21, fin, JO p. 25) et exceptions à la condition de 3 ou 6 mois (fonctionnaires,
-accord collectif, accident du travail) : relire sur le fac-similé. -->
+ministre, art. 41) : recherche web du 2026-12-23 sans résultat (la presse ne fait que citer
+l'art. 41 et la date de 2040, sans texte de décision) ; ne publier aucun calendrier sans ce texte.
+Exceptions à la condition de 3 ou 6 mois (fonctionnaires, accord collectif, accident du travail) :
+relire sur le fac-similé. -->
 
 Reaching that age is not enough. To draw a pension at the statutory age, the insured person must
 have at least 120 months of effective contribution, a threshold raised to 180 months five years
@@ -301,21 +360,35 @@ effective period of contribution is at least 240 months, raised to 300 months af
 (c) the insured person applies for it; (d) the insured person is no longer subject to old-age
 insurance [@loi148-2019, *Gazette* p. 24]. The pension is due from the first day of the month of
 the event that opens the right; on early exit, from the month of the application (art. 25)
-[@loi148-2019, *Gazette* p. 27].
+[@loi148-2019, *Gazette* p. 27]. An insured person may also ask to *purchase* whole years of earlier
+service that fall after the age at which he became subject to the law, precede his last period of
+contribution and are not covered by social insurance; the cost is set by table No. 3 and is paid
+either in one payment within a year of the request and before the end of service, or by instalments
+under table No. 4, the person being insured only once the first instalment is paid (art. 20)
+[@loi148-2019, *Gazette* p. 22].
 
 An insured person who leaves insurance without a right to a pension receives a single
 [*lump-sum compensation*](#g-indemnite-forfaitaire) (تعويض الدفعة الواحدة) of 15 % of the annual settlement wage (the
 monthly settlement wage times twelve) for each year of contribution (art. 26) [@loi148-2019,
-*Gazette* p. 27].
-
-<!-- TODO (juriste) : cas ouvrant la prime unique de l'art. 26 (départ définitif d'un étranger,
-émigration, détention, invalidité, décès, âge atteint…) et majoration au taux des bons du Trésor :
-lus seulement en traduction non officielle ; relire sur le fac-similé. -->
+*Gazette* p. 27]. The payment is made in eight cases: a foreigner leaving the country for good, or
+working abroad permanently, or joining the diplomatic mission or consulate of his country; emigration;
+a final prison sentence that covers the time remaining to the statutory age; a permanent partial
+disability arising in prison that prevents work; entry into monastic orders; total disability; death;
+and reaching the statutory age. For the last three, the sum is increased by interest at the average
+Treasury-bill rate from the end of contribution to the month before the event. On death, the sum is
+shared among the survivors entitled to a pension in proportion to their shares, paid whole to the only
+one, or to the legal heirs if there is none. The condition that activity has ended does not apply to
+employers and the self-employed in the cases of monastic orders, total disability, death and
+age (art. 26) [@loi148-2019, *Gazette* pp. 27-28].
 
 ### Computing the pension
 
 The pension rests on the *settlement wage* (أجر التسوية), the monthly wage or income on which the
-pension is settled, defined by art. 22 for periods from 2020. For each year of contribution from
+pension is settled, defined by art. 22 for periods from 2020: the monthly average of the wages or incomes on which
+contributions were paid, without the first month unless it is complete and with the month in which
+service ended, raised by the average rate of inflation for each full year of effective contribution,
+provided that the average does not exceed the maximum contribution wage after the rise
+[@loi148-2019, art. 22, *Gazette* p. 25]. For each year of contribution from
 1 January 2020, the law settles the pension "at the rate of one part of the coefficient
 corresponding to the age of the insured person" set by table No. 5 annexed to the law, up to 80 %
 of the settlement wage or income (art. 24, para. 1) [@loi148-2019, *Gazette* p. 26]. The
@@ -326,26 +399,26 @@ age of 60 as for one of 65; it is higher when the pension falls due earlier.
 | Age at which the pension falls due | Coefficient, statutory age 60 | Coefficient, statutory age 65 |
 |:------------------|------:|------:|
 | 50 or less | 81.8 | 150.0 |
-| 55 | 60.0 | … |
-| 58 | 50.0 | … |
-| 59 | 47.4 | … |
+| 55 | 60.0 | 90.0 |
+| 58 | 50.0 | 69.2 |
+| 59 | 47.4 | 64.3 |
 | 60 | 45.0 | 60.0 |
 | 65 | – | 45.0 |
 
 : Coefficient for computing the pension by age, extract of table No. 5 of Law No. 148 of 2019 {#tbl-sc-coefficient}
 
 Source: Law No. 148 of 2019, table No. 5 (معامل حساب المعاش) [@loi148-2019, *Gazette* p. 152].
-The table crosses every age from 50 or less to 65 with every statutory age from 60 to 65; "…"
-marks a value of the table not given in this extract, "–" a case that does not arise. Age is
+The table crosses every age from 50 or less to 65 with every statutory age from 60 to 65; "–" marks
+a case that does not arise. Age is
 counted in whole years, fractions being dropped (note 1 of the table). A pension due on
 disability or death is settled as if the insured person had reached the statutory age (note 2).
 
 <!-- TODO (juriste) : arithmétique de « جزء واحد من المعامل » : le règlement (art. 6-7,
 traduction non officielle) écrit pension = salaire de liquidation × durée ÷ coefficient, soit
 1/45 par an à l'âge légal ; à relire sur l'arabe du règlement 2437/2021 avant de publier un taux
-d'annuité ou une formule en symboles. Art. 22 (définition du salaire de liquidation : moyenne des
-salaires cotisés depuis 2020 revalorisée de l'inflation) : relire sur le fac-similé. Valeurs
-manquantes du tableau 5 (âges 51-64 × âges légaux 61-65) à reporter. -->
+d'annuité ou une formule en symboles. Autres
+valeurs du tableau 5 (lues en entier sur l'image, p. 152) à reporter seulement si l'on publie la
+grille complète. -->
 
 The law bounds the result on both sides. All the pensions of one person together may not exceed
 80 % of the highest settlement wage, nor 80 % of the maximum contribution wage on the date of
@@ -477,19 +550,41 @@ Source: Law No. 148 of 2019, art. 98 and table No. 7 [@loi148-2019, *Gazette* p.
 the image of the *Gazette*. Shares of the pension of the deceased; a share given to a group
 (children, parents, brothers and sisters) is divided equally among its members.
 
-The law defines who counts as a survivor. A daughter is entitled while she is unmarried. A son is
-entitled until 21, or beyond if he is unable to earn a living; a student until 26, at a level up
-to the first university degree and without work; a son holding a final diploma and without work
-until 26 (university degree) or 24 (other diplomas) (art. 100). Brothers and sisters must prove
-that the deceased supported them (art. 101) [@loi148-2019, *Gazette* p. 61]. A survivor entitled
-to several pensions receives one, in an order of priority set by art. 102; the pension is
-suspended while the survivor works for a net income at least equal to it, or practises a
-regulated profession for more than five years (art. 103) [@loi148-2019, *Gazette* pp. 61-62].
+The law defines who counts as a survivor. A widow is entitled if the marriage is documented or
+established by a final court judgment; a widower must not be married to another woman, and the
+regulation sets the cases where other proof of marriage is accepted (art. 99) [@loi148-2019,
+*Gazette* p. 60]. A daughter is entitled while she is unmarried. A son is entitled until 21, or
+beyond if unable to earn a living; a student until 26, at a level up to the first university degree
+and without work; a son holding a final diploma and without work until 26 (university degree) or 24
+(other diplomas) (art. 100). Brothers and sisters must prove that the deceased supported them, the
+test being repeated at each change in the pension (art. 101) [@loi148-2019, *Gazette* p. 61].
 
-<!-- TODO (juriste) : conditions du conjoint survivant (art. 99 : mariage officiel ou jugement),
-exceptions et cumul jusqu'au minimum (art. 104), art. 105-107 : lus seulement en traduction non
-officielle ; relire sur le fac-similé. Vérifier sur l'image la règle du reliquat non réparti
-(art. 98). -->
+A survivor who meets the conditions for several pensions from the Authority and the Treasury receives
+only one, in this order of priority: the pension due on his own account, then as spouse, as parent,
+as child, as brother or sister; within one category, the earlier pension prevails, and the other is
+paid only for the difference (art. 102). The pension is suspended while the survivor works for a net
+income at least equal to it, the difference being paid when the income is lower, or practises a
+regulated profession, commercial or not, for more than five years, continuous or not; it resumes the month
+after the work or the profession ends (art. 103) [@loi148-2019, *Gazette* pp. 61-62]. The
+rule against cumulation gives way to six exceptions (art. 104): several pensions may be added up to
+the minimum pension of art. 24, the lower one being topped up in the order of art. 102; a pension and an
+income, up to that minimum; and, without limit, a widow's or widower's pension from the spouse with the
+survivor's own pension as an insured person or with his income, children's pensions from both parents,
+and the pensions due on the same person [@loi148-2019, *Gazette* p. 63]. A survivor's pension stops from
+the month after his death, the marriage of a widow, widower, daughter or sister, a son's or brother's
+twenty-first birthday (except for disability, studies until the end of the school year in which 26 is
+reached, or a final diploma until 26 or 24 as above), or the right to a pension of higher priority.
+A son or brother whose pension stops for a reason other than death or a higher-priority pension, and
+a daughter or sister who marries, receives once a grant equal to one year of pension, at least
+500 EGP (art. 105) [@loi148-2019, *Gazette* pp. 63-64]. When a survivor's pension is suspended or
+stops, his share passes to the other survivors of his group, failing whom to the other groups, within
+the maximum share set for each case by table No. 7; it is shared again if the cause of suspension
+ends. If the parents' pension stops in case 2 of the table, what remains of their share after the
+return to the spouse goes to brothers and sisters who qualify, up to one quarter (art. 106)
+[@loi148-2019, *Gazette* p. 64].
+
+<!-- TODO (juriste) : règlement d'exécution (preuve du mariage art. 99, preuve de l'entretien art. 101,
+procédure de l'art. 102 et de la prime de l'art. 105) : non lu. -->
 
 ### Lump-sum benefits on death, the gratuity and the supplementary pension
 
@@ -501,13 +596,10 @@ or the paying fund (art. 33) [@loi148-2019, *Gazette* p. 33]. When an insured pe
 the family receives from the month of disappearance an allowance equal to the pension that would
 be due on death; after four years, the date of disappearance counts as the end of service
 (art. 34) [@loi148-2019, *Gazette* p. 34]. On death or total disability, an additional
-compensation of a percentage of the annual wage, decreasing with age (art. 31 and table No. 6), is
-raised by 50 % when the event is a work injury and doubled when the deceased leaves no survivor
+compensation of a percentage of the annual wage, decreasing with age (art. 31 and table No. 6:
+267 % up to age 25, 200 % at 35, 100 % at 50, 33 % at 60, 25 % up to 62 and 20 % above; fractions of a
+year count as a full year) [@loi148-2019, *Gazette* pp. 32 and 153], is raised by 50 % when the event is a work injury and doubled when the deceased leaves no survivor
 [@loi148-2019, *Gazette* pp. 32-33].
-
-<!-- TODO (juriste) : barème de l'indemnité complémentaire de l'art. 31 (tableau 6 : pourcentages
-selon l'âge) lu seulement en traduction non officielle ; relire sur le fac-similé avant de le
-publier. -->
 
 The *end-of-service gratuity* (نظام المكافأة) covers employees: the contributions of 1 % of the
 employee and 1 % of the employer (@tbl-sc-rates) go to a personal account, credited with its
@@ -519,10 +611,28 @@ maximum, counted up to the maximum itself, is credited with the contributions; o
 the balance is divided by a life annuity factor, revised every five years, to give the pension
 (art. 38-40) [@loi148-2019, *Gazette* pp. 36-37].
 
-<!-- TODO (juriste) : gratification des périodes antérieures à 2020 (art. 157 : un mois de salaire
-par année) et majoration de l'art. 163 (pension relevée de la différence entre 450 EGP et 33 % de
-la pension, plancher 900 EGP) : lus seulement en traduction non officielle ; relire sur le
-fac-similé. Facteur de rente viagère de l'art. 40 (valeurs) à trouver. -->
+For the periods before 2020, the gratuity is one month of wage for each year of contribution, on the
+basic wage of art. 156 (art. 157) [@loi148-2019, *Gazette* p. 88]. Old-age, disability and death
+pensions due under the law are increased by an amount equal to the difference between 450 EGP and
+33 % of the whole pension at the date it falls due (art. 163) [@loi148-2019, *Gazette* p. 90].
+
+Pensioners also have a *social care account* inside the insurance fund, for the pensioners named by a
+decision of the head of the Authority after the board's approval (art. 94). Its resources are sums
+allocated by the insurance fund and by the Treasury, the return on its own funds, 30 % of the fines
+imposed under the law, gifts and grants the board accepts, and other resources assigned to it
+(art. 95). The board proposes the activities and services offered, which include delivering pensions to
+sick, disabled and elderly pensioners at home, leisure and trips, and agreements with other bodies for
+extra benefits (art. 96). A decision of the Prime Minister, on the proposal of the head of the
+Authority, grants pensioners reduced fares on rail and on state-owned urban public transport, reduced
+entry to clubs, museums, cinemas and theatres owned by the state, reduced stays in the treatment homes of the state administration and
+trips organised by public bodies, and priorities in air travel and in the facilities of the national social
+bank; the reduction never exceeds 75 % of the official price (art. 97) [@loi148-2019, *Gazette*
+pp. 58-60].
+
+<!-- TODO (juriste) : facteur de rente viagère de l'art. 40 (valeurs) à trouver. Le texte de l'art. 163
+relu sur le fac-similé ne contient ni plancher de 900 EGP ni limite « une seule fois » (ils
+figuraient dans la traduction non officielle) : source éventuelle de ces deux règles à chercher
+(règlement ?) avant toute publication. -->
 
 ::: {.chronologie-repliable titre="Benefits of Law No. 148 of 2019: entitlement rules and yearly increases of pensions, 2020-2040"}
 

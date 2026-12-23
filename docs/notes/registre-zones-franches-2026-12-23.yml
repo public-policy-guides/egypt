@@ -1,0 +1,15 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot zones-franches 2026-12-23.
+- nom: "Loi 72/2017 portant loi sur l'investissement (art. 1-10 d'émission ; art. 9, 11, 12, 41)"
+  url: "https://manshurat.org/node/21769"   # téléchargement /file/31055/download ; JO n° 21 مكرر (ج) du 31/5/2017
+  pilier: "impots"
+  statut: "verifie"
+  verifie_le: "2026-12-23"
+  fichier: "corpus/egypte/manshurat-loi-72-2017-investissement-jo-21-mukarrar-j-ar.pdf"
+  notes: "Scan du JO, 61 p., lu sur image (art. 8 abrogation de 8/1997 et art. 10 effet 1/6/2017, JO p. 4 ; art. 9, p. 12 ; art. 11, p. 13-14 : 50 %/30 % des coûts, plafond 80 % du capital versé, 7 ans ; art. 12, p. 15 ; art. 41, p. 33 : 2 %/1 %/1 %/2 % ; service annuel 0,1 %, plafond 100 000 EGP, p. 34). Texte d'origine : les reproductions en ligne (manshurat node/14680) intègrent des amendements non datés (ex. alinéa ajouté à l'art. 12) : ne pas s'en servir pour l'état actuel."
+- nom: "Loi 83/2002 sur les zones économiques de nature spéciale (art. 37, 38, 41)"
+  url: "https://manshurat.org/node/359"   # téléchargement /file/646/download ; JO n° 22 مكرر (أ) du 5/6/2002
+  pilier: "impots"
+  statut: "verifie"
+  verifie_le: "2026-12-23"
+  fichier: "corpus/egypte/manshurat-loi-83-2002-zones-economiques-speciales-jo-22-mukarrar-a-ar.pdf"
+  notes: "Scan du JO, 19 p., lu sur image : art. 3 d'émission (effet le lendemain de la publication, soit 6/6/2002), art. 37 (10 % bénéfices des sociétés de capitaux, excédent de l'Autorité, impôt unifié des personnes physiques, revenus fonciers non résidentiels), art. 38 (5 % sur salaires), art. 41 (hors taxe sur les ventes, timbre, ressources de l'État), JO p. 17. Texte d'origine ; amendements ultérieurs non recherchés."

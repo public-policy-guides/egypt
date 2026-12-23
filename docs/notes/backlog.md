@@ -206,7 +206,7 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       والخدمات المتكاملة), quota d'emploi des personnes handicapées (5 %), travailleurs irréguliers
       (العمالة غير المنتظمة), paquet de protection sociale (حزمة الحماية الاجتماعية), directive
       présidentielle (توجيهات رئاسية).
-- [ ] Socle (worktree benjello/egypte-outils) : `ppg-registry-merge` n'ajoute que des entrées ; il ne sait
+- [ ] (2026-12-23 : FAIT sur la branche benjello/egypte-outils, commit 6b762cf, NON POUSSÉ — `--update`, appariement url puis fichier dans la section pays, jamais de baisse de statut sans `--force` ; limite : l'outil ne voit que les entrées de premier niveau `nom:`, pas les sous-listes `textes:` ; push et PR en attente d'accord) Socle (worktree benjello/egypte-outils) : `ppg-registry-merge` n'ajoute que des entrées ; il ne sait
       pas MONTER le statut d'une entrée existante (a_verifier → verifie après lecture sur image). Fait à la
       main le 2026-12-22 pour 111/1980, 147/1984, 3/2022 (champ `lecture_2026_12_22`). Option `--update`
       (appariement par url/fichier) à ajouter.
@@ -275,6 +275,60 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       (relire sur fac-similé) ; calendrier 60→65 ans (décision du PM) ; coefficient du tableau 5
       (règlement non OCRisé) ; JO des décisions de revalorisation 2020, 2021, 2025, 2026 ; capture
       NOSI 2022 vide.
+
+## Passe du 2026-12-23 (autonomie, 6 sous-agents ; notes doc-ct-surcharge, doc-timbre, doc-prestations-facsimile-2026-12-23.md)
+
+- [x] Impôt sur les sociétés : impôt additionnel de 5 % — 44/2014 art. 1 (JO 22 مكرر (ج), 4/6/2014) et 96/2015
+      art. 3 (JO 34 تابع, p. 6) lus sur image et publiés ; lois 182/2020 (reproduction, a_verifier) et 3/2021
+      (fac-similé, JO 8 مكرر (هـ), 3/3/2021) publiées. Registre : compléments `lecture_2026_12_23` et 3 textes
+      dans la sous-liste IR ; références +2.
+- [ ] Impôt sur les sociétés, reste : FIN de l'impôt additionnel INDÉCIDABLE sur le texte (« année fiscale en
+      cours » non définie : 2014, 2015 ou exercice de chaque société) → doctrine/instructions de l'ETA ;
+      application réelle aux entités de l'art. 49 al. 2 ; image du JO de 182/2020 (manshurat) ; image du JO
+      de 128/2008 (recueils ETA non rouverts).
+- [x] Timbre 111/1980 : section « Rates after 1980 » (tbl-stamp-amendments, tbl-stamp-current) : 104/1987,
+      224/1989, 2/1993, 143/2006, 115/2008, DL 104/2012, 9/2013, DL 53/2014 art. 6, 31/2023 lus sur images du
+      JO republiées (manshurat), dits tels. Registre : sous-liste `textes:` de l'entrée 111/1980 (9 textes) +
+      entrée lawhub (annonce). Références : `eg-loi-31-2023` remplacée (doublon d'autres-impots.json retiré).
+- [ ] Timbre, reste : aucun texte consolidé officiel à jour ; « en vigueur » = aucun texte postérieur dans la
+      liste secondaire elmohasb (46 textes) ; non lus : 138/2019, 10/2000, 156/2004, arrêts de la Cour
+      constitutionnelle ; effet article par article du doublement de 1989 sur 1989-2006 non tracé.
+- [x] Prestations 148/2019 : relues sur fac-similé (art. 2, 19-22, 26, 31 + tableau 6, 44-60, 73-77, 85-99,
+      102-107, 156-157, 163) ; écarts corrigés en page (art. 51 : +1 % jusqu'à 60 ans ; art. 163 : ni plancher
+      de 900 EGP ni « une seule fois » ; art. 76 ; art. 87 ; art. 21 fin : Premier ministre ; art. 85 : champ =
+      points 2 et 3 de l'art. 2, exclusion « ports » retirée ; art. 106 et non 98) ; erratum versé à
+      doc-prestations-148-2019.md ; registre : `lecture_2026_12_23`.
+- [ ] Prestations, reste : décision du calendrier 60→65 ans (art. 41) introuvable ; tableaux 1-2 ; base des
+      pourcentages du tableau 3 ; note 2 du tableau 4 (« 60 ans » pour les sous-tableaux 61-65) ; règlement
+      2437/2021 ; origine du plancher de 900 EGP de la traduction.
+- [x] Glossaire : +3 entrées provisoires (compte-unique-tresor, impot-additionnel-temporaire,
+      droits-douane-ad-valorem), liées ; annexes resynchronisées. Reste : « customs tariff » (pas d'usage en page).
+- [x] Rendu rc=0 ; verify-all OK après recapture du golden (4 pages : renumérotation et contenu nouveau).
+- [x] Vague 2 (3 sous-agents ; notes doc-developpement, doc-handicap, doc-zones-franches-2026-12-23.md) :
+      droit de développement 147/1984 — tbl-development-amendments (12 textes 1986-2026 : 5/1986, 231/1989,
+      25/1994, 4/1997, 161/2004, 146/2006, 114/2008 art. 7, 83/2020, 31/2023, 148/2026…) et tbl-development-current,
+      lus sur images du JO (manshurat ; 148/2026 sur page du JO publiée par l'ETA) ; loi 148/2026 (JO 30 مكرر (أ),
+      28/7/2026) : départ 100 EGP uniforme, point 19 carrières → ciment 35 EGP/t. Handicap — lois 39/1975
+      (JO n° 27, 3/7/1975) et 99/2018 (JO 25 مكرر, 23/6/2018) ; règlement 2733/2018 (JO 51 مكرر, 23/12/2018 :
+      art. 1-3, 10-13, 54-56, 62-64, 75-76) publiés dans #sec-ct-disability ; clés handicap-aides.json corrigées
+      (10/2018 lu sur fac-similé ; hazma-himaya 27/2/2025). Zones franches — #sec-ct-investment, tbl-ct-free-zones :
+      72/2017 (JO 21 مكرر (ج), 31/5/2017 : art. 8-12, 41) et 83/2002 (JO 22 مكرر (أ), 5/6/2002 : art. 37-41),
+      rédigés « as published ». Registre : sous-liste `textes:` de 147/1984 (10 textes), 5 entrées racine ;
+      ancienne entrée « annonce » de 2733/2018 fondue dans la nouvelle ; piliers ramenés au vocabulaire du
+      registre (impots → finances, protection_sociale → securite_sociale). Références 277. Rendu rc=0 ;
+      verify-all OK (golden recapturé : 3 pages).
+- [ ] Vague 2, reste : développement — loi 90/2004 non lue (nœud manshurat 2004 = doublon de 4/1997) ; billets
+      d'avion : dernier texte lu 25/1994 (plafonds 150/100), consolidation secondaire 300/150 sans texte trouvé ;
+      date d'effet de 83/2020 (points 8 et 17) ; loi 15/2023 (copie secondaire) ; saut de recette 2020/21
+      (9,6 → 19,9 Md) NON attribué à 83/2020 (question 7). Handicap — reste du règlement 2733/2018 ; date
+      d'effet de la carte (24/3/2019 calculée, non sourcée) ; texte d'origine de l'art. 25 al. 2 de 10/2018 ;
+      art. 2-3 de 99/2018. Zones franches — lois modificatives de 72/2017 et 83/2002 (état actuel non établi,
+      page « as published ») ; 8/1997 non lue ; règlement d'exécution de 72/2017 ; décision des secteurs A/B ;
+      art. 51-55 de 91/2005 ; art. 9 et 12 de 72/2017 lus par OCR seulement.
+- [ ] (2026-12-24 : nos lots commités seuls, sources-mena ef244d3, poussé ; entrée Jordanie TOUJOURS invalide, commitée par sa session en 5b9b5f3 : à elle de la corriger) sources-mena : `registre.yml` ne se charge plus par `socle.registre.charger` à cause d'une entrée
+      JORDANIE en cours d'édition par une autre session (« Public Expenditure Review and Rationalization » :
+      `verifie` sans `verifie_le`) — non touchée ici ; à signaler à la session Jordanie. Registre édité en
+      parallèle : vérifier avant tout commit que les deux lots sont présents.
 
 ## Budget (budget.qmd)
 - [x] 2026-12-08 : IPC urbain de CAPMAS en moyenne d'exercice, vérifié (registre sources-mena,
@@ -1120,8 +1174,8 @@ PIB ; six tableaux marqués `.tableau-prose`. Reports :
 
 ## Reports du socle (20/12/2026, session policy-lab-deploy ; détail : socle-socio-fiscal/docs/notes/backlog.md, D3 et D12)
 
-- [ ] Ajouter un `tests/` minimal (au moins un `tests/test_*.py` avec une fonction de test) : `ppg-doctor` passera ce contrôle en `fail` (D12 b).
-- [ ] `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
+- [x] (constaté le 2026-12-23 : `tests/test_comptes_nationaux_eg.py` suivi) Ajouter un `tests/` minimal (au moins un `tests/test_*.py` avec une fonction de test) : `ppg-doctor` passera ce contrôle en `fail` (D12 b).
+- [x] (2026-12-23 : exception gardée — `.claude/` ne contient ici aucun agent engendré, seulement le relais `reprise.md`, un patch ancien et `settings.local.json`, tous locaux ; à revoir si `ppg-agents` écrit un jour `.claude/agents/` dans ce dépôt) `.gitignore` : la ligne `/.claude/` a été retirée du gabarit du socle (les variantes `.claude/agents/` engendrées par `ppg-agents` sont suivies dans CI, ML, SN, TN). La retirer ici aussi et commiter `.claude/agents/` (garder `.claude/settings.local.json` ignoré), ou dire pourquoi ce guide fait exception.
 
 ## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
 

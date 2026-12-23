@@ -1,0 +1,76 @@
+# Prestations 148/2019 — relecture sur fac-similé (2026-12-23)
+
+Fac-similé : `corpus/egypte/manshurat-loi-ss-148-2019-ar.pdf` (déjà au corpus, registre « Assurance sociale — loi 148/2019 ») ;
+JO n° 33 مكرر (أ), 19/8/2019 confirmé par l'en-tête des pages ; page JO = page PDF + 1. Pages converties en PNG (`pdftoppm -r 90`) et lues.
+
+**Relus (FAC)** : art. 20 (rachat, p. 22) ; 21 fin (p. 25) ; 22 (p. 25) ; 31 et tableau 6 (p. 32, 153) ; 49-54 (p. 41-42) ;
+70 (p. 49) ; 73-77 (p. 50-52) ; 83-92 (p. 54-57) ; 156-157, 163 (p. 88-90).
+
+**Écarts avec la traduction Andersen / la note du 2026-12-22**
+- Art. 51 : +1 % par an « jusqu'à l'âge de **soixante ans**, en fait ou par assimilation » (pas l'âge légal).
+- Art. 163 : « différence entre 450 EGP et 33 % de la valeur totale de la pension à la date d'ouverture » ; **ni plancher de 900 EGP ni « une seule fois »** dans le texte (note de 148-2019 à corriger).
+- Art. 76 : maladie chronique = indemnité égale au salaire **de cotisation** ; plancher : minimum légal du salaire ; 180 jours par année civile.
+- Art. 21 fin : décision du **Premier ministre**, sur proposition du chef de l'Autorité (pas du Conseil des ministres).
+- Art. 87 : 1 an d'affiliation dont les 6 mois **précédant chaque chômage** continus ; art. 85 : âge ≤ 60 ans.
+- Art. 22 : plafond : la moyenne majorée de l'inflation ne dépasse pas le salaire de cotisation maximal.
+- Tableau 6 : confirmé (267 % ≤ 25 ans … 100 % à 50, 33 % à 60, 25 % ≤ 62, 20 % au-delà).
+- Art. 20 : rachat d'années entières après l'âge d'assujettissement, antérieures à la dernière période, hors assurance ; barème tableau 3, paiement en une fois (≤ 1 an, avant la fin de service) ou par tableau 4 (non lu).
+
+**Calendrier 60 → 65 (art. 41)** : recherche web (une requête, 2026-12-23) : la presse (egyin, dostor 4831633, elwatannews) ne fait que citer l'art. 41 et 2040 ; aucun texte de décision. **Non trouvée.**
+
+**Reports** : art. 2 (champ des points visés par 85), 26, 44-45, 55-60, 94-97, 99, 104-107 ; tableaux 3-4 ; règlement 2437/2021 (art. 6-7) ; art. 35 (autorité).
+Pas de nouveau PDF ni de nouvelle référence : fragments `registre-prestations-2026-12-23.yml` (note de complément) et `references/prestations-2026-12-23.json` (vide).
+
+## Relecture complémentaire sur fac-similé (2026-12-23, 2e passe)
+
+Même fac-similé ; page JO = page PDF + 1 ; pages converties à 110 dpi et lues à l'image.
+
+**Relus (FAC)** : art. 2 (p. 7-8) ; 20 (p. 22) ; 24 fin, 25-26 (p. 27-28) ; 45-46 (p. 39-40) ; 49-51 (p. 41) ; 55-56 (p. 43) ;
+57-58 (p. 44) ; 59-60 (p. 45) ; 85 (p. 54) ; 89-90 (p. 56) ; 91-92 (p. 57) ; 93-95 (p. 58) ; 95 fin-97 (p. 59) ; 98-99 (p. 60) ;
+100-102 (p. 61) ; 102 fin-103 (p. 62) ; 104-105 (p. 63) ; 105 fin-106 (p. 64) ; tableau 3 (p. 143-144) ; tableau 4 (p. 145-151) ;
+tableau 5 (p. 152).
+
+**Art. 2, premier alinéa (champ des catégories)** : 1 civils de l'appareil administratif de l'État, organismes et établissements
+publics ; **2 secteur public et secteur des affaires publiques (entités économiques rattachées)**, y compris présidents et
+administrateurs délégués ; **3 secteur privé soumis au Code du travail, relation de travail régulière** (exclus : entrepreneurs de
+travaux, chargement/déchargement, pêche, transport terrestre) ; 4 gens de maison (hors travail à l'intérieur des maisons) ; 5 membres
+de la famille de l'employeur à sa charge. Précisions : temporaires, occasionnels et saisonniers des entités 1-2 sont inclus ; points
+3-5 : âge ≥ 18 ans.
+
+**Écarts avec le texte publié avant cette passe**
+- Art. 85 : la page disait « port, building-site… » ; le texte exclut les travaux occasionnels ou temporaires, notamment
+  عمال المقاولات، التراحيل (journaliers itinérants), الموسميين، الشحن والتفريغ، النقل البري، الزراعة، الصيد. « Port » supprimé ;
+  points 2 et 3 nommés. Condition d'âge : « ne pas dépasser soixante ans » (art. 85, dernier alinéa) ; art. 91, point 6 : déchéance
+  à l'âge de la retraite.
+- Art. 93 (non cité avant) : en cas de litige sur la cause de la fin de service, 40 % du dernier salaire pendant 4 semaines ; le 40 % de l'art. 90
+  (fautes) était bien exact.
+- Art. 45 : le champ des accidents du travail = catégorie « première » de l'art. 2 **plus** moins de 18 ans du privé, apprentis et
+  élèves industriels, étudiants des projets d'été, appelés au service public, retraités en emploi.
+- Art. 26 : huit cas (étranger partant, émigration, détention définitive, invalidité partielle en prison, vie monastique, invalidité
+  totale, décès, âge) ; intérêt au taux moyen des bons du Trésor pour les cas 6-8 ; en cas de décès, versement aux ayants droit à la
+  pension au prorata, sinon aux héritiers légaux ; la condition de cessation d'activité est levée pour la catégorie 2 (cas 5-8).
+  Le texte (15 % du salaire annuel × années) était exact.
+- Art. 98-106 : règle du « reliquat » = art. 106 (réversion dans la catégorie, puis autres catégories, plafonnée à la part maximale
+  du tableau 7) ; l'art. 98 lui-même ne la prévoit pas. Art. 99 : le veuf ne doit pas être remarié (texte : « ألا يكون الأرمل متزوجًا
+  بأخرى ») ; l'épouse doit prouver mariage officiel ou jugement définitif. Art. 102 : ordre propre, conjoint, parents, enfants, fratrie ;
+  complément de la différence. Art. 104 : cumul jusqu'au minimum de l'art. 24 ; sans limite pour veuf/veuve (pension du conjoint +
+  pension propre ou revenu), enfants (deux parents), pensions d'une même personne. Art. 105 : prime = 1 an de pension, minimum
+  500 EGP, une fois (fils/frère dont la pension cesse hors décès ; fille/sœur qui se marie). Art. 103 : le texte précise « continus ou
+  discontinus » pour les 5 ans de profession.
+- Tableau 5 : colonne âge légal 65 lue : 55 → 90,0 ; 58 → 69,2 ; 59 → 64,3 (les « … » de l'extrait publié sont remplacés).
+  Extraits âge légal 60 confirmés (81,8 ; 60,0 ; 50,0 ; 47,4 ; 45,0). Grille entière lisible p. 152 (non reportée).
+- Art. 94-97 (compte de prévoyance sociale des pensionnés) : ce n'est pas une « caisse de protection » ; compte d'action sociale au
+  sein du Fonds (art. 95), 30 % des amendes (art. 95-4), réductions plafonnées à 75 % (art. 97).
+
+**Tableaux 3-4 (art. 20)** : tableau 3 (p. 143) : coût d'achat de période, en % (ex. 671 % à 40 ans, âge légal 60 ; 741 % à 60 ans, âge
+légal 61 ; 387 % à 40 ans, âge légal 65), par âge à la demande (40-64) et âge légal (60-65) ; notes (p. 144) : fractions d'année =
+année pleine ; montant estimé sur l'âge à la date de la demande et la **moyenne mensuelle des salaires cotisés** sous la loi jusqu'à la
+fin du mois précédant la demande ; arrondi au pound. Tableau 4 (p. 145-150) : six sous-tableaux (âge légal 60-65), échéance 5, 10 ou
+15 ans, taux par âge au premier versement (ex. âge légal 60, 40 ans : 13,6 % / 8,1 % / 6,4 %) ; note 2 (p. 151) : mensualité = total
+des sommes dues ÷ nombre de mois entiers entre le début du paiement et la date où l'assuré atteint **soixante ans** (libellé tel quel,
+y compris pour les sous-tableaux 61-65 : anomalie probable du texte, non tranchée). **Lacune** (grandeur de la base du pourcentage
+du tableau 3 : le texte dit « coût », sans préciser « par année achetée » ; lecture probable : % de la moyenne mensuelle, par année
+rachetée) ; à confirmer par le règlement ou une application chiffrée de l'Autorité.
+
+**Reports / lacunes** : tableaux 1 et 2 (maladies professionnelles, taux d'invalidité) ; règlement 2437/2021 art. 6-7 et art. 99, 101-102,
+105 ; art. 35 (autorité) ; art. 41 (calendrier). Rien d'autre versé : pas de nouveau PDF ni de référence.

@@ -1,0 +1,61 @@
+# Candidats au registre (sources-mena/sources/registre.yml), ligne « timbre 111/1980 » — à fusionner par la session principale.
+# Statut : verifie = lu sur image du JO republiée par manshurat.org (reproduction du JO imprimé, pas le fichier de l'autorité).
+- texte: "loi 104/1987 (timbre : doublement des fixes)"
+  jo: "n° 28 مكرر (أ) du 13/7/1987, p. 3-4"
+  effet: "14/7/1987 (art. 4)"
+  fichier: "manshurat-loi-104-1987-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012531.pdf, sha256 9a0fa988…, 3 p.
+  statut: "verifie"   # scan du JO, lu sur image le 2026-12-23
+  valeurs: "art. 1 : fixes (timbre « نوعية ») doublés, sauf les objets du tableau annexé (p. 4) ; art. 3 : abroge art. 43 point 6"
+- texte: "loi 224/1989 (timbre)"
+  jo: "n° 27 مكرر du 11/7/1989, p. 2-4"
+  effet: "12/7/1989 (art. 2)"
+  fichier: "manshurat-loi-224-1989-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012532.pdf, sha256 9fbe6d34…, 3 p.
+  statut: "verifie"
+  valeurs: "art. 1 : timbre doublé sauf objets du tableau ; tableau p. 4 : art. 79 (salaires) 0 jusqu'à 50 £, 6 ‰, 6,5 ‰, 7 ‰, 7,5 ‰, 8 ‰, 3 ‰ au-delà de 10 000 (taux de 1980 inchangés)"
+  remarque: "la note de l'administration fiscale de janvier 1998 (reproduite par lawhub) lit des taux doublés (12 ‰ …) : contredite par le tableau annexé"
+- texte: "loi 2/1993 (timbre : +50 % des fixes)"
+  jo: "n° 2 (تابع) du 14/1/1993, p. 2"
+  effet: "15/1/1993 (art. 3)"
+  fichier: "manshurat-loi-2-1993-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012533.pdf, sha256 d22d95e9…, 1 p.
+  statut: "verifie"
+  valeurs: "art. 1 : timbre « نوعية » majoré de 50 % ; art. 2 : arrondi aux 5 piastres"
+- texte: "loi 143/2006 (timbre : art. 50, 51, 57, 60, 61, 64, 74)"
+  jo: "n° 26 مكرر du 1/7/2006, p. 4-8"
+  effet: "1/8/2006 (art. 6 : premier jour du mois suivant)"
+  fichier: "manshurat-loi-143-2006-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/012540.pdf, sha256 440c0c63…, 5 p.
+  statut: "verifie"
+  valeurs: "art. 50 : assurances 1 % (vie, maladie, corporel, RC liée, obligatoires) ; 10 % transport (min 1 £) ; 10 % autres (min 1 £) ; 8 ‰ par an sur primes brutes des assureurs. Art. 57 : crédits 2 ‰ (soldes de l'exercice), banque ½ ‰ fin de trimestre, moitié-moitié. Art. 60 : publicité 15 % ; art. 64 exonérations ; art. 74 paris 60 %, concours 20 %, loteries 15 % ; art. 2 : abroge 9, 16, 40, 47, 48, 52-56, 58, 59, 62, 63, 65, 66, 75-78, 93-95, 101, 103-106 ; art. 3-4 : extinction des litiges (≤ 5 000 £) et transaction (30 % / 60 % du litigieux)"
+- texte: "loi 115/2008 (timbre : art. 57)"
+  jo: "n° 19 (تابع) du 8/5/2008, p. 3"
+  effet: "9/5/2008 (art. 2)"
+  fichier: "manshurat-loi-115-2008-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/%25D9%2582…2018.pdf (node 28788, copie) ; node 11801 : docs/pdf/012541.pdf, sha256 5a920928…, 1 p.
+  statut: "verifie"
+  valeurs: "art. 57 : crédits, prêts, avances et toute forme de financement : 4 ‰ par an ; banque verse 1 ‰ du solde fin de trimestre ; moitié-moitié"
+- texte: "décret 104/2012 (timbre : art. 57, 60, 61, 64, 89, 96)"
+  jo: "n° 49 تابع (أ) du 6/12/2012, p. 27-30"
+  effet: "7/12/2012 (art. 2), reporté au 30/4/2013 par la loi 9/2013, art. 1"
+  fichier: "manshurat-dl-104-2012-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/006093.pdf, sha256 47f06601…, 4 p.
+  statut: "verifie"
+  valeurs: "art. 57 : 4 ‰ par an ; banque 1 ‰ du plus haut solde débiteur par trimestre, sous 7 jours ; moitié-moitié. Art. 60 : publicité 10 % (≤ 1 M£), 15 % (1-25 M£), 25 % (> 25 M£). Art. 89 et 96 (fixes : licences, électricité, eau, gaz) : modifiés puis rétablis par 9/2013, art. 3"
+- texte: "loi 9/2013 (timbre : art. 57, 60, 64, 83)"
+  jo: "n° 17 (مكرر) du 29/4/2013, p. 2-4"
+  effet: "30/4/2013 (art. 6)"
+  fichier: "manshurat-loi-9-2013-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/docs/pdf/007113.pdf, sha256 3d2f875d…, 3 p.
+  statut: "verifie"
+  valeurs: "art. 1 : date d'effet de 104/2012 = lendemain de la publication ; art. 2 : art. 57 (impôt annuel sur le crédit utilisé, 1 ‰ par trimestre, versé par la banque sous 7 jours, moitié-moitié), art. 60 (publicité 20 % du prix et du coût), art. 64 (exonérations) ; art. 3 : art. 89 et 96 inchangés ; art. 4 : art. 83 (1 ‰ acheteur + 1 ‰ vendeur sur titres, versement sous 15 jours)"
+- texte: "décret-loi 53/2014, art. 6 (timbre)"
+  jo: "n° 26 مكرر (أ) du 30/6/2014, p. 15"
+  effet: "1/7/2014 (art. 7)"
+  fichier: "eta-dl-53-2014-ir-ar.pdf"   # déjà au registre
+  statut: "verifie"
+  valeurs: "art. 6 : abroge l'art. 83 de la loi du timbre (1 ‰ + 1 ‰ sur titres, ajouté par 9/2013) ; lu sur image le 2026-12-23"
+- texte: "loi 31/2023 (timbre : art. 50 points 1-3 ; développement : art. 1 de 147/1984 ; spectacles : loi 24/1999)"
+  jo: "n° 24 (تابع) du 15/6/2023, p. 23-28"
+  effet: "16/6/2023 (art. 9), sauf dispositions sur la loi 24/1999 : trente jours après"
+  fichier: "manshurat-loi-31-2023-timbre-ar.pdf"   # https://manshurat.org/sites/default/files/alamiria_2023_31.pdf, sha256 f7e7862d…, 6 p. (pages du JO, PDFelement, 20/6/2023)
+  statut: "verifie"   # images de pages du JO republiées (reproduction), lu le 2026-12-23
+  valeurs: "art. 1 : art. 50 points 1-3 : 1 % vie ; 2 % maladie, corporel, RC liée, obligatoires ; 11 % transport (min 1 £) ; 11 % autres, risques de guerre inclus (min 1 £) ; art. 2 : art. 1 points 5 et 12 de 147/1984 (départ 100 £, 50 £ pour les touristes de sept gouvernorats ; achats en zones franches 3 % au-delà de 5 USD) ; art. 3 : point 29 (10 % sur poissons, fruits…) ; art. 4-7 : loi 24/1999 (spectacles) — non publiés"
+- nom: "lawhub — texte de la loi 111/1980 avec commentaires (reproduction, source secondaire)"
+  fichier: "lawhub-loi-111-1980-timbre-consolide-ar.html"   # https://lawhub.info/eg/?p=11574, sha256 53e9c5f6…
+  statut: "annonce"
+  notes: "art. 79 avec taux de 1980 ; notes de l'administration (1998) sur 79-80 ; liste secondaire des lois modificatives : elmohasb.blog/2025/02/stamp-law.html (46 textes, 1980-2023), non capturée"

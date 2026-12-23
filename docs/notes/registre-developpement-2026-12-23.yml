@@ -1,0 +1,66 @@
+# Candidats au registre (sources-mena/sources/registre.yml), ligne « développement des ressources 147/1984 » — à fusionner par la session principale.
+# Statut : verifie = lu sur image du JO republiée par manshurat.org (reproduction du JO imprimé, pas le fichier de l'autorité) ; sauf 148/2026 (fac-similé de la page du JO publié par l'ETA).
+- texte: "loi 5/1986 (développement : ajoute les points 12 à 16 ; remplace 2 et 8 ; abroge la loi 101/1985 sur les billets d'avion)"
+  jo: "n° 15 (تابع) du 10/4/1986, p. 4-7"
+  effet: "11/4/1986 (art. 5)"
+  fichier: "manshurat-loi-5-1986-developpement-ar.pdf"   # https://manshurat.org/file/22061/download?token=bZ_j2RIa (node 11818), sha256 cc6b5459…, 4 p.
+  statut: "verifie"
+  valeurs: "pt 12 achats en zones franches 1 $ par article de plus de 5 $ ; pt 13 vente aux enchères 5 % ; pt 14 billets d'avion 25 % (max 150 £ 1re classe, 100 £ autres) ; pt 15 spectacles 20/30/40 % par tranches de 15 000 £ ; pt 16 chalets 20 % (min 50 £) ; pt 2 passeport 43,5 £ ; pt 8 licences de véhicules (barème p. 6-7)"
+- texte: "loi 231/1989 (développement : pt 1, troisième alinéa)"
+  jo: "n° 31 (مكرر) du 6/8/1989, p. 2"
+  effet: "année fiscale 1989 (art. 2)"
+  fichier: "manshurat-loi-231-1989-developpement-ar.pdf"   # https://manshurat.org/file/22063/download?token=9PmDKeZL (node 11819), sha256 c6eda8e8…, 1 p.
+  statut: "verifie"
+  valeurs: "2 % au-dessus de 18 000 £ sur les bénéfices des organismes de l'art. 111 de la loi 157/1981"
+- texte: "loi 25/1994 (développement : pt 14 billets d'avion)"
+  jo: "n° 12 du 24/3/1994, p. 611"
+  effet: "24/3/1994 (art. 2 : publication)"
+  fichier: "manshurat-loi-25-1994-developpement-ar.pdf"   # https://manshurat.org/file/22065/download?token=t3TX--Hr (node 11820), sha256 07ede98b…, 1 p.
+  statut: "verifie"
+  valeurs: "25 % de la valeur du billet vers l'étranger pour les voyages débutant en Égypte, supporté par le bénéficiaire ; plafond 150 £ (1re classe), 100 £ (autres) ; billets gratuits assujettis ; « sociétés de transport aérien » remplacé par « autorités »"
+  remarque: "le plafond 300 £ / 150 £ lu sur une reproduction secondaire du texte consolidé (lawyeregypt) vient d'un texte non retrouvé, postérieur à 1994"
+- texte: "loi 4/1997 (développement : dernier alinéa de l'art. 1)"
+  jo: "n° 6 (مكرر) du 8/2/1997, p. 5"
+  effet: "9/2/1997 (art. 2)"
+  fichier: "manshurat-loi-4-1997-developpement-ar.pdf"   # https://manshurat.org/file/22067/download?token=i4XEwx0v (node 11821), sha256 a2043c1e…, 1 p.
+  statut: "verifie"
+  valeurs: "recouvrement des points 12 à 16 fixé par arrêté du ministre des Finances ; amende 50-500 £ ; intérêts de retard 2 % par mois"
+  remarque: "le node manshurat 11822 (« 2004 ») est un doublon de ce fichier : la loi 90/2004 n'a pas été lue"
+- texte: "loi 161/2004 (développement : pt 15 spectacles et services de loisirs)"
+  jo: "n° 51 (مكرر) du 22/12/2004, p. 3"
+  effet: "23/12/2004 (art. 2)"
+  fichier: "manshurat-loi-161-2004-developpement-ar.pdf"   # https://manshurat.org/file/22071/download?token=rKOcZwSu (node 11823), sha256 fcb52006…, 1 p.
+  statut: "verifie"
+  valeurs: "pt 15 : 10 % des sommes payées (hôtels et établissements touristiques), perçu par les prestataires"
+- texte: "loi 146/2006 (développement : pt 5, départ du territoire)"
+  jo: "n° 28 (مكرر) du 15/7/2006, p. 9"
+  effet: "16/7/2006 (art. 2)"
+  fichier: "manshurat-loi-146-2006-developpement-ar.pdf"   # https://manshurat.org/file/22073/download?token=0QfFFGYb (node 11824), sha256 f062c9d4…, 1 p.
+  statut: "verifie"
+  valeurs: "pt 5 : exclusion des conducteurs de véhicules publics de transport de voyageurs et de marchandises, Égyptiens et étrangers, qui franchissent habituellement la frontière"
+  remarque: "cite la loi 90/2004 comme ayant modifié le pt 5 (50 £ selon la reproduction secondaire, à compter du 1/10/2004) : texte non lu"
+- texte: "loi 114/2008, art. 7 (développement : pt 17 véhicules neufs, ajoute pt 18 et 19)"
+  jo: "n° 18 (مكرر) du 5/5/2008, p. 8-9"
+  effet: "5/5/2008 (publication, art. 14 selon la référence déjà au registre)"
+  fichier: "jo-18-mukarrar-2008-05-05-loi-114-2008-manshurat-ar.pdf"   # déjà au registre ; art. 7 relu à l'image le 2026-12-23
+  statut: "verifie"
+  valeurs: "pt 18 licences de moyens de transport : 500 £ (camions ≤ 5 t), 1 000 £ (5-15 t), 2 000 £ (> 15 t), 10 £ (motocycles), 200 £ (autres hors taxis) ; pt 19 carrières : 27 £ par tonne de clinker employée par les cimenteries, à raison de 1,3 t par tonne de ciment, perçu auprès des usines par le centre des impôts compétent"
+- texte: "loi 83/2020 (développement : pt 9, 10, 12, 15 et dernier alinéa)"
+  jo: "n° 25 (مكرر) du 21/6/2020, p. 2-3"
+  effet: "non lu (manshurat : 22/6/2020)"
+  fichier: "manshurat-loi-83-2020-developpement-ar.pdf"   # https://manshurat.org/file/79187/download?token=9jYKXU31 (node 67489), sha256 1d95c16e…, 5 p.
+  statut: "verifie"
+  valeurs: "pt 9 : 2 £ par document soumis au timbre fixe de 5 piastres ou plus (exemptés : bouteilles de butane, titres de transport) ; pt 10 : 5 £ par copie ; pt 12 : 2 % de la valeur des articles de plus de 5 $, minimum 1 $ ; pt 15 : 12 % des sommes payées ; déclaration mensuelle au ministère ; amende 5 000-50 000 £ ; transaction 100 % / 150 %"
+- texte: "loi 31/2023, art. 2 et 3 (développement : pt 5, 12, 29)"
+  jo: "n° 24 (تابع) du 15/6/2023, p. 23-25"
+  effet: "16/6/2023 (art. 9)"
+  fichier: "manshurat-loi-31-2023-timbre-ar.pdf"   # déjà au registre ; p. 23-25 relues à l'image le 2026-12-23 (le PDF a un xref cassé : lire avec mutool, pas poppler)
+  statut: "verifie"
+  valeurs: "pt 5 départ : 100 £ (50 £ pour les touristes étrangers à destination des gouvernorats du Caire, de Gizeh, de la mer Rouge, du Sud-Sinaï, de Louxor, d'Assouan, de Matrouh) ; pt 12 : 3 % de la valeur des articles de plus de 5 $, minimum 1,5 $ ; pt 29 : 10 % de la valeur de facture douanière plus droits de douane sur poissons, crustacés, fruits, café, etc."
+- texte: "loi 148/2026 (développement : pt 5 départ ; pt 19 ciment)"
+  jo: "n° 30 مكرر (أ) du 28/7/2026, p. 3"
+  effet: "29/7/2026 (art. 2)"
+  fichier: "eta-loi-148-2026-developpement-ar.pdf"   # https://www.eta.gov.eg/sites/default/files/2026-08/law.no_.148.of_.2026.pdf, sha256 745e247d…, 1 p.
+  statut: "verifie"
+  valeurs: "pt 5 : 100 £ uniforme (conducteurs de véhicules publics habitués à franchir la frontière exclus) ; pt 19 « produit ciment de toute sorte » : 35 £ par tonne produite, versée par les usines à l'administration fiscale"
+  remarque: "supprime la modulation 100/50 £ de 2023 et remplace l'assiette « clinker » de 2008 par le ciment produit"

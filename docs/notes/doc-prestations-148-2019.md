@@ -33,7 +33,7 @@ Déjà publié dans `_social_contributions.qmd` (non refait) : salaire de cotisa
 | Lecture du coefficient | Le règlement (Andersen) écrit : pension = (salaire de liquidation × mois/12) ÷ coefficient. Donc 45,0 ≈ 1/45 = **2,22 % par an** à 60 ans (soit 80 % en 36 ans). **Indice, non vérifié** sur l'arabe du règlement (non OCRisé). Ne pas publier « 2,22 % » sans relire l'art. 6/7 du règlement | règlement — à localiser | TRAD |
 | Prise d'effet | 1ᵉʳ jour du mois de l'événement ; pour la sortie anticipée, du mois de la demande | art. 25 — JO p. 27 | **FAC** |
 | Prime unique (si pas de droit à pension) | 15 % du salaire annuel (liquidation × 12) par année de cotisation ; cas : départ définitif d'un étranger, émigration, prison, invalidité totale, décès, âge légal atteint, etc. ; majorée au taux moyen des bons du Trésor dans certains cas | art. 26 — JO p. 27 | **FAC** (taux 15 %) ; liste des cas en TRAD |
-| Majoration de 450 EGP | pension augmentée de la différence entre 450 EGP et 33 % de la pension ; plancher 900 EGP ; une seule fois ; à la charge du Trésor | art. 163 | TRAD (non relu sur image) |
+| Majoration de 450 EGP | pension augmentée de la différence entre 450 EGP et 33 % de la pension ; plancher 900 EGP ; une seule fois ; à la charge du Trésor | art. 163 | TRAD — ERRATUM 2026-12-23 : relu sur fac-similé, ni plancher de 900 EGP ni « une seule fois » dans l'art. 163 (voir doc-prestations-facsimile-2026-12-23.md) |
 | Retour à l'emploi | nouvelle période traitée à part ; le minimum ne peut être obtenu deux fois | art. 44 | TRAD |
 
 **Revalorisation annuelle (art. 35 — JO p. 34-35, FAC)** : les pensions dues au 30 juin sont
@@ -216,3 +216,8 @@ Clés déjà présentes (`scripts/references.py`) : `loi148-2019`, `dec2437-2021
 
 - **Reports** : OCR des articles TRAD (22, 31 tableau 6, 44, 70-93, 98-99, 104-107, 116-118, 156-163) ; relecture du règlement ; calendrier de l'art. 41 (fiche F1) ; textes officiels 371/2020, 260/2021, 139/2022, 325/2025, 271/2026 (fiche F2).
 - **Lacunes** : subvention de mariage non établie ; recapture NOSI 2022 ; aucune donnée statistique sur le nombre de pensionnés dans cette passe.
+
+
+## Erratum (2026-12-23, relecture sur fac-similé)
+
+Voir `doc-prestations-facsimile-2026-12-23.md` : art. 163 sans plancher de 900 EGP ni règle « une seule fois » ; art. 21 (fin) : décision du Premier ministre, non du conseil des ministres ; art. 51 : +1 % par an jusqu'à 60 ans ; art. 76 : maladie chronique = salaire de cotisation ; art. 87 : six mois continus avant chaque période de chômage.

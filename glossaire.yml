@@ -599,6 +599,63 @@ entries:
         for five years (Law No. 196 of 2008, art. 4).
       synonymes: [rental value]
 
+  - id: compte-unique-tresor
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi30-2023, locator: "art. 1"}
+    voir_aussi: [retenue-source-bons-tresor]
+    fr:
+      terme: Compte unique du Trésor
+      definition: >
+        Compte (حساب الخزانة الموحد) dont les entités créancières reçoivent des intérêts de l'État ;
+        depuis la loi 30/2023, ces intérêts sont retenus à 20 % à la source, sans déduction de frais,
+        comme le rendement des bons du Trésor (art. 58 de la loi 91/2005).
+      synonymes: [حساب الخزانة الموحد]
+    en:
+      terme: Treasury Single Account
+      definition: >
+        Account (حساب الخزانة الموحد) whose creditor entities are paid interest by the State; since
+        Law No. 30 of 2023, that interest bears a 20 % tax withheld at source, with no deduction of
+        costs, like the yield of Treasury bills (art. 58 of Law No. 91 of 2005).
+      synonymes: [TSA]
+
+  - id: impot-additionnel-temporaire
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: dl44-2014, locator: "art. 1"}
+    voir_aussi: [impot-societes]
+    fr:
+      terme: Impôt additionnel temporaire
+      definition: >
+        Impôt de 5 % (الضريبة المؤقتة) sur la part du revenu supérieure à 1 million de livres,
+        institué pour trois ans par le décret-loi 44/2014 et dû par les personnes physiques comme par les
+        personnes morales ; sa durée est ramenée à un an en 2015.
+      synonymes: [الضريبة المؤقتة, impôt temporaire de 5 %]
+    en:
+      terme: Temporary additional tax
+      definition: >
+        Tax of 5 % (الضريبة المؤقتة) on the part of income above 1 million EGP, imposed for three
+        years by Decree-law No. 44 of 2014 on natural and legal persons alike; its duration is cut to
+        one year in 2015.
+      synonymes: [temporary 5 % tax]
+
+  - id: droits-douane-ad-valorem
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: egypt-loi-207-2020-douanes}
+    fr:
+      terme: Droits de douane ad valorem
+      definition: >
+        Droits (الضرائب الجمركية القيمية) perçus sur les marchandises entrant en Égypte, à un
+        pourcentage de leur valeur en douane, selon le code des douanes de la loi 207/2020.
+      synonymes: [الضرائب الجمركية القيمية]
+    en:
+      terme: Ad valorem customs duties
+      definition: >
+        Duties (الضرائب الجمركية القيمية) levied on goods entering Egypt as a percentage of their customs
+        value, under the Customs Law issued by Law No. 207 of 2020.
+      synonymes: [customs duties, ad valorem duties]
+
   - id: fonds-developpement-exportations
     acronyme: null
     statut: provisoire

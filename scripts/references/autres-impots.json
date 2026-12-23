@@ -238,23 +238,5 @@
   },
   "page": "3-7",
   "jurisdiction": "EG"
- },
- {
-  "id": "eg-loi-31-2023",
-  "type": "legislation",
-  "title": "قانون رقم 31 لسنة 2023 بتعديل بعض أحكام قانون ضريبة الدمغة والقانون 147 لسنة 1984 والقانون 24 لسنة 1999",
-  "container-title": "الجريدة الرسمية",
-  "issue": "24 (تابع)",
-  "issued": {
-   "date-parts": [
-    [
-     2023,
-     6,
-     15
-    ]
-   ]
-  },
-  "note": "à vérifier au JO",
-  "jurisdiction": "EG"
  }
 ]

@@ -3768,22 +3768,174 @@
   "jurisdiction": "EG"
  },
  {
-  "id": "eg-loi-31-2023",
+  "id": "loi182-2020",
   "type": "legislation",
-  "title": "قانون رقم 31 لسنة 2023 بتعديل بعض أحكام قانون ضريبة الدمغة والقانون 147 لسنة 1984 والقانون 24 لسنة 1999",
-  "container-title": "الجريدة الرسمية",
-  "issue": "24 (تابع)",
+  "title": "Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds, and of the capital gains on dealings in them, from income tax",
+  "jurisdiction": "Egypt",
   "issued": {
    "date-parts": [
     [
-     2023,
-     6,
+     2020,
+     9,
+     5
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 36 مكرر of 5 September 2020; in force on 6 September 2020 (art. 2). Art. 1, para. 2: yields of Treasury bills and bonds in which the National Organization for Social Insurance invests its funds exempt from 65% of the income tax, reviewed every three years (para. 2 repealed by Law No. 30 of 2023, art. 9). Read on full-text reproductions of the Gazette, not on the facsimile.",
+  "URL": "https://ahmedazimelgamel.blogspot.com/2020/09/182-2020.html"
+ },
+ {
+  "id": "loi3-2021",
+  "type": "legislation",
+  "title": "Law No. 3 of 2021 amending some provisions of Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds from income tax",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     3
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 8 مكرر (هـ) of 3 March 2021, p. 3; in force on 4 March 2021 (art. 3). Art. 1: adds a paragraph exempting from all taxes and fees the yields and capital gains on bonds issued in the name of the Government and offered on international markets with the Treasury guarantee, for their whole term; art. 2: also applies to those issued before the law. Read on the Gazette facsimile (manshurat.org).",
+  "URL": "https://manshurat.org/node/71358"
+ },
+ {
+  "id": "loi5-1986",
+  "type": "legislation",
+  "title": "Law No. 5 of 1986 amending Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1986,
+     4,
+     9
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 15 (continued) of 10 April 1986, pp. 4-7; in force on 11 April 1986 (art. 5). Art. 1 adds items 12 (purchases in free markets), 13 (auction sales), 14 (air tickets abroad), 15 (entertainment) and 16 (chalets); art. 2 replaces items 2 (passports) and 8 (vehicles); art. 4 repeals Law No. 101 of 1985 on air tickets. Read on the facsimile of the Gazette reproduced by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11818"
+ },
+ {
+  "id": "loi231-1989",
+  "type": "legislation",
+  "title": "Law No. 231 of 1989 amending Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1989,
+     8,
+     5
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 31 (bis) of 6 August 1989, p. 2; applies from tax year 1989 (art. 2). Art. 1 adds to item 1 a third paragraph: 2 % of the net profits above 18,000 pounds of the bodies named in art. 111 of Law No. 157 of 1981. Read on the facsimile of the Gazette reproduced by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11819"
+ },
+ {
+  "id": "loi25-1994",
+  "type": "legislation",
+  "title": "Law No. 25 of 1994 amending certain provisions of Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1994,
+     3,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 12 of 24 March 1994, p. 611; in force on publication (art. 2). Art. 1 replaces item 14 (tickets for travel abroad, 25 % of the ticket value for journeys starting in Egypt, capped at 150 pounds first class and 100 pounds other classes). Read on the facsimile of the Gazette reproduced by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11820"
+ },
+ {
+  "id": "loi4-1997",
+  "type": "legislation",
+  "title": "Law No. 4 of 1997 amending certain provisions of Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1997,
+     2,
+     8
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 6 (bis) of 8 February 1997, p. 5; in force on 9 February 1997 (art. 2). Art. 1 replaces the last paragraph of art. 1: collection rules for items 12 to 16 by order of the Minister of Finance; fine of 50 to 500 pounds and late-payment surcharge of 2 % a month. Read on the facsimile of the Gazette reproduced by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11821"
+ },
+ {
+  "id": "loi161-2004",
+  "type": "legislation",
+  "title": "Law No. 161 of 2004 amending certain provisions of Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2004,
+     12,
+     22
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 51 (bis) of 22 December 2004, p. 3; in force on 23 December 2004 (art. 2). Art. 1 replaces item 15 (entertainment in hotels and tourist establishments): 10 % of the sums paid. Read on the facsimile of the Gazette reproduced by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11823"
+ },
+ {
+  "id": "loi146-2006",
+  "type": "legislation",
+  "title": "Law No. 146 of 2006 amending certain provisions of Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     7,
      15
     ]
    ]
   },
-  "note": "à vérifier au JO",
-  "jurisdiction": "EG"
+  "note": "الجريدة الرسمية No. 28 (bis) of 15 July 2006, p. 9; in force on 16 July 2006 (art. 2). Art. 1 adds to item 5 (departure from the territory, as amended by Law No. 90 of 2004) the exclusion of drivers of public passenger and goods vehicles who habitually cross the border. Read on the facsimile of the Gazette reproduced by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11824"
+ },
+ {
+  "id": "loi83-2020",
+  "type": "legislation",
+  "title": "Law No. 83 of 2020 amending certain provisions of Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     21
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 25 (bis) of 21 June 2020, pp. 2-3. Art. 1 replaces items 9 (documents bearing specific stamp duty: 2 pounds), 10 (copies of documents of the Land Registry: 5 pounds), 12 (purchases in free markets: 2 % of the value of goods above 5 dollars, at least 1 dollar) and 15 (entertainment: 12 % of the sums paid) and the last paragraph (monthly return, penalties, settlement). Read on the facsimile of the Gazette reproduced by manshurat.org (reproduction); date of effect not read (manshurat: 22 June 2020).",
+  "URL": "https://manshurat.org/node/67489"
+ },
+ {
+  "id": "loi148-2026",
+  "type": "legislation",
+  "title": "Law No. 148 of 2026 amending certain provisions of Law No. 147 of 1984 imposing a duty for the development of the State's financial resources",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     28
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 30 (bis) (A) of 28 July 2026, p. 3; in force on 29 July 2026, the day after its publication (art. 2). Art. 1 replaces item 5 (departure: a single 100 pounds, drivers of public passenger and goods vehicles excepted) and item 19 (cement of any kind: 35 pounds per tonne produced, paid by the plants to the Tax Authority). Text published by the Egyptian Tax Authority (ETA), a facsimile of the Gazette page.",
+  "URL": "https://www.eta.gov.eg/sites/default/files/2026-08/law.no_.148.of_.2026.pdf"
  },
  {
   "id": "eg-loi-155-2002",
@@ -4064,6 +4216,42 @@
   "URL": "https://www.masrawy.com/news/news_economy/details/2019/7/5/1595771/"
  },
  {
+  "id": "egypte-loi-99-2018-pensions-handicapes",
+  "type": "legislation",
+  "title": "قانون رقم 99 لسنة 2018 بشأن زيادة المعاشات وتعديل بعض أحكام قانون حقوق الأشخاص ذوي الإعاقة الصادر بالقانون رقم 10 لسنة 2018",
+  "issued": {
+   "date-parts": [
+    [
+     2018,
+     6,
+     23
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "issue": "25 (مكرر)",
+  "URL": "https://manshurat.org/node/27396",
+  "note": "Read on the facsimile of the Official Gazette No. 25 (مكرر), 23 June 2018, pp. 8-10."
+ },
+ {
+  "id": "egypte-loi-39-1975-rehabilitation-handicapes",
+  "type": "legislation",
+  "title": "قانون رقم 39 لسنة 1975 بشأن تأهيل المعوقين",
+  "issued": {
+   "date-parts": [
+    [
+     1975,
+     6,
+     24
+    ]
+   ]
+  },
+  "container-title": "الجريدة الرسمية",
+  "issue": "27",
+  "URL": "https://manshurat.org/node/23200",
+  "note": "Read on the facsimile of the Official Gazette No. 27, 3 July 1975, pp. 516-518."
+ },
+ {
   "id": "egypte-loi-10-2018-droits-handicapes",
   "type": "legislation",
   "title": "قانون رقم 10 لسنة 2018 بإصدار قانون حقوق الأشخاص ذوي الإعاقة",
@@ -4079,7 +4267,7 @@
   "container-title": "الجريدة الرسمية",
   "issue": "7 مكرر (ج)",
   "URL": "https://manshurat.org/node/25895",
-  "note": "Read on the facsimile of the Official Gazette No. 7 bis (c) of 19 February 2018, pp. 2-30."
+  "note": "Read on the facsimile of the Official Gazette No. 7 مكرر (ج), 19 February 2018, pp. 2-30."
  },
  {
   "id": "egypte-decision-pm-2733-2018-reglement-handicapes",
@@ -4088,11 +4276,16 @@
   "issued": {
    "date-parts": [
     [
-     2018
+     2018,
+     12,
+     23
     ]
    ]
   },
-  "URL": "https://manshurat.org/node/48195"
+  "URL": "https://manshurat.org/node/48195",
+  "container-title": "الجريدة الرسمية",
+  "issue": "51 مكرر",
+  "note": "Read on the facsimile of the Official Gazette No. 51 مكرر, 23 December 2018 (decision pp. 2-4, regulation from p. 5)."
  },
  {
   "id": "egypte-loi-93-2018-logement-social",
@@ -4131,7 +4324,7 @@
    ]
   },
   "URL": "https://www.cabinet.gov.eg/News/Details/78727",
-  "note": "copie Wayback 2025 ; jour exact non relevé"
+  "note": "Cabinet press release of Thursday 27 February 2025, read on a web-archive capture of 5 April 2025."
  },
  {
   "id": "loi10-2019",
@@ -4952,5 +5145,175 @@
   "language": "en",
   "note": "26 p. Project P507129 (Expanding Coverage and Reforming Social Insurance in Egypt). Table 1 (PDF p. 9): insured persons, old-age/disability and survivor pensioners and average pensions at 30 June 2023 and 30 June 2024, from the NOSI annual reports 2022/23 and 2023/24; Table 2 (PDF p. 9): pensioners by sector at 30 June 2024; PDF p. 16: Treasury annuity 160.5 bn EGP in 2019/20 (70.1 bn bonds, 90.4 bn cash), 170 bn in 2020/21, +5.7 % a year for 50 years. No series of contribution revenue, reserves or balance. Printed page = PDF page minus 3.",
   "URL": "https://documents1.worldbank.org/curated/en/099070325005525237/pdf/P507129-b46fd13e-aebe-496a-8e3f-a9d2e48829c4.pdf"
+ },
+ {
+  "id": "loi104-1987",
+  "type": "legislation",
+  "title": "Law No. 104 of 1987 amending the Stamp Duty Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1987,
+     7,
+     13
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 28 مكرر (أ) of 13 July 1987, pp. 3-4; in force on 14 July 1987 (art. 4). Art. 1: specific duties doubled. Read on a scan of the Gazette republished by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11791"
+ },
+ {
+  "id": "loi224-1989",
+  "type": "legislation",
+  "title": "Law No. 224 of 1989 amending the Stamp Duty Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1989,
+     7,
+     11
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 27 مكرر of 11 July 1989, pp. 2-4; in force on 12 July 1989 (art. 2). Art. 1: duties doubled except the items of the annexed table; table, p. 4: art. 79 (wages) at the rates of 1980. Read on a scan of the Gazette republished by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11792"
+ },
+ {
+  "id": "loi2-1993",
+  "type": "legislation",
+  "title": "Law No. 2 of 1993 amending the Stamp Duty Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1993,
+     1,
+     14
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 2 (تابع) of 14 January 1993, p. 2; in force on 15 January 1993 (art. 3). Art. 1: specific stamp duty raised by 50 %. Read on a scan of the Gazette republished by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11793"
+ },
+ {
+  "id": "loi143-2006",
+  "type": "legislation",
+  "title": "Law No. 143 of 2006 amending certain provisions of the Stamp Duty Law issued by Law No. 111 of 1980",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     7,
+     1
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 26 مكرر of 1 July 2006, pp. 4-8; in force on 1 August 2006 (art. 6). Art. 1: art. 50, 51, 57, 60, 61, 64, 74 replaced; art. 2: some thirty articles repealed. Read on a scan of the Gazette republished by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11800"
+ },
+ {
+  "id": "loi115-2008",
+  "type": "legislation",
+  "title": "Law No. 115 of 2008 amending certain provisions of the Stamp Duty Law issued by Law No. 111 of 1980",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     5,
+     8
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 19 (تابع) of 8 May 2008, p. 3; in force on 9 May 2008 (art. 2). Art. 1: art. 57 (credit) replaced, 4 per mille a year. Read on a scan of the Gazette republished by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/11801"
+ },
+ {
+  "id": "dl104-2012",
+  "type": "legislation",
+  "title": "Decree No. 104 of 2012 amending certain provisions of the Stamp Duty Law issued by Law No. 111 of 1980",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     12,
+     6
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 49 تابع (أ) of 6 December 2012, pp. 27-30; in force the day after publication (art. 2), date moved to 30 April 2013 by Law No. 9 of 2013, art. 1. Art. 1: art. 57, 60, 61, 64, 89, 96 replaced. Read on a scan of the Gazette republished by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/8117"
+ },
+ {
+  "id": "loi9-2013",
+  "type": "legislation",
+  "title": "Law No. 9 of 2013 amending certain provisions of the Stamp Duty Law issued by Law No. 111 of 1980, as amended by Decree No. 104 of 2012",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     4,
+     29
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 17 (مكرر) of 29 April 2013, pp. 2-4; in force on 30 April 2013 (art. 6). Art. 2: art. 57, 60 (20 %), 64 replaced; art. 3: art. 89 and 96 back to their earlier text; art. 4: art. 83 added (1 per mille each side). Read on a scan of the Gazette republished by manshurat.org (reproduction).",
+  "URL": "https://manshurat.org/node/9131"
+ },
+ {
+  "id": "eg-loi-31-2023",
+  "type": "legislation",
+  "title": "Law No. 31 of 2023 amending certain provisions of the Stamp Duty Law issued by Law No. 111 of 1980, Law No. 147 of 1984 and Law No. 24 of 1999",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     6,
+     15
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 24 (تابع) of 15 June 2023, pp. 23-28; in force on 16 June 2023 (art. 9), except the provisions on Law No. 24 of 1999 (thirty days later). Art. 1: art. 50, points 1-3 of the Stamp Duty Law replaced. Read on page images of the Gazette republished by manshurat.org (reproduction). Replaces the earlier entry of the same id.",
+  "URL": "https://manshurat.org/sites/default/files/alamiria_2023_31.pdf"
+ },
+ {
+  "id": "loi72-2017",
+  "type": "legislation",
+  "title": "Law No. 72 of 2017 promulgating the Investment Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     5,
+     31
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 21 مكرر (ج) of 31 May 2017; in force on 1 June 2017 (art. 10 of the promulgating law). Art. 8 repeals Law No. 8 of 1997. Art. 11: investment incentive of 50 % (sector A) or 30 % (sector B) of investment costs; art. 41: charges on free-zone projects. Read on the Gazette facsimile.",
+  "URL": "https://manshurat.org/node/21769"
+ },
+ {
+  "id": "loi83-2002",
+  "type": "legislation",
+  "title": "Law No. 83 of 2002 promulgating the Law on Economic Zones of a Special Nature",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2002,
+     6,
+     5
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 22 مكرر (أ) of 5 June 2002; in force on 6 June 2002 (art. 3). Art. 37-38 and 41 (taxes in the zone). Read on the Gazette facsimile; later amendments not checked.",
+  "URL": "https://manshurat.org/node/359"
  }
 ]
