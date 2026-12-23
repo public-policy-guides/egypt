@@ -3810,6 +3810,153 @@
   "note": "Cabinet press release of 31 October 2022."
  },
  {
+  "id": "cabinet-2023-09-20-tk-15",
+  "type": "webpage",
+  "title": "وزيرة التضامن الاجتماعي تترأس اجتماعًا موسعاً لفريق الحماية الاجتماعية لسرعة تنفيذ زيادات \"تكافل وكرامة\" مع تحسين خدمات الاستجابة للتظلمات والشكاوى",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     20
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/68685",
+  "note": "Cabinet website, release of the Ministry of Social Solidarity of 20 September 2023."
+ },
+ {
+  "id": "cabinet-cm276-2024-02-08",
+  "type": "webpage",
+  "title": "اجتماع مجلس الوزراء رقم (276) برئاسة الدكتور مصطفى مدبولي",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     8
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/Meeting/Details/11772",
+  "note": "Release on meeting No. 276 of the Council of Ministers, 8 February 2024."
+ },
+ {
+  "id": "cabinet-2025-03-19-package",
+  "type": "webpage",
+  "title": "وزير المالية: حزمة الحماية الاجتماعية دخلت حيز التنفيذ",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     19
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/80868",
+  "note": "Cabinet release of 19 March 2025."
+ },
+ {
+  "id": "cabinet-2026-02-15-package-mof",
+  "type": "webpage",
+  "title": "وزير المالية: بدء تطبيق الحزمة الجديدة للحماية الاجتماعية قبل \"رمضان\" لدعم الفئات الأولى بالرعاية والأقل دخلاً بتكلفة إجمالية ٤٠,٣ مليار جنيه",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     15
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/84966",
+  "note": "Cabinet release of 15 February 2026."
+ },
+ {
+  "id": "cabinet-2026-02-15-package-pm",
+  "type": "webpage",
+  "title": "رئيس الوزراء: تنفيذ حزمة الحماية الاجتماعية فوراً وفقا لتوجيهات فخامة رئيس الجمهورية بتكلفة إجمالية تتجاوز 40 مليار جنيه",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     15
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/84967",
+  "note": "Cabinet release on the Prime Minister's press conference of 15 February 2026."
+ },
+ {
+  "id": "cabinet-2026-03-10-extension",
+  "type": "webpage",
+  "title": "حزمة من الإجراءات الاجتماعية والاقتصادية للحفاظ على اقتصاد مصر ومصالح مواطنيها",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/85066",
+  "note": "Cabinet release of 10 March 2026."
+ },
+ {
+  "id": "cabinet-2026-03-10-pm-extension",
+  "type": "webpage",
+  "title": "تصريحات رئيس الوزراء خلال المؤتمر الصحفي لإيضاح الحقائق حول حزمة الإجراءات الاستثنائية \"المؤقتة\" التي اتخذتها الحكومة",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/85071",
+  "note": "Cabinet release on the Prime Minister's press conference of 10 March 2026."
+ },
+ {
   "id": "dec-mof-137-2016",
   "type": "legislation",
   "title": "قرار وزير المالية رقم 137 لسنة 2016 بشأن تعديل القرار الوزاري رقم 126 لسنة 2006 بتحديد الشركات التي تباشر نشاط التمويل ولا يسري عليها حكم البند (1) من المادة (52) من قانون الضريبة على الدخل",
@@ -4645,7 +4792,7 @@
    ]
   },
   "URL": "https://www.cabinet.gov.eg/News/Details/78727",
-  "note": "Cabinet press release of Thursday 27 February 2025, read on a web-archive capture of 5 April 2025."
+  "note": "Cabinet press release of Thursday 27 February 2025, read on a web-archive capture of 5 April 2025 and on the Cabinet website."
  },
  {
   "id": "loi10-2019",
