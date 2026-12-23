@@ -3989,6 +3989,38 @@
   "URL": "https://www.eta.gov.eg/sites/default/files/2026-08/law.no_.148.of_.2026.pdf"
  },
  {
+  "id": "decelec160-2022",
+  "type": "legislation",
+  "title": "Decision of the Minister of Electricity and Renewable Energy No. 160 of 2022 postponing the application of the electricity sale tariff",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     8,
+     2
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية No. 168 of 4 August 2022; text as reproduced by the press from the Gazette supplement, facsimile not seen.",
+  "URL": "https://www.alsolta.net/207295"
+ },
+ {
+  "id": "decelec8-2023",
+  "type": "legislation",
+  "title": "Decision of the Minister of Electricity and Renewable Energy No. 8 of 2023 extending the postponement of the electricity sale tariff",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية supplement, early 2023 (press report of 24 January 2023); text as reproduced by the press, facsimile not seen.",
+  "URL": "https://www.elmuashir.com/13558"
+ },
+ {
   "id": "eg-loi-155-2002",
   "type": "legislation",
   "title": "قانون رقم 155 لسنة 2002 بشأن تنمية التصدير",
@@ -4410,6 +4442,68 @@
   },
   "note": "الجريدة الرسمية No. 25 تابع of 19 June 2008; in force on 1 July 2008. Known only from the notes of the Egyptian Tax Authority's 2018 compilation of the Income Tax Law (p. 131); Gazette not consulted — TODO verify.",
   "URL": "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.91-2005.pdf"
+ },
+ {
+  "id": "shmff-kurrasa-skan-8-tarh3-2026",
+  "type": "report",
+  "title": "كراسة شروط حجز وحدات سكنية — سكن لكل المصريين (8) الطرح الثالث — لمنخفضي الدخل بنظام التمويل العقاري",
+  "author": [
+   {
+    "literal": "Social Housing and Mortgage Finance Fund"
+   }
+  ],
+  "publisher": "Social Housing and Mortgage Finance Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "Booklet of conditions (Port Said, al-Raswa), 23 p.; income ceilings p. 5.",
+  "URL": "https://cservices.shmff.gov.eg/shmff-api/uploads/brochures/65882400114c4cfea15bb8a3c1b478e5.pdf",
+  "language": "ar"
+ },
+ {
+  "id": "shmff-kurrasa-skan-8-tarh2-portfouad-2026",
+  "type": "report",
+  "title": "كراسة شروط سكن لكل المصريين (8) — الطرح الثاني — لمتوسطي الدخل بنظام التمويل العقاري — محافظة بورسعيد، مدينة بورفؤاد",
+  "author": [
+   {
+    "literal": "Social Housing and Mortgage Finance Fund"
+   }
+  ],
+  "publisher": "Social Housing and Mortgage Finance Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "Booklet of conditions, 53 p. (scanned); income ceilings p. 5.",
+  "URL": "https://cservices.shmff.gov.eg/shmff-api/uploads/brochures/ce4c308e199e4d599d93313b4cd40fe5.pdf",
+  "language": "ar"
  },
  {
   "id": "egypte-bce-circulaire-2021-07-13-initiative-immobiliere",
@@ -5485,6 +5579,132 @@
   },
   "note": "الجريدة الرسمية No. 24 (تابع) of 15 June 2023, pp. 23-28; in force on 16 June 2023 (art. 9), except the provisions on Law No. 24 of 1999 (thirty days later). Art. 1: art. 50, points 1-3 of the Stamp Duty Law replaced. Read on page images of the Gazette republished by manshurat.org (reproduction). Replaces the earlier entry of the same id.",
   "URL": "https://manshurat.org/sites/default/files/alamiria_2023_31.pdf"
+ },
+ {
+  "id": "youm7-2020-04-07-irregular-grant",
+  "type": "article-newspaper",
+  "title": "السيسى: تخصيص منحة 500 جنيه للعمالة غير المنتظمة لمدة 3 أشهر",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     4,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; 500 EGP for 3 months, by the President.",
+  "URL": "https://www.youm7.com/story/2020/4/7/x/4711370"
+ },
+ {
+  "id": "youm7-2020-04-23-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة: صرف المرحلة الثانية لمنحة العمالة غير المنتظمة من 26 أبريل لـ10 مايو",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     4,
+     23
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; grant of 500 EGP a month for 3 months.",
+  "URL": "https://www.youm7.com/story/2020/4/23/x/4739432"
+ },
+ {
+  "id": "youm7-2020-12-04-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة تنفى تأجيل صرف الدفعة الرابعة من منحة العمالة غير المنتظمة",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     4
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; 2.3 million eligible, 1.2 billion EGP a month, 3.6 billion for December-February.",
+  "URL": "https://www.youm7.com/story/2020/12/4/x/5097728"
+ },
+ {
+  "id": "youm7-2022-10-26-package",
+  "type": "article-newspaper",
+  "title": "بناء على تكليفات الرئيس السيسى.. الحكومة تعلن حزمة حماية اجتماعية جديدة.. علاوة استثنائية 300 جنيه",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     26
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Prime Minister's press conference: exceptional allowance of 300 EGP, minimum wage 3,000 EGP, tax exemption 24,000 to 30,000 EGP.",
+  "URL": "https://www.youm7.com/story/2022/10/26/x/5955019"
+ },
+ {
+  "id": "youm7-2023-03-10-package",
+  "type": "article-newspaper",
+  "title": "400 مليار جنيه لزيادة أجور الموظفين والمعاشات ودعم الفقراء خلال عام",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     10
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; cost of the March 2023 package, 400 billion EGP over a year.",
+  "URL": "https://www.youm7.com/story/2023/3/10/x/6110224"
+ },
+ {
+  "id": "youm7-2026-02-16-package",
+  "type": "article-newspaper",
+  "title": "متحدث مجلس الوزراء يكشف تفاصيل حزمة الحماية الاجتماعية الجديدة",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     16
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Cabinet spokesman: 400 EGP per ration card in two payments, 4 billion EGP for Takāful, child pension and pioneers; package 40.3 billion EGP to 30 June 2026.",
+  "URL": "https://www.youm7.com/story/2026/2/16/x/7306433"
+ },
+ {
+  "id": "dostor-2025-02-27-package",
+  "type": "article-newspaper",
+  "title": "زيادات وتعيينات وعلاج على نفقة الدولة.. تفاصيل إطلاق حزمة حماية اجتماعية لدعم الفئات الأكثر احتياجًا",
+  "container-title": "Al-Dostor",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     27
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Minister of Finance's package: irregular-workers grant raised to 1,500 EGP a month (2 billion EGP to June 2026); wage and pension increases 170 billion EGP.",
+  "URL": "https://www.dostor.org/4981568"
  },
  {
   "id": "dec1625-2002",

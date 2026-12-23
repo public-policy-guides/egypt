@@ -333,7 +333,8 @@ changed twice (@tbl-ct-interest-cap).
 | Effect | Text | Interest deductible up to | Condition |
 |:--|:--|:--|:--|
 | Financial year 2005 | Law No. 91 of 2005, art. 52, item 1 (*Gazette* No. 23 تابع, 9 June 2005, p. 32) | 4 × average equity | None |
-| 16 June 2023 | Law No. 30 of 2023, art. 1 (*Gazette* No. 24 تابع, 15 June 2023, p. 14) | 2 × average equity | None |
+| 16 June 2023 | Law No. 30 of 2023, art. 1 (*Gazette* No. 24 تابع, 15 June 2023, p. 14) | 2 × average equity in the article, but see the transitional schedule below | None |
+| Tax years 2023-2028 | Law No. 30 of 2023, art. 5 (*Gazette* No. 24 تابع, 15 June 2023, p. 20) | 4 × for tax year 2023; 3 × for tax years 2024-2027; 2 × for tax year 2028 | Deduction allowed up to this multiple, by exception to art. 52, item 1 |
 | 29 July 2026 | Law No. 151 of 2026, art. 1 (*Gazette* No. 30 مكرر (أ), 28 July 2026, p. 13-14) | 2 × average equity; **4 ×** for national infrastructure projects | Projects named by decision of the Prime Minister on the Minister's proposal; loans from unrelated parties; the legal person holds at least 25 % of the investment |
 
 : Ceiling on the deductible interest of legal persons (art. 52, item 1), 2005-2026 {#tbl-ct-interest-cap}
@@ -341,12 +342,23 @@ changed twice (@tbl-ct-interest-cap).
 Source: texts cited in the table [@loi91-2005; @loi30-2023; @loi151-2026]. Laws 30/2023 and
 151/2026 enter into force on the day after publication (art. 12 and art. 7 respectively). The
 wording of 2005 and 2023 is "more than four times" and "more than twice" (مثلي) average equity.
-The 4 × exception lasts until the loans are repaid and the basic works of the project are
+The 4 × exception of 2026 lasts until the loans are repaid and the basic works of the project are
 completed. It does not apply to banks, insurance companies or the finance companies that the
 Minister names.
 
-<!-- TODO (juriste) : application dans le temps de 30/2023 et de 151/2026 à l'art. 52 : la loi entre en vigueur le lendemain de la publication, mais le texte ne dit pas si le plafond vise les intérêts des exercices clos après cette date ou ceux courus après elle ; doctrine de l'Autorité fiscale à lire. -->
-<!-- TODO (juriste) : la décision du Premier ministre qui désigne les projets nationaux d'infrastructure (art. 52, 151/2026) et la liste des sociétés de financement exclues par décision du ministre : textes non lus. -->
+**When the 2 × ceiling bites.** Law No. 30 of 2023 does not apply the 2 × ceiling at once. Its
+art. 5 makes, by exception to art. 52, item 1, the interest deductible above 2 × and up to 4 × average
+equity for the period from 2022 to the end of tax year 2028: 4 × for tax year 2023, 3 × for tax
+years 2024 to 2027, and 2 × for tax year 2028 [@loi30-2023, art. 5, *Gazette* p. 20]. The ceiling of
+2 × is therefore the rule in practice from tax year 2028. The period opens in 2022, but the schedule
+gives no multiple for that year. Law No. 151 of 2026 does not touch this schedule: of the provisions of Law No. 30 of 2023 its art. 6 abrogates
+only art. 7 [@loi151-2026, art. 6, *Gazette* p. 18]. The 4 × ceiling for
+infrastructure projects of Law No. 151 of 2026 comes on top, for the legal persons that meet its
+conditions.
+
+<!-- TODO (juriste) : le texte ne dit pas à quelle année de revenu s'applique la période « 2022 » (pas de ratio indiqué pour 2022 : retour au plafond de 2005, 4 × ?) ; doctrine de l'Autorité fiscale (circulaire) sur le calendrier 4/3/2 de l'art. 5 de 30/2023 : non trouvée (recherches en arabe sur le site de l'Autorité et sur le web, 24/12/2026). -->
+<!-- TODO (juriste) : la décision du Premier ministre qui désigne les projets nationaux d'infrastructure (art. 52 al. 2 et art. 56 al. 4, 151/2026) : introuvable au 24/12/2026 (aucun texte publié trouvé ; la presse de juillet 2026 ne cite que la loi). À rechercher au JO 2026-2027 (manshurat, alamiria). -->
+<!-- TODO (juriste) : liste des sociétés de financement exclues du plafond (décision du ministre, art. 52/1) : texte officiel non lu. Indice secondaire (presse, 7/6/2020) : décision du ministre des Finances du 6/6/2020 pour le financement à la consommation, et exclusion de longue date du crédit-bail, du financement immobilier, de l'affacturage et de la titrisation ; numéro, date de publication et JO à retrouver avant toute mention. -->
 
 **Neutrality on reorganisation (art. 53).** The text of 2005 keeps reorganisations neutral: when a
 legal person changes its form (merger, split, transformation, acquisition of at least 50 % of the
@@ -360,7 +372,7 @@ shares or interests received not being sold for three years; the deferred tax fa
 new change of form or on dissolution. The law is in force from 20 June 2017
 [@loi76-2017, art. 2 and 5, *Gazette* p. 2-3].
 
-<!-- TODO (juriste) : le texte en vigueur de l'art. 53 (points 4-5 ajoutés en 2015 et remplacés en 2017 ; une loi ultérieure abroge-t-elle des points de l'art. 53 ?) : relire la consolidation officielle ; ni 30/2023 ni 151/2026 ne le touchent. -->
+<!-- TODO (juriste) : texte consolidé en vigueur de l'art. 53 : la filiation 2005 → décret-loi 101/2012 (JO 49 تابع (أ), 6/12/2012) → loi 11/2013 (JO 20 مكرر, 18/5/2013) → décret-loi 53/2014 (JO 26 مكرر (أ), 30/6/2014) → loi 17/2015 (JO 11 تابع, 12/3/2015) → loi 76/2017 est établie par les notes du recueil de l'Autorité fiscale à jour de la loi 158/2018 ; les lois ultérieures à 2018 (hors 30/2023 et 151/2026, qui ne le touchent pas) n'ont pas été balayées et aucune consolidation officielle postérieure à 2018 n'a été trouvée. -->
 
 **Foreign tax credit (art. 54).** The tax paid abroad on profits earned abroad is credited against
 the Egyptian tax on those profits, up to that Egyptian tax; foreign losses are not deductible
@@ -370,6 +382,8 @@ the Egyptian tax on those profits, up to that Egyptian tax; foreign losses are n
 50 % of the capital or of the voting rights changes hands and the activity changes at the same time.
 For joint-stock companies and partnerships limited by shares the refusal applies only if the shares
 are not listed [@loi91-2005, art. 55, *Gazette* p. 34].
+
+<!-- TODO (juriste) : « décision du président de l'Autorité visée à l'art. 55 dernier alinéa » : introuvable. Dans le texte de 2005 (JO p. 34, image) l'art. 55 a deux alinéas, sans aucune décision du président de l'Autorité ; aucune loi modificative de l'art. 55 n'a été trouvée (recueil de l'Autorité à jour de 2018, lois 30/2023 et 151/2026). Pas de piste restante sans nouvel indice ; ne pas citer de décision. -->
 
 **Dividends (art. 56 bis).** Dividends are not deducted as a charge of the paying company (art. 52). When
 distributed by partnerships and capital companies, including companies of the special economic
@@ -386,14 +400,16 @@ the capital or of the voting rights; it has held the shares for at least two yea
 not exceed the tax withheld [@loi30-2023, *Gazette* p. 15]. Law No. 151 of 2026 excludes instead the
 dividends that a resident company receives from another resident company from the base of the tax on
 dividends, and, for legal persons, from the profit subject to tax together with their related costs
-[@loi151-2026, *Gazette* p. 15]. The same law rewrites article 50 (exemptions), items 7 to 10, which
-include dividends that a parent or holding company receives from resident and non-resident
+[@loi151-2026, *Gazette* p. 15]. The same law rewrites two items of article 50 (exemptions), items 7 and 10; the
+latter covers dividends that a parent or holding company receives from resident and non-resident
 subsidiaries, on two conditions: a stake of at least 25 % of the capital or voting rights, held for at
 least two years [@loi151-2026, art. 1, *Gazette* p. 13]. The paying body withholds the tax and pays it
 to the central tax administration within five days of the start of the following month
 [@loi30-2023, *Gazette* p. 15; @loi151-2026, *Gazette* p. 15].
 
-<!-- TODO (juriste) : art. 50, points 7-10 de 151/2026 : seuls les points 7 et 10 sont lus (p. 13), relire les points 8-9 ; art. 56 bis de 151/2026 : fin du texte (p. 16) non vue, donc le sort du crédit de 30/2023 (remplacé par l'exclusion ?) est lu seulement sur l'absence du crédit dans les pages 14-15. -->
+Law No. 151 of 2026 also adds a fourth paragraph to article 56 (tax withheld on interest, royalties and fees paid to non-residents). It exempts the interest on loans or facilities that public-sector, public-business-sector and private-sector companies obtain from unrelated persons to finance national infrastructure projects named by decision of the Prime Minister on the Minister's proposal. Two conditions apply: a term of at least five years, and a stake of the company in the national projects of at least 25 % of its total investments. The exemption ends when the loans end and the basic works of the project are done [@loi151-2026, art. 2, *Gazette* p. 16]. Law No. 30 of 2023 had kept, for loans on which interest was paid before it came into force, the exemption of article 56 for public-sector, public-business-sector and private-sector companies [@loi30-2023, art. 6, *Gazette* p. 20].
+
+<!-- TODO (juriste) : art. 56 al. 4 (151/2026) : le texte ne dit pas la date d'effet propre à l'exemption (la loi entre en vigueur le 29/7/2026, art. 7) ni ce qu'il advient des prêts antérieurs ; doctrine de l'Autorité fiscale non trouvée. Art. 50 et art. 56 bis de 151/2026 : relus en entier (art. 50 : seuls les points 7 et 10 sont remplacés, il n'y a pas de points 8-9 ; art. 56 bis finit p. 15, le crédit de 30/2023 est bien remplacé par l'exclusion). -->
 
 ## The tax on Treasury bills and bonds {#sec-ct-bills}
 
