@@ -3910,6 +3910,24 @@
   "URL": "https://manshurat.org/node/71313"
  },
  {
+  "id": "loi19-1942-jo",
+  "type": "legislation",
+  "title": "Law No. 19 of 1942 increasing the rate of the tax on the revenues of movable capital and on industrial and commercial profits",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1942,
+     6,
+     8
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الوقائع المصرية No. 109 of 11 June 1942 (art. 1: rate raised to 12 % for articles 7, 15 and 37 of Law No. 14 of 1939, in force from 1 January 1942). Scanned copy of the Gazette page, Manshurat; page number not legible on the scan.",
+  "URL": "https://manshurat.org/node/70368"
+ },
+ {
   "id": "loi182-2020",
   "type": "legislation",
   "title": "Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds, and of the capital gains on dealings in them, from income tax",
@@ -6339,6 +6357,24 @@
   },
   "note": "Press report of the Cabinet meeting of 17 April 2025 (eight decisions); item 1 finances the six annual grants of 1,500 EGP for irregular workers; nothing on Takāful or Karāma.",
   "URL": "https://www.youm7.com/story/2025/4/17/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%87-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%89/6957247"
+ },
+ {
+  "id": "masrawy-2026-03-10-tk-extension",
+  "type": "article-newspaper",
+  "title": "400 جنيه.. وزير المالية: مد الدعم النقدي الإضافي لتكافل وكرامة شهرين إضافيين",
+  "container-title": "Masrawy",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press (announced only); Minister of Finance at a Cabinet press conference: extension by two months of the 400 EGP monthly increase per Takāful and Karāma household; about 15 million households (10 million neediest, 5 million Takāful and Karāma); no legal instrument named.",
+  "URL": "https://www.masrawy.com/news/news_economy/details/2026/3/10/2955381/"
  },
  {
   "id": "dec1625-2002",
