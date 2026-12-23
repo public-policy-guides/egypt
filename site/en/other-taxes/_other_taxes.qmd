@@ -294,12 +294,13 @@ annexed to it, and Law No. 2 of 1993 added 50 % to the specific duties (art. 1)
 [@loi104-1987, art. 1; @loi224-1989, art. 1; @loi2-1993, art. 1]. The annexed table of 1989 lists the
 sums paid by the State, the public sector and cooperatives as wages (art. 79) with the rates
 of 1980 unchanged, and 3 ‰ above 10,000 pounds [@loi224-1989, table, p. 4]. The duty on wages
-thus keeps its 1980 schedule (@tbl-stamp-wages-1980); no later text amending art. 79 has been read.
+thus keeps its 1980 schedule (@tbl-stamp-wages-1980); none of the other amending texts read, from 1980 to 2023, touches art. 79 (@tbl-stamp-other).
 
 Law No. 143 of 2006 then replaced art. 50, 51, 57, 60, 61, 64 and 74 and repealed some thirty
 articles of the code (art. 2), from 1 August 2006 [@loi143-2006, art. 1, 2 and 6]. It is
 followed by amendments to the credit and advertising duties in 2008, 2012 and 2013, and, in 2023, to the
-insurance duty (@tbl-stamp-amendments).
+insurance duty (@tbl-stamp-amendments). The other amending laws read, between 1980 and 2019, leave art. 50, 57, 60 and 79
+unchanged (@tbl-stamp-other).
 
 | In force | Text, *Official Gazette* | Articles of the code | Rate set |
 |:--|:--|:--|:--|
@@ -322,6 +323,24 @@ publication, and replaces art. 57, 60 and 64 on the same day (art. 2); the bands
 are therefore replaced on the day they take effect. The gross-premium duty of art. 50, point 4 (8 ‰ a year)
 is not among the points replaced in 2023.
 
+| Text, *Official Gazette* | Articles of the code amended | Subject | Touches art. 50, 57, 60 or 79? |
+|:--|:--|:--|:--|
+| Law No. 115 of 1980, No. 26, 26 June 1980, p. 942 | free-standing exemption (art. 1) | Household electricity consumption exempt, from consumption of March 1980 (art. 2) | No |
+| Law No. 95 of 1986, No. 27 (*continued*), 3 July 1986, p. 3 | art. 97(a) | Who bears the duty on electricity supply; exemption of government bodies, public legal persons, local units and street lighting, from 1 January 1979 (art. 2-3) | No |
+| Law No. 11 of 1995, No. 12 (*continued* C), 23 March 1995, p. 4 | art. 83-88 | Repealed: art. 83-86 from 1 January 1996 (art. 1), art. 87-88 (art. 2); in force the day after publication (art. 3) | No |
+| Law No. 92 of 1996, No. 25 *bis*, 30 June 1996, p. 7 | art. 98 | New point (e): electricity used for land reclamation and cultivation | No |
+| Law No. 2 of 1998, No. 2 (*continued*), 8 January 1998, p. 4 | art. 41, 42, 43, 71, 72, 73, 102 | Articles repealed; in force the day after publication (art. 2) | No |
+| Law No. 169 of 1998 (presidential decision with the force of law), No. 29 *bis*, 18 July 1998, pp. 2-3 | art. 75(a) | Exemption of the sums set aside for prize-winners during tourism and shopping festivals; in force the day after publication (art. 3) | No |
+| Law No. 10 of 2000, No. 14 *bis*, 12 April 2000, p. 3 | art. 38 | Late-payment charge of 1 % per month on duty collected and not remitted, and on duty due from the taxpayer; in force the day after publication (art. 2) | No |
+| Law No. 156 of 2004, No. 28 *bis* (A), 14 July 2004, pp. 16-18 | art. 52 | Bills of exchange and promissory notes: specific duty of three pounds each, whatever the amount, borne by the drawer (art. 6); art. 52 was repealed by Law No. 143 of 2006 (art. 2) | No |
+| Law No. 138 of 2019, No. 30 *bis* (B), 30 July 2019, p. 3 | art. 83 *bis*, second paragraph, point 3 | Securities duty: 1.50 ‰ borne by the buyer and 0.50 ‰ by the seller from 1 June 2019 to 16 May 2020; difference waived for the period before entry into force (art. 2); in force the day after publication (art. 3) | No |
+
+: Other amendments of the Stamp Duty Law, 1980-2019, none affecting insurance, credit, advertising or wages {#tbl-stamp-other .tableau-prose}
+
+Source: [@loi115-1980, art. 1-2; @loi95-1986, art. 1-3; @loi11-1995, art. 1-3; @loi92-1996, art. 1-2; @loi2-1998, art. 1-2; @loi169-1998, art. 1-3; @loi10-2000, art. 1-2; @loi156-2004, art. 6-7; @loi138-2019, art. 1-3].
+All are read on scans of the *Gazette* republished by a legal website (reproductions). Law No. 156 of 2004 also amends the
+Commercial Law (art. 449, 482, 503, 504, 531, 537, 544); these provisions are outside the stamp duty.
+
 In force today, on the texts read:
 
 | Object | Article | Rate | Since |
@@ -333,14 +352,14 @@ In force today, on the texts read:
 | Gross premiums collected by insurers | art. 50(4) | 8 ‰ a year | 2006 (4 ‰ in 1980); not replaced in 2023 |
 | Credit facilities, loans and advances of banks | art. 57 | 1 ‰ per quarter on the credit used, that is 4 ‰ a year; bank and client bear it equally | 30 April 2013 |
 | Advertising | art. 60 | 20 % until 26 January 2022; repealed (value added tax at 14 %) | 30 April 2013; 27 January 2022 |
-| Wages and similar sums paid by the State, public sector and cooperatives | art. 79 | 0 up to 50 pounds, 6 to 8 ‰ by band, 3 ‰ of the excess over 10,000 pounds (@tbl-stamp-wages-1980) | 1980; confirmed in 1989 |
+| Wages and similar sums paid by the State, public sector and cooperatives | art. 79 | 0 up to 50 pounds, 6 to 8 ‰ by band, 3 ‰ of the excess over 10,000 pounds (@tbl-stamp-wages-1980) | 1980; confirmed in 1989; not amended by any later text read |
 
 : Stamp duty rates in force on the texts read, insurance, credit, advertising and wages {#tbl-stamp-current .tableau-prose}
 
 Source: as for @tbl-stamp-amendments and [@loi224-1989, table, p. 4]. *Note*: no consolidated text of
-the code has been read; "in force" means that no later amending text has been found among those listed
-in the chapter.
-<!-- TODO (juriste) : lire le texte consolidé à jour de la loi 111/1980 (ETA, ou Waqā'i' / JO) pour confirmer art. 50 point 4, art. 57 et art. 79 ; chercher une éventuelle modification de l'art. 57 ou 79 postérieure à 2013 (liste secondaire consultée : aucun texte). Lois 104/1987, 224/1989 : effet exact du doublement sur les taux de 1989 à 2006 (art. 50, 57, 60) non tracé article par article. Loi 11/1995 (abrogation des art. 83-88) et arrêt de la Cour constitutionnelle du 7/9/1996 sur l'art. 83 ; arrêts de 2003 et 2010 sur l'art. 80 : non lus. -->
+the code has been read; "in force" means that none of the amending texts read, 1980-2023 (@tbl-stamp-other),
+touches the article after the date given.
+<!-- TODO (juriste) : lire le texte consolidé à jour de la loi 111/1980 (ETA, ou JO) pour confirmer art. 50 point 4, art. 57 et art. 79 : les lois de 1980-2023 lues sur images du JO ou listées dans la liste secondaire ne modifient pas ces articles, mais cette liste est secondaire. Non lus : loi 11/1996 (JO n° 10 bis, 12/3/1996, tolérance sur le mécanisme de retard), loi 173/2020 (renonciation aux pénalités), loi 211/2020 ; arrêtés d'exécution (525/2006 et modifications) ; arrêts de la Cour constitutionnelle (7/9/1996 art. 83 ; 11/5/2003 et 7/3/2010 art. 80 ; 1/7/2007 art. 12). Effet exact du doublement de 1987/1989 et de la majoration de 1993 sur les taux de 1989 à 2006 (art. 50, 57, 60) non tracé article par article. -->
 
 ### Advertising moves to VAT in 2022 {#sec-other-taxes-stamp-2022}
 
