@@ -113,3 +113,19 @@ au compte. Pilotage seulement sur des profils dédiés, vides (Firefox `-P ppg-a
 avec les nouvelles du 21-22/12/2026). Le blocage vise donc l'IP tunisienne, non « tout ce qui n'est pas égyptien ».
 Le VPN gratuit de Firefox suffit ; aucun VPN payant n'est nécessaire pour ce site.
 
+
+## 6. Firefox à profil dédié avec VPN, piloté sans accès système (2026-12-24)
+
+Pour les sites qui filtrent l'IP (cabinet.gov.eg) : `sources-mena/scripts/firefox_vpn.py DOSSIER URL…`.
+- Profil dédié `~/snap/firefox/common/ppg-agent-firefox`, dont le `user.js` active le VPN, le démarre seul
+  (`browser.ipProtection.features.autoStart`, `autoStartEnabled`) et fixe la sortie (`egressLocation` = US). Les mots
+  de passe n'y sont pas enregistrés et la synchronisation est coupée.
+- Pilotage Marionette **sans** `MOZ_REMOTE_ALLOW_SYSTEM_ACCESS` : l'agent ne lit que le contenu des pages. Le VPN se
+  règle par préférences, sans contexte chrome.
+- Testé : le profil se lance et le script tourne. Il refuse d'enregistrer quand la sortie reste en Tunisie : le VPN
+  est inactif tant qu'aucun compte Mozilla n'est connecté dans ce profil.
+- **Préalable humain, une fois** : `snap run firefox -profile ~/snap/firefox/common/ppg-agent-firefox -no-remote`,
+  connexion à un compte Mozilla (de préférence un compte dédié : le jeton de session vit dans ce profil, lisible par
+  l'agent), puis fermer.
+- Ne vaut pas pour laalaws : le défi Turnstile n'est pas un filtrage d'IP, et un Firefox piloté se signale comme
+  automatisé (`navigator.webdriver`).
