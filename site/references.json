@@ -3856,6 +3856,42 @@
   "URL": "https://manshurat.org/node/31507"
  },
  {
+  "id": "loi87-1983-jo",
+  "type": "legislation",
+  "title": "Law No. 87 of 1983 amending the Income Taxes Law promulgated by Law No. 157 of 1981",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1983,
+     7,
+     5
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 27 تابع (ج) of 7 July 1983, p. 11-17 (art. 1: new text of art. 112, p. 14; art. 3: entry into force, p. 17). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/35205"
+ },
+ {
+  "id": "loi187-1993-jo",
+  "type": "legislation",
+  "title": "Law No. 187 of 1993 amending the Income Taxes Law promulgated by Law No. 157 of 1981",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1993,
+     12,
+     31
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 52 مكرر of 31 December 1993, p. 3-64 (art. 4: articles replaced, p. 3-4; art. 5: art. 111 bis, p. 59-60; art. 8-9: entry into force, p. 64). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/31009"
+ },
+ {
   "id": "loi182-2020",
   "type": "legislation",
   "title": "Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds, and of the capital gains on dealings in them, from income tax",
@@ -6231,6 +6267,24 @@
    ]
   },
   "note": "الوقائع المصرية No. 138 تابع (ب) of 28 June 2026, p. 2-44 (electronic copy, marked as not authoritative for circulation); in force the day after publication; repeals decision No. 451 of 2010."
+ },
+ {
+  "id": "loi12-2025-repro",
+  "type": "legislation",
+  "title": "Law No. 12 of 2025 promulgating the Social Security Law (updated text, unofficial reproduction)",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     3
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Reproduction of the text published in الجريدة الرسمية No. 14 (تابع) of 3 April 2025, on a legal website; not the Gazette facsimile, which has not been found.",
+  "URL": "https://lawyeregypt.net/قانون-الضمان-الاجتماعى/"
  },
  {
   "id": "dec1625-2002",

@@ -145,32 +145,48 @@ household receiving Takāful who meets the conditions of a Karāma category (art
 They cite the law's articles 8 (conditions of Takāful), 9 (deductions) and 10 (Karāma
 categories), which is the numbering used in this page.
 
+<!-- TODO (juriste, 24/12/2026) : loi 12/2025 LUE sur reproduction non officielle (lawyeregypt.net) : « أيهما أصغر »
+= art. 1, définition 8 (Takāful, deux enfants au plus), sens (deux plus jeunes ou deux au plus) non précisé
+par le texte ; art. 8, 9, 10, 12, 14 confirmés (numérotation du règlement) ; art. 14 : décret du PM sur
+proposition du ministre et du ministre des Finances ; art. 4 de la loi de promulgation : droits conservés
+un an après l'entrée en vigueur, prorogeable une fois, rien sur 584/648. Fac-similé du JO n° 14 تابع
+INTROUVABLE (manshurat.org : recherche vide, node/14433 = loi de 1964 ; alamiria : redirection) ; à
+collationner sur le fac-similé ; presse « 9-10 » inexpliquée. -->
+
 <!-- TODO (juriste) : règlement 522/2026 LU (24/12/2026) dans le fac-similé des Waqa'i n° 138 تابع (ب), 44 p.
 (copie « صورة إلكترونية لا يعتد بها عند التداول ») ; pas de « أيهما أصغر », ni 584/648, ni montant, ni
-disposition transitoire dans le règlement. Restent ouverts : (1) sens de « أيهما أصغر » (texte de la loi,
-fac-similé du JO n° 14 تابع du 3/4/2025 non lu) ; (2) barème 584/648 : aucune base trouvée dans le
+disposition transitoire dans le règlement. Restent ouverts : (1) sens de « أيهما أصغر » (loi lue sur reproduction, voir le TODO
+précédent : non précisé ; fac-similé du JO n° 14 تابع du 3/4/2025 non lu) ; (2) barème 584/648 : aucune base trouvée dans le
 règlement, source du bayan seule ; (3) décret du PM de l'art. 14 (introuvable) ; (4) décision
 ministérielle de la formule (art. 3 du règlement) introuvable ; (5) numérotation de la loi : le
-règlement cite art. 8, 9, 10, 11, 16, 32, 38 de la loi, cohérent avec le JO ; la presse de 2026
+règlement cite art. 8, 9, 10, 11, 16, 32, 38 de la loi, cohérent avec la loi (reproduction) ; la presse de 2026
 (9-10) reste inexpliquée, à vérifier sur le fac-similé de la loi. -->
 
 ## The 2025 social security law
 
-Law No. 12 of 2025 (*Gazette* No. 14 (تابع) of 3 April 2025, in force three months after its
-publication) gives the programme its legislative basis. According to the text, read in an
-unofficial reproduction:
+Law No. 12 of 2025 (*Gazette* No. 14 (تابع) of 3 April 2025, in force the day after three months
+from its publication, art. 6 of the promulgation law) gives the programme its legislative basis.
+The text below is read in an unofficial reproduction of the Gazette text [@loi12-2025-repro]; the
+facsimile has not been consulted. The articles cited are those of the annexed law, except where
+stated:
 
-- Takāful is paid for **two children** ("أيهما أصغر": the two youngest, or two at most — the
-  meaning remains to be settled); a dependent child is under 18, or under 26 if in education
-  (art. 1);
-- payment is conditional on health requirements and **80 % school attendance**, failing which
-  deductions of 30, 60 or 90 % apply (art. 8-9);
-- Karāma is individual; eight categories give entitlement to it, only the most favourable applies
-  (art. 10);
-- the amount, its floor and its ceiling are set by decree of the Prime Minister and **revised
-  every three years** (art. 14);
-- beneficiaries under the 2010 law keep their rights for one year after the implementing
-  regulations come into force, a period that may be extended once.
+- Takāful is paid for **at most two children** per household, "أيهما أصغر" (art. 1, definition of
+  conditional cash support); the sentence names the dependent children (up to 26, or until the end
+  of university studies) and the two-child limit, and does not say more on how the two children
+  are chosen;
+- payment is conditional on health requirements and **80 % school attendance** (art. 8), failing
+  which deductions of 30, 60 or 90 % apply, and the support stops at the fourth failure (art. 9);
+- Karāma is individual; eight categories give entitlement to it, and a person in several
+  categories receives only the highest (art. 10); Takāful and Karāma may be combined if the
+  conditions are met (art. 12);
+- the monthly amount and its floor and ceiling are set by decree of the Prime Minister on the
+  proposal of the competent minister and the Minister of Finance, and the amount is **reviewed
+  every three years** after the results of the income and expenditure survey of the previous
+  year (art. 14);
+- beneficiaries under the 2010 law, including Takāful and Karāma beneficiaries, keep their
+  benefits until they are brought into line with the new law and its regulations, within one year
+  of their entry into force; the period may be extended once by decision of the Council of
+  Ministers (art. 4 of the promulgation law). The text says nothing on the amounts.
 
 ## Appropriations and households covered
 

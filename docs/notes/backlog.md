@@ -497,6 +497,20 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
 - [ ] Pi (outil) : un sous-agent juriste a appelé `handoff` (outil hors de sa mission) et réécrit le relais ; si un résumé
       de handoff « Passe IS ct-5 » réapparaît à un /new, l'ignorer.
 
+## Passe du 2026-12-24, vague 10 (2 juristes ; notes doc-ct-6, doc-transferts-4-2026-12-24.md)
+
+- [x] IS : 157/1981 effet année fiscale 1981 (promulgation art. 5) ; art. 112 remplacé par 87/1983 (40 % ; 32 % industrie et
+      export ; 40,55 % pétrole ; effet 1983 ; image contrôlée par la session) ; 20/1991 et 187/1993 lues (ne touchent pas
+      l'art. 112 ; 187/1993 ajoute 111 bis) ; 90/1996, 162/1997, 90/2000 versées au corpus ; DL 101/2012 art. 58 relu à
+      l'image (versements : 32 % au premier jour ouvrable, bons le lendemain, obligations au premier jour ouvrable).
+- [x] Transferts : loi 12/2025 lue sur reproduction non officielle (lawyeregypt.net) : « أيهما أصغر » = art. 1 déf. 8 (sens
+      non précisé) ; art. 8-10, 12, 14 confirmés ; art. 14 décret du PM, révision triennale ; art. 4 de la promulgation.
+- [ ] Vague 10, reste — IS : lois modificatives de 157/1981 entre 1983 et 2005 pas toutes recensées (manshurat 1998-2004 non
+      interrogé ; 90/1996, 162/1997, 90/2000 : voir doc-ct-6) : ne pas écrire que l'art. 112 de 1983 reste inchangé jusqu'en
+      2005 ; loi 14/1939 non lue.
+- [ ] Vague 10, reste — transferts : fac-similé du JO n° 14 تابع du 3/4/2025 (loi 12/2025) introuvable (manshurat, alamiria
+      302) : collationner ; décret PM de l'art. 14 ; origine de 584/648 ; presse « 9-10 » ; CM 17/4/2025 non traité.
+
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
 Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.
