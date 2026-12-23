@@ -1,0 +1,64 @@
+[
+ {
+  "id": "shmff-kurrasa-skan-8-tarh3-2026",
+  "type": "report",
+  "title": "كراسة شروط حجز وحدات سكنية — سكن لكل المصريين (8) الطرح الثالث — لمنخفضي الدخل بنظام التمويل العقاري",
+  "author": [
+   {
+    "literal": "Social Housing and Mortgage Finance Fund"
+   }
+  ],
+  "publisher": "Social Housing and Mortgage Finance Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "Booklet of conditions (Port Said, al-Raswa), 23 p.; income ceilings p. 5.",
+  "URL": "https://cservices.shmff.gov.eg/shmff-api/uploads/brochures/65882400114c4cfea15bb8a3c1b478e5.pdf",
+  "language": "ar"
+ },
+ {
+  "id": "shmff-kurrasa-skan-8-tarh2-portfouad-2026",
+  "type": "report",
+  "title": "كراسة شروط سكن لكل المصريين (8) — الطرح الثاني — لمتوسطي الدخل بنظام التمويل العقاري — محافظة بورسعيد، مدينة بورفؤاد",
+  "author": [
+   {
+    "literal": "Social Housing and Mortgage Finance Fund"
+   }
+  ],
+  "publisher": "Social Housing and Mortgage Finance Fund",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     24
+    ]
+   ]
+  },
+  "note": "Booklet of conditions, 53 p. (scanned); income ceilings p. 5.",
+  "URL": "https://cservices.shmff.gov.eg/shmff-api/uploads/brochures/ce4c308e199e4d599d93313b4cd40fe5.pdf",
+  "language": "ar"
+ }
+]

@@ -271,9 +271,17 @@ assessment: in the first, the person has difficulty with basic activities but ca
 without help; in the second, only with help; in the third, not even with help
 [@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 2 and 3, *Gazette* p. 7].
 
-<!-- TODO (juriste) : date d'effet de la carte : trois mois après le
-JO du 23/12/2018, soit le 24/3/2019 (à confirmer par un texte sur l'application effective). -->
+The decision itself says it is applied "after three months have elapsed from the date of its
+publication"; counted from 23 December 2018, the regulations thus apply from 24 March 2019 (a
+reading from 23 March is possible, but the text says *after* the lapse). The forms the regulations
+provide for, among them those of arts. 11 and 15, were to be fixed by a decision of the Prime
+Minister within the same three months
+[@egypte-decision-pm-2733-2018-reglement-handicapes, decision, art. 3 and 5, *Gazette* p. 4]. The
+card itself rests on art. 5 of the law, in force since 20 February 2018.
 
+<!-- TODO (juriste) : date effective de délivrance des cartes (formulaire de l'art. 11 fixé par une
+décision du PM, non retrouvée ; premières cartes émises par le ministère de la Solidarité) : à établir
+par un texte ou un communiqué officiel. 24/3/2019 = application du règlement, par calcul sur l'art. 5. -->
 ### The card of proof of disability and integrated services
 
 Entitlement to every advantage of the law runs through one document. The Ministry of Social
@@ -376,9 +384,17 @@ the military regime was thus removed; the article applies from the day after the
 while the rest of the law applies from 1 July 2018
 [@egypte-loi-99-2018-pensions-handicapes, art. 1, 4 and 5, *Gazette* pp. 8 and 10].
 
-<!-- TODO (juriste) : Montant de la majoration de l'exonération personnelle par année (15 000 EGP d'exonération
-depuis juillet 2023 d'après le volume impôt sur le revenu ; valeur après la loi 7/2024 à établir). -->
+Because the increase is a share of the personal exemption in force, its amount follows each
+change of that exemption of wage earners: 7,000 EGP a year when Law No. 10 of 2018 comes into force,
+9,000 EGP from 8 May 2020, 15,000 EGP from 1 July 2023 and 20,000 EGP from 1 March 2024
+([Personal income tax](../income-tax/_income_tax.html#sec-it-state-of-law)) [@loi11-2013;
+@loi26-2020; @loi30-2023; @loi7-2024]. No text states the increased amounts.
 
+<!-- TODO (juriste) : deux lectures de la date de départ de la majoration : dès l'entrée en vigueur de la
+loi 10/2018 (20/2/2018) ou seulement à l'application du règlement (24/3/2019, art. 63 : conditions de
+justification et déclaration trimestrielle). Montant de 2018-2020 (7 000) à dater selon la lecture retenue ; la majoration de
+5 % par salarié au-delà du quota (art. 23, employeur) n'est pas chiffrée. Une modification de
+l'exonération personnelle après mars 2024 n'a pas été recherchée. -->
 ### Quotas in employment, housing and transport
 
 The law also reserves shares of jobs and services. Every public or non-governmental body, and
@@ -423,14 +439,22 @@ extensions are known from the press only.
 <!-- RECHERCHE introuvable-egypte-directive-2020-irreguliers : acte fondateur de l'allocation 2020
 (voir docs/notes/doc-handicap-aides.md, § 2.1) -->
 
-<!-- TODO (bibliographe) : clés à verser pour publier les valeurs de presse (statut « presse ») :
-almasryalyoum 1937386 et youm7 2020/4/27 (500 EGP par mois pendant 3 mois, soit 1 500 EGP) ;
-youm7 2020/4/7 (versements dès avril 2020, 1,5 million de bénéficiaires) ; elwatannews 4997962
-du 8/10/2020 (prolongation jusqu'à fin 2020 ; 1 600 216 travailleurs, 2,4 Md EGP) ; youm7
-2020/12/4 (4e série : 2,3 millions, 1,2 Md EGP par mois, 3,6 Md déc.-fév.) ; elwatannews 6846541
-du 5/10/2023 (plus de 5,3 Md EGP versés jusqu'en février 2021 ; décision PM 2183/2020) ;
-maspero.eg et amwalalghad du 17/4/2025 (financement de primes périodiques de 1 500 EGP). -->
+The press reports the amounts. On 7 April 2020, the President announced a grant of 500 EGP for
+three months [@youm7-2020-04-07-irregular-grant]; the payments for the second phase, from 26 April
+to 10 May 2020, are again described as 500 EGP a month for three months
+[@youm7-2020-04-23-irregular-grant]. In November 2020, the Minister of Finance said that 2.3 million
+people met the conditions of a fourth series, at 1.2 billion EGP a month, or 3.6 billion EGP for
+December to February [@youm7-2020-12-04-irregular-grant]. According to the press, the Minister of
+Finance's package of 27 February 2025 raised the grant to 1,500 EGP a month, at 2 billion EGP to
+June 2026 [@dostor-2025-02-27-package].
 
+<!-- TODO (bibliographe) : clés à verser, non archivables (Cloudflare, Wayback hors service) :
+almasryalyoum 1937386 (début des versements) ; elwatannews 4997962 du 8/10/2020 (prolongation jusqu'à
+fin 2020 ; 1 600 216 travailleurs, 2,4 Md EGP) ; elwatannews 6846541 du 5/10/2023 (plus de 5,3 Md EGP
+versés jusqu'en février 2021 ; décision PM 2183/2020) ; maspero.eg et amwalalghad du 17/4/2025 (primes
+périodiques de 1 500 EGP). Le « 1,5 million de bénéficiaires » attribué à youm7 2020/4/7 ne figure pas
+dans l'article archivé ; l'article youm7 du 27/4/2020 n'a pas été retrouvé (remplacé par celui du
+23/4/2020). Aucune de ces valeurs n'est publiée. -->
 ### Social protection packages, 2023-2026
 
 | Announced | Form of the decision | Cash components for households | Announced cost |
@@ -464,17 +488,22 @@ pension increases from July 2025, with the new fiscal year; in the second part, 
 in the State sector rises to 7,000 EGP from July 2025
 [@egypte-conseil-ministres-hazma-himaya-2025-02].
 
-<!-- TODO (bibliographe) : clés à verser pour compléter le tableau (statut « presse ») : youm7
-2022/10/26 (paquet d'octobre 2022 : prime exceptionnelle de 300 EGP par mois aux agents publics et
-pensionnés, salaire minimum 3 000 EGP, exonération totale 30 000 EGP) ; youm7 2023/3/10 (coût
-« 400 Md EGP » du paquet de mars 2023) ; CNN Arabic 2024/02/07, aljarida 53246 (paquet de février
-2024 : 180 Md EGP ; salaire minimum 6 000 EGP ; exonération 60 000 EGP, 5 Md EGP par an) ; dostor
-4981568 (coût annuel ~170 Md EGP du paquet 2025) ; youm7 2026/2/16 (paquet de février 2026 :
-400 EGP par carte de rationnement en deux versements, 4 Md EGP pour Takāful, pension de l'enfant et
-ruwād, 40,3 Md EGP jusqu'au 30/6/2026). Le coût « 35-40 Md EGP » du paquet de février 2025 ne figure
-pas dans le communiqué lu. Textes d'exécution : décisions du Conseil national des salaires,
-décision PM 2183/2020. -->
-<!-- RECHERCHE introuvable-egypte-paquets-2022-2024-communiques : communiqués de la présidence et du
+The press adds figures that the Cabinet's releases do not give. The package of October 2022, set
+out at a press conference by the Prime Minister, provided an exceptional allowance of 300 EGP a
+month for all State employees and pensioners, a minimum wage raised from 2,700 to 3,000 EGP and an
+income-tax exemption raised from 24,000 to 30,000 EGP [@youm7-2022-10-26-package]. For the package of
+March 2023, the press gives a cost of 400 billion EGP over a year [@youm7-2023-03-10-package]. For
+the package of February 2025, the press gives about 170 billion EGP for the wage and pension
+increases [@dostor-2025-02-27-package]. The Cabinet spokesman presented in February 2026 a package of
+40.3 billion EGP to 30 June 2026, with 400 EGP per ration card in two payments and 4 billion EGP more
+for Takāful, the child pension and the pioneers [@youm7-2026-02-16-package]. These values come from
+the press; none is read in a legal act.
+
+<!-- TODO (bibliographe) : clés à verser (non archivables : Cloudflare) : CNN Arabic 2024/02/07 et
+aljarida 53246 (paquet de février 2024 : 180 Md EGP ; salaire minimum 6 000 EGP ; exonération
+60 000 EGP, 5 Md EGP par an). Valeurs de 2024 non publiées. Le coût « 35-40 Md EGP » du paquet de février
+2025 ne figure pas dans le communiqué lu. Textes d'exécution à lire : décisions du Conseil national des
+salaires, décision PM 2183/2020. --><!-- RECHERCHE introuvable-egypte-paquets-2022-2024-communiques : communiqués de la présidence et du
 Conseil des ministres sur les paquets 2022-2024 (voir docs/notes/doc-handicap-aides.md, § 2.2) -->
 
 ## Who receives: household survey evidence {#sec-ct-incidence}

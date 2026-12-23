@@ -407,6 +407,55 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
 - [ ] Pi (outil, hors guide) : une notification « Agent is already processing » au lancement d'un sous-agent est
       FAUSSE : l'agent tourne. Avant de relancer, lire get_subagent_result (deux doublons les 23 et 24/12).
 
+## Passe du 2026-12-24, vague 6 (3 sous-agents + session ; notes doc-energie, doc-transferts, doc-ct-2-2026-12-24.md)
+
+- [x] Subventions, électricité : 160/2022 (report de la grille de 100/2020 au 31/12/2022) et 8/2023 (au 30/6/2023)
+      publiées en note (e), d'après des reproductions de presse du texte (statut « reproduction »).
+- [x] Logement social : plafonds de revenu de décembre 2026 lus sur deux cahiers des charges du Fonds (portail
+      cservices.shmff.gov.eg/shmff-reg rendu par chromium sans tête) : revenus faibles 15 000 / 19 000 EGP par mois
+      (minimum 7 000), revenus moyens 25 000 / 30 000 (minimum 15 000) ; ligne « Dec. 2026 » de tbl-housing-ceilings.
+- [x] Transferts : date d'application du règlement 2733/2018 (trois mois après le 23/12/2018) ; majoration de 50 %
+      de l'exonération personnelle (art. 23 de 10/2018), montants d'exonération en prose (tableau calculé retiré,
+      règle des cas types et cliquet « tableaux ») ; 7 clés de presse des paquets 2020-2026.
+- [x] IS : calendrier de l'art. 5 de 30/2023 (4× en 2023, 3× en 2024-2027, 2× en 2028) ; art. 50 pts 7 et 10 et
+      art. 56 al. 4 de 151/2026 ; filiation de l'art. 53 jusqu'en 2018 ; art. 55 de 2005 sans décision du président.
+- [ ] Vague 6, reste — IS : circulaire de l'Autorité sur le calendrier 4/3/2 et sur l'année 2022 ; décision du PM
+      sur les projets d'infrastructure (art. 52 al. 2, art. 56 al. 4 de 151/2026 ; JO 2026-2027) ; décision du ministre
+      sur les sociétés de financement (presse : 6/6/2020) ; effet de l'art. 56 al. 4 pour les prêts antérieurs ; lois
+      modifiant les art. 53 et 55 après 2018 (aucune consolidation officielle).
+- [ ] Vague 6, reste — transferts : départ de la majoration (20/2/2018 ou 24/3/2019) ; majoration employeur de 5 %
+      non chiffrée ; décision du PM fixant les formulaires (art. 3 de 2733/2018) ; date de délivrance des cartes ;
+      décision PM 2183/2020 non lue ; articles bloqués par Cloudflare (almasryalyoum 1937386, elwatannews 4997962 et
+      6846541, aljarida 53246) et non cherchés (CNN Arabic 7/2/2024, maspero, amwalalghad 17/4/2025) ; valeurs
+      2020-2025 qui en dépendent (1,6 M travailleurs, 5,3 Md ; 35-40 Md de février 2025) non publiées.
+- [ ] Vague 6, reste — énergie : fac-similés de 160/2022 et 8/2023 (Waqa'i n° 168 ; numéro de 8/2023 inconnu) ;
+      asa.gov.eg (liste des textes du ministère de l'Électricité) injoignable d'ici (TLS) ; 342/2023, 146/2024 et les
+      décisions de 2026 toujours introuvables.
+
+## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
+
+Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.
+
+- [x] Portails du logement social (cservices.shmff.gov.eg/shmff-reg, assign.newcities.gov.eg) : rendus sans tête ;
+      deux cahiers des charges de décembre 2026 récupérés et publiés (voir vague 6). Le texte de la décision 4/35/2026
+      et les montants du دعم نقدي n'y figurent pas.
+- [x] alamiria.com : joignable avec `curl -k` (certificat auto-signé : c'était la cause de « injoignable ») ; les
+      pages TashTxt donnent le texte intégral, mais l'accueil ne liste que les dernières décisions et les archives
+      (Sec/Archive.aspx) exigent un compte.
+- [ ] **Humain** — « بوابة التشريعات » (alamiria.laalaws.com/ETash/TashSrch.aspx) : défi Cloudflare, peut-être un
+      compte. À chercher, dans un navigateur ordinaire : décisions du ministre du Pétrole 139, 339, 581/2022 et
+      140/2023 ; butane 3001/2024, 3752/2025 et 3945/2026 ; électricité 342/2023, 146/2024, 160/2022, 8/2023 et les
+      décisions tarifaires d'avril et d'août 2026 ; décision du PM sur les projets d'infrastructure (151/2026) ;
+      décision 4/35/2026 du Fonds du logement social (si publiée). Rapporter l'URL TashTxt de chaque texte : la
+      session le capture ensuite avec `curl -k`.
+- [ ] **Humain** — cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
+      la connexion TLS échoue d'ici (SSL_ERROR_SYSCALL, sans doute un filtrage géographique) ; Wayback hors ligne le
+      24/12. Ouvrir les pages et enregistrer le HTML ou un PDF.
+- [ ] **Humain** — articles de presse derrière Cloudflare (almasryalyoum 1937386 et 3261255, elwatannews 4997962 et
+      6846541, aljarida 53246) : enregistrer les pages (HTML) pour qu'on verse les clés.
+- [ ] Clos (accès refusé, décision de l'humain du 2026-12-11) : dépôt DSpace de la Middle East Library for Economic
+      Services (Waqa'i 2021-2022, JO 2024, JO 28 تابع 2023, 52 تابع (ب) 2025) — abonnement requis.
+
 ## Budget (budget.qmd)
 - [x] 2026-12-08 : IPC urbain de CAPMAS en moyenne d'exercice, vérifié (registre sources-mena,
       entrée « CAPMAS — bulletin mensuel de l'IPC ») → `data/series/ipc-urbain-exercice.csv`

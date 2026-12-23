@@ -107,7 +107,7 @@
    "empreinte_cellules": "60def87c20dc582cc2e3e54590e0432026d38253",
    "empreinte_titres": "29f88d511f1abd17b08607a9990af858029b94f9",
    "figures": 0,
-   "mots_prose": 5592,
+   "mots_prose": 6199,
    "n_cellules": 325,
    "titres": [
     "Table of contents",
@@ -174,12 +174,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "9c9f8264d971de1bfe32d5c4b09ceeb7eae4dd67",
-   "empreinte_cellules": "d139dbd3c0ff7c254fe4aecfc53b60b8ce63aa13",
+   "empreinte": "26437629453cc261be80c9928fac38398e8d5906",
+   "empreinte_cellules": "9c3f616688d58abef691e18c7f05e85b49e60f08",
    "empreinte_titres": "879f230760104f8187855d60fe52f1534c93fe20",
    "figures": 1,
-   "mots_prose": 7345,
-   "n_cellules": 476,
+   "mots_prose": 7717,
+   "n_cellules": 480,
    "titres": [
     "Table of contents",
     "2 Corporate income tax",
@@ -457,12 +457,12 @@
    ]
   },
   "en/subsidies/_subsidies.html": {
-   "empreinte": "925b41583ed3f84963f30dde4938f0faebb97fee",
-   "empreinte_cellules": "2fa9a7b7ac9d31fd161d219b6ab990e2cf576caa",
+   "empreinte": "445f3af46897a308929264b178c690090362f016",
+   "empreinte_cellules": "82ac815c1306204a70c4b3273c2d566d9bbb0d46",
    "empreinte_titres": "6d39f902b4dcd2309455ebdb5a761a3b6a2c4e75",
    "figures": 1,
-   "mots_prose": 10210,
-   "n_cellules": 1041,
+   "mots_prose": 10513,
+   "n_cellules": 1047,
    "titres": [
     "Table of contents",
     "1 Subsidies, grants and social benefits",

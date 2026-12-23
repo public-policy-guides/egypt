@@ -1,0 +1,34 @@
+[
+ {
+  "id": "decelec160-2022",
+  "type": "legislation",
+  "title": "Decision of the Minister of Electricity and Renewable Energy No. 160 of 2022 postponing the application of the electricity sale tariff",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     8,
+     2
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية No. 168 of 4 August 2022; text as reproduced by the press from the Gazette supplement, facsimile not seen.",
+  "URL": "https://www.alsolta.net/207295"
+ },
+ {
+  "id": "decelec8-2023",
+  "type": "legislation",
+  "title": "Decision of the Minister of Electricity and Renewable Energy No. 8 of 2023 extending the postponement of the electricity sale tariff",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية supplement, early 2023 (press report of 24 January 2023); text as reproduced by the press, facsimile not seen.",
+  "URL": "https://www.elmuashir.com/13558"
+ }
+]

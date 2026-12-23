@@ -59,3 +59,8 @@ de la nature de la copie), au registre `sources-mena` et ici.
 - dspace.id.com.eg (Middle East Library for Economic Services) : métadonnées publiques, fichiers sur
   abonnement — un accès humain débloquerait JO 2024 et *Waqa'i* 2021-2022.
 - manshurat.org : téléchargements refusés aux scripts par moments (recapture au navigateur).
+- alamiria.com (2026-12-24) : joignable avec `curl -k` (certificat auto-signé) ; textes récents en accès libre
+  (Sec/TashTxt), archives sur compte, moteur de recherche (alamiria.laalaws.com) derrière Cloudflare.
+- cabinet.gov.eg, asa.gov.eg (2026-12-24) : échec TLS d'ici ; navigateur humain.
+- Fonds du logement social (2026-12-24) : portail cservices.shmff.gov.eg/shmff-reg lisible par chromium sans tête
+  (cahiers des charges en PDF) ; shmff.gov.eg renvoie une erreur 500.

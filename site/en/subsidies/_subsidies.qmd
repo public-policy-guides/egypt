@@ -173,7 +173,11 @@ following brackets. (c) Price of the bracket above 1000 kWh. From 2016/17, a con
 1000 kWh pays this price on all their consumption, from the first kWh. (d) From 2020/21, a
 consumer of more than 650 kWh pays this price on all their consumption, from the first kWh.
 (e) The 2021/22 schedule remains in force in 2022/23, then until 31 December 2023
-[@decelec207-2023]. Since 2019/20, a monthly customer service charge (مقابل خدمة العملاء) has
+[@decelec207-2023]. Two ministerial decisions bridge the gap: No. 160 of 2022 (signed 2 August
+2022, *Waqā'i'* No. 168) postpones for six months, to 31 December 2022, the application of the
+schedule of Decision No. 100 of 2020 that was due on 1 July 2022 [@decelec160-2022]; No. 8 of 2023
+extends the postponement for six more months, to 30 June 2023 [@decelec8-2023]. Both texts are read
+as reproduced by the press from the Gazette supplement; the facsimiles have not been seen. Since 2019/20, a monthly customer service charge (مقابل خدمة العملاء) has
 been added, which rises with the bracket [@decelec111-2019].
 (f) The regulator's page applies the new price to consumers of more than 1000 kWh a month; the
 ministry statement of 4 April 2026 announces prices unchanged up to 2000 kWh [@moere-2026-04].
@@ -194,15 +198,19 @@ to 30 June 2024 and extended through July 2024; No. 146 of 18 August 2024, appli
 consumption. The texts themselves have not been found; the prices are those of the regulator's pages.
 
 <!-- TODO (juriste) : électricité — textes de 342/2023 et 146/2024 (numéros connus par le rapport
-annuel de l'EEHC 2023/24, p. 93, et 2024/25, p. 100 ; textes non lus) ; décisions d'avril et d'août 2026
+annuel de l'EEHC 2023/24, p. 93, et 2024/25, p. 100 ; textes non lus ; recherches web du
+24/12/2026 sans résultat ; la page EgyptERA des tarifs ne les publie pas) ; décisions d'avril et d'août 2026
 (numéros non retrouvés ; pages EgyptERA et communiqués seulement ; absentes des Waqa'i 2024 du
 dépôt SIS ; EgyptERA n'a toujours pas de page de tarif pour août 2026 au 16/12/2026, seulement
 le communiqué TN2026.pdf, hausses par tranche, publié ici) ; avril 2026 : seuil de la tranche à
 258 = 1000 kWh (page EgyptERA, communiqué EgyptERA d'août) contre 2000 kWh (communiqué du
 ministère) ; la piste 217/2024
 (Waqa'i n° 194) est réfutée : nomination à la Société holding, pas une grille (registre
-sources-mena) ; décisions 160/2022 et 8/2023 (visées par 207/2023,
-non ouvertes) ; dates d'effet 2017/18-2019/20
+sources-mena) ; 160/2022 (Waqa'i n° 168, 4/8/2022) et 8/2023 (publiée vers le 24/1/2023, n° de
+Waqa'i non donné) lues par reproduction de presse (alsolta.net, elmuashir.com) : fac-similés à
+chercher (la date de signature de 8/2023 et le n° de Waqa'i manquent ; la presse écrit « loi 87 de
+2018 » pour 87/2015, coquille) ;
+dates d'effet 2017/18-2019/20
 (1er juillet présumé, articles non relus) ; loi 87/2015, art. 4 sur la tarification lu par OCR
 seulement. -->
 
@@ -219,6 +227,10 @@ prix identiques aux communiqués) ; 505/2019 n'est pas une décision de prix (me
 selon les visas de 1558/2019). Pistes : 1483/2021 et 1680/2021 (manshurat node/73114, 74431,
 prix = communiqués de juillet et octobre 2021) : pages capturées, articles de presse sans
 fac-similé. -->
+
+<!-- 2026-12-24 : nouvelle recherche web (alamiria, manshurat, site du ministère du Pétrole, dont la page
+des textes de tarification ne liste ni 2807/2016 ni 1552/2019 ni les décisions de 2021-2023) : aucun fac-similé
+trouvé pour 1483/2021, 1680/2021, 2807/2016, 1552/2019. -->
 
 <!-- TODO (juriste) : fac-similés de 2807/2016 (n° 44 مكرر du 4/11/2016) et de 1552/2019
 (prix du 5/7/2019, n° 27 تابع du 4/7/2019) : lus seulement en transcription laweg.net, prix au
@@ -938,6 +950,10 @@ to those issued by the Fund, and, from 2025, in the booklets of conditions of th
 the Fund's board, No. 4/35/2026 of 17 February 2026, approved by the Council of Ministers on 11
 March 2026, "amends the monthly income limits and the values of cash support"
 [@egypte-iskan-ijtimai-decision-4-35-2026]; its text and values are not given here.
+The booklets of conditions the Fund publishes in December 2026 for the eighth call set the ceiling
+at 15,000 EGP (single) and 19,000 EGP (family) for low income, and at 25,000 and 30,000 EGP for middle
+income, without citing the decision they apply
+[@shmff-kurrasa-skan-8-tarh3-2026; @shmff-kurrasa-skan-8-tarh2-portfouad-2026, p. 5].
 
 : Income ceilings for social housing, 2021-2026 (EGP of net monthly income) {#tbl-housing-ceilings}
 
@@ -946,16 +962,24 @@ March 2026, "amends the monthly income limits and the values of cash support"
 | 13/7/2021 | 4,500 | 6,000 | 10,000 | 14,000 | (b) [@egypte-bce-circulaire-2021-07-13-initiative-immobiliere] |
 | July 2025 | 3,500-12,000 | 3,500-15,000 | 12,000-20,000 | 12,000-25,000 | (a) [@marsadomran-skan-7-kurrasat-2025] |
 | 17/2/2026 | – | – | – | – | (c) [@egypte-iskan-ijtimai-decision-4-35-2026] |
+| Dec. 2026 | 7,000-15,000 | 7,000-19,000 | 15,000-25,000 | 15,000-30,000 | (d) [@shmff-kurrasa-skan-8-tarh3-2026; @shmff-kurrasa-skan-8-tarh2-portfouad-2026] |
 
 – : not given by the source cited. (a) Booklet of conditions of the seventh call of "Housing for
 All Egyptians" (25 July 2025), as reproduced by a third-party website; no decision of the Fund's
 board setting these ranges has been identified. (b) Central Bank circular, read on the document of
 the issuer (@tbl-housing-cbe-2021). (c) Decision of the Fund's board amending the income limits and
 the cash support, known from a press report of its approval by the Council of Ministers.
+(d) Booklets of conditions published by the Fund on its portal in December 2026 for two offerings
+of the eighth call of "Housing for All Egyptians" (low income, mortgage at 8 % a year; middle income
+in Port Fouad, mortgage at 12 % a year). The upper bound is the ceiling of net monthly income from
+all sources (annual equivalents 180,000 and 228,000 EGP for low income, 300,000 and 360,000 EGP for
+middle income); the lower bound is the minimum net monthly income of the applicant for the
+mortgage. "Single" covers unmarried, divorced and widowed persons without dependants. The booklets
+do not cite the board decision behind these ceilings, nor the amount of cash support.
 <!-- TODO (juriste) : plafonds de 2024 (10 000 individu / 13 000 famille, presse sans clé :
-almasryalyoum 3261255, aleqaria 230302) et de 2026 après la décision 4/35/2026 (15 000 / 19 000,
-presse sans clé : cairomubasher 256128, elaosboa 3058092) ; à publier marqués (a) une fois la clé versée
-(bibliographe), ou d'après la décision elle-même. Les « 16 000 » de la presse (matnnews, dostor
+almasryalyoum 3261255, aleqaria 230302) et de 2026 : 15 000 / 19 000 publiés le 24/12/2026 d'après les
+cahiers des charges du Fonds (ligne « Dec. 2026 ») ; texte de la décision 4/35/2026 et montants du دعم
+نقدي toujours non lus (absents des cahiers). Les « 16 000 » de la presse (matnnews, dostor
 5723348) sont le plafond familial de l'appel « Housing for All Egyptians 9 », à la LOCATION (aide au
 loyer ≤ 1 000 EGP/mois) : autre régime, ne pas le confondre avec la vente. Plafonds en EGP constants à construire. -->
 
