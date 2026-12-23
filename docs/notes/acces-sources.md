@@ -129,3 +129,20 @@ Pour les sites qui filtrent l'IP (cabinet.gov.eg) : `sources-mena/scripts/firefo
   l'agent), puis fermer.
 - Ne vaut pas pour laalaws : le défi Turnstile n'est pas un filtrage d'IP, et un Firefox piloté se signale comme
   automatisé (`navigator.webdriver`).
+
+**Mise en service (2026-12-24)** : compte Mozilla de l'humain connecté au profil dédié et VPN activé une fois à la main
+(le démarrage automatique ne démarre rien tant que le VPN n'a jamais été activé). Test : sortie « United States »,
+cabinet.gov.eg/News/Details/5961 enregistré sans l'humain.
+
+**Portée** : sur 26 sites publics égyptiens essayés depuis l'IP tunisienne, ceux qui publient des **textes** (eta.gov.eg,
+mof.gov.eg, egyptera.org, petroleum.gov.eg, parliament.gov.eg, cc.gov.eg, nosi, moss, customs, cbe, capmas, gafi, fra,
+moj, uhia…) répondent sans VPN. Refusent l'IP : cabinet.gov.eg (communiqués : s'ouvre par le VPN), idsc.gov.eg (s'ouvre
+par le VPN). shmff.gov.eg est instable (500 ; s'ouvre parfois par le VPN, rubrique « laws and regulation » rendue en
+JavaScript, vide). moee.gov.eg, egypt.gov.eg et mohp.gov.eg échouent aussi par le VPN (sites hors service, ou étranger
+refusé en bloc). Pour les **textes de loi**, l'obstacle n'est donc pas l'IP : c'est la recherche (laalaws : Turnstile ;
+archives d'Al-Amiria : abonnement). Le VPN ne sert qu'aux communiqués et à quelques portails.
+
+**Essai à faire (laalaws)** : l'humain franchit Turnstile une fois dans le profil dédié (avec affichage), puis ferme la
+fenêtre ; l'agent relance le même profil sans affichage. Le cookie `cf_clearance` reste dans le profil, lié à l'agent
+utilisateur (identique : Firefox sans affichage ne change pas d'agent utilisateur) et à l'IP (même sortie VPN). Risque :
+Marionette signale l'automatisation (`navigator.webdriver`) et peut provoquer un nouveau défi.
