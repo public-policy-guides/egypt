@@ -392,11 +392,15 @@ service that fall after the age at which he became subject to the law, precede h
 contribution and are not covered by social insurance; the cost is set by table No. 3 and is paid
 either in one payment within a year of the request and before the end of service, or by instalments
 under table No. 4, the person being insured only once the first instalment is paid (art. 20)
-[@loi148-2019, *Gazette* p. 22].
+[@loi148-2019, *Gazette* p. 22]. Under the notes to table No. 4, the monthly instalment is the total
+of the instalments due divided by the number of whole months between the start of payment and the
+date the insured person reaches *the age of sixty*; a fraction of a year counts as a whole year, and
+the instalment is rounded to the nearest pound [@loi148-2019, *Gazette* p. 151]. The notes make no
+separate rule for insured persons whose statutory age is above sixty.
 
 <!-- TODO (juriste) : valeurs des tableaux 3 et 4 (art. 20) NON publiables : le tableau 3 donne un « pourcentage » sans dire
-de quoi (notes : montant estimé sur l'âge à la demande et la moyenne mensuelle des salaires cotisés ; pas de « par année »).
-Note 2 du tableau 4 : division par les mois entiers jusqu'à « سن الستين » sans condition, y compris pour les âges légaux 61-65. -->
+de quoi (notes : montant estimé sur l'âge à la demande et la moyenne mensuelle des salaires cotisés ; pas de « par année ») ;
+piste : règlement 2437/2021. Note 2 du tableau 4 (« سن الستين ») relue sur image le 2026-12-24 et publiée comme lecture du texte. -->
 
 An insured person who leaves insurance without a right to a pension receives a single
 [*lump-sum compensation*](#g-indemnite-forfaitaire) (تعويض الدفعة الواحدة) of 15 % of the annual settlement wage (the
