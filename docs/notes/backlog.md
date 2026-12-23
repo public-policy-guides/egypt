@@ -559,7 +559,8 @@ Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom
 1937386, 3261255 et d'elwatannews 6846541 ; laalaws (désormais alamiria-ai.laalaws.com) et eastlaws : Turnstile ;
 cabinet.gov.eg : connexion coupée même avec curl_cffi, filtrage d'IP probable — la tâche Humain risque d'échouer
 aussi depuis la même connexion).
-- [ ] Rang 1-2 de acces-sources.md : curl_cffi et chaîne de repli (direct → curl_cffi → Wayback → archive.today)
+- [x] FAIT 2026-12-24 (sources-mena 5f3957f : recuperer.py + CAPTURER_REPLI ; socle PR #44 : ppg-recover ; presse capturée)
+      Rang 1-2 de acces-sources.md : curl_cffi et chaîne de repli (direct → curl_cffi → Wayback → archive.today)
       dans la capture (sources-mena, ou socle si générique), puis capturer les 5 articles de presse ci-dessous.
 
 - [x] Portails du logement social (cservices.shmff.gov.eg/shmff-reg, assign.newcities.gov.eg) : rendus sans tête ;
