@@ -1,0 +1,8 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot transferts-3 du 2026-12-24. Texte primaire (JO).
+- nom: "Waqa'i misriyya n° 138 تابع (ب), 28/6/2026 : décision 522/2026 du ministre de la Solidarité sociale, règlement d'exécution de la loi 12/2025 (sécurité sociale, Takāful et Karāma)"
+  url: ""
+  pilier: "protection_sociale"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/waqai-138-tabi-b-2026-06-28-decision-522-2026-reglement-loi-12-2025-ar.pdf"
+  notes: "Fac-similé des Waqa'i (44 p., copie électronique « لا يعتد بها عند التداول »). sha256 3ece850fa94da77dfe8f89509014bf96c2f690cc705c252809bc2939d5b61e0c. URL d'origine non consignée (fichier déjà présent dans le corpus, à renseigner). Décision datée du 21/6/2026, 3 articles + règlement de 54 articles ; abroge la décision 451/2010. Aucun montant en EGP ; formule d'éligibilité (art. 3) renvoyée à décision du ministre ; art. 11-12 : comité de révision des montants, décision finale du Premier ministre."

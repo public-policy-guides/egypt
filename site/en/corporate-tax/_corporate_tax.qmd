@@ -38,9 +38,8 @@ articles: Decree-law No. 101 of 2012 [@dl101-2012], Law No. 11 of 2013 [@loi11-2
 Decree-law No. 44 of 2014 [@dl44-2014], Decree-law No. 53 of 2014 [@dl53-2014], Decree-law
 No. 96 of 2015 [@dl96-2015], Law No. 30 of 2023 [@loi30-2023] and Law No. 151 of 2026
 [@loi151-2026]. Law No. 10 of 2019 [@loi10-2019] is read in the copy of the *Gazette* pages
-published by the Egyptian Tax Authority. Law No. 128 of 2008 [@loi128-2008] is known only from
-the notes of the Tax Authority's compilation of the Income Tax Law [@eta-recueil-2018], a
-commented reproduction and not the *Gazette*; the rate it sets is given as such. Amounts in
+published by the Egyptian Tax Authority. Law No. 128 of 2008 [@loi128-2008-jo] and Law No. 157 of
+1981 [@loi157-1981-jo] are read on scanned copies of the *Gazette* pages. Amounts in
 current Egyptian pounds (EGP). Revenue: tables of taxes of the
 [financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2010/11,
 2011/12, 2014/15, 2015/16, 2017/18 and 2018/19 to 2026/27 [@bayan2010; @bayan2011; @bayan2014;
@@ -57,9 +56,12 @@ object"; article 48 lists who is a legal person for this purpose: companies of c
 persons, de facto companies, cooperatives, public bodies for their taxable activity, banks,
 foreign companies and establishments, and the units of local government
 [@loi91-2005, *Gazette* p. 30]. The 2005 law replaced Law No. 157 of 1981, which article 2 of
-its promulgating law repealed [@loi91-2005, *Gazette* p. 2-5].
+its promulgating law repealed [@loi91-2005, *Gazette* p. 2-5]. In its original text, article 112
+of the 1981 law set the tax on the profits of companies of capital at 32 % of their annual net
+profits, and at 40.55 % for the profits of companies prospecting for and producing petroleum,
+other than the public bodies and public legal persons of its article 111, point 4 [@loi157-1981-jo, art. 112, *Gazette* p. 64].
 
-<!-- TODO (documentaliste) : taux de l'impôt sur les bénéfices des sociétés sous la loi 157/1981, et régime antérieur (impôt sur les bénéfices industriels et commerciaux, loi 14/1939) : texte à lire au JO avant toute mention de taux. -->
+<!-- TODO (documentaliste) : loi 157/1981 : seul le texte d'origine de l'art. 112 est lu (JO n° 37 تابع du 10/9/1981, p. 64, image, 24/12/2026 : 32 % ; 40,55 % pour la recherche et la production de pétrole). Restent : date d'entrée en vigueur (non lue ; manshurat indique 1/1/1981, à vérifier à la fin du texte, même fac-similé), modifications de l'art. 112 (lois 187/1993 et suivantes, non lues ; nœuds manshurat 29002, 28649, 27509 pour 90/1996, 162/1997, 90/2000), et régime antérieur (impôt sur les bénéfices industriels et commerciaux, loi 14/1939) : texte à lire au JO avant toute mention de taux. -->
 
 ::: {.callout-note title="How dates are read in this chapter"}
 A legal person is taxed on the profits of its tax period, normally its financial year. A text
@@ -435,30 +437,33 @@ the exemptions set by other laws. The payer or the beneficiary withholds the tax
 the Tax Authority within the first fifteen days of the following month [@loi91-2005, art. 58,
 *Gazette* p. 35].
 
-### 2008: Treasury bills at 20 % {#sec-ct-bills-2008}
+### 2008: Treasury bills and bonds at 20 % {#sec-ct-bills-2008}
 
 From [1 July 2008](#r-ct-2008), Law No. 128 of 2008, the budget law of the fiscal year 2008/09,
-adds a second paragraph to article 58: the yields of Treasury bills are taxed at 20 %, without
-deduction of any costs; the payer withholds the tax and pays it the following day. This
-paragraph is known from the notes of the Tax Authority's compilation of the law, not from the
-*Gazette* [@loi128-2008; @eta-recueil-2018, PDF p. 130-131].
+adds a second paragraph to article 58: the yields of Treasury bills and bonds are taxed at 20 %,
+without deduction of any costs. The payer withholds the tax and pays it to the competent tax
+office within the first fifteen days of the month after the month of the deduction. The tax paid
+must be deducted from the tax due on the profits of those who receive these yields
+[@loi128-2008-jo, art. 9, *Gazette* p. 8]. The law applies from 1 July 2008 [@loi128-2008-jo,
+art. 12, *Gazette* p. 8].
 
-<!-- TODO (juriste) : JO de la loi 128/2008 (n° 25 تابع du 19/6/2008) : image du JO non trouvée par recherche web (non cherchée dans les recueils ETA) ; lire l'art. 2 sur l'image avant de retirer la mention du recueil. -->
+### 2012-2013: a capped credit against the tax on profits {#sec-ct-bills-2012}
 
-### 2012-2013: Treasury bonds at 20 % and a credit against the tax on profits {#sec-ct-bills-2012}
-
-**Between 2008 and 2012**, the bonds of the Ministry of Finance held by banks remain at 32 %, and
-Treasury bills at 20 %. Decree-law No. 101 of 2012 rewrites article 58. It keeps the rate of 32 %
-on bonds issued in favour of banks and the rate of 20 % on Treasury bills, and adds Treasury bonds
-at 20 %, withheld by the payer and paid on the first working day after payment. It also sets a
-credit: the tax withheld on the yields of Treasury bills and bonds that are
+**Between 2008 and 2012**, the bonds of the Ministry of Finance issued in favour of banks remain
+at 32 %, and Treasury bills and bonds at 20 %. Decree-law No. 101 of 2012 rewrites article 58. It
+keeps the rate of 32 % on bonds issued in favour of banks and the rate of 20 % on Treasury bills,
+and sets Treasury bonds at 20 % in a paragraph of their own, withheld by the payer and paid on the
+first working day after payment. It also rewrites the credit: the tax withheld on the yields of Treasury bills and bonds that are
 included in the tax base and shown in the financial statements of the entity "is deducted from
 the tax due by the entity", up to the total tax due on its taxable profits
-[@dl101-2012, art. 58, *Gazette* p. 8-9]. Law No. 11 of 2013 postponed the entry into force of
-the decree-law [@loi11-2013, art. 1]; the compilation of the Tax Authority dates the new article
-58 to [19 May 2013](#r-ct-2012) [@eta-recueil-2018].
-
-<!-- TODO (documentaliste) : date d'effet du nouvel art. 58 (19/5/2013) à confirmer sur le JO de la loi 11/2013 (n° 20 مكرر du 18/5/2013, p. 2). -->
+[@dl101-2012, art. 58, *Gazette* p. 8-9]. Law No. 11 of 2013, published on 18 May 2013, moved the
+entry into force of the decree-law to the day after its own publication, [19 May 2013](#r-ct-2012),
+with exceptions listed in the same article: for wages, for the system of addition of articles 59 bis
+to 59 bis (3) and for the tax withheld under the last paragraph of article 56, from the first day
+of the following month; for the profits of legal
+persons, from the tax period 2013 or the tax period that begins after that date. Article 58 is not
+among these exceptions [@loi11-2013, art. 1, *Gazette* p. 2]; the compilation of the Tax Authority
+also dates the new article 58 to 19 May 2013 [@eta-recueil-2018].
 
 ### 2019: a separate tax base {#sec-ct-bills-2019}
 
@@ -494,23 +499,22 @@ all taxes and fees the yields and capital gains on bonds issued by the Governmen
 international markets with the guarantee of the Treasury [@loi3-2021, art. 1].
 
 
-| Yields | 2005<br>(Law 91/2005) | July 2008<br>(Law 128/2008) (a) | May 2013<br>(Decree-law 101/2012) | February 2019<br>(Law 10/2019) | June 2023<br>(Law 30/2023) |
+| Yields | 2005<br>(Law 91/2005) | July 2008<br>(Law 128/2008) | May 2013<br>(Decree-law 101/2012) | February 2019<br>(Law 10/2019) | June 2023<br>(Law 30/2023) |
 |:-------|----:|----:|----:|----:|----:|
 | Bonds issued by the Ministry of Finance in favour of the Central Bank or other banks | 32 % | 32 % | 32 % | 32 % | 32 % |
 | Treasury bills | – | 20 % | 20 % | 20 % | 20 % |
-| Treasury bonds | – | – | 20 % | 20 % | 20 % |
+| Treasury bonds | – | 20 % | 20 % | 20 % | 20 % |
 | Interest paid to creditors of the Treasury Single Account | – | – | – | – | 20 % |
-| Relation to the tax on profits | – | – | credit (b) | separate base (c) | separate base (c) |
+| Relation to the tax on profits | – | credit (a) | credit (b) | separate base (c) | separate base (c) |
 
 : Rate of the tax withheld on the yields of Treasury bills and bonds (art. 58), 2005-2023 {#tbl-ct-bills .tableau-prose}
 
-Source: Law No. 91 of 2005, art. 58 (*Gazette* p. 35) [@loi91-2005]; Law No. 128 of 2008
-[@loi128-2008], read in the compilation of the Tax Authority [@eta-recueil-2018, PDF
-p. 130-131]; Decree-law No. 101 of 2012, art. 58 (*Gazette* p. 8-9) [@dl101-2012]; Law No. 10
+Source: Law No. 91 of 2005, art. 58 (*Gazette* p. 35) [@loi91-2005]; Law No. 128 of 2008, art. 9
+(*Gazette* No. 25 تابع (أ) of 19 June 2008, p. 8) [@loi128-2008-jo]; Decree-law No. 101 of 2012, art. 58 (*Gazette* p. 8-9) [@dl101-2012]; Law No. 10
 of 2019, art. 1 (*Gazette* No. 7 مكرر (أ) of 20 February 2019, p. 4) [@loi10-2019]; Law No. 30 of
 2023, art. 1 (*Gazette* No. 24 تابع of 15 June 2023, p. 15) [@loi30-2023]. All rates apply to the
-gross yield, with no deduction of costs. "–": not covered by article 58. (a) Reproduction, not
-the *Gazette*. (b) The tax withheld is deducted from the tax due on taxable profits, up to that
+gross yield, with no deduction of costs. "–": not covered by article 58. (a) The tax paid is deducted
+from the tax due on the profits of those who receive the yields; the text sets no limit. (b) The tax withheld is deducted from the tax due on taxable profits, up to that
 tax. (c) For bills and bonds subscribed from 21 February 2019; their costs are not deductible from
 other revenues.
 
@@ -519,8 +523,8 @@ other revenues.
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
 | Financial year 2005 | break | Law No. 91 of 2005, art. 58 [@loi91-2005] | 32 % on the yields of bonds issued to the Central Bank or other banks, no deduction of costs |
-| 1 July 2008 []{#r-ct-2008} | step | Law No. 128 of 2008, art. 2 [@loi128-2008] (reproduction) | Adds para. 2: Treasury bills at 20 %, paid the following day |
-| 19 May 2013 []{#r-ct-2012} | step | Decree-law No. 101 of 2012, art. 58 [@dl101-2012]; Law No. 11 of 2013, art. 1 [@loi11-2013] | Adds Treasury bonds at 20 %; tax withheld credited against the tax on profits |
+| 1 July 2008 []{#r-ct-2008} | step | Law No. 128 of 2008, art. 9 and 12 [@loi128-2008-jo] | Adds para. 2: Treasury bills and bonds at 20 %, paid within the first fifteen days of the following month; tax paid deducted from the tax on the recipients' profits |
+| 19 May 2013 []{#r-ct-2012} | step | Decree-law No. 101 of 2012, art. 58 [@dl101-2012]; Law No. 11 of 2013, art. 1 [@loi11-2013] | Treasury bonds at 20 % in a paragraph of their own; credit capped at the tax due on taxable profits |
 | 21 February 2019 []{#r-ct-2019} | break | Law No. 10 of 2019, art. 1, 3 and 4 [@loi10-2019] | Credit → separate base; costs of the yields not deductible from other revenues; for securities subscribed from that date |
 | 16 June 2023 []{#r-ct-2023} | adjustment | Law No. 30 of 2023, art. 1 and 9 [@loi30-2023] | Para. 2 rewritten: adds the interest paid to creditors of the Treasury Single Account at 20 %; para. 2 of art. 1 of Law No. 182 of 2020 repealed |
 

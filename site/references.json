@@ -3820,6 +3820,42 @@
   "URL": "https://egylawsite.wordpress.com/2016/02/29/%d9%82%d8%b1%d8%a7%d8%b1-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a8%d8%aa%d8%ad%d8%af%d9%8a%d8%af-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%80/"
  },
  {
+  "id": "loi128-2008-jo",
+  "type": "legislation",
+  "title": "Law No. 128 of 2008 on the general State budget for fiscal year 2008/09",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     6,
+     18
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 25 تابع (أ) of 19 June 2008, p. 3-8 (art. 9: second paragraph of art. 58 of the Income Tax Law; art. 12: in force from 1 July 2008). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/11767"
+ },
+ {
+  "id": "loi157-1981-jo",
+  "type": "legislation",
+  "title": "Law No. 157 of 1981 promulgating the Income Taxes Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1981,
+     9,
+     10
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 37 تابع of 10 September 1981 (art. 111-112, p. 64: tax on the profits of companies of capital). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/31507"
+ },
+ {
   "id": "loi182-2020",
   "type": "legislation",
   "title": "Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds, and of the capital gains on dealings in them, from income tax",
@@ -4477,23 +4513,6 @@
   },
   "note": "الجريدة الرسمية No. 7 مكرر (أ) of 20 February 2019, p. 4-5; in force on 21 February 2019. Art. 1: last paragraph of art. 58 (yields on Treasury bills and bonds form a tax base separate from other revenues; their costs are not deductible against other revenues). Copy published by the Egyptian Tax Authority.",
   "URL": "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.10-2019.pdf"
- },
- {
-  "id": "loi128-2008",
-  "type": "legislation",
-  "title": "Law No. 128 of 2008 on the general State budget for fiscal year 2008/09 (art. 58, paragraph 2, of the Income Tax Law: Treasury bills at 20%)",
-  "jurisdiction": "Egypt",
-  "issued": {
-   "date-parts": [
-    [
-     2008,
-     6,
-     19
-    ]
-   ]
-  },
-  "note": "الجريدة الرسمية No. 25 تابع of 19 June 2008; in force on 1 July 2008. Known only from the notes of the Egyptian Tax Authority's 2018 compilation of the Income Tax Law (p. 131); Gazette not consulted — TODO verify.",
-  "URL": "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.91-2005.pdf"
  },
  {
   "id": "youm7-2024-02-11-ir-bill",
@@ -6196,6 +6215,22 @@
   "language": "ar",
   "note": "Press; Minister of Finance's package: irregular-workers grant raised to 1,500 EGP a month (2 billion EGP to June 2026); wage and pension increases 170 billion EGP.",
   "URL": "https://www.dostor.org/4981568"
+ },
+ {
+  "id": "dec522-2026",
+  "type": "legislation",
+  "title": "Decision No. 522 of 2026 of the Minister of Social Solidarity issuing the implementing regulations of the Social Security Law (Law No. 12 of 2025)",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     21
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية No. 138 تابع (ب) of 28 June 2026, p. 2-44 (electronic copy, marked as not authoritative for circulation); in force the day after publication; repeals decision No. 451 of 2010."
  },
  {
   "id": "dec1625-2002",
