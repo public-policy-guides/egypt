@@ -1,0 +1,44 @@
+[
+ {
+  "id": "cabinet-paquet-social-2017-05",
+  "type": "webpage",
+  "title": "اجتماع مجلس الوزراء (75) برئاسة المهندس شريف إسماعيل",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     5,
+     29
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/5961",
+  "note": "Cabinet press release of 29 May 2017, meeting No. 75 (decisions announced, not a published act)."
+ },
+ {
+  "id": "cabinet-uhi-bilan-2022-10",
+  "type": "webpage",
+  "title": "الهيئة العامة للرعاية الصحية: التأمين الصحي الشامل.. 3 سنوات من الإنجاز",
+  "author": [
+   {
+    "literal": "رئاسة مجلس الوزراء"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     31
+    ]
+   ]
+  },
+  "URL": "https://www.cabinet.gov.eg/News/Details/36370",
+  "note": "Cabinet press release of 31 October 2022."
+ }
+]

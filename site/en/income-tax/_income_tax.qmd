@@ -638,7 +638,8 @@ zero-rate band from 6,500 to 7,200 EGP. Its novelty is a *tax reduction* whose r
 depends on the highest bracket the income reaches: 80 % of the tax when it stops in the 10 %
 bracket, 40 % in the 15 % bracket, 5 % in the 20 % bracket, and none in the top bracket.
 Law No. 97 of 2018 raises the zero-rate band to 8,000 EGP and the reductions to 85 %, 45 % and
-7.5 % from [1 July 2018](#r-ir-2018).
+7.5 % from [1 July 2018](#r-ir-2018). The Cabinet approved the 2017 bill on 29 May 2017 and put its
+cost to the Treasury at about 7 billion EGP [@cabinet-paquet-social-2017-05].
 
 | Bracket of net income (EGP) | Rate | Reduction, 2017 | Reduction, 2018 |
 |:-----------------------------|----:|----:|----:|
