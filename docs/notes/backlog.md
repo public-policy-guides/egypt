@@ -541,6 +541,16 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       cabinet.gov.eg = tâche Humain) ; cairo24 2385815/2390135 à lire ; maspero 935304 (404) ; fac-similé officiel du JO
       n° 14 تابع ; décret du PM de l'art. 14 ; sens de « أيهما أصغر » ; décisions 584/648.
 
+## Passe du 2026-12-24, vague 13 (2 juristes ; notes doc-ct-9, doc-transferts-7-2026-12-24.md)
+
+- [x] Vague 13 contrôlée et livrée (2026-12-24 ; sources-mena 2a718b5). IS : 174/1951 art. 1 relu à l'image à 300 dpi
+      (« ١٦ ٪ », signe % abîmé ; JO n° 96 du 20/10/1951, p. 2) ; 155/1950 relue (surtaxe 10 % pour les conseils municipaux
+      et ruraux, art. 1 ; exception d'Alexandrie, art. 3, ajoutée à la page). Transferts : 2e versement « commencé » le
+      18/3/2026 (cairo24), 3e attendu fin avril (Al-Watan), relus dans le HTML ; coût 4 + 8 Md EGP et « avril-mai »
+      RETIRÉS de la page (Al-Qaheratimes seul, site faible ; entrée gardée au registre, non citée) ; instrument indécidable.
+- [ ] Vague 13, reste — IS : 146/1950 (nœud manshurat 34506, sans PDF), 102/1958, 78/1973, 46/1978 ; taux à la veille de
+      157/1981 ; art. 15 de 14/1939. Transferts : communiqué du CM (fév.-mars 2026) ; dates des 1er et 4e versements.
+
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
 Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.

@@ -629,8 +629,13 @@ announced that the government had approved extending for two more months the inc
 support for households of the Takāful and Karāma programme, at 400 EGP a month per beneficiary
 household; the increase had first been decided for two months, over Ramadan and Eid al-Fitr, and
 the press reports about 15 million households in all, 10 million of them in the neediest groups
-and 5 million in Takāful and Karāma [@masrawy-2026-03-10-tk-extension]. The report names no legal
-instrument, and no decision has been found (announced by the press only). For the package of
+and 5 million in Takāful and Karāma [@masrawy-2026-03-10-tk-extension]. The press adds that the
+second payment of 400 EGP began on 18 March 2026 [@cairo24-2026-03-18-second-payment] and that the
+third was expected at the end of April [@elwatan-2026-04-22-third-payment] (announced by the press
+only). The reports speak
+of a decision of the Council of Ministers [@elwatan-2026-04-22-third-payment] but give no number
+or date, and no decision has been found.
+<!-- TODO: identifier l'instrument (décision du Conseil des ministres de février 2026 puis de mars 2026) : communiqué cabinet.gov.eg ou Waqā'i‘ non lus --> For the package of
 February 2024, the presidential spokesman's statement reproduced by the press gives 180 billion EGP
 from 1 March 2024, of which 5.5 billion EGP for the 15 % increase of Takāful and Karāma, and
 41 billion EGP for Takāful and Karāma in 2024/25 [@cnn-arabic-2024-02-07-package]; the 15 % pension

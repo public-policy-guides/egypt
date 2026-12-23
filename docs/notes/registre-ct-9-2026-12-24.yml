@@ -1,0 +1,16 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot ct-9 du 2026-12-24 (impôt sur les bénéfices commerciaux et industriels : taux 1942-1981).
+# Fichiers laissés dans /tmp/ct9/a-verser/ : à copier dans corpus/egypte/ sous le nom indiqué.
+- nom: "Égypte — loi 174/1951 (taux des art. 7, 15 et 37 de la loi 14/1939 porté à 16 % dès le 1/1/1951), JO n° 96 du 20/10/1951"
+  url: "https://manshurat.org/node/35733"
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-jo-96-1951-10-20-loi-174-1951-ir-ar.pdf"
+  notes: "sha256 392381f35bd7edda9c002d1b9b5cc6e95ed19ce149b9b803ab439e59e6c2ab8a. 2 p. ; PDF p. 1 = JO p. 2 (en-tête lu : الوقائع المصرية، العدد 96 في 20 أكتوبر 1951), PDF p. 2 = JO p. 3. Loi du 15/10/1951. Art. 1 : à compter du 1/1/1951, le taux fixé par les art. 7, 15 et 37 de 14/1939 est 16 % (chiffre 16 lu sur scan de basse définition, signe % abîmé) ; art. 2 remplace d'autres articles (15 al. 3, 34 al. 4, 54, 72, 81, 85, 99) ; art. 5 : en vigueur à la publication. Mentionne la loi 146/1950 (non lue)."
+- nom: "Égypte — loi 155/1950 (surtaxe de 10 % sur l'impôt des bénéfices commerciaux et industriels, au profit des conseils locaux), JO n° 89 du 11/9/1950"
+  url: "https://manshurat.org/node/34517"
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-jo-89-1950-09-11-loi-155-1950-surtaxe-ir-ar.pdf"
+  notes: "sha256 04f0e48af6fc89113c8395442ed3f48b2b92e577604be0a09be970aee0fa77a5. 1 p. ; PDF p. 1 = JO p. 6 (en-tête lu : العدد 89 في 11 سبتمبر 1950). Loi du 3/9/1950. Art. 1 : surtaxe annuelle de 10 % de l'impôt du livre II de 14/1939 (bénéfices industriels, commerciaux et non commerciaux) ; art. 4 : en vigueur à la publication. N'est pas un changement du taux de base."

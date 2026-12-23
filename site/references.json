@@ -3928,6 +3928,42 @@
   "URL": "https://manshurat.org/node/70368"
  },
  {
+  "id": "loi174-1951-jo",
+  "type": "legislation",
+  "title": "Law No. 174 of 1951 amending certain provisions of Law No. 14 of 1939 imposing a tax on the revenues of movable capital, on industrial and commercial profits and on earnings from work",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1951,
+     10,
+     15
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الوقائع المصرية No. 96 of 20 October 1951, p. 2-3 (art. 1: rate of articles 7, 15 and 37 of Law No. 14 of 1939 set at 16 % from 1 January 1951; art. 5: in force from publication). Scanned copy of the Gazette, Manshurat.",
+  "URL": "https://manshurat.org/node/35733"
+ },
+ {
+  "id": "loi155-1950-jo",
+  "type": "legislation",
+  "title": "Law No. 155 of 1950 imposing an additional tax on the tax on industrial and commercial profits for the benefit of the municipal and rural councils",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1950,
+     9,
+     3
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الوقائع المصرية No. 89 of 11 September 1950, p. 6 (art. 1: additional annual tax of 10 % of the tax of the second book of Law No. 14 of 1939). Scanned copy of the Gazette, Manshurat.",
+  "URL": "https://manshurat.org/node/34517"
+ },
+ {
   "id": "loi182-2020",
   "type": "legislation",
   "title": "Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds, and of the capital gains on dealings in them, from income tax",
@@ -6375,6 +6411,78 @@
   "language": "ar",
   "note": "Press (announced only); Minister of Finance at a Cabinet press conference: extension by two months of the 400 EGP monthly increase per Takāful and Karāma household; about 15 million households (10 million neediest, 5 million Takāful and Karāma); no legal instrument named.",
   "URL": "https://www.masrawy.com/news/news_economy/details/2026/3/10/2955381/"
+ },
+ {
+  "id": "cairo24-2026-03-10-tk-extension",
+  "type": "article-newspaper",
+  "title": "400 جنيه شهريا.. مد قرار صرف المساندة النقدية الإضافية لأسر تكافل وكرامة لمدة شهرين",
+  "container-title": "Cairo24",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     10
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press (announced only): the Minister of Finance announces, at a press conference with the Prime Minister, the extension of 'the decision' on the extra cash support for two months, 400 EGP a month per household; no instrument number or date named.",
+  "URL": "https://www.cairo24.com/2385815"
+ },
+ {
+  "id": "cairo24-2026-03-18-second-payment",
+  "type": "article-newspaper",
+  "title": "بقيمة 400 جنيه.. بدء صرف الدفعة الثانية من المساعدة الإضافية لأسر تكافل وكرامة",
+  "container-title": "Cairo24",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     18
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press (announced only), a source at the Ministry of Social Solidarity: second payment of the extra 400 EGP began to be paid on Wednesday 18 March 2026; 4.7 million households, 54 billion EGP a year for the programme; increase stated for four months from Ramadan.",
+  "URL": "https://www.cairo24.com/2390135"
+ },
+ {
+  "id": "youm7-2026-02-19-ramadan-payment",
+  "type": "article-newspaper",
+  "title": "وزارة التضامن: بدء صرف 400 جنيه منحة رمضان لمستفيدى تكافل وكرامة",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     19
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press (announced only), Ministry of Social Solidarity statement: start of the 400 EGP Ramadan support for Takāful and Karāma, under the President's directives; no instrument named.",
+  "URL": "https://www.youm7.com/story/2026/2/19/7310491"
+ },
+ {
+  "id": "elwatan-2026-04-22-third-payment",
+  "type": "article-newspaper",
+  "title": "400 جنيه دعم إضافي للأسر المستفيدة من تكافل وكرامة قريبا.. اعرف موعد الصرف",
+  "container-title": "Al-Watan",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     4,
+     22
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press (announced only), a Ministry source: third payment of 400 EGP expected at the end of April 2026; says it was 'approved by the Council of Ministers' within the social protection package; no decision number or date.",
+  "URL": "https://www.elwatannews.com/news/details/8270649"
  },
  {
   "id": "dec1625-2002",
