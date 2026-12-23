@@ -15,7 +15,7 @@
   "container-title": "الجريدة الرسمية",
   "issue": "7 مكرر (ج)",
   "URL": "https://manshurat.org/node/25895",
-  "note": "Read on the facsimile of the Official Gazette No. 7 bis (c) of 19 February 2018, pp. 2-30."
+  "note": "Read on the facsimile of the Official Gazette No. 7 مكرر (ج), 19 February 2018, pp. 2-30."
  },
  {
   "id": "egypte-decision-pm-2733-2018-reglement-handicapes",
@@ -24,11 +24,16 @@
   "issued": {
    "date-parts": [
     [
-     2018
+     2018,
+     12,
+     23
     ]
    ]
   },
-  "URL": "https://manshurat.org/node/48195"
+  "URL": "https://manshurat.org/node/48195",
+  "container-title": "الجريدة الرسمية",
+  "issue": "51 مكرر",
+  "note": "Read on the facsimile of the Official Gazette No. 51 مكرر, 23 December 2018 (decision pp. 2-4, regulation from p. 5)."
  },
  {
   "id": "egypte-loi-93-2018-logement-social",
@@ -67,6 +72,6 @@
    ]
   },
   "URL": "https://www.cabinet.gov.eg/News/Details/78727",
-  "note": "copie Wayback 2025 ; jour exact non relevé"
+  "note": "Cabinet press release of Thursday 27 February 2025, read on a web-archive capture of 5 April 2025."
  }
 ]

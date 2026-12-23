@@ -1,0 +1,15 @@
+# Candidat de mise à jour du registre (schéma de registre.yml) : à fusionner par la session principale.
+# Aucune nouvelle source : le fac-similé est déjà au corpus (manshurat-loi-ss-148-2019-ar.pdf, entrée « Assurance sociale — loi 148/2019 »).
+- nom: Assurance sociale — loi 148/2019 (complément de notes : articles relus sur le fac-similé le 2026-12-23)
+  pilier: securite_sociale
+  url: https://manshurat.org/node/61247
+  statut: "verifie"
+  verifie_le: 2026-12-23
+  fichier: corpus/egypte/manshurat-loi-ss-148-2019-ar.pdf
+  notes: >
+    Relu sur l'image (JO n° 33 مكرر (أ) du 19/8/2019 ; page JO = page PDF + 1) : art. 19-20 (p. 22), art. 21 fin (p. 25),
+    art. 22 (p. 25), art. 31 et tableau 6 (p. 32-33, 153), art. 49-54 (p. 41-42), art. 73-77 (p. 50-52), art. 85-92 (p. 54-57),
+    art. 156-157 et 163 (p. 88-90). Écarts avec la traduction Andersen : art. 51 (+1 % par an jusqu'à 60 ans, et non l'âge légal) ;
+    art. 163 (pas de plancher de 900 EGP ni de « une seule fois » dans le texte) ; art. 76 (maladie chronique : salaire de cotisation) ;
+    art. 87 (6 derniers mois continus avant chaque chômage) ; art. 21 fin (décision du Premier ministre, et non du Conseil des ministres).
+    Non relus : art. 2 (points visés par l'art. 85), 26 (liste des cas), 44-45, 55-60, 94-97, 99, 104-107, règlement 2437/2021.

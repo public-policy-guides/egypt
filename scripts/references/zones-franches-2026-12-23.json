@@ -1,0 +1,36 @@
+[
+ {
+  "id": "loi72-2017",
+  "type": "legislation",
+  "title": "Law No. 72 of 2017 promulgating the Investment Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     5,
+     31
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 21 مكرر (ج) of 31 May 2017; in force on 1 June 2017 (art. 10 of the promulgating law). Art. 8 repeals Law No. 8 of 1997. Art. 11: investment incentive of 50 % (sector A) or 30 % (sector B) of investment costs; art. 41: charges on free-zone projects. Read on the Gazette facsimile.",
+  "URL": "https://manshurat.org/node/21769"
+ },
+ {
+  "id": "loi83-2002",
+  "type": "legislation",
+  "title": "Law No. 83 of 2002 promulgating the Law on Economic Zones of a Special Nature",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2002,
+     6,
+     5
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 22 مكرر (أ) of 5 June 2002; in force on 6 June 2002 (art. 3). Art. 37-38 and 41 (taxes in the zone). Read on the Gazette facsimile; later amendments not checked.",
+  "URL": "https://manshurat.org/node/359"
+ }
+]

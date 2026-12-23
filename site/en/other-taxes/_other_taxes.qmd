@@ -39,7 +39,8 @@ its rates are given **as enacted in 1980**. Law No. 3 of 2022, read in the *Gaze
 (E) of 26 January 2022 [@loi3-2022], for the repeal of the duty on advertising. **State
 resources development duty**: Law No. 147 of 1984, read on the facsimile of the *Gazette* No. 40
 *continued* (A) of 4 October 1984, pp. 10-14 [@eg-loi-147-1984]; its amounts are given **as
-enacted in 1984**. **Tax on built real estate**: Law No. 196 of 2008, read in the *Gazette*
+enacted in 1984**, then amended by the laws of 1986 to 2026 listed in
+@tbl-development-amendments. **Tax on built real estate**: Law No. 196 of 2008, read in the *Gazette*
 No. 25 *bis* (C) of 23 June 2008 [@loi196-2008], and Decree-Law No. 117 of 2014, read in the
 *Gazette* No. 33 *bis* (A) of 17 August 2014 [@dl117-2014]; Law No. 3 of 2026 is known from
 reproductions of its text and from the press, and is marked as such where used
@@ -88,10 +89,11 @@ firm's summary, not on the *Gazette* [@egypt-loi-3-2026-immeubles-batis; @adsero
   2.9 % of all taxes, of which 57 billion from the *specific* stamp duty and 6 billion from the
   duty on wages. The [financial statement](#g-expose-financier) publishes it among taxes on income,
   not among "other taxes".
-- **The rates of 1980 and 1984 are those given here**: the Stamp Duty Law and the development duty
-  law have been amended many times since; their later rates are not traced in this chapter, except
-  for advertising (moved to VAT in 2022) and stock exchange trades (covered in the volume on income
-  tax).
+- **The rates of 1980 and 1984 are those given here, with the later stages of four stamp duties**: the
+  Stamp Duty Law and the development duty law have been amended many times since. For the stamp
+  duty, the chapter traces the rates on insurance premiums, bank credit, advertising (moved to VAT in
+  2022) and wages; the other objects of the code are given at their original rates, the development duty
+  is traced from 1984 to 2026, and stock exchange trades are covered in the volume on income tax.
 - **The tax on buildings has kept its 2008 rate**: 10 % of the annual rental value after a 30 %
   (dwellings) or 32 % (other uses) allowance; its exemption threshold rose from 6,000 to
   24,000 EGP of rental value in 2014, and again in 2026.
@@ -127,7 +129,7 @@ their own table. The financial statement does not split the specific stamp duty 
 - **The development duty doubles in 2020/21**: from 9.6 billion EGP in 2019/20 to 19.9 billion,
   after a first jump from 5.1 to 9.4 billion in 2018/19; 33.7 billion in 2024/25, 1.5 % of all
   taxes. The financial statement gives no reason for these breaks either.
-  <!-- TODO (juriste) : modifications de 147/1984 de 2017-2020 (billets d'avion, duty free, droit de départ) à lire avant toute attribution des ruptures 2018/19 et 2020/21. -->
+  <!-- TODO (juriste) : la loi 83/2020 (21 juin 2020 : timbre fixe, copies du Registre foncier, achats en zones franches, spectacles) précède de peu 2020/21 ; lire sa date d'effet et ne rien attribuer avant ; modifications de 2017-2019 de 147/1984 non trouvées (aucune dans la liste des textes modificatifs consultée). -->
 - **The tax on buildings grows from a very low base**: 0.3 billion EGP in 2008/09 and 0.1 to
   0.5 billion until 2014/15, 1.0 billion in 2015/16, 2.8 billion in 2017/18, 6.3 billion in 2024/25
   — at most 0.6 % of all taxes (2018/19 and 2020/21). The tax on land falls from 0.28 billion EGP
@@ -231,8 +233,9 @@ art. 83-84) [@eg-loi-111-1980, pp. 19-34].
 ### The rates of 1980 {#sec-other-taxes-stamp-rates}
 
 @tbl-stamp-1980 gives the main proportional rates **as enacted in 1980**. The law has been amended
-many times since then; except for advertising and securities, the later rates are not traced here,
-and the rates in force today may differ from those of the table.
+many times since then; the rates in force today for insurance, credit, advertising and wages are
+given in the section [Rates after 1980](#sec-other-taxes-stamp-current), and the table below is not
+the current schedule.
 
 | Object | Article | Rate in 1980 |
 |:--|:--|:--|
@@ -257,7 +260,7 @@ Source: [@eg-loi-111-1980, art. 50, 57, 58, 60 and 83] (*Official Gazette* No. 2
 are computed from the amounts per pound. Art. 64 (p. 26) lists the advertisements exempt from the
 duty of art. 60.
 
-<!-- TODO (juriste) : taux actuels non établis au texte — crédits et facilités bancaires (0,4 % par an sur le solde de début de trimestre, partagé banque-client selon PwC, indice seulement [@pwc-egypt-other-taxes]) ; assurances après la loi 31/2023 (+1 point selon la presse) ; publicité 20 % avant 2022 (ETA, actualité) ; décret-loi 53/2014 (titre seul). Lire les modifications de 111/1980 avant tout taux courant. -->
+<!-- TODO (juriste) : autres objets du code (virements, comptes, lettres de garantie, transport, poste, paris, art. 74 et 75-78) : taux courants non tracés ; texte consolidé à jour (ETA) à lire pour contrôler les arts. 50 point 4 et 79, qu'aucune loi lue ne remplace après 2006 et 1989. -->
 
 The **stamp duty on wages** is the chapter that the financial statement shows on its own line. In
 1980, art. 79 levies it on the sums that the State and public sector entities pay as wages and
@@ -279,12 +282,71 @@ p. 32].
 
 Source: [@eg-loi-111-1980, art. 79] (*Official Gazette* No. 22 *bis* (A), 31 May 1980, p. 32).
 *Note*: the rate of the last band is the one printed in the *Gazette*.
-<!-- TODO (juriste) : 3 ‰ au-delà de 10 000 £ à contrôler sur un texte consolidé ; mode d'application (par tranche ou sur le tout) et période de référence (mois, versement) à préciser ; taux actuels du timbre sur salaires. -->
+The rate of the last band, 3 ‰ of the excess over 10,000 pounds, is confirmed by Law No. 224 of 1989
+(see [Rates after 1980](#sec-other-taxes-stamp-current)).
+<!-- TODO (juriste) : mode d'application (par tranche ou sur le tout) et période de référence (mois, versement) de l'art. 79 à préciser sur le texte ; une note de l'administration fiscale de 1998 lit des taux doublés depuis 1989, ce que le tableau annexé à la loi 224/1989 contredit (voir § Rates after 1980) ; texte consolidé à jour (ETA) à lire pour confirmer l'absence de modification après 1989. -->
+
+### Rates after 1980: insurance, credit, advertising, wages {#sec-other-taxes-stamp-current}
+
+The code was first raised across the board. Law No. 104 of 1987 doubled the *specific* duties
+(art. 1), Law No. 224 of 1989 doubled the stamp duties of the code except the items listed in a table
+annexed to it, and Law No. 2 of 1993 added 50 % to the specific duties (art. 1)
+[@loi104-1987, art. 1; @loi224-1989, art. 1; @loi2-1993, art. 1]. The annexed table of 1989 lists the
+sums paid by the State, the public sector and cooperatives as wages (art. 79) with the rates
+of 1980 unchanged, and 3 ‰ above 10,000 pounds [@loi224-1989, table, p. 4]. The duty on wages
+thus keeps its 1980 schedule (@tbl-stamp-wages-1980); no later text amending art. 79 has been read.
+
+Law No. 143 of 2006 then replaced art. 50, 51, 57, 60, 61, 64 and 74 and repealed some thirty
+articles of the code (art. 2), from 1 August 2006 [@loi143-2006, art. 1, 2 and 6]. It is
+followed by amendments to the credit and advertising duties in 2008, 2012 and 2013, and, in 2023, to the
+insurance duty (@tbl-stamp-amendments).
+
+| In force | Text, *Official Gazette* | Articles of the code | Rate set |
+|:--|:--|:--|:--|
+| [1 August 2006]{.insecable} | Law No. 143 of 2006, No. 26 *bis*, 1 July 2006, pp. 4-8 | art. 50 | Insurance premiums: 1 % (life, sickness, bodily injury and related civil liability, compulsory insurance), 10 % (transport, at least 1 pound), 10 % (other, war risks included, at least 1 pound); 8 ‰ a year on the gross premiums collected by insurers |
+| | | art. 57 | Credit: 2 ‰ on the balances of credit facilities, loans and advances during the financial year; the bank pays ½ ‰ at the end of each quarter; bank and client bear the duty equally |
+| | | art. 60 | Advertising (cinema or television screens, radio, public places and vehicles, press and printed matter): 15 % of the price or of the cost |
+| [9 May 2008]{.insecable} | Law No. 115 of 2008, No. 19 (*continued*), 8 May 2008, p. 3 | art. 57 | Credit, "in any form of financing": 4 ‰ a year; the bank pays 1 ‰ of the balance at the end of each quarter; shared equally |
+| [30 April 2013]{.insecable} (decree of 6 December 2012, effective date moved) | Decree 104 of 2012, No. 49 (*continued* A), 6 December 2012, pp. 27-30; Law No. 9 of 2013, No. 17 *bis*, 29 April 2013, pp. 2-4 | art. 57 | Credit: 4 ‰ a year on balances; the bank pays 1 ‰ on the highest debit balance each quarter, within seven days of its end (decree); then (Law 9 of 2013) an annual duty on the credit used during each quarter plus the opening balance, at 1 ‰ each quarter, paid by the bank within seven days; shared equally |
+| | | art. 60 | Advertising: bands of 10 % (up to 1 million pounds), 15 % (1 to 25 million) and 25 % (above) in the decree; **20 % of the price and of the cost** in Law No. 9 of 2013 |
+| [1 July 2014]{.insecable} | Decree-Law No. 53 of 2014, art. 6, No. 26 *bis* (A), 30 June 2014, p. 15 | art. 83 | Duty of 1 ‰ on each side of securities trades (added by Law No. 9 of 2013, art. 4) repealed |
+| [16 June 2023]{.insecable} | Law No. 31 of 2023, art. 1 and 9, No. 24 (*continued*), 15 June 2023, pp. 23-28 | art. 50, points 1-3 | Insurance premiums: 1 % (life); 2 % (sickness, bodily injury and related civil liability, compulsory insurance of any kind); 11 % (transport, at least 1 pound); 11 % (other, war risks included, at least 1 pound) |
+
+: Stamp duty on insurance, credit and advertising: rates set by each amending text, 2006-2023 {#tbl-stamp-amendments .tableau-prose}
+
+Source: [@loi143-2006, art. 1 and 6, pp. 4-8; @loi115-2008, art. 1-2; @dl104-2012, art. 1-2; @loi9-2013, art. 1-4, 6; @dl53-2014, art. 6-7; @eg-loi-31-2023, art. 1 and 9].
+All are read on scans or page images of the *Gazette* republished by a legal website (reproductions of
+the printed issue, not the Authority's own files). *Note*: Decree 104 of 2012 took effect on 7 December
+2012 (art. 2); Law No. 9 of 2013 (art. 1) moves its date of effect to 30 April 2013, the day after its own
+publication, and replaces art. 57, 60 and 64 on the same day (art. 2); the bands of 2012 for advertising
+are therefore replaced on the day they take effect. The gross-premium duty of art. 50, point 4 (8 ‰ a year)
+is not among the points replaced in 2023.
+
+In force today, on the texts read:
+
+| Object | Article | Rate | Since |
+|:--|:--|:--|:--|
+| Life insurance premiums | art. 50(1) | 1 % of each installment | 2006 |
+| Sickness, bodily injury, related civil liability and compulsory insurance | art. 50(1) | 2 % of each installment | 16 June 2023 (1 % before) |
+| Transport insurance | art. 50(2) | 11 %, at least 1 pound | 16 June 2023 (10 % before) |
+| Other insurance, war risks included | art. 50(3) | 11 %, at least 1 pound | 16 June 2023 (10 % before) |
+| Gross premiums collected by insurers | art. 50(4) | 8 ‰ a year | 2006 (4 ‰ in 1980); not replaced in 2023 |
+| Credit facilities, loans and advances of banks | art. 57 | 1 ‰ per quarter on the credit used, that is 4 ‰ a year; bank and client bear it equally | 30 April 2013 |
+| Advertising | art. 60 | 20 % until 26 January 2022; repealed (value added tax at 14 %) | 30 April 2013; 27 January 2022 |
+| Wages and similar sums paid by the State, public sector and cooperatives | art. 79 | 0 up to 50 pounds, 6 to 8 ‰ by band, 3 ‰ of the excess over 10,000 pounds (@tbl-stamp-wages-1980) | 1980; confirmed in 1989 |
+
+: Stamp duty rates in force on the texts read, insurance, credit, advertising and wages {#tbl-stamp-current .tableau-prose}
+
+Source: as for @tbl-stamp-amendments and [@loi224-1989, table, p. 4]. *Note*: no consolidated text of
+the code has been read; "in force" means that no later amending text has been found among those listed
+in the chapter.
+<!-- TODO (juriste) : lire le texte consolidé à jour de la loi 111/1980 (ETA, ou Waqā'i' / JO) pour confirmer art. 50 point 4, art. 57 et art. 79 ; chercher une éventuelle modification de l'art. 57 ou 79 postérieure à 2013 (liste secondaire consultée : aucun texte). Lois 104/1987, 224/1989 : effet exact du doublement sur les taux de 1989 à 2006 (art. 50, 57, 60) non tracé article par article. Loi 11/1995 (abrogation des art. 83-88) et arrêt de la Cour constitutionnelle du 7/9/1996 sur l'art. 83 ; arrêts de 2003 et 2010 sur l'art. 80 : non lus. -->
 
 ### Advertising moves to VAT in 2022 {#sec-other-taxes-stamp-2022}
 
 Until January 2022, advertising bore stamp duty under art. 60 of the code, with the exemptions of
-art. 64. Law No. 3 of 2022, which amends both the VAT law and the Stamp Duty Law, makes
+art. 64; the rate was 20 % of the price and of the cost of the advertisement since 30 April 2013
+(@tbl-stamp-amendments) [@loi9-2013, art. 2, p. 3]. Law No. 3 of 2022, which amends both the VAT law and the Stamp Duty Law, makes
 advertising services subject to value added tax at 14 % and repeals art. 60 and 64 of the Stamp
 Duty Law (art. 5); it enters into force the day after its publication of 26 January 2022, that is
 on 27 January 2022 (art. 7) [@loi3-2022, art. 5 and 7, *Gazette* p. 17]. From that date, advertising
@@ -301,12 +363,15 @@ collection of stamp duty follow the unified tax procedures law, which repeals th
 articles of the 1980 code [@loi206-2020, art. 4].
 
 Law No. 31 of 2023, published in the *Gazette* No. 24 (*continued*) of 15 June 2023, amends the
-Stamp Duty Law, Law No. 147 of 1984 and Law No. 24 of 1999 together; its title and date are known
-from reproductions of its text [@eg-loi-31-2023]. A law firm reports that it raises by one point
-the duty on insurance premiums of art. 50 [@ahg-stamp-tax-law-2023]; this rate is not established
-on the text of the law.
-<!-- TODO (juriste) : JO de la loi 31/2023 à lire (en-tête, art. 50 de 111/1980, points de l'art. 1 de 147/1984) ; taux publiables seulement après lecture. -->
-<!-- RECHERCHE intro-loi-2023-timbre-147 : texte de la loi de 2023 sur le timbre et le droit de développement (voir docs/notes/doc-autres-impots.md) -->
+Stamp Duty Law, Law No. 147 of 1984 and Law No. 24 of 1999 together [@eg-loi-31-2023, p. 23]. Art. 1
+replaces points 1 to 3 of art. 50 of the Stamp Duty Law: the duty on insurance premiums becomes 1 % for life
+insurance, 2 % for sickness, bodily injury, related civil liability and compulsory insurance, and 11 % for
+transport and other insurance, at least one pound (@tbl-stamp-current) [@eg-loi-31-2023, art. 1, p. 23].
+The law enters into force the day after its publication, that is on 16 June 2023, except the provisions
+on Law No. 24 of 1999, which apply thirty days later (art. 9) [@eg-loi-31-2023, art. 9, p. 28]. Its
+articles 2 and 3 on the development duty (Law No. 147 of 1984) are set out with the other amendments to that duty
+(@tbl-development-amendments).
+<!-- TODO (juriste) : art. 4-7 de la loi 31/2023 (loi 24/1999 sur les spectacles) à publier. -->
 
 ::: {.callout-note collapse="true"}
 ## Texts amending the Stamp Duty Law cited in this chapter, 2014-2026, with the articles they touch
@@ -317,11 +382,11 @@ on the text of the law.
 | [30 September 2020]{.insecable} | Law No. 199 of 2020, art. 1 and 5 | art. 83 *bis* rewritten | Duty limited to sales; residents exempt after a deferral |
 | [19 October 2020]{.insecable} | Law No. 206 of 2020, art. 4 | art. 6 (except para. 1), 10 (para. 3-4), 17-20, 25, 26 and 37 repealed | Procedures moved to the unified law |
 | [26 January 2022]{.insecable} | Law No. 3 of 2022, art. 5 | art. 60 and 64 repealed | Advertising moves to VAT at 14 % |
-| [15 June 2023]{.insecable} | Law No. 31 of 2023 | art. 50 (as reported) | Insurance premiums (as reported) |
+| [16 June 2023]{.insecable} | Law No. 31 of 2023, art. 1 | art. 50, points 1-3 replaced | Insurance premiums raised: 2 % (sickness, bodily injury, compulsory), 11 % (transport and other) |
 | [28 July 2026]{.insecable} | Law No. 153 of 2026 | art. 83 *bis* rewritten | 0.5 ‰ on each side, 0.25 ‰ same-day trades |
 
 Source: [@loi76-2017; @loi206-2020; @loi199-2020; @loi3-2022; @eg-loi-31-2023; @loi153-2026];
-the row for 2023 rests on reproductions and a law firm's summary [@ahg-stamp-tax-law-2023].
+the row for 2023 is read on page images of the *Gazette* (reproduction).
 :::
 
 ## The tax on built real estate {#sec-other-taxes-property}
@@ -440,7 +505,7 @@ No. 91 of 2005 [@loi91-2005].
 | 10 | Copy of an official document of the Land Registry | 1 EGP |
 | 11 | Certificate of exemption from military service | 1 EGP |
 
-: State resources development duty: items of art. 1 of Law No. 147 of 1984 (amounts as enacted, later amendments not traced) {#tbl-development-1984}
+: State resources development duty: items of art. 1 of Law No. 147 of 1984 (amounts as enacted in 1984; for later amendments see @tbl-development-amendments) {#tbl-development-1984}
 
 Source: [@eg-loi-147-1984, art. 1] (*Official Gazette* No. 40 *continued* (A), 4 October 1984,
 pp. 10-13). *Note*: amounts in current EGP of 1984; work permits are free for foreigners whose
@@ -448,18 +513,78 @@ income is below the exemption of art. 60 of Law No. 157 of 1981.
 
 ### Later amendments {#sec-other-taxes-development-later}
 
-The duty has been extended since 1984 to objects that the original law does not name: the budget
-volume lists among its components duties on air tickets abroad, quarries and new cars ([The actual
-State budget](../budget/_budget.html#sec-budget-taxes)). The texts that created them, and the rates
-in force today, are not set out here; Law No. 31 of 2023 amends art. 1 again [@eg-loi-31-2023].
+The law of 1984 has been amended a dozen times (@tbl-development-amendments). The first big
+change comes two years later: Law No. 5 of 1986 adds five items (12 to 16) for purchases in free
+markets, auction sales, air tickets, entertainment and seaside chalets, replaces the items on
+passports and vehicles, and repeals Law No. 101 of 1985, which had set a duty on air tickets
+[@loi5-1986, art. 1, 2 and 4]. Later laws rewrite single items: the air-ticket item in 1994, the
+entertainment item in 2004 and 2020, the free-market item in 2020 and 2023, the departure item in
+2006, 2023 and 2026. Law No. 114 of 2008 adds two items, a fee on transport licences (item 18) and a
+fee on quarries (item 19), which in 2026 is turned into a fee on cement produced
+[@loi114-2008, art. 7; @loi148-2026, art. 1]. Law No. 31 of 2023 raises the free-market duty,
+sets the departure duty at 100 EGP and adds an item 29 for imported fish, fruit and coffee
+[@eg-loi-31-2023, art. 2 and 3].
+
+| In force | Text, *Official Gazette* | Item of art. 1 | Wording set |
+|:--|:--|:--|:--|
+| [11 April 1986]{.insecable} | Law No. 5 of 1986, No. 15 (*continued*), 10 April 1986, pp. 4-7 | 12 | Free markets: 1 dollar on each article bought above 5 dollars; diplomats exempt |
+| | | 13, 14, 15, 16 | Auctions: 5 % of the sale price, paid by the seller. Air tickets abroad issued in Egypt in local currency: 25 % of the ticket, at most 150 pounds first class and 100 pounds other classes, free tickets included. Entertainment in hotels and tourist places: 20 %, 30 % and 40 % by bands of 15,000 pounds. Chalets and cabins: 20 % of the rental value, at least 50 pounds a year |
+| | | 2, 8 | Passport: 43.5 pounds (item 2). Vehicle licences: new scales (item 8) |
+| [24 March 1994]{.insecable} | Law No. 25 of 1994, No. 12, 24 March 1994, p. 611 | 14 | Air tickets: 25 % of the ticket for journeys starting in Egypt, borne by the traveller; at most 150 pounds first class and 100 pounds other classes; free tickets included |
+| [9 February 1997]{.insecable} | Law No. 4 of 1997, No. 6 (*continued*), 8 February 1997, p. 5 | last paragraph | Items 12 to 16 collected as the Minister of Finance decides; fine of 50 to 500 pounds and 2 % a month on late payments |
+| [23 December 2004]{.insecable} | Law No. 161 of 2004, No. 51 (*continued*), 22 December 2004, p. 3 | 15 | Entertainment in hotels and tourist establishments: 10 % of the sums paid |
+| [16 July 2006]{.insecable} | Law No. 146 of 2006, No. 28 (*continued*), 15 July 2006, p. 9 | 5 | Departure: drivers of public passenger and goods vehicles who habitually cross the border are excluded |
+| [5 May 2008]{.insecable} | Law No. 114 of 2008, art. 7, No. 18 (*continued*), 5 May 2008, pp. 8-9 | 18 | Transport licences: 500 pounds (lorries up to 5 tonnes), 1,000 (5 to 15 tonnes), 2,000 (above 15 tonnes), 10 (motorcycles), 200 (other vehicles except taxis) |
+| | | 19 | Quarries: 27 pounds per tonne of clinker used by cement plants, at 1.3 tonnes of clinker per tonne of cement |
+| [21 June 2020]{.insecable} or the day after (see note) | Law No. 83 of 2020, No. 25 (*continued*), 21 June 2020, pp. 2-3 | 9 | Each document bearing a specific stamp duty of 5 piastres or more: 2 pounds (gas cylinders and tickets for land and rail passenger transport exempt) |
+| | | 10 | Copy of a Land Registry document: 5 pounds a page |
+| | | 12 | Free markets: 2 % of the value of each article above 5 dollars, at least 1 dollar |
+| | | 15 | Entertainment in public places: 12 % of the sums paid, except events of the State and of the ministries of Culture and of Youth and Sports; monthly return to the Ministry of Finance |
+| [16 June 2023]{.insecable} | Law No. 31 of 2023, art. 2 and 3, No. 24 (*continued*), 15 June 2023, pp. 23-25 | 5 | Departure: 100 pounds; 50 pounds for foreign tourists coming only to Cairo, Giza, the Red Sea, South Sinai, Luxor, Aswan and Matrouh governorates |
+| | | 12 | Free markets: 3 % of the value of each article above 5 dollars, at least 1.5 dollars |
+| | | 29 | Imported fish, fruit, coffee and similar goods: 10 % of the customs invoice value plus customs duty |
+| [29 July 2026]{.insecable} | Law No. 148 of 2026, No. 30 *bis* (A), 28 July 2026, p. 3 | 5 | Departure: a single 100 pounds; drivers of public passenger and goods vehicles who habitually cross the border excluded |
+| | | 19 | Cement of any kind: 35 pounds per tonne produced, paid by the plants to the Tax Authority |
+
+: State resources development duty: wording set by each amending text, 1986-2026 {#tbl-development-amendments .tableau-prose}
+
+Source: [@loi5-1986, art. 1-5; @loi25-1994, art. 1-2; @loi4-1997, art. 1-2; @loi161-2004, art. 1-2;
+@loi146-2006, art. 1-2; @loi114-2008, art. 7; @loi83-2020, art. 1; @eg-loi-31-2023, art. 2-3 and 9;
+@loi148-2026, art. 1-2]. All are read on scans or page images of the *Gazette*; those of 1986 to 2023 are
+republished by a legal website (reproductions), that of 2026 is the Egyptian Tax Authority's copy of the
+*Gazette* page. *Note*: Law No. 83 of 2020 is dated 21 June 2020, the day of its publication; its
+date of effect is not read in the part of the text consulted (a legal website gives 22 June 2020, the day after publication). Laws
+No. 231 of 1989 (a third paragraph of item 1, for the profits of the bodies named in art. 111 of Law
+No. 157 of 1981, from tax year 1989) and No. 15 of 2023 (item 25, mobile telephones, 5 %) are also
+listed as amending texts.
+
+In force at the end of 2026, on the texts read:
+
+| Object | Item | Duty | Since |
+|:--|:--|:--|:--|
+| Departure from the territory | 5 | 100 pounds, drivers of public passenger and goods vehicles who habitually cross the border excluded | 29 July 2026 (50 pounds for some tourists from 16 June 2023 to 28 July 2026) |
+| Air tickets abroad | 14 | 25 % of the ticket for journeys starting in Egypt, at most 150 pounds first class and 100 pounds other classes, on the last text read | 24 March 1994 |
+| Purchases in free markets | 12 | 3 % of the value of each article above 5 dollars, at least 1.5 dollars | 16 June 2023 (2 % from 2020, 1 dollar before) |
+| Quarries, now cement | 19 | 35 pounds per tonne of cement produced | 29 July 2026 (27 pounds per tonne of clinker from 2008) |
+| Transport licences | 18 | 500 to 2,000 pounds for lorries by load; 10 pounds for motorcycles; 200 pounds for other vehicles | 5 May 2008 |
+| Entertainment in public places | 15 | 12 % of the sums paid | 2020 (10 % from 2004) |
+| Documents bearing a specific stamp duty | 9 | 2 pounds per document | 2020 |
+
+: State resources development duty: duties in force on the texts read, 2026 {#tbl-development-current .tableau-prose}
+
+Source: as for @tbl-development-amendments. *Note*: no consolidated text has been read; "in force"
+means that no later amending text has been found. The air-ticket caps (150 and 100 pounds) are those of
+1994; a legal website shows a consolidated text with caps of 300 and 150 pounds, which comes from an
+amendment not found among the texts listed.
+
 Since 2020, disputes and procedures on the duty fall under the unified tax procedures law
 [@loi206-2020].
-<!-- TODO (juriste) : modifications de 147/1984 (billets d'avion, duty free, droit de départ 100 EGP, carrières, permis de transport ; loi 31/2023 points 5 et 12, point 29) ; taux en vigueur ; renvois de l'art. 2 à 157/1981 après 91/2005. -->
+<!-- TODO (juriste) : (1) loi 90/2004 (pt 5 : 50 £ selon un texte consolidé secondaire, applicable à partir du 1/10/2004 ; ajout du pt 17, véhicules neufs) non lue : le fichier de manshurat pour 2004 (node 11822) est un doublon de la loi 4/1997 ; chercher au JO n° 21 (مكرر) vers le 22/5/2004. (2) Plafond des billets d'avion : amendement 1994-2006 (300/150 £) non retrouvé ; lire le texte en vigueur du pt 14 (ETA / JO) ; vérifier si la loi 31/2023 ou 83/2020 y touchent (non : art. 2-3 de 31/2023 et art. 1 de 83/2020 lus, pt 14 absent). (3) Pt 17 (véhicules neufs, 114/2008 art. 7 première partie, p. 8 du JO) et pt 8 (licences, barème) : taux actuels non lus. (4) Autres pts (13 enchères 5 %, 16 chalets, 20-28, 30-31 ; loi 15/2023 pt 25 : 5 % téléphones mobiles ; loi 231/1989) : lire les textes dans le JO et la date d'effet de 83/2020 (art. 2). (5) Valeur du pt 9 avant 2020 (5 piastres en 1984 ; 10 piastres selon un texte secondaire) : texte intermédiaire non retrouvé. (6) Recettes : rapprocher les ruptures 2018/19 et 2020/21 (loi 83/2020 en juin 2020) seulement après lecture de l'effet ; aucune attribution sans la source. (7) Renvois de l'art. 2 à la loi 157/1981 après la loi 91/2005 : non modifiés dans les textes lus. -->
 
 ## Customs duties {#sec-other-taxes-customs}
 
 Customs duties are levied on goods entering Egypt, mostly as a percentage of their customs value
-(*ad valorem* duties, الضرائب الجمركية القيمية). The current code is the Customs Law issued by
+([*ad valorem* duties](#g-droits-douane-ad-valorem), الضرائب الجمركية القيمية). The current code is the Customs Law issued by
 Law No. 207 of 2020, published in the *Gazette* No. 45 *bis* (D) of 11 November 2020
 [@egypt-loi-207-2020-douanes]; the customs administration publishes a version consolidated with
 its amendments. Customs brought in 110.7 billion EGP in 2024/25, 5.0 % of all taxes and 0.61 % of

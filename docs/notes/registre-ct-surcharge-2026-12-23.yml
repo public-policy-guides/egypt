@@ -1,0 +1,27 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot ct-surcharge 2026-12-23.
+# À fusionner par la session principale. Même schéma que les entrées « texte: » de registre.yml.
+- texte: "décret-loi 44/2014, art. 1 (complément à l'entrée existante)"
+  jo: "n° 22 مكرر (ج) du 4/6/2014, p. 2"
+  fichier: "manshurat-decret-loi-44-2014-ir-temporaire-ar.pdf"
+  statut: "verifie"   # image du JO relue le 2026-12-23
+  valeurs: "art. 1 al. 1 : impôt additionnel annuel temporaire de 5 % sur la part de l'impôt/bénéfice au-delà d'un million, trois ans « à compter de la période fiscale en cours » (الفترة الضريبية الحالية), personnes physiques et bénéfices des personnes morales selon la loi 91/2005 ; al. 2 : option d'affecter le produit à des projets de services ; art. 2 : en vigueur le lendemain de la publication. Aucune exception pour une catégorie de personnes morales."
+- texte: "décret-loi 96/2015, art. 3 (complément à l'entrée existante)"
+  jo: "n° 34 (تابع) du 20/8/2015, p. 6"
+  fichier: "eta-dl-96-2015-ir-ar.pdf"
+  statut: "verifie"   # image relue le 2026-12-23
+  valeurs: "art. 3 remplace le texte de l'art. 1 al. 1 de 44/2014 : « une année » « à compter de l'année fiscale en cours » (السنة الضريبية الحالية), 5 % au-delà d'un million, personnes physiques et personnes morales. L'« année fiscale en cours » n'est pas définie : date de fin NON tranchée par le texte (a_reconstituer via doctrine ETA)."
+- texte: "loi 182/2020 (art. 1 al. 2 : exonération des bons du Trésor de la NOSI)"
+  jo: "n° 36 مكرر du 5/9/2020 (en vigueur le 6/9/2020, art. 2)"
+  statut: "a_reconstituer"   # lu sur deux reproductions plein texte (aldhshan.com, ahmedazimelgamel.blogspot.com) qui concordent sur n° et date ; pas d'image du JO
+  valeurs: "al. 2 : intérêts des bons et obligations du Trésor où la NOSI place ses fonds exonérés de 65 % de l'impôt, révisable tous les trois ans ; al. 3 : l'al. 1 ne vise pas les titres exonérés émis avant l'entrée en vigueur ; al. 2 abrogé par la loi 30/2023, art. 9."
+  remarque: "Faute d'URL officielle : MOF (mof.gov.eg/ar/posts/regulations/5fe868af7bfc600007cbec39) liste la loi mais page à JavaScript, non lue. À chercher : image sur manshurat.org."
+- texte: "loi 3/2021 (modifie 182/2020 : ajoute un alinéa, obligations internationales)"
+  jo: "n° 8 مكرر (هـ) du 3/3/2021, p. 3 (en vigueur le 4/3/2021, art. 3)"
+  fichier: "manshurat-loi-3-2021-modifie-182-2020-ar.pdf"
+  statut: "verifie"   # facsimile 1 p., sha256 7a82bf90c88e7d62fb75d28e504479b132fc1e55f93bf1161bebda750b9391e4 ; lu sur image le 2026-12-23
+  valeurs: "art. 1 : alinéa ajouté à l'art. 1 de 182/2020 : revenus et gains en capital des obligations émises au nom du gouvernement et offertes à la souscription sur les marchés financiers mondiaux avec la garantie du Trésor, exonérés de tous impôts et droits pendant leur durée ; art. 2 : vaut aussi pour celles émises avant l'entrée en vigueur."
+  provenance: "https://manshurat.org/node/71358 → /file/83097/download, téléchargé le 2026-12-23 vers sources-mena/corpus/egypte/"
+- texte: "loi 128/2008 (art. 2 : art. 58 al. 2, bons du Trésor à 20 %)"
+  jo: "n° 25 تابع du 19/6/2008"
+  statut: "a_reconstituer"
+  remarque: "Image du JO non trouvée (requêtes web arabes : « قانون 128 لسنة 2008 ... العدد 25 تابع » ; page MOF de l'exercice 2008/09, JavaScript ; recueils ETA non rouverts). Reste connue par le recueil ETA 2018 p. 130-131."

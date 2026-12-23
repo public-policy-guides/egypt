@@ -107,7 +107,7 @@
    "empreinte_cellules": "60def87c20dc582cc2e3e54590e0432026d38253",
    "empreinte_titres": "29f88d511f1abd17b08607a9990af858029b94f9",
    "figures": 0,
-   "mots_prose": 4401,
+   "mots_prose": 5592,
    "n_cellules": 325,
    "titres": [
     "Table of contents",
@@ -174,12 +174,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "77ca0c569e955fd6bf63cd7c1c98569cdef82388",
-   "empreinte_cellules": "03f1bf38907692fcd2f33fa20bb525e0b360c8b2",
-   "empreinte_titres": "b3345ffc4d87d3641374c7d652582a2fdc771b97",
+   "empreinte": "fe6b10568a2f5ce7e04f40be16cc6ac806b64f64",
+   "empreinte_cellules": "4d0f8d9e4b10484f14ccec4dd9d43f6336a31593",
+   "empreinte_titres": "ed68b0460406f12c7ca445054ff7882da33afb52",
    "figures": 1,
-   "mots_prose": 4061,
-   "n_cellules": 406,
+   "mots_prose": 4962,
+   "n_cellules": 424,
    "titres": [
     "Table of contents",
     "2 Corporate income tax",
@@ -195,15 +195,16 @@
     "2.4.3 2012-2013: Treasury bonds at 20 % and a credit against the tax on profits",
     "2.4.4 2019: a separate tax base",
     "2.4.5 2023: the Treasury Single Account",
-    "2.5 The law in force"
+    "2.5 The law in force",
+    "2.5.1 Investment Law of 2017, free zones and special economic zones"
    ]
   },
   "en/corporate-tax/_glossaire.html": {
-   "empreinte": "8205d03c8f35c3eb997d75ceb12e14043a3e450e",
+   "empreinte": "0fb614be28b791ac2b4c33d5ca0a2cbf6acb9877",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "a2f11adbe32caef268eadbab832e2ccbe761dc86",
+   "empreinte_titres": "a7f4e40038e17fa550cac24a53f73ca918a3832c",
    "figures": 0,
-   "mots_prose": 332,
+   "mots_prose": 473,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -212,7 +213,9 @@
     "Financial statement (البيان المالي)",
     "Fiscal year",
     "Tax withheld at source on Treasury bills and bonds",
-    "Treasury bills and bonds"
+    "Temporary additional tax",
+    "Treasury bills and bonds",
+    "Treasury Single Account"
    ]
   },
   "en/corporate-tax/index.html": {
@@ -302,15 +305,16 @@
    ]
   },
   "en/other-taxes/_glossaire.html": {
-   "empreinte": "b61db8ac0ba1f2252157c8cce8cc8bb298a5066e",
+   "empreinte": "50280c62b05bcfda7b9737c2e5a4865abb1d0ae2",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "b5f2a17156e85f68e4d93fcd35d2da34902c70e5",
+   "empreinte_titres": "54fe3c82d530cbe2958627f811e770155a6146b5",
    "figures": 0,
-   "mots_prose": 328,
+   "mots_prose": 369,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
     "Glossary",
+    "Ad valorem customs duties",
     "Annual rental value",
     "Financial statement (البيان المالي)",
     "Stamp duty",
@@ -319,12 +323,12 @@
    ]
   },
   "en/other-taxes/_other_taxes.html": {
-   "empreinte": "ae1d32fc7b756043282864f324baad5563a6afe8",
-   "empreinte_cellules": "92520e0979d4700284f32e9b6a6b98e3f6ac70ae",
-   "empreinte_titres": "962fadb80a0a74abfa4a48f7aa36c36479b1d9be",
+   "empreinte": "ed97b19f7a418078b4e5aa27bb9874a7d3062b92",
+   "empreinte_cellules": "c468bc7fdcd7c630925738fa2d8e494c92b71ad9",
+   "empreinte_titres": "54efd83189b988e48efea3850d660825879d5992",
    "figures": 1,
-   "mots_prose": 4192,
-   "n_cellules": 609,
+   "mots_prose": 5791,
+   "n_cellules": 765,
    "titres": [
     "Table of contents",
     "2 Other taxes",
@@ -333,8 +337,9 @@
     "2.3 Stamp duty",
     "2.3.1 The law of 1980 and what it replaced",
     "2.3.2 The rates of 1980",
-    "2.3.3 Advertising moves to VAT in 2022",
-    "2.3.4 Other amendments, 2017-2026",
+    "2.3.3 Rates after 1980: insurance, credit, advertising, wages",
+    "2.3.4 Advertising moves to VAT in 2022",
+    "2.3.5 Other amendments, 2017-2026",
     "2.4 The tax on built real estate",
     "2.4.1 The law of 2008",
     "2.4.2 The 2014 amendment",
@@ -385,11 +390,11 @@
    ]
   },
   "en/social-contributions/_social_contributions.html": {
-   "empreinte": "a43e815d720d3f40a530a4f3061174ad3dd9c8fc",
-   "empreinte_cellules": "0c8a9449cc7ca4c9ead5dd0e93dc8996f4078b2e",
+   "empreinte": "540776705409c4697fc8611b5b50b3842f66c732",
+   "empreinte_cellules": "e84ee480f39a42d4ff5996535c5cc1a3d188bc80",
    "empreinte_titres": "6e210d7da74c488bf0c9820416805e1429400186",
    "figures": 0,
-   "mots_prose": 8084,
+   "mots_prose": 10320,
    "n_cellules": 593,
    "titres": [
     "Table of contents",
