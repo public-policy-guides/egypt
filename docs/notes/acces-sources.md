@@ -109,3 +109,7 @@ les fichiers. Le mode pilotable (Marionette, CDP) avec accès système donne acc
 au compte. Pilotage seulement sur des profils dédiés, vides (Firefox `-P ppg-agent`, Chromium
 `--user-data-dir=~/.ppg-navigateur`), où l'humain ne saisit que ce qui sert à l'agent.
 
+**Résultat (humain, 2026-12-24)** : avec le VPN de Firefox en sortie **États-Unis**, cabinet.gov.eg s'ouvre (accueil
+avec les nouvelles du 21-22/12/2026). Le blocage vise donc l'IP tunisienne, non « tout ce qui n'est pas égyptien ».
+Le VPN gratuit de Firefox suffit ; aucun VPN payant n'est nécessaire pour ce site.
+

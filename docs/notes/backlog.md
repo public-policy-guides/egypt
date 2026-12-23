@@ -574,7 +574,7 @@ aussi depuis la même connexion).
       décisions tarifaires d'avril et d'août 2026 ; décision du PM sur les projets d'infrastructure (151/2026) ;
       décision 4/35/2026 du Fonds du logement social (si publiée). Rapporter l'URL TashTxt de chaque texte : la
       session le capture ensuite avec `curl -k`.
-- [ ] **Humain** — cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
+- [ ] **Humain** — (2026-12-24 : accessible avec le VPN de Firefox, sortie États-Unis ; asa.gov.eg accessible sans VPN) cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
       la connexion TLS échoue d'ici (SSL_ERROR_SYSCALL, sans doute un filtrage géographique) ; Wayback hors ligne le
       24/12. Ouvrir les pages et enregistrer le HTML ou un PDF.
 - [ ] **Humain** — articles de presse derrière Cloudflare (almasryalyoum 1937386 et 3261255, elwatannews 4997962 et
