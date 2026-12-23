@@ -175,6 +175,12 @@ ministérielle de la formule (art. 3 du règlement) introuvable ; (5) numérotat
 règlement cite art. 8, 9, 10, 11, 16, 32, 38 de la loi, cohérent avec la loi (reproduction) ; la presse de 2026
 (9-10) reste inexpliquée, à vérifier sur le fac-similé de la loi. -->
 
+<!-- TODO (juriste, 24/12/2026, 3e lecture) : loi 12/2025 : PDF lu à l'image aussi pour la déf. 14-23 (p. 6), art. 2 (p. 7), art. 3 (p. 8)
+et art. 16-43 (pp. 14-24, fin de la loi). Collation avec la page : rien à corriger ; la page ne disait rien des art. 16-43 (ajoutés).
+Toujours aucun montant dans la loi. Restent : fac-similé officiel du JO ; sens de « أيهما أصغر » ; décret du PM art. 14 ; 584/648.
+Hausse de 400 EGP (mars 2026) : masrawy lu (annonce) ; base juridique non citée (décision du gouvernement/Conseil des ministres ?) ;
+maspero.eg 935304 : 404, non lu ; durée exacte (dates de versement) à confirmer sur le communiqué du Conseil des ministres. -->
+
 ## The 2025 social security law
 
 Law No. 12 of 2025 (*Gazette* No. 14 (تابع) of 3 April 2025, in force the day after three months
@@ -201,6 +207,50 @@ the annexed law, except where stated:
   benefits until they are brought into line with the new law and its regulations, within one year
   of their entry into force; the period may be extended once by decision of the Council of
   Ministers (art. 4 of the promulgation law). The text says nothing on the amounts.
+
+The other articles of the annexed law, read in the same PDF, add the following. Poverty is
+measured from the poverty map, its indicators and a proxy means test, as the regulations set
+(art. 3, *Gazette* p. 8); ages follow the Gregorian calendar (art. 4); and the Prime Minister may
+add categories or programmes on the proposal of the competent minister (art. 6)
+[@loi12-2025-pdf-jo-repro, *Gazette* p. 8]. Any citizen below the national poverty line and outside
+social insurance may apply for cash support (art. 2, *Gazette* p. 7). Where a beneficiary fails to
+collect the support for two consecutive months, the social unit investigates within fifteen days
+and the cash support committee decides whether to stop payment; an amount not collected within six
+months of its due date is lost unless the administration accepts an excuse (art. 16, *Gazette* p. 14).
+The support cannot be assigned or attached (art. 18), and each beneficiary must update the
+household's situation before the end of February each year, failing which payment is suspended for
+at most two months and then stopped (art. 19); after a stop, a new application may be made once the
+cause has ceased (art. 20) [@loi12-2025-pdf-jo-repro, *Gazette* p. 15]. Beneficiaries may obtain the
+subsidised-goods and bread card (art. 21), and the children of beneficiary households are exempt
+from school expenses and from tuition-group fees, and from fees at public universities (art. 22,
+*Gazette* pp. 15-16). A complaint is lodged with a fee of 1 to 2 % of the monthly amount claimed,
+at least 5 and at most 20 EGP (art. 32, *Gazette* p. 18). The support is stopped when living
+standards exceed the proxy-means-test limits, on false statements, on a final conviction for
+begging, human trafficking, child endangerment, female genital mutilation, early marriage,
+harassment, encroachment on farmland or other offences against honour, or when beneficiaries able
+to work refuse three times without valid excuse the jobs offered (people with a level 2 or 3
+disability, the severely chronically ill and the elderly are excepted); a household whose head is
+convicted keeps 75 % of its amount for three months (art. 33, *Gazette* pp. 19-20). Checks are
+done by sampling at least 30 % of cases each March, April and May (art. 24), 10 % a year (art. 25), 2 % by
+the directorate (art. 26) and 0.5 % by a central unit (art. 27) [@loi12-2025-pdf-jo-repro,
+*Gazette* pp. 16-17]. Overpayments may be waived only if the recipient is shown to be poor and
+income did not exceed four times the aid; repayment may be spread over at most 24 months, and
+the claim lapses after five years (art. 34, *Gazette* p. 20). Exceptional aid, in one payment or
+instalments, covers funerals, a first marriage, a first birth, emergency treatment for those
+without health insurance, school costs, assistive devices and urgent cases; the minister sets
+its limits by decision (art. 36, *Gazette* pp. 21-22); aid in kind in disasters (art. 37); and the
+recipients able to work receive training, job placement or productive loans, and keep the support
+for six months after taking a job, or up to one year for a project (art. 38, *Gazette* p. 22).
+The Takāful and Karāma Fund is created in the ministry to finance the programmes (art. 39); its
+resources are State appropriations, gifts and loans, amounts wrongly paid and recovered, investment
+returns, fines, settlements and fees (art. 40); the account is at the Central Bank within the
+Treasury Single Account (art. 41), with the surplus carried over between years, except the budget appropriations; the Fund is
+exempt from the laws that pay a share of special-fund balances and surpluses to the Treasury, and gifts to it are deductible under the income
+tax law (art. 42, *Gazette* pp. 23-24). Knowingly obtaining aid on false or withheld data, and refusing to repay it within sixty days
+of a registered notice, is punishable by up to six months' prison and a fine of 2,000 to 6,000 EGP,
+or one of the two, with repayment; the
+case ends on repayment with compensation of half the amount (art. 43, *Gazette* p. 24)
+[@loi12-2025-pdf-jo-repro]. The law sets no amount of benefit in any of these articles.
 
 ## Appropriations and households covered
 
@@ -574,7 +624,13 @@ March 2023, the press gives a cost of 400 billion EGP over a year [@youm7-2023-0
 the package of February 2025, the press gives about 170 billion EGP for the wage and pension
 increases [@dostor-2025-02-27-package], and 35 to 40 billion EGP for the measures from the start of Ramadan to the end of June, the Minister of Finance said [@almasdar-2025-02-26-package; @dostor-2025-02-28-package]. The Cabinet spokesman presented in February 2026 a package of
 40.3 billion EGP to 30 June 2026, with 400 EGP per ration card in two payments and 4 billion EGP more
-for Takāful, the child pension and the pioneers [@youm7-2026-02-16-package]. For the package of
+for Takāful, the child pension and the pioneers [@youm7-2026-02-16-package]. On 10 March 2026 the Minister of Finance, at a press conference at the Cabinet,
+announced that the government had approved extending for two more months the increase in cash
+support for households of the Takāful and Karāma programme, at 400 EGP a month per beneficiary
+household; the increase had first been decided for two months, over Ramadan and Eid al-Fitr, and
+the press reports about 15 million households in all, 10 million of them in the neediest groups
+and 5 million in Takāful and Karāma [@masrawy-2026-03-10-tk-extension]. The report names no legal
+instrument, and no decision has been found (announced by the press only). For the package of
 February 2024, the presidential spokesman's statement reproduced by the press gives 180 billion EGP
 from 1 March 2024, of which 5.5 billion EGP for the 15 % increase of Takāful and Karāma, and
 41 billion EGP for Takāful and Karāma in 2024/25 [@cnn-arabic-2024-02-07-package]; the 15 % pension
