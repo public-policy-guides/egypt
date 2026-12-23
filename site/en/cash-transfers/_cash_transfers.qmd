@@ -120,22 +120,39 @@ Since April 2025, the schedule has been broken down into components that add up 
 These amounts are 1.25 times the earlier schedule cited by the ministry in the press: this is the
 25 % increase announced in March 2025. The reading "584 for three children, 648 for two" most
 likely corresponds to the preservation of acquired rights (2025 law, art. 4 of the promulgation
-law) alongside the two-child ceiling of the new law; it remains to be confirmed by the
-implementing regulations.
+law) alongside the two-child ceiling of the new law; the implementing regulations do not confirm
+it (they contain no schedule).
 
 The implementing regulations of the 2025 law were issued by decision No. 522 of 2026 of the
-Ministry of Social Solidarity (*Waqā'i'* No. 138 تابع (ب) of 28 June 2026), in force the day after
-its publication. They repeal the regulations of the 2010 law (decision No. 451 of 2010)
-[@amay-reglement-2026; @veto-reglement-2026]. According to the press reproductions, they set no
-amount in EGP and no poverty line in figures. Eligibility is measured by a proxy-means test
-(المعادلة الاختبارية) built with the statistical office (CAPMAS), whose details are set by
-ministerial decision. No decree of the Prime Minister setting the amounts under art. 14 has been
-found.
+Ministry of Social Solidarity, dated 21 June 2026 (*Waqā'i'* No. 138 تابع (ب) of 28 June 2026,
+54 articles), in force the day after its publication. They repeal the regulations of the 2010
+law (decision No. 451 of 2010) [@dec522-2026; @amay-reglement-2026; @veto-reglement-2026]. The
+text, read in the *Waqā'i'* issue itself (an electronic copy marked as not authoritative for
+circulation), contains no amount in EGP, no poverty line in figures and no provision on the
+three-child or two-child schedule. Eligibility is measured by a proxy-means test
+(المعادلة الاختبارية) built with the statistical office (CAPMAS), which scores households on
+the head's and members' characteristics, the dwelling, assets and outside support; a household
+scoring below the national poverty line is eligible. The details of the test and its updates
+are set by decision of the competent minister (art. 3); no such decision has been found. For
+amounts, the regulations only organise the review: a committee set up by ministerial decision,
+in coordination with the Minister of Finance, starts work in the year before three years have
+elapsed since the last setting of the amount, and the competent minister, with the Minister of
+Finance, submits the matter to the Prime Minister, who issues the decision (art. 11); the
+committee must weigh poverty indicators, inflation and the available appropriations (art. 12).
+No decree of the Prime Minister setting the amounts under art. 14 of the law has been found.
+The regulations also provide that Takāful and Karāma may be combined only for a head of
+household receiving Takāful who meets the conditions of a Karāma category (art. 10).
+They cite the law's articles 8 (conditions of Takāful), 9 (deductions) and 10 (Karāma
+categories), which is the numbering used in this page.
 
-<!-- TODO (juriste) : texte intégral du règlement 522/2026 (fac-similé, ou vetogate 5685189
-« النص الكامل », non ouvert) : sens de « أيهما أصغر », barème 584/648 ; décret PM des
-montants (art. 14) ; décision ministérielle de la formule d'éligibilité ; numérotation des
-articles de la loi 12/2025 (art. 8-9 au JO, 9-10 dans la presse de 2026). -->
+<!-- TODO (juriste) : règlement 522/2026 LU (24/12/2026) dans le fac-similé des Waqa'i n° 138 تابع (ب), 44 p.
+(copie « صورة إلكترونية لا يعتد بها عند التداول ») ; pas de « أيهما أصغر », ni 584/648, ni montant, ni
+disposition transitoire dans le règlement. Restent ouverts : (1) sens de « أيهما أصغر » (texte de la loi,
+fac-similé du JO n° 14 تابع du 3/4/2025 non lu) ; (2) barème 584/648 : aucune base trouvée dans le
+règlement, source du bayan seule ; (3) décret du PM de l'art. 14 (introuvable) ; (4) décision
+ministérielle de la formule (art. 3 du règlement) introuvable ; (5) numérotation de la loi : le
+règlement cite art. 8, 9, 10, 11, 16, 32, 38 de la loi, cohérent avec le JO ; la presse de 2026
+(9-10) reste inexpliquée, à vérifier sur le fac-similé de la loi. -->
 
 ## The 2025 social security law
 

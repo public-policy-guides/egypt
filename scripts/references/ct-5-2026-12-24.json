@@ -1,0 +1,38 @@
+[
+ {
+  "id": "loi128-2008-jo",
+  "type": "legislation",
+  "title": "Law No. 128 of 2008 on the general State budget for fiscal year 2008/09",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     6,
+     18
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 25 تابع (أ) of 19 June 2008, p. 3-8 (art. 9: second paragraph of art. 58 of the Income Tax Law; art. 12: in force from 1 July 2008). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/11767"
+ },
+ {
+  "id": "loi157-1981-jo",
+  "type": "legislation",
+  "title": "Law No. 157 of 1981 promulgating the Income Taxes Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1981,
+     9,
+     10
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 37 تابع of 10 September 1981 (art. 111-112, p. 64: tax on the profits of companies of capital). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/31507"
+ }
+]

@@ -476,6 +476,27 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       2020 (financement à la consommation) et base de l'exclusion du financement immobilier (absent de 126/2006) ; Waqa'i
       de 126/2006 (loi182-2020 n’est plus citée).
 
+## Passe du 2026-12-24, vague 9 (2 juristes ; notes doc-ct-5, doc-transferts-3-2026-12-24.md)
+
+- [x] IS : loi 128/2008 lue sur l'image du JO (n° 25 تابع (أ), p. 8 ; image contrôlée par la session) : l'art. 9 vise les
+      bons ET les obligations du Trésor à 20 %, versement dans les 15 jours du mois suivant, impôt déduit de l'impôt sur
+      les bénéfices (correction de la page, qui reprenait le texte de 2012 d'après le recueil ETA) ; section 2008, tableau
+      de l'art. 58 et chronologie corrigés ; ancienne clé loi128-2008 (note fausse) retirée ; 11/2013 art. 1 relu (19/5/2013,
+      art. 58 hors exceptions) ; 157/1981 art. 112 d'origine (32 % ; 40,55 % pétrole). Golden recapturé (titres changés).
+- [x] Transferts : règlement 522/2026 lu dans le fac-similé des Waqa'i n° 138 تابع (ب) (copie « لا يعتد بها عند التداول ») :
+      54 articles, aucun montant ni barème ; formule renvoyée à décision du ministre (art. 3) ; révision des montants
+      (art. 11-12) ; cumul (art. 10) ; cite les art. 8-10 de la loi.
+- [ ] Vague 9, reste — IS : DL 101/2012 à relire à l'image (versement « lendemain » des bons, plafond du crédit) ; art. 58
+      en 2008 : obligations émises au profit des banques, al. 1 (32 %) ou al. 2 (20 %) ? (le texte ne tranche pas) ; 157/1981 :
+      date d'entrée en vigueur, modifications de l'art. 112 (187/1993, 90/1996, 162/1997, 90/2000 ; manshurat 29002, 28649,
+      27509), loi 14/1939.
+- [ ] Vague 9, reste — transferts : « أيهما أصغر » et numérotation 8-10 / 9-10 : fac-similé du JO n° 14 تابع du 3/4/2025
+      (loi 12/2025) ; origine du barème 584/648 ; décret PM de l'art. 14 ; décision ministérielle de la formule ; URL
+      d'origine du PDF des Waqa'i 138 (entrée du registre sans url) ; exemplaire officiel ; CM 17/4/2025, conférence 26 ou
+      27/2/2025, maspero : non traités.
+- [ ] Pi (outil) : un sous-agent juriste a appelé `handoff` (outil hors de sa mission) et réécrit le relais ; si un résumé
+      de handoff « Passe IS ct-5 » réapparaît à un /new, l'ignorer.
+
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
 Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.
