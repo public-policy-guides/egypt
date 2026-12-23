@@ -581,8 +581,10 @@ aussi depuis la même connexion).
       textes de l'Électricité à parcourir. Ancien libellé : cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
       la connexion TLS échoue d'ici (SSL_ERROR_SYSCALL, sans doute un filtrage géographique) ; Wayback hors ligne le
       24/12. Ouvrir les pages et enregistrer le HTML ou un PDF.
-- [ ] **Humain** — articles de presse derrière Cloudflare (almasryalyoum 1937386 et 3261255, elwatannews 4997962 et
-      6846541, aljarida 53246) : enregistrer les pages (HTML) pour qu'on verse les clés.
+- [x] ~~**Humain** — articles de presse derrière Cloudflare~~ : fait sans l'humain le 2026-12-24 par la chaîne de repli
+      (`CAPTURER_REPLI=oui scripts/capturer.sh …`, sources-mena e93320f) : almasryalyoum 1937386 (cash-transfers, début des
+      versements le 13/4/2020, 1,5 M) et 3261255 (subsidies, TODO 2024 : annonce prospective, rien publié), aljarida 53246
+      (cash-transfers, paquet de février 2024) ; elwatannews 4997962 et 6846541 étaient déjà au corpus (23/12).
 - [ ] Clos (accès refusé, décision de l'humain du 2026-12-11) : dépôt DSpace de la Middle East Library for Economic
       Services (Waqa'i 2021-2022, JO 2024, JO 28 تابع 2023, 52 تابع (ب) 2025) — abonnement requis.
 
@@ -1456,3 +1458,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - Décisions du Conseil des ministres : prorogation de l'art. 12 (plafond 9 ans), art. 11 bis (secteurs, 35-55 %).
 - Règlement d'exécution de 72/2017 (coûts d'investissement) ; chapitre zones franches de 8/1997.
 - Lois modificatives 2024-2026 éventuelles de 72/2017 et 83/2002 (JO non parcouru).
+
+## Chaîne de capture avec repli (2026-12-24) : reports
+- [ ] Porter `recuperer.py` (curl_cffi → Wayback id_ → archive.today) au socle, en commande générique (`ppg-recuperer`,
+      avec tests à `fetch` injectable comme `socle.wayback`) pour les autres dépôts de sources ; aujourd'hui dans
+      sources-mena seulement, en option (`CAPTURER_REPLI`), sans effet pour qui ne la pose pas.
+- [ ] Repli automatique (sans variable) : non fait, pour ne pas changer le comportement de la capture dans les blocs
+      d'autres pays de sources-mena ; à décider avec ceux qui les tiennent.
+- [ ] voie archive_today non éprouvée (aucun cas où les deux premières voies échouent) ; web.py non modifié.

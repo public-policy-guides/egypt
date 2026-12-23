@@ -558,7 +558,9 @@ extensions are known from the press only.
 (voir docs/notes/doc-handicap-aides.md, § 2.1) -->
 
 The press reports the amounts. On 7 April 2020, the President announced a grant of 500 EGP for
-three months [@youm7-2020-04-07-irregular-grant]; the payments for the second phase, from 26 April
+three months [@youm7-2020-04-07-irregular-grant]. On 12 April, the Minister of Manpower announced that
+payments would start the next day, to about 1.5 million workers retained after checking out of some
+2 million registered [@almasryalyoum-2020-04-12-irregular-grant]; the payments for the second phase, from 26 April
 to 10 May 2020, are again described as 500 EGP a month for three months
 [@youm7-2020-04-23-irregular-grant]. In November 2020, the Minister of Finance said that 2.3 million
 people met the conditions of a fourth series, at 1.2 billion EGP a month, or 3.6 billion EGP for
@@ -580,8 +582,7 @@ financing of the increase, from the Ministry of Finance to the Ministry of Manpo
 reproduced by the press speaks of periodic grants of 1,500 EGP, six a year, for the irregular workers
 registered with the Ministry [@amwalalghad-2025-04-17-irregular-grant; @youm7-2025-04-17-irregular-grant].
 
-<!-- TODO (bibliographe) : almasryalyoum 1937386 (début des versements) toujours non archivable (Cloudflare). Le « 1,5 million
-de bénéficiaires » attribué à youm7 2020/4/7 ne figure pas dans l'article archivé ; l'article youm7 du 27/4/2020 n'a pas
+<!-- TODO (bibliographe) : le « 1,5 million de bénéficiaires » est lu dans almasryalyoum 1937386 (12/4/2020), pas dans youm7 2020/4/7 ; l'article youm7 du 27/4/2020 n'a pas
 été retrouvé (remplacé par celui du 23/4/2020). Mensuel (al-Dostor, 27/2/2025) ou six versements par an (communiqué du
 Conseil des ministres, lu sur la copie Wayback) : lecture du communiqué retenue, mais le 17/4/2025 (presse) parle de
 « منح دورية » sans le rythme dans le texte lu ; décision du Conseil des ministres du 17/4/2025 elle-même à lire. Texte de la
@@ -643,10 +644,10 @@ or date, and no decision has been found.
 <!-- TODO: identifier l'instrument (décision du Conseil des ministres de février 2026 puis de mars 2026) : communiqué cabinet.gov.eg ou Waqā'i‘ non lus --> For the package of
 February 2024, the presidential spokesman's statement reproduced by the press gives 180 billion EGP
 from 1 March 2024, of which 5.5 billion EGP for the 15 % increase of Takāful and Karāma, and
-41 billion EGP for Takāful and Karāma in 2024/25 [@cnn-arabic-2024-02-07-package]; the 15 % pension
-increase concerns about 13 million people, at 74 billion EGP [@cnn-arabic-2024-02-08-package]. The
+41 billion EGP for Takāful and Karāma in 2024/25 [@cnn-arabic-2024-02-07-package; @aljarida-2024-02-07-package]; the 15 % pension
+increase concerns about 13 million people, at 74 billion EGP [@cnn-arabic-2024-02-08-package; @aljarida-2024-02-07-package]. The
 press also gives the income tax exemption limit as raised from 45,000 to 60,000 EGP, at 5 billion EGP
-a year [@almasdar-2024-02-07-package]; in the law these are two separate amounts, the zero-rate band
+a year [@almasdar-2024-02-07-package; @aljarida-2024-02-07-package]; in the law these are two separate amounts, the zero-rate band
 (40,000 EGP) and the personal exemption (20,000 EGP), see the income tax chapter
 ([The law in force](../income-tax/_income_tax.html#sec-it-state-of-law)). These values come from the
 press; none is read in a legal act.
