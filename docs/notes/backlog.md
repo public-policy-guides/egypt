@@ -570,9 +570,9 @@ aussi depuis la même connexion).
       pages TashTxt donnent le texte intégral, mais l'accueil ne liste que les dernières décisions et les archives
       (Sec/Archive.aspx) exigent un compte.
 - [x] Essai laalaws (2026-12-24) : Turnstile franchi, puis page de connexion ; les conditions d'utilisation (clause 15)
-      interdisent l'extraction par outils automatiques ou IA → pilotage exclu. Décision à l'humain : appeler les abonnements
-      (01200444496) pour le prix, puis recherche manuelle (A) ou renoncement (B) ; voir acces-sources.md.
-- [ ] **Humain** — « بوابة التشريعات » (alamiria.laalaws.com/ETash/TashSrch.aspx) : défi Cloudflare, peut-être un
+      interdisent l'extraction par outils automatiques ou IA → pilotage exclu. DÉCISION de l'humain (2026-12-24) : on abandonne
+      ce portail (option B). Les barèmes de l'énergie restent sourcés par la presse ou marqués « annonce ».
+- [x] ABANDONNÉ (décision de l'humain, 2026-12-24) — « بوابة التشريعات » (alamiria.laalaws.com/ETash/TashSrch.aspx) : défi Cloudflare, peut-être un
       compte. À chercher, dans un navigateur ordinaire : décisions du ministre du Pétrole 139, 339, 581/2022 et
       140/2023 ; butane 3001/2024, 3752/2025 et 3945/2026 ; électricité 342/2023, 146/2024, 160/2022, 8/2023 et les
       décisions tarifaires d'avril et d'août 2026 ; décision du PM sur les projets d'infrastructure (151/2026) ;
