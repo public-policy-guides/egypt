@@ -93,3 +93,18 @@ Même fac-similé (PDF 150 dpi ; page JO = page PDF + 1). Aucun nouveau PDF ni n
 **Décision d'application** : recherches 2026-12-24 (web, 2 requêtes en arabe ; manshurat.org via moteur : seuls des fichiers sans rapport) : **non trouvée / indécidable**. Une presse (Al-Watan 26/4/2026, 8273027) cite 61 ans le 1/7/2032, 62 en 2034, 63 en 2036, 64 en 2038, 65 en 2040, comme « calendrier légal », mais l'art. 41 n'en contient aucun et le même article admet qu'aucune décision n'est publiée ; sources anonymes : indice non corroboré (Al-Watan 5219322, Youm7 2020 : idem). Non consultés : Gazette 2020-2026 par numéro, catalogue NOSI.
 
 **Reports** : art. 52 et suiv. (renvois aux tableaux 1-2) ; Gazette 2020-2026 pour la décision de l'art. 41 ; règlement 2437/2021 (art. 6-7 pour tableaux 3-4) ; question à l'Autorité sur la base du tableau 3 et le « 60 ans » du tableau 4.
+
+## 4e passe (2026-12-24) : règlement d'exécution (art. 87, formulaire n° 8) et art. 52-55
+
+Règlement : décret PM 2437/2021, JO n° 38 مكرر (ب) du 28/9/2021, déjà au registre (`manshurat-reglement-ss-148-2019-ar.pdf`, 286 p. ; page PDF = page JO). Aucune nouvelle source ni référence (`dec2437-2021` existe).
+
+**Base du tableau 3 : ÉTABLIE (règlement)**
+- Art. 87 (p. 63) : reprend art. 20 (années entières, antérieures à la dernière période, hors assurance ; coût selon tableau 3, une fois dans l'année ou tableau 4 ; fractions d'âge = année pleine ; renonciation interdite) ; **ne dit pas** la base.
+- Formulaire n° 8 « طلب حساب مدة ضمن مدة الاشتراك » (p. 216, lu sur image) : **coût en une fois = أجر/دخل حساب المدة × عدد السنوات × معامل السن من جدول (3)** ; à tempérament : **mensualité = أجر حساب المدة × عدد السنوات × معامل السن من جدول (4)**, durée 5, 10 ou 15 ans.
+- Instructions du formulaire (p. 217, point 6, lu sur image) : « أجر حساب المدة » = متوسط الأجور أو الدخول عن مدة الاشتراك الخاضعة للقانون 148/2019 حتى نهاية الشهر السابق على تاريخ تقديم الطلب ; point 7 : arrondi à la livre ; point 9 : tableau 3 une fois dans l'année, avant la fin de service. Cohérent avec la note 2 du tableau 3 (moyenne **mensuelle**).
+- Le pourcentage est donc un coefficient (671 % = 6,71) à multiplier par moyenne mensuelle × années. Exemple publié : 5 000 × 3 × 6,71 = 100 650 EGP (cellule 40 ans / âge légal 60 = 671 % relue p. 143). Réserve : « جدول (4) » du formulaire est la source de la formule de mensualité ; le texte n'y reprend pas la note « 60 ans ». Le « 60 ans » du tableau 4 reste non tranché.
+- Art. 129-130 du règlement (p. 88-89) : sans rapport (anciens achats de la loi 79/1975 ; tableau 4 ancien).
+
+**Art. 52-55 de la loi (p. 42-43, lus à l'image)** : art. 52 (≥ 35 % : pension proportionnelle ; fin d'emploi faute d'autre poste : majoration art. 51 al. dernier) ; 53 (< 35 % : indemnité = taux × pension totale × 4 ans, en une fois) ; 54 (non-salariés des catégories 1-4 de l'art. 45 : minimum de l'art. 24 et de l'art. 163 ; mêmes règles partielles) ; 55 (taux selon tableau 2 en % du taux total ; sinon perte de capacité de gain selon certificat médical ; effet particulier sur le métier principal ; le président de l'Autorité peut relever les taux ou ajouter des cas, sur proposition du conseil, décision fixant la date d'effet). Texte du site complété.
+
+**Reports / lacunes** : décision éventuelle du président de l'Autorité (art. 55) : non cherchée au JO ; grilles 3-4 non reportées ; tableau 4 : mensualité par « جدول 4 » non relue ligne à ligne.

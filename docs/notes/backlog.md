@@ -373,6 +373,24 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       légaux 60-65) dit en note 1 que les fractions d'année sont négligées. Publication possible comme lecture du
       texte (« the law says sixty »), sans juger d'une coquille ; reste la base du tableau 3.
 
+## Passe du 2026-12-24, vague 4 (3 sous-agents ; notes doc-ct-51-55, doc-developpement-3-2026-12-24.md, doc-prestations-facsimile § 4e passe)
+
+- [x] Corporate tax : section #sec-ct-base « How taxable profit is set » (art. 51-55 de 91/2005 ; plafond d'intérêts
+      tbl-ct-interest-cap : 4× 2005, 2× loi 30/2023, exception 4× infrastructures loi 151/2026, relus sur image ; art. 53
+      réécrit par 76/2017 ; art. 56 bis : ZES déjà visées en 2015 et 2023).
+- [x] Droit de développement : barème complet du pt 8 (153/2018, JO 25 مكرر (ع), p. 4-6) ; 114/2008 art. 7 remplace
+      le pt 8/a (et non le pt 17, dont le barème reste celui de 90/2004) ; pts 13 et 16 inchangés depuis 1986 ; pt 29
+      (31/2023) ; aucun texte ne crée de pts 30-31.
+- [x] 148/2019 : note 2 du tableau 4 publiée (âge de soixante ans, lecture du texte) ; base du tableau 3 établie par
+      le formulaire n° 8 du règlement 2437/2021 (salaire d'achat × années × coefficient ; p. 216-217), une cellule
+      publiée (40 ans / âge légal 60 : 671 %) ; exemple chiffré calculé retiré (règle des cas types) ; art. 52-55 publiés.
+- [ ] Vague 4, reste : régime des ZES après l'art. 38 bis (règlement de 83/2002, décisions du PM) puis JO 2024-2026
+      (lois modificatives de 72/2017 et 83/2002) [ordre recommandé par l'agent : ZES puis balayage] ; début
+      d'application du plafond 2× par exercice ; décision du PM sur les projets d'infrastructure ; liste des sociétés
+      de financement exclues ; art. 50 pts 8-9 et fin de l'art. 56 bis de 151/2026 ; texte consolidé de l'art. 53 ;
+      90/2004 et 15/2023 sur image (introuvables sur manshurat et cc.gov.eg) ; grilles complètes des tableaux 3-4 ;
+      décision du président de l'Autorité (art. 55 dernier al.).
+
 ## Budget (budget.qmd)
 - [x] 2026-12-08 : IPC urbain de CAPMAS en moyenne d'exercice, vérifié (registre sources-mena,
       entrée « CAPMAS — bulletin mensuel de l'IPC ») → `data/series/ipc-urbain-exercice.csv`

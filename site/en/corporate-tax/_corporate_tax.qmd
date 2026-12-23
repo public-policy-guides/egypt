@@ -223,7 +223,7 @@ persons, among them the ceiling on deductible interest (art. 52), set out with i
 2023 and 2026 in the volume on the personal income tax
 ([Provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)).
 
-<!-- TODO (documentaliste) : détermination du bénéfice net des personnes morales (art. 51-55 de la loi 91/2005, renvoi aux règles des activités commerciales et industrielles) : à lire au JO avant de la présenter. -->
+The rules that set the profit itself are in @sec-ct-base.
 
 ### 2005: 20 %, and 40 % or 40.55 % for public entities and oil companies {#sec-ct-rates-2005}
 
@@ -309,6 +309,91 @@ of 5 % on the part of income above 1 million EGP, for the period in which that t
 Texts that amended title III of Law No. 91 of 2005 without touching the rate are not listed.
 
 :::
+
+## How taxable profit is set {#sec-ct-base}
+
+Title II of the book on legal persons (art. 51-55 of Law No. 91 of 2005) sets the profit to which the
+rates apply. All five articles were read on the *Gazette* images, apart from the reproduction noted
+in the sources.
+
+**Reference to business profits (art. 51).** The net taxable income of a legal person is set by
+the rules for the profits of commercial and industrial activities (book II, title III of the law),
+unless title II provides otherwise [@loi91-2005, art. 51, *Gazette* p. 32]. The investment incentive
+of Law No. 72 of 2017 is deducted from the net profit so defined
+([Investment Law of 2017, free zones and special economic zones](#sec-ct-investment)).
+
+**Charges that are not deductible (art. 52).** Besides provisions, dividends and directors' fees,
+employee profit-sharing and the charges of article 24, the article refuses the deduction of debit
+interest paid by a legal person on loans and advances above a multiple of its average equity,
+taken from financial statements drawn up under the Egyptian accounting standards. The rule does not
+apply to banks, insurance companies or the finance companies that a ministerial decision names
+[@loi91-2005, art. 52, *Gazette* p. 32-33]. The multiple has
+changed twice (@tbl-ct-interest-cap).
+
+| Effect | Text | Interest deductible up to | Condition |
+|:--|:--|:--|:--|
+| Financial year 2005 | Law No. 91 of 2005, art. 52, item 1 (*Gazette* No. 23 تابع, 9 June 2005, p. 32) | 4 × average equity | None |
+| 16 June 2023 | Law No. 30 of 2023, art. 1 (*Gazette* No. 24 تابع, 15 June 2023, p. 14) | 2 × average equity | None |
+| 29 July 2026 | Law No. 151 of 2026, art. 1 (*Gazette* No. 30 مكرر (أ), 28 July 2026, p. 13-14) | 2 × average equity; **4 ×** for national infrastructure projects | Projects named by decision of the Prime Minister on the Minister's proposal; loans from unrelated parties; the legal person holds at least 25 % of the investment |
+
+: Ceiling on the deductible interest of legal persons (art. 52, item 1), 2005-2026 {#tbl-ct-interest-cap}
+
+Source: texts cited in the table [@loi91-2005; @loi30-2023; @loi151-2026]. Laws 30/2023 and
+151/2026 enter into force on the day after publication (art. 12 and art. 7 respectively). The
+wording of 2005 and 2023 is "more than four times" and "more than twice" (مثلي) average equity.
+The 4 × exception lasts until the loans are repaid and the basic works of the project are
+completed. It does not apply to banks, insurance companies or the finance companies that the
+Minister names.
+
+<!-- TODO (juriste) : application dans le temps de 30/2023 et de 151/2026 à l'art. 52 : la loi entre en vigueur le lendemain de la publication, mais le texte ne dit pas si le plafond vise les intérêts des exercices clos après cette date ou ceux courus après elle ; doctrine de l'Autorité fiscale à lire. -->
+<!-- TODO (juriste) : la décision du Premier ministre qui désigne les projets nationaux d'infrastructure (art. 52, 151/2026) et la liste des sociétés de financement exclues par décision du ministre : textes non lus. -->
+
+**Neutrality on reorganisation (art. 53).** The text of 2005 keeps reorganisations neutral: when a
+legal person changes its form (merger, split, transformation, acquisition of at least 50 % of the
+shares or of the assets against shares), the gains and losses on revaluation do not enter the profit
+if assets and liabilities pass at their book value [@loi91-2005, art. 53, *Gazette* p. 33]. Law
+No. 76 of 2017, art. 2, rewrites the article: the revaluation gains are carried over on option,
+with assets and liabilities at book value, for the merger of resident companies, the split of a
+resident company and the transformation of a partnership into a capital company, of a capital
+company into another or of a legal person into a capital company. The carry-over depends on the
+shares or interests received not being sold for three years; the deferred tax falls due on a
+new change of form or on dissolution. The law is in force from 20 June 2017
+[@loi76-2017, art. 2 and 5, *Gazette* p. 2-3].
+
+<!-- TODO (juriste) : le texte en vigueur de l'art. 53 (points 4-5 ajoutés en 2015 et remplacés en 2017 ; une loi ultérieure abroge-t-elle des points de l'art. 53 ?) : relire la consolidation officielle ; ni 30/2023 ni 151/2026 ne le touchent. -->
+
+**Foreign tax credit (art. 54).** The tax paid abroad on profits earned abroad is credited against
+the Egyptian tax on those profits, up to that Egyptian tax; foreign losses are not deductible
+[@loi91-2005, art. 54, *Gazette* p. 33].
+
+**Loss carry-forward (art. 55).** The carry-forward of losses of article 29 is refused when more than
+50 % of the capital or of the voting rights changes hands and the activity changes at the same time.
+For joint-stock companies and partnerships limited by shares the refusal applies only if the shares
+are not listed [@loi91-2005, art. 55, *Gazette* p. 34].
+
+**Dividends (art. 56 bis).** Dividends are not deducted as a charge of the paying company (art. 52). When
+distributed by partnerships and capital companies, including companies of the special economic
+zones, they bear a tax of 10 % with no deduction of costs, paid by the distributing company to a
+non-resident natural person or to a legal person, resident or not; the rate is 5 % when the shares are
+listed on the Egyptian stock exchange. Bonus shares are not taxed [@loi30-2023, art. 56 bis,
+*Gazette* p. 14; @loi151-2026, art. 1, *Gazette* p. 14]. The mention of the special-zone companies
+is already in the text that Decree-law No. 96 of 2015 gave to article 56 bis [@dl96-2015]. For the
+dividends that a resident company receives from another, the two texts differ. Law No. 30 of 2023
+credits, against the tax due on the dividends that a resident company pays, the tax already paid on the
+dividends that this company received from another resident company, on four conditions: the credit
+stays within the dividends attributable to the income of the paying company; its stake exceeds 25 % of
+the capital or of the voting rights; it has held the shares for at least two years; the credit does
+not exceed the tax withheld [@loi30-2023, *Gazette* p. 15]. Law No. 151 of 2026 excludes instead the
+dividends that a resident company receives from another resident company from the base of the tax on
+dividends, and, for legal persons, from the profit subject to tax together with their related costs
+[@loi151-2026, *Gazette* p. 15]. The same law rewrites article 50 (exemptions), items 7 to 10, which
+include dividends that a parent or holding company receives from resident and non-resident
+subsidiaries, on two conditions: a stake of at least 25 % of the capital or voting rights, held for at
+least two years [@loi151-2026, art. 1, *Gazette* p. 13]. The paying body withholds the tax and pays it
+to the central tax administration within five days of the start of the following month
+[@loi30-2023, *Gazette* p. 15; @loi151-2026, *Gazette* p. 15].
+
+<!-- TODO (juriste) : art. 50, points 7-10 de 151/2026 : seuls les points 7 et 10 sont lus (p. 13), relire les points 8-9 ; art. 56 bis de 151/2026 : fin du texte (p. 16) non vue, donc le sort du crédit de 30/2023 (remplacé par l'exclusion ?) est lu seulement sur l'absence du crédit dans les pages 14-15. -->
 
 ## The tax on Treasury bills and bonds {#sec-ct-bills}
 

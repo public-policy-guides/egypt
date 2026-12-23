@@ -174,12 +174,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "fcc9dd5f482ef60b8665f047502747bfe1a7c4f3",
-   "empreinte_cellules": "ed01b0a1689e1910b19a33f54fe5724800c60728",
-   "empreinte_titres": "ed68b0460406f12c7ca445054ff7882da33afb52",
+   "empreinte": "e313dfd51e1e398c03508ce908b0e8fce74b65b6",
+   "empreinte_cellules": "eeb1a298af47119d572e5531864af24268f9abec",
+   "empreinte_titres": "879f230760104f8187855d60fe52f1534c93fe20",
    "figures": 1,
-   "mots_prose": 5783,
-   "n_cellules": 456,
+   "mots_prose": 6917,
+   "n_cellules": 472,
    "titres": [
     "Table of contents",
     "2 Corporate income tax",
@@ -189,14 +189,15 @@
     "2.3.1 2005: 20 %, and 40 % or 40.55 % for public entities and oil companies",
     "2.3.2 2014-2015: a temporary additional tax of 5 %",
     "2.3.3 August 2015: 22.5 %",
-    "2.4 The tax on Treasury bills and bonds",
-    "2.4.1 2005: 32 % on bonds issued to banks",
-    "2.4.2 2008: Treasury bills at 20 %",
-    "2.4.3 2012-2013: Treasury bonds at 20 % and a credit against the tax on profits",
-    "2.4.4 2019: a separate tax base",
-    "2.4.5 2023: the Treasury Single Account",
-    "2.5 The law in force",
-    "2.5.1 Investment Law of 2017, free zones and special economic zones"
+    "2.4 How taxable profit is set",
+    "2.5 The tax on Treasury bills and bonds",
+    "2.5.1 2005: 32 % on bonds issued to banks",
+    "2.5.2 2008: Treasury bills at 20 %",
+    "2.5.3 2012-2013: Treasury bonds at 20 % and a credit against the tax on profits",
+    "2.5.4 2019: a separate tax base",
+    "2.5.5 2023: the Treasury Single Account",
+    "2.6 The law in force",
+    "2.6.1 Investment Law of 2017, free zones and special economic zones"
    ]
   },
   "en/corporate-tax/_glossaire.html": {
@@ -323,12 +324,12 @@
    ]
   },
   "en/other-taxes/_other_taxes.html": {
-   "empreinte": "66c6bcae35a60433a259f9ca5ec6b9476b466638",
-   "empreinte_cellules": "84fb318108289e0f6b0a6481401e28475c3e73cf",
+   "empreinte": "f3e4defe7202a2f8b829f74494fd5c80748a3cb7",
+   "empreinte_cellules": "df3328b894b475b25233bfc4cf37efd4f9cbf8f4",
    "empreinte_titres": "54efd83189b988e48efea3850d660825879d5992",
    "figures": 1,
-   "mots_prose": 6052,
-   "n_cellules": 809,
+   "mots_prose": 6150,
+   "n_cellules": 827,
    "titres": [
     "Table of contents",
     "2 Other taxes",
@@ -394,7 +395,7 @@
    "empreinte_cellules": "8bf644ea88e73414a8dd53bc11197f68031002b5",
    "empreinte_titres": "6e210d7da74c488bf0c9820416805e1429400186",
    "figures": 0,
-   "mots_prose": 10508,
+   "mots_prose": 11174,
    "n_cellules": 607,
    "titres": [
     "Table of contents",
