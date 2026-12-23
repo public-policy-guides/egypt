@@ -3892,6 +3892,24 @@
   "URL": "https://manshurat.org/node/31009"
  },
  {
+  "id": "loi14-1939-jo",
+  "type": "legislation",
+  "title": "Law No. 14 of 1939 imposing a tax on the revenues of movable capital, on industrial and commercial profits and on earnings from work",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1939,
+     1,
+     23
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "الوقائع المصرية No. 10 (extraordinary) of 26 January 1939, p. 1-11 (art. 7: rate, p. 2; art. 37: rate of the tax on commercial and industrial profits, p. 5). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/71313"
+ },
+ {
   "id": "loi182-2020",
   "type": "legislation",
   "title": "Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds, and of the capital gains on dealings in them, from income tax",
@@ -6285,6 +6303,42 @@
   "language": "ar",
   "note": "Reproduction of the text published in الجريدة الرسمية No. 14 (تابع) of 3 April 2025, on a legal website; not the Gazette facsimile, which has not been found.",
   "URL": "https://lawyeregypt.net/قانون-الضمان-الاجتماعى/"
+ },
+ {
+  "id": "loi12-2025-pdf-jo-repro",
+  "type": "legislation",
+  "title": "Law No. 12 of 2025 promulgating the Social Security Law (PDF of the typeset Gazette pages, hosted by a legal website)",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     3
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "PDF of pp. 2-13 of الجريدة الرسمية No. 14 (تابع) of 3 April 2025 (Gazette running header and pagination visible), reprocessed by a third party; not the official facsimile.",
+  "URL": "https://lawhub.info/eg/?p=7225"
+ },
+ {
+  "id": "youm7-2025-04-17-conseil-8-decisions",
+  "type": "webpage",
+  "title": "مجلس الوزراء يوافق على 8 قرارات خلال اجتماعه الأسبوعى",
+  "container-title": "اليوم السابع",
+  "language": "ar",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     17
+    ]
+   ]
+  },
+  "note": "Press report of the Cabinet meeting of 17 April 2025 (eight decisions); item 1 finances the six annual grants of 1,500 EGP for irregular workers; nothing on Takāful or Karāma.",
+  "URL": "https://www.youm7.com/story/2025/4/17/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-8-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%87-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%89/6957247"
  },
  {
   "id": "dec1625-2002",

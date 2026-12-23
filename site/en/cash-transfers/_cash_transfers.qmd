@@ -145,6 +145,19 @@ household receiving Takāful who meets the conditions of a Karāma category (art
 They cite the law's articles 8 (conditions of Takāful), 9 (deductions) and 10 (Karāma
 categories), which is the numbering used in this page.
 
+<!-- TODO (juriste, 24/12/2026, 2e lecture) : loi 12/2025 relue sur un PDF des pages typographiées du JO n° 14 تابع
+(en-tête « الجريدة الرسمية – العدد 14 (تابع) في 3 أبريل سنة 2025 », pp. 2-13 ; hébergé par lawhub.info, retraité par
+iLovePDF le 6/4/2025 : ce n'est PAS le fac-similé officiel mais la mise en page du JO) ; lu à l'image : loi de promulgation
+art. 1-6 (p. 2-3), loi annexée art. 1 déf. 8 (p. 5), art. 4 (calendrier grégorien, p. 8), art. 8 (p. 9), art. 9 (pp. 9-10),
+art. 10 (pp. 10-11), art. 12-13 (p. 12), art. 14 (p. 13). Collation avec la reproduction lawyeregypt : AUCUNE différence de fond
+sur ces articles. « أيهما أصغر » : identique, sens toujours non précisé (indécidable par le texte ; relève de la
+pratique/du règlement). Article de promulgation : art. 4, al. 2 = maintien des bénéficiaires un an, prorogeable une fois
+(p. 3) ; art. 5 = règlement dans les six mois ; art. 6 = entrée en vigueur au lendemain de trois mois. Décret du PM de
+l'art. 14 : aucun texte officiel trouvé (presse seule, qui répète l'art. 14). Séance du Conseil des ministres du 17/4/2025
+(youm7, statut annonce) : point 1 = financement des 6 primes annuelles de 1 500 EGP pour les travailleurs irréguliers
+(Finances -> Main-d'œuvre) ; rien sur Takāful/Karāma ni sur l'art. 14. Communiqué cabinet.gov.eg non joignable d'ici
+(échec de connexion). Fac-similé officiel du JO : toujours à obtenir. -->
+
 <!-- TODO (juriste, 24/12/2026) : loi 12/2025 LUE sur reproduction non officielle (lawyeregypt.net) : « أيهما أصغر »
 = art. 1, définition 8 (Takāful, deux enfants au plus), sens (deux plus jeunes ou deux au plus) non précisé
 par le texte ; art. 8, 9, 10, 12, 14 confirmés (numérotation du règlement) ; art. 14 : décret du PM sur
@@ -166,14 +179,15 @@ règlement cite art. 8, 9, 10, 11, 16, 32, 38 de la loi, cohérent avec la loi (
 
 Law No. 12 of 2025 (*Gazette* No. 14 (تابع) of 3 April 2025, in force the day after three months
 from its publication, art. 6 of the promulgation law) gives the programme its legislative basis.
-The text below is read in an unofficial reproduction of the Gazette text [@loi12-2025-repro]; the
-facsimile has not been consulted. The articles cited are those of the annexed law, except where
-stated:
+The text below is read in a PDF of the typeset Gazette pages (pp. 2-13, with the Gazette running
+header) hosted by a legal website [@loi12-2025-pdf-jo-repro], collated with an unofficial reproduction of the
+text [@loi12-2025-repro]; the official facsimile has not been consulted. The articles cited are those of
+the annexed law, except where stated:
 
 - Takāful is paid for **at most two children** per household, "أيهما أصغر" (art. 1, definition of
   conditional cash support); the sentence names the dependent children (up to 26, or until the end
   of university studies) and the two-child limit, and does not say more on how the two children
-  are chosen;
+  are chosen [@loi12-2025-pdf-jo-repro, art. 1, item 8, *Gazette* p. 5];
 - payment is conditional on health requirements and **80 % school attendance** (art. 8), failing
   which deductions of 30, 60 or 90 % apply, and the support stops at the fourth failure (art. 9);
 - Karāma is individual; eight categories give entitlement to it, and a person in several

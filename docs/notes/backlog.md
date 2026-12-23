@@ -511,6 +511,21 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
 - [ ] Vague 10, reste — transferts : fac-similé du JO n° 14 تابع du 3/4/2025 (loi 12/2025) introuvable (manshurat, alamiria
       302) : collationner ; décret PM de l'art. 14 ; origine de 584/648 ; presse « 9-10 » ; CM 17/4/2025 non traité.
 
+## Passe du 2026-12-24, vague 11 (2 juristes ; notes doc-ct-7, doc-transferts-5-2026-12-24.md)
+
+- [x] IS : recherche manshurat par année 1998-2004 (titres) : seule 90/2000 modifie 157/1981 (déjà lue, pas l'art. 112) ;
+      loi 14/1939 lue à l'image (Waqa'i n° 10 غير اعتيادي du 26/1/1939, art. 7 p. 2 : 10 % ; 7 % en 1938-1939, 8 % 1940,
+      9 % 1941, 10 % 1942 ; art. 37 p. 5 renvoie à l'art. 7) : consigné en TODO seulement (contrôlé par la session).
+- [x] Transferts : loi 12/2025 collationnée sur un PDF des pages typographiées du JO n° 14 تابع (lawhub.info, reproduction ;
+      déf. 8 contrôlée à l'image, Gazette p. 5) : aucune différence ; CM du 17/4/2025 (youm7) : rien sur Takāful/Karāma.
+- [ ] Vague 11, reste — IS : lire 226/1996 (nœud 29407) et la loi de 1993 du nœud 29992 ; loi 19/1942 (nœud 70368, hausse
+      du taux) et lignée 1942-1981 ; date d'effet du livre II de 14/1939 ; recherche plein texte des lois 1984-2004 (titres
+      sans « impôt ») : l'absence de remplacement de l'art. 112 reste « non trouvée », pas établie. Phrase de prose sur le
+      régime de 1939 possible après lecture de l'art. 37 par la session.
+- [ ] Vague 11, reste — transferts : fac-similé officiel du JO n° 14 تابع toujours introuvable ; pp. 6 et 14+ du PDF lawhub
+      (art. 2, 16 et suivants) non lues ; décret du PM de l'art. 14 ; prolongation de la hausse de 400 EGP (masrawy 2955381,
+      maspero 935304, 10/3/2026) à lire ; communiqué cabinet.gov.eg (TLS, tâche Humain).
+
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
 Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.
