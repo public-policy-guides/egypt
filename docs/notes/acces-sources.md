@@ -174,3 +174,5 @@ ventes : 01200444496, 01060099678). Elle porte un avertissement : « يُحظر 
 الاصطناعي داخل المتصفح لاستخراج المحتوى (البند الخامس عشر) ». **Pilotage par l'agent exclu** (conditions
 d'utilisation, clause 15), même avec un compte. Seule voie conforme : recherche manuelle par l'humain, puis capture
 par l'agent des pages publiques `TashTxt` d'alamiria.com qu'il désigne. Prix de l'abonnement inconnu (à demander).
+
+**Décision de l'humain (2026-12-24)** : portail laalaws abandonné (option B), ni compte ni abonnement.
