@@ -1,0 +1,35 @@
+# Candidats au registre (sources-mena/sources/registre.yml), à ajouter sous `textes:` de la ligne « développement des ressources 147/1984 » — schéma imbriqué.
+# Lecture : « image » = fac-similé du JO (manshurat.org) ; « transcription » = texte du JO transcrit par la base de la Cour de cassation (cc.gov.eg), copie web.archive.org du 27/07/2023 (le PDF de la base n'est pas archivé).
+- texte: "loi 90/2004 (développement : ajoute pt 17 véhicules neufs ; remplace pt 5 départ et pt 14 billets d'avion)"
+  jo: "n° 21 (مكرر) du 22/5/2004 (loi du 20/5/2004)"
+  effet: "23/5/2004 (art. 3) ; pt 5 : 1/10/2004"
+  fichier: "cc-loi-90-2004-developpement-ar.html"   # https://www.cc.gov.eg/legislation_single?id=123034 via https://web.archive.org/web/20230727081012/https://www.cc.gov.eg/legislation_single?id=123034 ; sha256 1968d536…
+  statut: "annonce"   # transcription du JO, image non lue → à passer à verifie après lecture du fac-similé
+  valeurs: "pt 17 : voitures neuves produites localement et importées, 3 % (1000-1599 cm³), 5 % (1600-1999), 8,5 % (2000 et plus), autobus touristiques 2 % ; pt 5 : 50 £ ; pt 14 : 25 % du billet, plafond 300 £ (1re classe) et 150 £ (autres), billets gratuits assujettis, collecte par les vendeurs"
+  remarque: "lève la lacune du plafond 300/150 £ ; la phrase d'affectation de 25 % du produit au tourisme (texte consolidé secondaire) n'est pas dans cette loi"
+- texte: "loi 153/2018 (développement : pt 2, 3, 4, 6, 8, 19 ; ajoute pt 20 ; art. 3 : 5 % du produit aux familles de martyrs)"
+  jo: "n° 25 مكرر (ع) du 27/6/2018, p. 3-6"
+  effet: "28/6/2018 (art. 4)"
+  fichier: "manshurat-loi-153-2018-developpement-ar.pdf"   # https://manshurat.org/file/37538/download?token=7Ot6VSXQ (node 27392), sha256 b5c2cda4…, 4 p. ; pages 1 et 4 lues à l'image, pt 8 complété par la transcription cc.gov.eg (id 385604)
+  statut: "verifie"
+  valeurs: "pt 2 passeport 200 £ ; pt 3 séjour 500 £ ; pt 4 nationalité 10 000 £ ; pt 6 armes 2 500 £ (délivrance), 1 000 £ (renouvellement) ; pt 8 immatriculation des voitures neuves 0,25 à 2,5 % du prix, renouvellement 225 à 3 000 £, permis 50 à 300 £ ; pt 19 : 100 £ par tonne d'argile (1/3 t par tonne de ciment), minimum 35 £ par tonne de ciment ; pt 20 lignes mobiles 50 £ puis 10 £ par mois"
+  remarque: "texte absent de la page jusqu'au 2026-12-24 ; coïncide avec la rupture de recettes 2018/19, sans attribution"
+- texte: "loi 83/2020, art. 2 et 3 (développement : ajoute pt 21 à 28 ; effet)"
+  jo: "n° 25 (مكرر) du 21/6/2020, p. 4-6"
+  effet: "22/6/2020 (art. 3 : lendemain de la publication)"
+  fichier: "manshurat-loi-83-2020-developpement-ar.pdf"   # déjà au registre (sha256 1d95c16e…), p. 4-5 du fichier lues à l'image
+  statut: "verifie"
+  valeurs: "pt 21 contrats de sportifs 3 / 4,5 / 6 / 7,5 / 9 / 10 % par tranches (1 M, 2 M, 3 M, 5 M, 10 M £) ; pt 22 sociétés de services sportifs 0,5 % du capital ; pt 23 aliments d'animaux 25 % de la valeur de facture ; pt 24 essence 30 piastres/l, gazole 25 piastres/l ; pt 25 mobiles 5 % ; pt 26 tabac brut 1,5 £/kg, manufacturé 3 £/kg ; pt 27 fer fini 10 % de la valeur de marché ; pt 28 factures internet des entreprises 2,5 %"
+  remarque: "les pt 8 et 17 ne sont pas touchés par cette loi (pt 8 : 153/2018 ; pt 17 : 90/2004, 114/2008). Aucune attribution des recettes 2020/21 à ce texte (décision humaine en attente)"
+- texte: "loi 15/2023 (développement : pt 25 téléphones mobiles)"
+  jo: "n° 10 (تابع) du 9/3/2023"
+  effet: "10/3/2023 (art. 2)"
+  fichier: "cc-loi-15-2023-developpement-ar.html"   # https://www.cc.gov.eg/legislation_single?id=426862 via web.archive.org/web/20230727074639/… ; sha256 7864d3aa…
+  statut: "annonce"   # transcription du JO, image non lue
+  valeurs: "pt 25 : 5 % de la valeur (TVA et autres taxes comprises) ; exonération des pièces importées par les usines pour fabrication locale et des produits finis fabriqués localement"
+- texte: "loi 148/2026 : le pt 14 n'est pas modifié"
+  jo: "n° 30 مكرر (أ) du 28/7/2026, p. 3"
+  effet: "29/7/2026"
+  fichier: "eta-loi-148-2026-developpement-ar.pdf"   # déjà au registre
+  statut: "verifie"
+  valeurs: "art. 1 remplace seulement les pt 5 et 19 : le libellé du pt 14 reste celui de la loi 90/2004"

@@ -513,13 +513,16 @@ income is below the exemption of art. 60 of Law No. 157 of 1981.
 
 ### Later amendments {#sec-other-taxes-development-later}
 
-The law of 1984 has been amended a dozen times (@tbl-development-amendments). The first big
+The law of 1984 has been amended more than a dozen times (@tbl-development-amendments). The first big
 change comes two years later: Law No. 5 of 1986 adds five items (12 to 16) for purchases in free
 markets, auction sales, air tickets, entertainment and seaside chalets, replaces the items on
 passports and vehicles, and repeals Law No. 101 of 1985, which had set a duty on air tickets
-[@loi5-1986, art. 1, 2 and 4]. Later laws rewrite single items: the air-ticket item in 1994, the
+[@loi5-1986, art. 1, 2 and 4]. Later laws rewrite single items: the air-ticket item in 1994 and 2004, the
 entertainment item in 2004 and 2020, the free-market item in 2020 and 2023, the departure item in
-2006, 2023 and 2026. Law No. 114 of 2008 adds two items, a fee on transport licences (item 18) and a
+2004, 2006, 2023 and 2026. Law No. 90 of 2004 also adds an item 17 on new cars [@loi90-2004, art. 1-3]; Law No. 153 of 2018
+raises the fixed fees (passports, residence, nationality, arms, vehicle licences) and adds an item 20 on mobile lines [@loi153-2018, art. 1-2];
+Law No. 83 of 2020 adds eight items (21 to 28) on sports contracts, pet food, fuel, tobacco, iron, mobile
+phones and business internet bills [@loi83-2020, art. 2]. Law No. 114 of 2008 adds two items, a fee on transport licences (item 18) and a
 fee on quarries (item 19), which in 2026 is turned into a fee on cement produced
 [@loi114-2008, art. 7; @loi148-2026, art. 1]. Law No. 31 of 2023 raises the free-market duty,
 sets the departure duty at 100 EGP and adds an item 29 for imported fish, fruit and coffee
@@ -532,14 +535,27 @@ sets the departure duty at 100 EGP and adds an item 29 for imported fish, fruit 
 | | | 2, 8 | Passport: 43.5 pounds (item 2). Vehicle licences: new scales (item 8) |
 | [24 March 1994]{.insecable} | Law No. 25 of 1994, No. 12, 24 March 1994, p. 611 | 14 | Air tickets: 25 % of the ticket for journeys starting in Egypt, borne by the traveller; at most 150 pounds first class and 100 pounds other classes; free tickets included |
 | [9 February 1997]{.insecable} | Law No. 4 of 1997, No. 6 (*continued*), 8 February 1997, p. 5 | last paragraph | Items 12 to 16 collected as the Minister of Finance decides; fine of 50 to 500 pounds and 2 % a month on late payments |
+| [23 May 2004]{.insecable} (item 5: [1 October 2004]{.insecable}) | Law No. 90 of 2004, No. 21 (*bis*), 22 May 2004 (text read on a transcription of the *Gazette*) | 17 | New cars made in Egypt and all imported cars: 3 % (engines of 1,000 to 1,599 cm³), 5 % (1,600 to 1,999 cm³), 8.5 % (2,000 cm³ and above) of the car's value; tourist buses 2 % |
+| | | 14 | Air tickets: 25 % of the ticket for journeys starting in Egypt, borne by the traveller; at most 300 pounds first class and 150 pounds other classes; free tickets included; sellers collect and pay to the bodies named by decision of the Minister of Finance |
+| | | 5 | Departure: 50 pounds |
 | [23 December 2004]{.insecable} | Law No. 161 of 2004, No. 51 (*continued*), 22 December 2004, p. 3 | 15 | Entertainment in hotels and tourist establishments: 10 % of the sums paid |
 | [16 July 2006]{.insecable} | Law No. 146 of 2006, No. 28 (*continued*), 15 July 2006, p. 9 | 5 | Departure: drivers of public passenger and goods vehicles who habitually cross the border are excluded |
 | [5 May 2008]{.insecable} | Law No. 114 of 2008, art. 7, No. 18 (*continued*), 5 May 2008, pp. 8-9 | 18 | Transport licences: 500 pounds (lorries up to 5 tonnes), 1,000 (5 to 15 tonnes), 2,000 (above 15 tonnes), 10 (motorcycles), 200 (other vehicles except taxis) |
 | | | 19 | Quarries: 27 pounds per tonne of clinker used by cement plants, at 1.3 tonnes of clinker per tonne of cement |
-| [21 June 2020]{.insecable} or the day after (see note) | Law No. 83 of 2020, No. 25 (*continued*), 21 June 2020, pp. 2-3 | 9 | Each document bearing a specific stamp duty of 5 piastres or more: 2 pounds (gas cylinders and tickets for land and rail passenger transport exempt) |
+| [28 June 2018]{.insecable} | Law No. 153 of 2018, No. 25 *bis* (U), 27 June 2018, pp. 3-6 | 2, 3, 4, 6 | Passport 200 pounds; residence of foreigners 500 pounds per item; nationality 10,000 pounds; arms licences 2,500 pounds (issue) and 1,000 pounds (renewal) |
+| | | 8 | Vehicle licences: new cars 0.25 % to 2.5 % of the price by engine size; renewal from 225 to 3,000 pounds (or 2.5 % of the price above 2,030 cm³, at least 2,000 pounds), reduced by 10 % a year of age; driving licences 50 to 300 pounds |
+| | | 19 | Quarries: 100 pounds per tonne of clay used by cement plants, at one third of a tonne per tonne of cement, with a floor of 35 pounds per tonne of cement produced |
+| | | 20 | Mobile lines: 50 pounds for each new line, once; 10 pounds a month on the bill |
+| | Art. 3 | | 5 % of the proceeds of the duty are set aside for compensation of the martyrs |
+| [22 June 2020]{.insecable} (art. 3: the day after publication) | Law No. 83 of 2020, No. 25 (*continued*), 21 June 2020, pp. 2-6 | 9 | Each document bearing a specific stamp duty of 5 piastres or more: 2 pounds (gas cylinders and tickets for land and rail passenger transport exempt) |
 | | | 10 | Copy of a Land Registry document: 5 pounds a page |
 | | | 12 | Free markets: 2 % of the value of each article above 5 dollars, at least 1 dollar |
 | | | 15 | Entertainment in public places: 12 % of the sums paid, except events of the State and of the ministries of Culture and of Youth and Sports; monthly return to the Ministry of Finance |
+| | | 21, 22 | Sports: contracts of players and staff, 3 % (up to 1 million pounds a year), 4.5 %, 6 %, 7.5 %, 9 % and 10 % (above 10 million) by bands; licences of sports service companies, 0.5 % of their capital |
+| | | 23, 24 | Pet food: 25 % of the customs invoice value plus duties and taxes. Petrol 30 piastres a litre, diesel 25 piastres a litre |
+| | | 25, 26 | Mobile phones, parts and accessories: 5 % of their value plus VAT and other taxes. Raw tobacco 1.5 pounds per kilogram; manufactured tobacco 3 pounds per kilogram |
+| | | 27, 28 | Finished iron from abroad: 10 % of the market value for customs purposes plus duties and taxes. Business internet bills: 2.5 % |
+| [10 March 2023]{.insecable} | Law No. 15 of 2023, No. 10 (*continued*), 9 March 2023 (text read on a transcription of the *Gazette*) | 25 | Mobile phones, parts and accessories: 5 % of their value plus VAT and other taxes; parts imported by factories to make phones in Egypt, and locally made phones, parts and accessories, exempt |
 | [16 June 2023]{.insecable} | Law No. 31 of 2023, art. 2 and 3, No. 24 (*continued*), 15 June 2023, pp. 23-25 | 5 | Departure: 100 pounds; 50 pounds for foreign tourists coming only to Cairo, Giza, the Red Sea, South Sinai, Luxor, Aswan and Matrouh governorates |
 | | | 12 | Free markets: 3 % of the value of each article above 5 dollars, at least 1.5 dollars |
 | | | 29 | Imported fish, fruit, coffee and similar goods: 10 % of the customs invoice value plus customs duty |
@@ -548,38 +564,39 @@ sets the departure duty at 100 EGP and adds an item 29 for imported fish, fruit 
 
 : State resources development duty: wording set by each amending text, 1986-2026 {#tbl-development-amendments .tableau-prose}
 
-Source: [@loi5-1986, art. 1-5; @loi25-1994, art. 1-2; @loi4-1997, art. 1-2; @loi161-2004, art. 1-2;
-@loi146-2006, art. 1-2; @loi114-2008, art. 7; @loi83-2020, art. 1; @eg-loi-31-2023, art. 2-3 and 9;
-@loi148-2026, art. 1-2]. All are read on scans or page images of the *Gazette*; those of 1986 to 2023 are
-republished by a legal website (reproductions), that of 2026 is the Egyptian Tax Authority's copy of the
-*Gazette* page. *Note*: Law No. 83 of 2020 is dated 21 June 2020, the day of its publication; its
-date of effect is not read in the part of the text consulted (a legal website gives 22 June 2020, the day after publication). Laws
-No. 231 of 1989 (a third paragraph of item 1, for the profits of the bodies named in art. 111 of Law
-No. 157 of 1981, from tax year 1989) and No. 15 of 2023 (item 25, mobile telephones, 5 %) are also
-listed as amending texts.
+Source: [@loi5-1986, art. 1-5; @loi25-1994, art. 1-2; @loi4-1997, art. 1-2; @loi90-2004, art. 1-3; @loi161-2004, art. 1-2;
+@loi146-2006, art. 1-2; @loi114-2008, art. 7; @loi153-2018, art. 1-4; @loi83-2020, art. 1-3; @loi15-2023, art. 1-2;
+@eg-loi-31-2023, art. 2-3 and 9; @loi148-2026, art. 1-2]. Laws of 1986 to 2023, except Laws No. 90 of 2004 and No. 15 of 2023, are
+read on scans or page images of the *Gazette* republished by a legal website (reproductions); that of 2026 is the Egyptian Tax
+Authority's copy of the *Gazette* page. Laws No. 90 of 2004 and No. 15 of 2023 are read on the text of the *Gazette* as transcribed
+by the Court of Cassation's legislation database, not on an image. *Note*: Law No. 90 of 2004 is dated 20 May 2004 and published on 22 May; art. 3 puts it in force the day after publication, and item 5 from 1 October 2004. Law No. 231 of 1989 adds to item 1 a third paragraph (profits of the bodies named in art. 111 of Law
+No. 157 of 1981, from tax year 1989).
 
 In force at the end of 2026, on the texts read:
 
 | Object | Item | Duty | Since |
 |:--|:--|:--|:--|
 | Departure from the territory | 5 | 100 pounds, drivers of public passenger and goods vehicles who habitually cross the border excluded | 29 July 2026 (50 pounds for some tourists from 16 June 2023 to 28 July 2026) |
-| Air tickets abroad | 14 | 25 % of the ticket for journeys starting in Egypt, at most 150 pounds first class and 100 pounds other classes, on the last text read | 24 March 1994 |
+| Air tickets abroad | 14 | 25 % of the ticket for journeys starting in Egypt, at most 300 pounds first class and 150 pounds other classes | 23 May 2004 (caps of 150 and 100 pounds from 1986) |
 | Purchases in free markets | 12 | 3 % of the value of each article above 5 dollars, at least 1.5 dollars | 16 June 2023 (2 % from 2020, 1 dollar before) |
 | Quarries, now cement | 19 | 35 pounds per tonne of cement produced | 29 July 2026 (27 pounds per tonne of clinker from 2008) |
 | Transport licences | 18 | 500 to 2,000 pounds for lorries by load; 10 pounds for motorcycles; 200 pounds for other vehicles | 5 May 2008 |
 | Entertainment in public places | 15 | 12 % of the sums paid | 2020 (10 % from 2004) |
-| Documents bearing a specific stamp duty | 9 | 2 pounds per document | 2020 |
+| Documents bearing a specific stamp duty | 9 | 2 pounds per document | 22 June 2020 |
+| Mobile phones, parts and accessories | 25 | 5 % of their value, with exemptions for local manufacture | 22 June 2020 (exemptions from 10 March 2023) |
+| Sports contracts; petrol and diesel; tobacco; finished iron; business internet bills; pet food | 21, 23 to 28 | Rates of Law No. 83 of 2020 | 22 June 2020 |
+| New cars | 17 | 3 %, 5 % and 8.5 % by engine size; tourist buses 2 % (on the text of 2004) | 23 May 2004 |
 
 : State resources development duty: duties in force on the texts read, 2026 {#tbl-development-current .tableau-prose}
 
 Source: as for @tbl-development-amendments. *Note*: no consolidated text has been read; "in force"
-means that no later amending text has been found. The air-ticket caps (150 and 100 pounds) are those of
-1994; a legal website shows a consolidated text with caps of 300 and 150 pounds, which comes from an
-amendment not found among the texts listed.
+means that no later amending text has been found. The air-ticket caps (300 and 150 pounds) are those of
+Law No. 90 of 2004, read on a transcription of the *Gazette*; none of the texts of 2018 to 2026 touches item 14
+(the text of Law No. 148 of 2026, read on the page of the *Gazette*, replaces only items 5 and 19).
 
 Since 2020, disputes and procedures on the duty fall under the unified tax procedures law
 [@loi206-2020].
-<!-- TODO (juriste) : (1) loi 90/2004 (pt 5 : 50 £ selon un texte consolidé secondaire, applicable à partir du 1/10/2004 ; ajout du pt 17, véhicules neufs) non lue : le fichier de manshurat pour 2004 (node 11822) est un doublon de la loi 4/1997 ; chercher au JO n° 21 (مكرر) vers le 22/5/2004. (2) Plafond des billets d'avion : amendement 1994-2006 (300/150 £) non retrouvé ; lire le texte en vigueur du pt 14 (ETA / JO) ; vérifier si la loi 31/2023 ou 83/2020 y touchent (non : art. 2-3 de 31/2023 et art. 1 de 83/2020 lus, pt 14 absent). (3) Pt 17 (véhicules neufs, 114/2008 art. 7 première partie, p. 8 du JO) et pt 8 (licences, barème) : taux actuels non lus. (4) Autres pts (13 enchères 5 %, 16 chalets, 20-28, 30-31 ; loi 15/2023 pt 25 : 5 % téléphones mobiles ; loi 231/1989) : lire les textes dans le JO et la date d'effet de 83/2020 (art. 2). (5) Valeur du pt 9 avant 2020 (5 piastres en 1984 ; 10 piastres selon un texte secondaire) : texte intermédiaire non retrouvé. (6) Recettes : rapprocher les ruptures 2018/19 et 2020/21 (loi 83/2020 en juin 2020) seulement après lecture de l'effet ; aucune attribution sans la source. (7) Renvois de l'art. 2 à la loi 157/1981 après la loi 91/2005 : non modifiés dans les textes lus. -->
+<!-- TODO (juriste) : (1) Lire sur une image du JO les lois 90/2004 (n° 21 مكرر, 22/5/2004) et 15/2023 (n° 10 تابع, 9/3/2023), lues seulement sur la transcription de la base de la Cour de cassation (le PDF de la base est introuvable). (2) Origine de la phrase sur l'affectation de 25 % du produit des billets d'avion au tourisme, citée dans un texte consolidé secondaire mais absente de la loi 90/2004 : texte non identifié. (3) Pt 17 (véhicules neufs) : taux actuels non lus (114/2008 art. 7, p. 8, et loi 153/2018 art. 1 pt 8 à relire page par page) ; pt 8 : barème de 2018, lu en partie à l'image (pp. 3 et 6). (4) Autres points non lus : 13 (enchères 5 %), 16 (chalets), 29 sauf 31/2023, 30-31 ; lois 16/1991, 231/1996 (pt 7, permis de travail), 169/1998 (exonération pt 15 lors des festivals de tourisme, 17/7/1998) citées par des sources secondaires. (5) Valeur du pt 9 avant 2020 (5 piastres en 1984 ; 10 piastres selon un texte secondaire) et du pt 5 entre 1986 et 2004 : texte intermédiaire non retrouvé. (6) Recettes : rapprocher les ruptures de recettes (2018/19, 2020/21) des dates d'effet établies (28/6/2018 ; 22/6/2020) seulement sur décision humaine ; aucune attribution sans la source. (7) Renvois de l'art. 2 à la loi 157/1981 après la loi 91/2005 : non modifiés dans les textes lus. -->
 
 ## Customs duties {#sec-other-taxes-customs}
 

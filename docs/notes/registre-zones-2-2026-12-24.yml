@@ -1,0 +1,49 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot zones-2 2026-12-24.
+# Les URL manshurat.org /file/<n>/download portent un jeton ; la page du nœud est l'adresse stable.
+# complète : Loi 72/2017 portant loi sur l'investissement (art. 1-10 d'émission ; art. 9, 11, 12, 41)
+- nom: "Loi 141/2019 modifiant la loi sur l'investissement 72/2017 (art. 12, 48, 74, 91 bis)"
+  url: "https://manshurat.org/node/61202"   # /file/71608/download ; JO n° 30 مكرر (د) du 31/7/2019
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-loi-141-2019-modif-investissement-jo-30-mukarrar-d-ar.pdf"
+  notes: "Scan du JO, 2 p. (p. 2-3 du JO), lu sur image. sha256 4aa4b9f3728f283a291bb1c253997eb480e6a8bc5c9ef8d9fa854e86de35d6fa. Effet le 1/8/2019 (art. 2). Ajoute : alinéas finaux aux art. 12 (agrandissements de projets existants, conditions fixées par décision du Conseil des ministres) et 48, bien 14 à l'art. 74, art. 91 bis. Ne touche ni art. 11 ni art. 41."
+# complète : Loi 72/2017 portant loi sur l'investissement (art. 1-10 d'émission ; art. 9, 11, 12, 41)
+- nom: "Loi 160/2023 modifiant la loi sur l'investissement 72/2017 (art. 1, 9, 11, 11 bis, 12, 13, 14, 17, 20, 34, 40)"
+  url: "https://manshurat.org/content/tdyl-bd-hkm-qnwn-lstthmr-blqnwn-rqm-160-lsn-2023"   # /file/88318/download ; JO n° 29 مكرر du 25/7/2023
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-loi-160-2023-modif-investissement-jo-29-mukarrar-ar.pdf"
+  notes: "Scan du JO, 6 p. (p. 5-10 du JO), lu sur image. Le fichier téléchargé (sha256 8e5a6f5ed71bec1259eb809ea9d083ae75a23218d62862ed1e084ed8cdbbec6e) a un trailer PDF cassé ; copie réparée par mutool clean, sha256 5d61d4f7318db58bc17a10fa6a674306315b0d524251cfbda5f4d76dbcbba471. Effet le 26/7/2023 (art. 3). Art. 11 al. 1 pt 1 : 50 % (secteur A) reformulé ; art. 12 pt 2 : 3 ans à compter de la date du règlement, prorogeable par décision du Conseil des ministres jusqu'à 9 ans au total ; art. 11 bis (nouveau, p. 9-10) : incitation en espèces de 35 % à 55 % de l'impôt payé pour les activités industrielles (décision du Conseil des ministres à prendre : secteurs, taux, durée <= 10 ans). L'art. 41 n'est pas touché."
+# complète : Loi 83/2002 sur les zones économiques de nature spéciale (art. 37, 38, 41)
+- nom: "Décret-loi 27/2015 modifiant la loi 83/2002 sur les zones économiques de nature spéciale"
+  url: "https://manshurat.org/node/9533"   # /file/17670/download ; JO n° 25 مكرر (د) du 23/6/2015
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-dl-27-2015-modif-zones-speciales-jo-25-mukarrar-d-ar.pdf"
+  notes: "Scan du JO, 9 p. (p. 3-11 du JO), lu sur image (p. 3-11 ; art. 1 liste des articles remplacés, art. 2 art. 38 bis p. 10, art. 6 effet le lendemain de la publication, soit le 24/6/2015). sha256 59592e25253fd4437f38e5327a0cccf0d71680b4e90d5a669f624c7cbed6b3d0. L'art. 38 bis écarte les art. 37 et 38 (10 %, 5 %) pour les zones, sociétés et projets établis ou renouvelés sous le régime ; l'art. 38 bis (a) permet des facilités non fiscales. Les art. 37, 38 et 41 ne sont pas dans la liste des articles remplacés."
+- nom: "Loi 8/1997 sur les garanties et incitations à l'investissement (art. 2 d'émission ; art. 16-19, 23)"
+  url: "https://manshurat.org/node/331"   # /file/587/download ; JO n° 19 مكرر du 11/5/1997
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-loi-8-1997-garanties-incitations-jo-19-mukarrar-ar.pdf"
+  notes: "Scan du JO, 14 p., lu sur image (p. 2, 6, 8-10 du JO). sha256 82c1be1b4a2739462c79f0de0f389e1f8b11357a435b84bf196543659773d4ce. Art. 16 (exonération 5 ans, 10 ans en zones industrielles nouvelles, communautés urbaines nouvelles et zones reculées fixées par décision du Premier ministre, et projets financés par le Fonds social), art. 17 (20 ans hors de la vieille vallée), art. 18, 19. Le n° du JO est 19 مكرر (et non 21 مكرر). Abrogée par l'art. 8 de 72/2017. Chapitre des zones franches de 8/1997 non lu."
+# complète : Loi 72/2017 portant loi sur l'investissement (art. 1-10 d'émission ; art. 9, 11, 12, 41)
+- nom: "Décision du Premier ministre 2310/2017 portant règlement d'exécution de la loi sur l'investissement"
+  url: "https://manshurat.org/node/22013"   # /file/31503/download ; JO n° 43 مكرر (أ) du 28/10/2017
+  pilier: "jo"
+  statut: "verifie"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/manshurat-decision-pm-2310-2017-reglement-investissement-jo-43-mukarrar-a-ar.pdf"
+  notes: "Scan du JO, 89 p., p. 2-7 du JO lues sur image (décision, art. 4 : effet le lendemain de la publication, soit le 29/10/2017). sha256 40d761eb884bc8525aa618c7feb22baedafe0be7545a24c455d38da70ce30723. Règlement lui-même (coûts d'investissement, etc.) non lu."
+# complète : Loi 72/2017 portant loi sur l'investissement (art. 1-10 d'émission ; art. 9, 11, 12, 41)
+- nom: "Loi 72/2017, règlement d'exécution et amendements, version consolidée de l'Autorité générale de l'investissement (GAFI)"
+  url: "https://www.investinegypt.gov.eg/Documents/The%20Investment%20Law%20and%20its%20executive%20regulations%20in%20accordance%20with%20the%20latest%20amendments.pdf"
+  pilier: "jo"
+  statut: "a_verifier"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/gafi-loi-72-2017-consolide-reglement-2023-ar.pdf"
+  notes: "254 p., consolidation (pas le JO) ; sha256 6e7f3dbe4ab71028dbad0e8a92055de6694f0dc2665a1e25d5871a6e3a063e40. Sert d'indice : ses notes de bas de page ne citent, pour la loi, que 141/2019 et 160/2023 comme textes modificatifs (aucune pour l'art. 41) ; pour le règlement, les décisions 2731/2019, 2467/2020, 910/2021, 2300/2022, 4426/2022, 2140/2023. Source d'un organisme national mais non officielle : statut a_verifier."

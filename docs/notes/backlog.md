@@ -330,6 +330,35 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       `verifie` sans `verifie_le`) — non touchée ici ; à signaler à la session Jordanie. Registre édité en
       parallèle : vérifier avant tout commit que les deux lots sont présents.
 
+## Passe du 2026-12-24 (vague 3, 3 sous-agents ; notes doc-zones-2, doc-developpement-2-2026-12-24.md, doc-prestations-facsimile-2026-12-23.md § 3e passe)
+
+- [x] PR #8 (guide, passe du 23/12) et socle PR #7 (`ppg-registry-merge --update`) fusionnées le 2026-12-24 ; aucune
+      CI sur les PR de ces dépôts (seul le déploiement Pages sur main) : fusion sur contrôles locaux (verify-all ;
+      14 tests du socle). sources-mena : lots égyptiens commités seuls (ef244d3, puis passe du 24/12), Maroc et
+      Jordanie laissés à leurs sessions.
+- [x] Investissement : tableau daté de 7 textes (8/1997 art. 16-17 ; 72/2017 ; 141/2019, JO 30 مكرر (د), 1/8/2019 ;
+      160/2023, JO 29 مكرر, 26/7/2023, art. 11 bis 35-55 % de l'impôt payé ; DL 27/2015, art. 38 bis de 83/2002 ;
+      règlement 2310/2017) lus sur images ; art. 41 inchangé.
+- [x] Droit de développement : billets d'avion 300/150 EGP depuis le 23/5/2004 (loi 90/2004, sur transcription
+      de la base de la Cour de cassation, dite telle) ; 83/2020 en vigueur le 22/6/2020 (pts 21-28) ; 153/2018
+      (JO 25 مكرر (ي), 28/6/2018) ajoutée ; 15/2023 (transcription) ; 148/2026 ne touche pas le pt 14.
+- [x] 148/2019 : tableaux 1 (maladies professionnelles, non transcrit) et 2 (taux d'incapacité, 6 lignes
+      publiées) lus ; art. 41 : décision du PM unifiant progressivement l'âge à 65 ans « à compter du 1/7/2040 »,
+      aucun calendrier dans la loi (phrase du site corrigée).
+- [ ] Vague 3, reste : ZES après l'art. 38 bis (règlement de 83/2002, décisions du PM) ; JO 2024-2026 pour
+      d'éventuelles lois modificatives de 72/2017 et 83/2002 ; décisions du Conseil des ministres (art. 12,
+      art. 11 bis) ; corps du règlement 2310/2017 ; chapitre zones franches de 8/1997 et sa date d'effet ;
+      lois 90/2004 et 15/2023 sur image (statut annonce gardé, décision 2026-12-24) ; phrase « 25 % au tourisme »
+      d'origine inconnue ; pt 17 taux actuels, reste du barème pt 8 ; lois 16/1991, 231/1996, 169/1998 ; pts 13,
+      16, 29-31 ; 148/2019 : base du tableau 3 (règlement 2437/2021 d'abord ; demande à l'Autorité = envoi à un
+      tiers, soumis à accord), note 2 du tableau 4 (« soixante ans » littéral ou coquille), décision d'application
+      de l'art. 41 introuvable (Al-Watan 26/4/2026 : 61 ans en 2032 … 65 en 2040, sources anonymes) ; art. 52 et
+      suivants (renvois aux tableaux 1-2).
+- [ ] Art. 51-55 de 91/2005 : note d'une session parallèle (doc-art51-55-91-2005-vague3-2026-12-23.md : art. 51-55
+      lus sur image ; plafond d'intérêts 4× → 2× (30/2023) → exception 4× infrastructures (151/2026), couche texte ;
+      art. 56 bis de 151/2026 vise les ZES) : à publier dans corporate-tax après relecture sur image de 30/2023 et
+      151/2026, et compléments au registre (entrée 91/2005, 30/2023, 151/2026).
+
 ## Budget (budget.qmd)
 - [x] 2026-12-08 : IPC urbain de CAPMAS en moyenne d'exercice, vérifié (registre sources-mena,
       entrée « CAPMAS — bulletin mensuel de l'IPC ») → `data/series/ipc-urbain-exercice.csv`
@@ -1193,3 +1222,10 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 >       et `socle.denominateurs` au lieu de `series_eg` ; `socle-bibliographie`) ; Tunisie (169
 >       tableaux ; 3 copies locales d'onglet itables : `entreprises_publiques/figures/carte_controle.py`,
 >       `education/figures/fig_educ_scolaire.py`, `fig_educ_depense.py`) ; Jordanie (1 tableau).
+
+## Zones franches, passe 2 (2026-12-24) : reports
+- Art. 51-55 de 91/2005 (bénéfice net) et leur articulation avec l'art. 11 de 72/2017.
+- Régime fiscal des ZES après l'art. 38 bis de 83/2002 (DL 27/2015) ; règlement d'exécution de 83/2002.
+- Décisions du Conseil des ministres : prorogation de l'art. 12 (plafond 9 ans), art. 11 bis (secteurs, 35-55 %).
+- Règlement d'exécution de 72/2017 (coûts d'investissement) ; chapitre zones franches de 8/1997.
+- Lois modificatives 2024-2026 éventuelles de 72/2017 et 83/2002 (JO non parcouru).
