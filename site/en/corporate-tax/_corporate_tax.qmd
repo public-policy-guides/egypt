@@ -56,12 +56,25 @@ object"; article 48 lists who is a legal person for this purpose: companies of c
 persons, de facto companies, cooperatives, public bodies for their taxable activity, banks,
 foreign companies and establishments, and the units of local government
 [@loi91-2005, *Gazette* p. 30]. The 2005 law replaced Law No. 157 of 1981, which article 2 of
-its promulgating law repealed [@loi91-2005, *Gazette* p. 2-5]. In its original text, article 112
+its promulgating law repealed [@loi91-2005, *Gazette* p. 2-5]. The tax on the profits of companies
+of capital of the 1981 law applies from the tax year 1981, or from the financial year ending
+during it if that year ends after the publication of the law [@loi157-1981-jo, promulgating law,
+art. 5, point 2, *Gazette* p. 4]. In its original text, article 112
 of the 1981 law set the tax on the profits of companies of capital at 32 % of their annual net
 profits, and at 40.55 % for the profits of companies prospecting for and producing petroleum,
 other than the public bodies and public legal persons of its article 111, point 4 [@loi157-1981-jo, art. 112, *Gazette* p. 64].
+Law No. 87 of 1983 replaced article 112: the rate became 40 % of the annual net profits, except
+(a) the profits of industrial companies from their industrial activity and the profits from export
+operations, taxed at 32 %, and (b) the profits of companies prospecting for and producing
+petroleum, other than the bodies of article 111, point 4, taxed at 40.55 % [@loi87-1983-jo, art. 1,
+*Gazette* p. 11 and 14]. The new article 112 applies from the tax year 1983, or from the financial
+year ending during it if that year ends after the publication of the law [@loi87-1983-jo, art. 3,
+*Gazette* p. 17]. Law No. 187 of 1993 replaced other articles of the second book (articles 111,
+114 points 3 and 10, 118 and 127), not article 112 [@loi187-1993-jo, art. 4, *Gazette* p. 3-4];
+it added an article 111 bis, which taxes certain revenues "at the rate set in point (a) of
+article 112" [@loi187-1993-jo, art. 5, *Gazette* p. 60].
 
-<!-- TODO (documentaliste) : loi 157/1981 : seul le texte d'origine de l'art. 112 est lu (JO n° 37 تابع du 10/9/1981, p. 64, image, 24/12/2026 : 32 % ; 40,55 % pour la recherche et la production de pétrole). Restent : date d'entrée en vigueur (non lue ; manshurat indique 1/1/1981, à vérifier à la fin du texte, même fac-similé), modifications de l'art. 112 (lois 187/1993 et suivantes, non lues ; nœuds manshurat 29002, 28649, 27509 pour 90/1996, 162/1997, 90/2000), et régime antérieur (impôt sur les bénéfices industriels et commerciaux, loi 14/1939) : texte à lire au JO avant toute mention de taux. -->
+<!-- TODO (documentaliste) : loi 157/1981, lignée de l'art. 112 (mise à jour 24/12/2026, passe 6, lu à l'image) : date d'effet lue (loi de promulgation, art. 5 pt 2, JO n° 37 تابع du 10/9/1981, p. 4 : année fiscale 1981) ; remplacement par la loi 87/1983 (JO n° 27 تابع (ج) du 7/7/1983, p. 11, 14, 17 ; manshurat nœud 35205) : 40 % ; (أ) 32 % industrie et export ; (ب) 40,55 % pétrole ; effet année fiscale 1983. Lois lues qui ne touchent pas l'art. 112 : 20/1991 (art. 96, JO n° 24 تابع du 13/6/1991, p. 5 ; nœud 29522), 187/1993 (art. 4 : liste des articles remplacés sans 112 ; art. 5 : ajoute 111 bis ; art. 8 : effet année fiscale 1994 pour les activités ; JO n° 52 مكرر du 31/12/1993, p. 3-4, 60, 64 ; nœud 31009), 90/1996 (ajoute art. 120 pt 4 bis (3) ; JO n° 25 مكرر du 30/6/1996, p. 4 ; nœud 29002), 162/1997 (art. 88 et 90 al. 1 ; JO n° 52 مكرر du 28/12/1997, p. 2 ; nœud 28649), 90/2000 (ajoute art. 20 bis et 117 bis ; JO n° 20 تابع (أ) du 18/5/2000, p. 10 ; nœud 27509). Restent : les autres lois modificatives 1983-2005 (non recensées : la recherche manshurat par année 1982-1992 n'a rendu que 87/1983 et 20/1991 ; 1998-2004 non interrogé), donc aucun texte ne permet encore de dire que l'art. 112 de 1983 reste inchangé jusqu'en 2005 ; régime antérieur (loi 14/1939, abrogée par l'art. 2 de la loi de promulgation) : texte à lire au JO avant toute mention de taux. -->
 
 ::: {.callout-note title="How dates are read in this chapter"}
 A legal person is taxed on the profits of its tax period, normally its financial year. A text
@@ -451,9 +464,10 @@ art. 12, *Gazette* p. 8].
 
 **Between 2008 and 2012**, the bonds of the Ministry of Finance issued in favour of banks remain
 at 32 %, and Treasury bills and bonds at 20 %. Decree-law No. 101 of 2012 rewrites article 58. It
-keeps the rate of 32 % on bonds issued in favour of banks and the rate of 20 % on Treasury bills,
-and sets Treasury bonds at 20 % in a paragraph of their own, withheld by the payer and paid on the
-first working day after payment. It also rewrites the credit: the tax withheld on the yields of Treasury bills and bonds that are
+keeps the rate of 32 % on bonds issued in favour of banks, paid to the tax office at the latest on
+the first following working day, and the rate of 20 % on Treasury bills, paid on the day after the
+day of the deduction. It sets Treasury bonds at 20 % in a paragraph of their own, withheld by the
+payer and paid on the first working day after the day of the withholding. It also rewrites the credit: the tax withheld on the yields of Treasury bills and bonds that are
 included in the tax base and shown in the financial statements of the entity "is deducted from
 the tax due by the entity", up to the total tax due on its taxable profits
 [@dl101-2012, art. 58, *Gazette* p. 8-9]. Law No. 11 of 2013, published on 18 May 2013, moved the

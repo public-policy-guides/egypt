@@ -1,0 +1,22 @@
+[
+ {
+  "id": "loi87-1983-jo",
+  "type": "legislation",
+  "title": "Law No. 87 of 1983 amending the Income Taxes Law promulgated by Law No. 157 of 1981",
+  "jurisdiction": "Egypt",
+  "issued": {"date-parts": [[1983, 7, 5]]},
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 27 تابع (ج) of 7 July 1983, p. 11-17 (art. 1: new text of art. 112, p. 14; art. 3: entry into force, p. 17). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/35205"
+ },
+ {
+  "id": "loi187-1993-jo",
+  "type": "legislation",
+  "title": "Law No. 187 of 1993 amending the Income Taxes Law promulgated by Law No. 157 of 1981",
+  "jurisdiction": "Egypt",
+  "issued": {"date-parts": [[1993, 12, 31]]},
+  "language": "ar",
+  "note": "الجريدة الرسمية No. 52 مكرر of 31 December 1993, p. 3-64 (art. 4: articles replaced, p. 3-4; art. 5: art. 111 bis, p. 59-60; art. 8-9: entry into force, p. 64). Scanned copy of the Gazette pages, Manshurat.",
+  "URL": "https://manshurat.org/node/31009"
+ }
+]

@@ -1,0 +1,8 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot transferts-4 du 2026-12-24.
+- nom: "Loi 12/2025 sur la sécurité sociale (Takāful et Karāma), texte intégral sur reproduction non officielle (lawyeregypt.net) du JO n° 14 تابع du 3/4/2025"
+  url: "https://lawyeregypt.net/قانون-الضمان-الاجتماعى/"
+  pilier: "protection_sociale"
+  statut: "reproduction"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/lawyeregypt-loi-12-2025-daman-ijtimai-ar.html"
+  notes: "Page HTML récupérée le 2026-12-24 (sha256 25bc4c29cf99a88a047a3532dcc7412041a303e2df3d3c6d0ddb71c307592605). Ce n'est PAS le fac-similé du JO (introuvable : manshurat.org, recherches du 24/12/2026 sans résultat ; node/14433 = loi 133/1964). Texte lu : loi de promulgation art. 1-6 ; loi annexée art. 1 (définitions, point 8 Takāful : « بحد أقصى لاثنين من الأولاد فى الأسرة الواحدة ، أيهما أصغر »), art. 8 (conditions), 9 (retenues 30/60/90 %), 10 (huit catégories Karāma), 14 (montant, plancher, plafond par décret du PM sur proposition du ministre et du ministre des Finances ; révision tous les 3 ans après les résultats de l'enquête revenu-dépenses). Art. 4 de la loi de promulgation : maintien des avantages jusqu'à mise en conformité, dans l'année suivant l'entrée en vigueur du texte et de son règlement, prorogeable une fois par décision du Conseil des ministres sur proposition du ministre de la Solidarité."
