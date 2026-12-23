@@ -549,7 +549,16 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       18/3/2026 (cairo24), 3e attendu fin avril (Al-Watan), relus dans le HTML ; coût 4 + 8 Md EGP et « avril-mai »
       RETIRÉS de la page (Al-Qaheratimes seul, site faible ; entrée gardée au registre, non citée) ; instrument indécidable.
 - [ ] Vague 13, reste — IS : 146/1950 (nœud manshurat 34506, sans PDF), 102/1958, 78/1973, 46/1978 ; taux à la veille de
-      157/1981 ; art. 15 de 14/1939. Transferts : communiqué du CM (fév.-mars 2026) ; dates des 1er et 4e versements.
+      157/1981 ; art. 15 de 14/1939. Transferts : (communiqué du CM fév.-mars 2026 : FAIT, voir ci-dessous) ; dates des 1er et 4e versements.
+- [x] Communiqués du Conseil des ministres sur Takāful et Karāma (2026-12-24 ; sources-mena 615fb53) : 8 pages cabinet.gov.eg
+      lues par le Firefox dédié (copie du profil, le profil étant resté ouvert) : News 68685 (20/9/2023, +15 %, budget ~36 Md),
+      Meeting 11772 (séance n° 276 du 8/2/2024 : +15 %, 5,5 Md, 41 Md en 2024/25), 78727 (27/2/2025, page directe), 80868
+      (19/3/2025 : +25 %, ~16 Md jusqu'à juin 2026), 84966 et 84967 (15/2/2026 : 400 EGP × 2 pour 5,2 M de ménages, 4 Md ;
+      cartes 8 Md ; total 40,3 Md), 85066 et 85071 (10/3/2026 : prolongation de deux mois jusqu'à l'Aïd al-Adha). Page
+      cash-transfers (liste des hausses, tableau des paquets + ligne fév. 2026, paragraphe 2026) ; golden recapturé (ligne de
+      tableau). Reste : aucun numéro d'acte dans ces communiqués (instrument indécidable sans les Waqā'i‘) ; communiqué
+      d'octobre 2023 non trouvé au-delà de celui du 20/9 ; Meeting 10725 (8/3/2023, séance n° 232) lu, non cité (pas de taux).
+      Méthode de recherche par numéro : sonde des News/Details par date (≈ 300 numéros par mois en 2025-2026).
 
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
