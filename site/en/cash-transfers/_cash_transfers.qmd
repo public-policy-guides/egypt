@@ -74,6 +74,11 @@ facsimile) [@dec540-2015]; 2022/23 to 2024/25: البيان المالي [@bayan
 The supplement per pupil applies to three children at most (2015, 2022/23); Karāma is paid to
 three persons at most per household.
 
+An earlier increase was approved by the Cabinet on 29 May 2017: the pension paid under Takāful
+and Karāma was raised by 100 EGP at most, about 30 %, for some 1.7 million eligible cases
+[@cabinet-paquet-social-2017-05]. The Cabinet's release announces the decision; the act that
+applied it has not been found.
+
 The legal acts behind these increases are poorly documented. Only one has been identified:
 Prime Minister's decision No. 2703 of 2023, signed on 13 July 2023 and released in the *Gazette*
 (No. 28 تابع) on 3 August 2023, which replaces articles 1 to 3 of decision No. 540 (text read
@@ -101,8 +106,8 @@ from March 2024. The amounts in the financial statement (530 in 2023/24, 736 in 
 Takāful) match neither series: they seem to start from a basic amount of 425 EGP that appears in
 no legal text that has been read.
 
-<!-- TODO (juriste) : PDF du JO n° 28 (تابع) 2023 à lire (dspace, authentification) ; hausse de 2016 (conseil
-des ministres n° 75, cabinet.gov.eg/News/Details/5961, annoncée) et origine du 425 du بيان ;
+<!-- TODO (juriste) : PDF du JO n° 28 (تابع) 2023 à lire (dspace, authentification) ; acte d'application de la
+hausse du 29/5/2017 (conseil des ministres n° 75, communiqué lu) et origine du 425 du بيان ;
 actes d'octobre 2023, mars 2024 et avril 2025 introuvables ; écart ICR (450/615) / presse
 (646,88). -->
 

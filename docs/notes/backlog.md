@@ -574,7 +574,11 @@ aussi depuis la même connexion).
       décisions tarifaires d'avril et d'août 2026 ; décision du PM sur les projets d'infrastructure (151/2026) ;
       décision 4/35/2026 du Fonds du logement social (si publiée). Rapporter l'URL TashTxt de chaque texte : la
       session le capture ensuite avec `curl -k`.
-- [ ] **Humain** — (2026-12-24 : accessible avec le VPN de Firefox, sortie États-Unis ; asa.gov.eg accessible sans VPN) cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
+- [x] FAIT 2026-12-24 (pages enregistrées par l'humain, VPN Firefox sortie États-Unis ; corpus + registre + réf.
+      cabinet-paquet-social-2017-05, cabinet-uhi-bilan-2022-10 ; 5961 = réunion n° 75 du 29/5/2017, non 2016 : hausse
+      Takāful/Karāma ≤ 100 EGP ≈ 30 %, 1,7 M de cas → cash-transfers ; coût loi IR 2017 ≈ 7 Md → income-tax ; 36370 =
+      bilan UHI 31/10/2022, 5 M d'inscrits → social-contributions). Reste : asa.gov.eg accessible sans VPN, liste des
+      textes de l'Électricité à parcourir. Ancien libellé : cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
       la connexion TLS échoue d'ici (SSL_ERROR_SYSCALL, sans doute un filtrage géographique) ; Wayback hors ligne le
       24/12. Ouvrir les pages et enregistrer le HTML ou un PDF.
 - [ ] **Humain** — articles de presse derrière Cloudflare (almasryalyoum 1937386 et 3261255, elwatannews 4997962 et
