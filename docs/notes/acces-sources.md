@@ -155,3 +155,15 @@ publications (revues « آفاق », notes de politique, **sondages d'opinion**,
 infographies. Pas de textes de loi. Intérêt pour les guides : faible à moyen (sources secondaires ; peut-être des
 sondages sur les subventions ou les transferts, et des documents officiels à explorer). Les rubriques sont des onglets
 JavaScript : il faudrait cliquer, ou trouver l'API derrière l'application. Non prioritaire.
+
+**idsc.gov.eg, suite (2026-12-24)** : l'application s'appuie sur une API JSON (même hôte, IP tunisienne refusée), lue
+par `fetch()` dans le Firefox dédié : `sources-mena/scripts/egypte_idsc.py catalogue 99 74 2` (catalogue complet) et
+`… pdf ID --dans DOSSIER` (pièce jointe arabe, `/upload/DocumentLibrary/AttachmentA/ID/<fichier>`). Catalogue du
+24/12 : 89 documents officiels, 186 bulletins de sondages, 173 études (`corpus/egypte/idsc-catalogue-2026-12-24.tsv`,
+non versionné). Pour les guides :
+- « حكاية وطن » (2023, livres sectoriels : protection sociale, solidarité, approvisionnement, électricité, santé,
+  eau) : bilans gouvernementaux en infographies (p. ex. 10557, 23 p.), chiffres de communication sans source
+  primaire ; au mieux des recoupements ;
+- étude 10375 (juillet 2024, 40 p.) : évaluation de la protection sociale au regard de l'initiative « حياة كريمة » ;
+- sondage 4875 (2020) : opinion sur l'initiative « ما يغلاش عليك » de soutien aux consommateurs ;
+- aucun texte juridique. Intérêt faible à moyen ; outil prêt si un chapitre en a besoin.
