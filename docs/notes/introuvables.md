@@ -61,6 +61,7 @@ de la nature de la copie), au registre `sources-mena` et ici.
 - manshurat.org : téléchargements refusés aux scripts par moments (recapture au navigateur).
 - alamiria.com (2026-12-24) : joignable avec `curl -k` (certificat auto-signé) ; textes récents en accès libre
   (Sec/TashTxt), archives sur compte, moteur de recherche (alamiria.laalaws.com) derrière Cloudflare.
-- cabinet.gov.eg, asa.gov.eg (2026-12-24) : échec TLS d'ici ; navigateur humain.
+- cabinet.gov.eg (2026-12-24) : refuse l'IP tunisienne ; ouvert par le VPN Firefox (humain). asa.gov.eg : ouvert ;
+  la liste des textes de l'Électricité (Page.aspx?id=5_534) n'existe plus, sa copie Wayback s'arrête en 2016.
 - Fonds du logement social (2026-12-24) : portail cservices.shmff.gov.eg/shmff-reg lisible par chromium sans tête
   (cahiers des charges en PDF) ; shmff.gov.eg renvoie une erreur 500.

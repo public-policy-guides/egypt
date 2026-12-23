@@ -429,8 +429,8 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       6846541, aljarida 53246) et non cherchés (CNN Arabic 7/2/2024, maspero, amwalalghad 17/4/2025) ; valeurs
       2020-2025 qui en dépendent (1,6 M travailleurs, 5,3 Md ; 35-40 Md de février 2025) non publiées.
 - [ ] Vague 6, reste — énergie : fac-similés de 160/2022 et 8/2023 (Waqa'i n° 168 ; numéro de 8/2023 inconnu) ;
-      asa.gov.eg (liste des textes du ministère de l'Électricité) injoignable d'ici (TLS) ; 342/2023, 146/2024 et les
-      décisions de 2026 toujours introuvables.
+      asa.gov.eg parcouru le 2026-12-24 (copie Wayback de la liste : arrêtée en 2016, rien d'utile pour 2023-2026) ;
+      342/2023, 146/2024 et les décisions de 2026 toujours introuvables.
 
 ## Passe du 2026-12-24, vague 7 (3 juristes + 1 « fantôme » ; notes doc-ct-3, doc-transferts-2, doc-logement-2, doc-juriste-reprise-vague7-2026-12-24.md)
 
@@ -577,8 +577,8 @@ aussi depuis la même connexion).
 - [x] FAIT 2026-12-24 (pages enregistrées par l'humain, VPN Firefox sortie États-Unis ; corpus + registre + réf.
       cabinet-paquet-social-2017-05, cabinet-uhi-bilan-2022-10 ; 5961 = réunion n° 75 du 29/5/2017, non 2016 : hausse
       Takāful/Karāma ≤ 100 EGP ≈ 30 %, 1,7 M de cas → cash-transfers ; coût loi IR 2017 ≈ 7 Md → income-tax ; 36370 =
-      bilan UHI 31/10/2022, 5 M d'inscrits → social-contributions). Reste : asa.gov.eg accessible sans VPN, liste des
-      textes de l'Électricité à parcourir. Ancien libellé : cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
+      bilan UHI 31/10/2022, 5 M d'inscrits → social-contributions). asa.gov.eg : FAIT le 2026-12-24 — la page Page.aspx?id=5_534 n'existe
+      plus sur le site refondu ; sa copie Wayback (6/5/2026) s'arrête en 2016 : ni 342/2023, ni 146/2024, ni 2026 (voir « vague 6, reste »). Ancien libellé : cabinet.gov.eg (News/Details/5961, hausse Takāful 2016 ; 36370, assurance santé) et asa.gov.eg :
       la connexion TLS échoue d'ici (SSL_ERROR_SYSCALL, sans doute un filtrage géographique) ; Wayback hors ligne le
       24/12. Ouvrir les pages et enregistrer le HTML ou un PDF.
 - [x] ~~**Humain** — articles de presse derrière Cloudflare~~ : fait sans l'humain le 2026-12-24 par la chaîne de repli
@@ -1465,4 +1465,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       sources-mena seulement, en option (`CAPTURER_REPLI`), sans effet pour qui ne la pose pas.
 - [ ] Repli automatique (sans variable) : non fait, pour ne pas changer le comportement de la capture dans les blocs
       d'autres pays de sources-mena ; à décider avec ceux qui les tiennent.
+- [ ] Affiche EgyptERA « factures domestiques à partir d'août 2015 » (registre sources-mena, statut reproduction) :
+      prix 9/17/20/29/39/68/78 piastres, différents du décret 2259/2015 lu au JO (7,5/14,5/16/30,5/40,5/71/84) ; pastille
+      « août 2014 ». Non publiée. Si l'on veut documenter les redevances et timbres de la facture (service clients 1-30 EGP,
+      timbre de fourniture, taxe de radio de la loi 77/1968), chercher les textes eux-mêmes.
 - [ ] voie archive_today non éprouvée (aucun cas où les deux premières voies échouent) ; web.py non modifié.
