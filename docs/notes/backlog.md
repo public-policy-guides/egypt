@@ -559,6 +559,12 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       tableau). Reste : aucun numéro d'acte dans ces communiqués (instrument indécidable sans les Waqā'i‘) ; communiqué
       d'octobre 2023 non trouvé au-delà de celui du 20/9 ; Meeting 10725 (8/3/2023, séance n° 232) lu, non cité (pas de taux).
       Méthode de recherche par numéro : sonde des News/Details par date (≈ 300 numéros par mois en 2025-2026).
+- [ ] IS, lignée des taux 1950-1981 (2026-12-24, suite de « vague 13, reste ») : 102/1958 LU sur reproduction (laweg.net,
+      JO n° 21 du 31/7/1958) : règle de l'année de base pour les petits contribuables (art. 55 à 55 مكررا (2) de 14/1939), pas de
+      taux → hors lignée. 78/1973 : modifie l'art. 32 (opérations immobilières), d'après un arrêt cité par laweg → hors
+      lignée. 46/1978 (« تحقيق العدالة الضريبية », 57 art.) : texte sur eastlaws (articlesT/349, injoignable d'ici) et laweg
+      (non localisé) ; à lire pour le taux à la veille de 157/1981. 146/1950 : nœud manshurat 34506 toujours sans PDF.
+      Firefox dédié : profil resté ouvert (fenêtre de l'essai laalaws) → travailler sur une copie (PROFIL=… firefox_vpn.py).
 
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
@@ -1480,6 +1486,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       Ancien libellé : porter `recuperer.py` (curl_cffi → Wayback id_ → archive.today) au socle, en commande générique (`ppg-recuperer`,
       avec tests à `fetch` injectable comme `socle.wayback`) pour les autres dépôts de sources ; aujourd'hui dans
       sources-mena seulement, en option (`CAPTURER_REPLI`), sans effet pour qui ne la pose pas.
+- [ ] capturer.sh → `ppg-recover` : vérifié le 2026-12-24, sources-mena n'a ni pyproject ni environnement où le socle est
+      installé ; capturer.sh garde scripts/recuperer.py. À faire quand sources-mena montera le socle (choix commun aux pays).
 - [ ] Repli automatique (sans variable) : non fait, pour ne pas changer le comportement de la capture dans les blocs
       d'autres pays de sources-mena ; à décider avec ceux qui les tiennent.
 - [ ] Affiche EgyptERA « factures domestiques à partir d'août 2015 » (registre sources-mena, statut reproduction) :
