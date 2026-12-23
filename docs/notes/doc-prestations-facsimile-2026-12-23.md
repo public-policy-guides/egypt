@@ -74,3 +74,22 @@ rachetée) ; à confirmer par le règlement ou une application chiffrée de l'Au
 
 **Reports / lacunes** : tableaux 1 et 2 (maladies professionnelles, taux d'invalidité) ; règlement 2437/2021 art. 6-7 et art. 99, 101-102,
 105 ; art. 35 (autorité) ; art. 41 (calendrier). Rien d'autre versé : pas de nouveau PDF ni de référence.
+
+## 3e passe (2026-12-24) : tableaux 1-2, base des tableaux 3-4, art. 41
+
+Même fac-similé (PDF 150 dpi ; page JO = page PDF + 1). Aucun nouveau PDF ni nouvelle référence (registre et JSON du 24/12 non créés).
+
+**Tableaux 1 et 2 (lus à l'image)**
+- Tableau 1 « أمراض المهنة » : page de titre p. 94 ; contenu p. 96-119. Colonnes : code (ex. 010101), agent/maladie, travaux et métiers exposés. Groupes : 1 – agents issus de l'activité (101 chimiques, 102 physiques, 103 biologiques) ; 2-2 peau et muqueuses (p. 117)… Environ 24 pages de lignes : **non transcrit** (pas de valeur chiffrée à publier ; ce sont des listes).
+- Tableau 2 « تقدير درجة العجز » : p. 120-140. « Première partie » pertes organiques (p. 120-139) : n° 1-16 membres/doigts (ex. : bras droit jusqu'à l'épaule 80 %, au-dessus du coude 75, sous le coude 65 ; bras gauche 70/65/55 ; jambe au-dessus/sous le genou 65/55 ; surdité totale 55 ; un œil 35 ; pouce droit 30, gauche 25), puis organes par système, maladies (p. 137-139, fourchettes) ; notes p. 139 (rattachement à art. 52 point 3 : plafond du taux par organe). « Deuxième partie » (p. 140) : perte de la vue : degré d'acuité (6/6 … 1/60), % de vision, % de perte, degré d'incapacité (0 à 35). Publié : 6 lignes dans _social_contributions.qmd (tableau .tableau-prose). Le texte (note p. 131) renvoie au tableau annexé à la loi 79/1975 pour la cataracte.
+- Les articles qui renvoient à ces tableaux n'ont pas été tous relus (art. 52 et suiv.) : à faire.
+
+**Tableaux 3-4 : base du pourcentage**
+- Art. 20 (p. 22, lu) : coût de la période « estimé » selon le tableau 3 ; paiement en une fois (≤ 1 an, avant la fin de service) ou par tableau 4 ; années entières ; période antérieure à la dernière et hors assurance.
+- Tableau 3 (p. 143, titre « تكلفة طلب حساب مدة إضافية ضمن مدة الاشتراك… ») : pourcentages sans unité. Note 2 (p. 144) : montants « estimés sur la base de l'âge à la date de la demande et de la **moyenne mensuelle des salaires** sur lesquels les cotisations ont été payées jusqu'à la fin du mois précédant la demande » ; note 3 : arrondi au pound. **Aucune phrase ne dit « par année achetée » ni ne définit le pourcentage** → base **non établie** par le texte seul (lecture probable : % de la moyenne mensuelle par année, non démontrée). Valeurs non publiables ; pas de ligne illustrative.
+- Tableau 4, note 2 (p. 151, lue) : mensualité = total des sommes dues ÷ nombre de mois entiers entre le début du paiement et la date de **بلوغ سن الستين** — littéral et sans renvoi à l'âge légal, y compris pour les sous-tableaux 61-65. **Deux lectures** : (a) texte littéral, 60 ans ; (b) coquille pour « âge de la vieillesse » du sous-tableau. Non tranchée par le texte ; à demander à l'Autorité ou au règlement d'exécution.
+
+**Art. 41 (p. 37, lu)** : « Le Premier ministre, sur proposition du ministre chargé des assurances, **émet une décision unifiant progressivement l'âge de la vieillesse pour qu'il soit de 65 ans à compter du 1er juillet 2040** » (c'est tout l'article). Donc : date terminale seulement, **aucun calendrier annuel, aucun âge intermédiaire, aucune date de départ** dans la loi. Texte du site corrigé en ce sens.
+**Décision d'application** : recherches 2026-12-24 (web, 2 requêtes en arabe ; manshurat.org via moteur : seuls des fichiers sans rapport) : **non trouvée / indécidable**. Une presse (Al-Watan 26/4/2026, 8273027) cite 61 ans le 1/7/2032, 62 en 2034, 63 en 2036, 64 en 2038, 65 en 2040, comme « calendrier légal », mais l'art. 41 n'en contient aucun et le même article admet qu'aucune décision n'est publiée ; sources anonymes : indice non corroboré (Al-Watan 5219322, Youm7 2020 : idem). Non consultés : Gazette 2020-2026 par numéro, catalogue NOSI.
+
+**Reports** : art. 52 et suiv. (renvois aux tableaux 1-2) ; Gazette 2020-2026 pour la décision de l'art. 41 ; règlement 2437/2021 (art. 6-7 pour tableaux 3-4) ; question à l'Autorité sur la base du tableau 3 et le « 60 ans » du tableau 4.

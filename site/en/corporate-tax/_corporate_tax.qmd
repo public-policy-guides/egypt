@@ -460,8 +460,34 @@ the tax on dividends ([Provisions outside the schedule amended in 2026](../incom
 
 ### Investment Law of 2017, free zones and special economic zones {#sec-ct-investment}
 
-Three regimes sit outside the ordinary tax on the profits of legal persons. The state of law below is
-that of the texts as published in the *Gazette*.
+Three regimes sit outside the ordinary tax on the profits of legal persons. The table dates the texts
+that built them; the paragraphs below give the state of the law as amended by Law No. 160 of 2023.
+
+| Text | *Gazette* | In force | Effect on the tax treatment of profits |
+|:--|:--|:--|:--|
+| Law No. 8 of 1997 (investment guarantees and incentives) | No. 19 *makarrar*, 11 May 1997 | issued 11 May 1997 | Tax holidays of 5, 10 or 20 years (arts. 16-17); repealed on 1 June 2017 |
+| Law No. 83 of 2002 (special economic zones) | No. 22 *makarrar* (أ), 5 Jun 2002 | 6 Jun 2002 | Rates of 10 % (profits) and 5 % (salaries) in the zone (arts. 37-38) |
+| Decree-Law No. 27 of 2015 | No. 25 *makarrar* (د), 23 Jun 2015 | 24 Jun 2015 | Arts. 37-38 cease to apply to zones, companies and projects set up or renewed under the regime (art. 38 *bis*) |
+| Law No. 72 of 2017 (Investment Law) | No. 21 *makarrar* (ج), 31 May 2017 | 1 Jun 2017 | Investment incentive (art. 11); free-zone charges instead of tax (art. 41) |
+| Executive regulation, Prime Minister's Decision No. 2310 of 2017 | No. 43 *makarrar* (أ), 28 Oct 2017 | 29 Oct 2017 | Starts the three-year window of art. 12 |
+| Law No. 141 of 2019 | No. 30 *makarrar* (د), 31 Jul 2019 | 1 Aug 2019 | Allows expansions of existing projects to claim arts. 11 and 13 |
+| Law No. 160 of 2023 | No. 29 *makarrar*, 25 Jul 2023 | 26 Jul 2023 | Restates arts. 9, 11 (item 1), 12 (item 2) and 13; adds the cash incentive of art. 11 *bis* |
+
+: Texts governing the tax regimes for investment, free zones and special economic zones {#tbl-ct-investment-lineage}
+
+Dates of effect come from the promulgating articles read in the *Gazette*; for Law No. 8 of 1997 the
+table gives the date of issue.
+
+**Antecedent: Law No. 8 of 1997.** Before 2017 the tax holidays came from Law No. 8 of 1997
+(*Gazette* No. 19 *makarrar*, 11 May 1997). Article 16 exempted the profits of companies and
+establishments from the tax on commercial and industrial profits, or the tax on the profits of capital
+companies, for five years from the first financial year after production or activity began; the
+exemption ran ten years for projects in new industrial zones, new urban communities and remote areas
+named by the Prime Minister, and for new projects financed by the Social Fund for Development
+(*Gazette* p. 8). Article 17 gave twenty years to projects outside the old valley, in areas set by
+the Council of Ministers (*Gazette* p. 9). Article 2 of the promulgating law kept the advantages of
+companies already in existence until their own periods ended, and art. 18 extended the periods of
+Social Fund projects in the same way [@loi8-1997].
 
 **Investment incentive (Law No. 72 of 2017).** Law No. 72 of 2017 promulgating the Investment Law was
 issued on 31 May 2017 (*Gazette* No. 21 *makarrar* (ج), 31 May 2017) and has been in force since
@@ -473,14 +499,35 @@ investment costs in sector A (the areas most in need of development) and 30 % in
 the country, for a list of project types such as labour-intensive, small and medium, renewable-energy,
 export and several manufacturing projects). The deduction may not exceed 80 % of the capital paid up to
 the start of activity, nor run for more than seven years from that date, under the Income Tax Law
-(*Gazette* p. 13-14). The incentive goes to new companies or establishments only, set up within three
-years of the date of the executive regulation, a period the Council of Ministers may extend once
-(art. 12, *Gazette* p. 15). It does not apply to projects in free zones (art. 9, *Gazette* p. 12)
-[@loi72-2017].
+(*Gazette* p. 13-14). It does not apply to projects in free zones (art. 9, *Gazette* p. 12) [@loi72-2017].
+
+*Amendments.* Two laws have amended the Investment Law. Law No. 141 of 2019 (*Gazette* No. 30
+*makarrar* (د), 31 July 2019, p. 2-3; in force 1 August 2019) adds to article 12 a paragraph that
+lets expansions of existing projects, meaning an increase in capital used through new assets that raise
+production capacity, enjoy the incentives of articles 11 and 13 under rules set by the Council of
+Ministers [@loi141-2019]. Law No. 160 of 2023 (*Gazette* No. 29 *makarrar*, 25 July 2023, p. 5-10; in
+force 26 July 2023) restates article 11 (item 1: the 50 % deduction for sector A is kept), article 9
+and article 13, and changes article 12 (item 2): the incentive goes to companies and establishments
+set up within three years of the date of the executive regulation, which the Prime Minister's
+Decision No. 2310 of 2017 issued on 28 October 2017 (in force 29 October 2017) [@dec2310-2017,
+*Gazette* p. 7]; the Council of Ministers may extend that period, with a total of at most nine years
+[@loi160-2023]. Article 9, as restated, gives all projects under the law the general incentives
+whatever their legal regime, except projects in free zones [@loi160-2023, *Gazette* p. 5].
+
+*Cash incentive (art. 11 bis, added in 2023).* Projects carrying on an industrial activity chosen by
+decision of the Council of Ministers, and their expansions, receive a cash investment incentive of at
+least 35 % and at most 55 % of the tax paid on the income earned once the activity has started. The
+Ministry of Finance pays it within 45 days of the filing deadline, failing which interest runs at the
+Central Bank's credit and discount rate; the incentive is not taxable income. Conditions: at least
+50 % of the financing comes in foreign currency from abroad, and activity starts within six years of
+26 July 2023, a period the Council of Ministers may extend by joint decision. A decision of the
+Council of Ministers sets the sectors and areas, the rate and the duration of each grant, at most ten
+years [@loi160-2023, *Gazette* p. 9-10].
 
 **Free zones (Law No. 72 of 2017, art. 41).** Projects inside free zones, and the profits they
 distribute, are not subject to the tax laws and charges in force in Egypt. They pay instead a
-charge, as published in 2017 (*Gazette* p. 33) [@loi72-2017]:
+charge (*Gazette* p. 33) [@loi72-2017]. Neither Law No. 141 of 2019 nor Law No. 160 of 2023 amends
+article 41 [@loi141-2019; @loi160-2023], so the rates below are those of the 2017 text:
 
 | Zone | Project | Charge |
 |:--|:--|--:|
@@ -504,10 +551,18 @@ capital companies in a zone is 10 %, as is that on the operating surplus of the 
 unified tax on the income of natural persons and on income from non-residential land and buildings;
 article 38 sets a unified tax of 5 % on salaries earned in the zone. Article 41 excludes the zone from
 the sales tax, stamp duty and the state-resources development fee (*Gazette* p. 17) [@loi83-2002].
-These rates are those of the 2002 text.
+These rates are those of the 2002 text. Decree-Law No. 27 of 2015 (*Gazette* No. 25 *makarrar* (د),
+23 June 2015, p. 10; in force 24 June 2015) added an article 38 *bis*: articles 37 and 38 no longer
+apply to zones and zone authorities created under the law, to companies set up or renewed to work
+under the zone regime, or to projects and activities licensed under it, from that date. The same
+decree-law added an article 38 *bis* (a) allowing the Council of Ministers to grant non-tax facilities
+and incentives to labour-intensive projects, projects deepening local content, and projects in
+logistics, renewable energy, agriculture and transport. It did not replace articles 37, 38
+or 41 [@dl27-2015].
 
-<!-- TODO (juriste) : lois modificatives de 72/2017 (dont 160/2018 ?) et de 83/2002 (art. 37 : taux de 10 % toujours en vigueur ?) : texte en vigueur à lire au JO avant de dire l'état actuel de ces régimes. -->
-<!-- TODO (juriste) : art. 12 de 72/2017 : une reproduction du texte consolidé ajoute un alinéa sur les agrandissements de projets existants, absent du JO de 2017 (loi modificative à identifier) ; date du règlement d'exécution (point de départ des trois ans) et éventuelle prolongation par le Conseil des ministres, à lire. -->
-<!-- TODO (juriste) : régime fiscal des zones franches avant 72/2017 (loi 8/1997, chapitre abrogé de fait par l'art. 8 de 72/2017 ; les art. 63, 65, 66, 66 bis, 68-70 par le DL 17/2015) : texte de 8/1997 à lire au JO (n° 21 مكرر du 11/5/1997 ?, à vérifier). -->
-<!-- TODO (juriste) : application de l'incitation de l'art. 11 à l'impôt sur les sociétés (déduction du bénéfice net : articulation avec les art. 51-55 de 91/2005 sur le bénéfice net des personnes morales, décision du Premier ministre sur les sous-secteurs A et B, règlement d'exécution). -->
+<!-- TODO (juriste) : après le DL 27/2015 (art. 38 bis), quel régime fiscal s'applique aux sociétés des zones économiques de nature spéciale (droit commun de 91/2005 ? incitations de 72/2017 art. 11 et 11 bis ?) : lire le règlement d'exécution de 83/2002 et les décisions du Premier ministre ; deux lectures de l'art. 38 bis (toutes les entités créées ou renouvelées depuis le 24/6/2015, ou seulement les nouvelles) à trancher sur la jurisprudence ou la doctrine de l'Autorité fiscale. -->
+<!-- TODO (juriste) : lois modificatives de 72/2017 et de 83/2002 postérieures à juillet 2023 : le catalogue de manshurat.org ne liste que 141/2019, 160/2023 (72/2017) et 27/2015 (83/2002), à confirmer par le JO 2024-2026 (aucune lecture directe au-delà de 160/2023). -->
+<!-- TODO (juriste) : décisions du Conseil des ministres prévues par l'art. 12 (prorogation du délai de trois ans, plafond de neuf ans) et par l'art. 11 bis (secteurs, taux de 35-55 %, durée) : à chercher au JO ; une consolidation de l'Autorité de l'investissement cite des décisions 2731/2019, 2467/2020, 910/2021, 2300/2022, 4426/2022, 2140/2023 pour le règlement, textes non lus. -->
+<!-- TODO (juriste) : régime fiscal des zones franches avant 72/2017 (chapitre de 8/1997 sur les zones franches, art. 63, 65, 66, 66 bis, 68-70 modifiés par le DL 17/2015) : texte à lire dans le JO n° 19 مكرر du 11/5/1997 (pages au-delà de la p. 10) ; 8/1997 : date d'entrée en vigueur non lue ; modifications de 8/1997 (lois 4/2012, 2000, 2002, 2004, 2005, 2007) non lues. -->
+<!-- TODO (juriste) : application de l'incitation de l'art. 11 à l'impôt sur les sociétés : articulation avec les art. 51-55 de 91/2005 (bénéfice net des personnes morales), décision du Premier ministre sur les sous-secteurs A et B, texte du règlement d'exécution (coûts d'investissement) : non lus. -->
 <!-- TODO (donnees) : nombre de sociétés imposées et répartition par taux (Autorité fiscale) : source à trouver. -->

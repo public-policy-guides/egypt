@@ -302,9 +302,32 @@ refuses the training it orders (art. 92). When the cause of the end of service i
 the last wage is paid for four weeks while the labour office gives its opinion, and sums wrongly paid
 are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58].
 
-<!-- TODO (juriste) : tableaux 1 et 2 de la loi 148/2019 (maladies professionnelles ; taux d'invalidité
-partielle) non relus ; art. 46 (cotisations accident du travail) relu : le taux de 0,5 % à 1 % selon le risque
-renvoie au règlement (voir le TODO sur les classes de risque). -->
+Two tables annexed to the law support these benefits. Table No. 1, "occupational diseases", lists
+each disease by a code, its causative agent and the kinds of work that expose to it; it is grouped
+by type of agent (chemical, physical and biological factors, then diseases of the skin and mucous
+membranes, and others) [@loi148-2019, table No. 1, *Gazette* pp. 94-119]. Table No. 2, "assessment of
+the degree of disability", gives for each organic loss a percentage of disability, and, for loss of
+sight, a table by degree of vision; it is read with notes on how to rate the cases it does not name
+[@loi148-2019, table No. 2, *Gazette* pp. 120-140]. A few values of table No. 2:
+
+| Loss | Degree of disability |
+|---|---|
+| Right arm, amputated to the shoulder / above the elbow / below the elbow | 80 % / 75 % / 65 % |
+| Left arm, same three levels | 70 % / 65 % / 55 % |
+| Leg, amputated above / below the knee | 65 % / 55 % |
+| Total deafness | 55 % |
+| One eye | 35 % |
+| Thumb (right / left) | 30 % / 25 % |
+
+: Degree of disability for some organic losses, Law No. 148 of 2019, table No. 2 {#tbl-sc-disability .tableau-prose}
+
+Source: Law No. 148 of 2019, table No. 2 [@loi148-2019, *Gazette* pp. 120 and 140]. These are
+selected lines, not the whole table.
+
+<!-- TODO (juriste) : art. 46 (cotisations accident du travail) relu : le taux de 0,5 % à 1 % selon le
+risque renvoie au règlement (voir le TODO sur les classes de risque). Tableaux 1 et 2 relus au
+fac-similé (2026-12-24) : codes du tableau 1 non reproduits (une centaine de lignes) ; articles qui
+renvoient à ces tableaux (art. 52 et suivants) à citer précisément après relecture. -->
 
 The law replaces four laws — Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980
 (@tbl-sc-breaks) — each of which had its own pension rules for its own group of insured persons.
@@ -325,11 +348,11 @@ The law defines the [*statutory old age*](#g-age-vieillesse) (سن الشيخو�
 employees (first category of art. 2) and for Egyptians working abroad (third category), 65 for
 employers, the self-employed and members of the liberal professions (second category) and for
 irregular workers (fourth category) (art. 1) [@loi148-2019, *Gazette* p. 6]. These ages are not
-meant to last. Art. 41 provides that a decision of the Prime Minister, on the proposal of the
-minister in charge of social insurance, shall unify the statutory age at 65 "gradually" from
-[1 July 2040](#r-sc-ben-2040) [@loi148-2019, art. 41, *Gazette* p. 37]. The law itself sets no
-year-by-year timetable for the move from 60 to 65; the timetable is left to that decision, which
-is not identified here.
+meant to last. Art. 41 provides that the Prime Minister, on the proposal of the
+minister in charge of social insurance, shall issue a decision unifying the statutory age
+"gradually" so that it is 65 as from [1 July 2040](#r-sc-ben-2040) [@loi148-2019, art. 41,
+*Gazette* p. 37]. The law itself sets no year-by-year timetable for the move from 60 to 65: it
+gives only the end date and leaves the steps to that decision, which is not identified here.
 <!-- RECHERCHE F1-age-65 : décision du Premier ministre prise en application de l'art. 41 de la loi 148/2019 (calendrier 60 → 65 ans) (voir docs/notes/introuvables.md) -->
 
 The age may be lowered for insured persons in arduous or hazardous work, by a decision of the Prime
@@ -340,6 +363,10 @@ lower age, and raise the contributions of the employer (art. 21, end) [@loi148-2
 <!-- TODO (juriste) : calendrier annuel du relèvement de 60 à 65 ans (décision du Premier
 ministre, art. 41) : recherche web du 2026-12-23 sans résultat (la presse ne fait que citer
 l'art. 41 et la date de 2040, sans texte de décision) ; ne publier aucun calendrier sans ce texte.
+Recherche du 2026-12-24 (manshurat.org, presse, requêtes en arabe) : toujours aucune décision ; un article
+de presse (Al-Watan, 26/4/2026, sources anonymes) donne 61 ans en 2032 … 65 en 2040, par « le
+calendrier du texte », mais l'art. 41 lu sur le fac-similé n'en contient aucun et la même source dit
+qu'aucune décision n'est publiée : indice non corroboré, à ne pas publier.
 Exceptions à la condition de 3 ou 6 mois (fonctionnaires, accord collectif, accident du travail) :
 relire sur le fac-similé. -->
 
@@ -366,6 +393,10 @@ contribution and are not covered by social insurance; the cost is set by table N
 either in one payment within a year of the request and before the end of service, or by instalments
 under table No. 4, the person being insured only once the first instalment is paid (art. 20)
 [@loi148-2019, *Gazette* p. 22].
+
+<!-- TODO (juriste) : valeurs des tableaux 3 et 4 (art. 20) NON publiables : le tableau 3 donne un « pourcentage » sans dire
+de quoi (notes : montant estimé sur l'âge à la demande et la moyenne mensuelle des salaires cotisés ; pas de « par année »).
+Note 2 du tableau 4 : division par les mois entiers jusqu'à « سن الستين » sans condition, y compris pour les âges légaux 61-65. -->
 
 An insured person who leaves insurance without a right to a pension receives a single
 [*lump-sum compensation*](#g-indemnite-forfaitaire) (تعويض الدفعة الواحدة) of 15 % of the annual settlement wage (the

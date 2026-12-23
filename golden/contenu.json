@@ -174,12 +174,12 @@
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
-   "empreinte": "fe6b10568a2f5ce7e04f40be16cc6ac806b64f64",
-   "empreinte_cellules": "4d0f8d9e4b10484f14ccec4dd9d43f6336a31593",
+   "empreinte": "fcc9dd5f482ef60b8665f047502747bfe1a7c4f3",
+   "empreinte_cellules": "ed01b0a1689e1910b19a33f54fe5724800c60728",
    "empreinte_titres": "ed68b0460406f12c7ca445054ff7882da33afb52",
    "figures": 1,
-   "mots_prose": 4962,
-   "n_cellules": 424,
+   "mots_prose": 5783,
+   "n_cellules": 456,
    "titres": [
     "Table of contents",
     "2 Corporate income tax",
@@ -323,12 +323,12 @@
    ]
   },
   "en/other-taxes/_other_taxes.html": {
-   "empreinte": "ed97b19f7a418078b4e5aa27bb9874a7d3062b92",
-   "empreinte_cellules": "c468bc7fdcd7c630925738fa2d8e494c92b71ad9",
+   "empreinte": "66c6bcae35a60433a259f9ca5ec6b9476b466638",
+   "empreinte_cellules": "84fb318108289e0f6b0a6481401e28475c3e73cf",
    "empreinte_titres": "54efd83189b988e48efea3850d660825879d5992",
    "figures": 1,
-   "mots_prose": 5791,
-   "n_cellules": 765,
+   "mots_prose": 6052,
+   "n_cellules": 809,
    "titres": [
     "Table of contents",
     "2 Other taxes",
@@ -390,12 +390,12 @@
    ]
   },
   "en/social-contributions/_social_contributions.html": {
-   "empreinte": "540776705409c4697fc8611b5b50b3842f66c732",
-   "empreinte_cellules": "e84ee480f39a42d4ff5996535c5cc1a3d188bc80",
+   "empreinte": "43307b43855554b27ab8a931caac2c6307ba160c",
+   "empreinte_cellules": "8bf644ea88e73414a8dd53bc11197f68031002b5",
    "empreinte_titres": "6e210d7da74c488bf0c9820416805e1429400186",
    "figures": 0,
-   "mots_prose": 10320,
-   "n_cellules": 593,
+   "mots_prose": 10508,
+   "n_cellules": 607,
    "titres": [
     "Table of contents",
     "1 Social contributions",
