@@ -569,8 +569,9 @@ aussi depuis la même connexion).
 - [x] alamiria.com : joignable avec `curl -k` (certificat auto-signé : c'était la cause de « injoignable ») ; les
       pages TashTxt donnent le texte intégral, mais l'accueil ne liste que les dernières décisions et les archives
       (Sec/Archive.aspx) exigent un compte.
-- [ ] **Humain** — Essai laalaws par le profil Firefox dédié (voir acces-sources.md § 6) : l'humain y coche Turnstile une
-      fois, l'agent relance sans affichage. Sinon, recherche manuelle ci-dessous.
+- [x] Essai laalaws (2026-12-24) : Turnstile franchi, puis page de connexion ; les conditions d'utilisation (clause 15)
+      interdisent l'extraction par outils automatiques ou IA → pilotage exclu. Décision à l'humain : appeler les abonnements
+      (01200444496) pour le prix, puis recherche manuelle (A) ou renoncement (B) ; voir acces-sources.md.
 - [ ] **Humain** — « بوابة التشريعات » (alamiria.laalaws.com/ETash/TashSrch.aspx) : défi Cloudflare, peut-être un
       compte. À chercher, dans un navigateur ordinaire : décisions du ministre du Pétrole 139, 339, 581/2022 et
       140/2023 ; butane 3001/2024, 3752/2025 et 3945/2026 ; électricité 342/2023, 146/2024, 160/2022, 8/2023 et les
