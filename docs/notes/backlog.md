@@ -554,6 +554,13 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
 Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.
+**Carte des accès et démarches classées par coût/bénéfice : `docs/notes/acces-sources.md`** (2026-12-24 : curl_cffi
+`impersonate=chrome` passe le Cloudflare d'almasryalyoum et d'elwatannews ; Wayback a des copies d'almasryalyoum
+1937386, 3261255 et d'elwatannews 6846541 ; laalaws (désormais alamiria-ai.laalaws.com) et eastlaws : Turnstile ;
+cabinet.gov.eg : connexion coupée même avec curl_cffi, filtrage d'IP probable — la tâche Humain risque d'échouer
+aussi depuis la même connexion).
+- [ ] Rang 1-2 de acces-sources.md : curl_cffi et chaîne de repli (direct → curl_cffi → Wayback → archive.today)
+      dans la capture (sources-mena, ou socle si générique), puis capturer les 5 articles de presse ci-dessous.
 
 - [x] Portails du logement social (cservices.shmff.gov.eg/shmff-reg, assign.newcities.gov.eg) : rendus sans tête ;
       deux cahiers des charges de décembre 2026 récupérés et publiés (voir vague 6). Le texte de la décision 4/35/2026
