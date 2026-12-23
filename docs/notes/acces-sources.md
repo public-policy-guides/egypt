@@ -146,3 +146,12 @@ archives d'Al-Amiria : abonnement). Le VPN ne sert qu'aux communiqués et à que
 fenêtre ; l'agent relance le même profil sans affichage. Le cookie `cf_clearance` reste dans le profil, lié à l'agent
 utilisateur (identique : Firefox sans affichage ne change pas d'agent utilisateur) et à l'IP (même sortie VPN). Risque :
 Marionette signale l'automatisation (`navigator.webdriver`) et peut provoquer un nouveau défi.
+
+**idsc.gov.eg** (Information and Decision Support Center, rattaché au Conseil des ministres), vu par le VPN le
+2026-12-24 : application JavaScript (contenu visible après ≈ 12 s : `PAUSE=12`). On y trouve un « مركز البيانات »
+(tableaux d'indicateurs avec export CSV : population, emploi, chômage, investissement public, balance des paiements,
+inflation ; données reprises de CAPMAS, de la Banque centrale et du Plan), une base des études sur l'Égypte, des
+publications (revues « آفاق », notes de politique, **sondages d'opinion**, rubrique « وثائق رسمية ») et des
+infographies. Pas de textes de loi. Intérêt pour les guides : faible à moyen (sources secondaires ; peut-être des
+sondages sur les subventions ou les transferts, et des documents officiels à explorer). Les rubriques sont des onglets
+JavaScript : il faudrait cliquer, ou trouver l'API derrière l'application. Non prioritaire.
