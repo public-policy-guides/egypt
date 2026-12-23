@@ -1,0 +1,69 @@
+# Accès aux sources égyptiennes : ce qui se trouve où, comment l'automatiser
+
+État au 2026-12-24 (tests faits le jour même depuis la machine de travail, sauf mention contraire).
+Outils de capture existants : `sources-mena/scripts/capturer.sh` (un document, consigné dans `capture.txt` +
+`SHA256SUMS`), `capturer_lot.sh`, `web.py` (`liens`, `cdx`, `sonder`…), `importer_local.py` (verse au corpus un
+fichier téléchargé ailleurs), `ppg-wayback` (socle).
+
+## 1. Carte des sources
+
+| Source | Ce qu'on y trouve | Valeur pour les guides | Accès automatique aujourd'hui |
+|---|---|---|---|
+| **manshurat.org** (`/node/N`, `/file/N`) | Fac-similés du *Journal officiel* (lois, comptes définitifs, quelques décisions) | Très haute : texte officiel à l'image | **Oui** (curl). Pas de recherche par numéro de loi ; le parcours par année ne répond pas. Il faut trouver le nœud par un moteur de recherche ou de proche en proche |
+| **alamiria.com** (Imprimerie nationale) | Pages `TashTxt` : texte intégral des décisions récentes (*Waqa'i'*) | Très haute : seule source officielle des décisions ministérielles (prix de l'énergie, logement) | **En partie** : `curl -k` (certificat auto-signé). L'accueil ne liste que les derniers textes ; les archives (`Sec/Archive.aspx`) exigent un **compte abonné** |
+| **alamiria-ai.laalaws.com** (« بوابة التشريعات », redirigé depuis alamiria.laalaws.com) | Moteur de recherche des textes d'Al-Amiria | Très haute : c'est le moyen de trouver le numéro et l'URL d'un texte | **Non** : défi Cloudflare interactif (Turnstile), qui résiste aussi à curl_cffi. Le compte n'est peut-être pas exigé : à vérifier |
+| **eastlaws.com** | Base juridique privée (textes consolidés) | Haute | **Non** : Cloudflare interactif, abonnement probable |
+| **lawhub.info** | Reproductions typographiées de lois (p. ex. loi 12/2025) | Moyenne : reproduction, à dire telle | **Oui** (curl) ; la couche texte de ses PDF est exploitable |
+| **Presse** : almasryalyoum, elwatannews, aljarida, cairo24, masrawy… | Annonces (montants, dates de versement, décisions du Conseil des ministres) | Faible à moyenne : source secondaire, mais souvent la seule datée | almasryalyoum, elwatannews : **oui avec curl_cffi** (`impersonate="chrome"`, test du 24/12 : HTTP 200, article complet) ; curl simple : 403 Cloudflare. Wayback : copies d'almasryalyoum 1937386 (2020), 3261255 (2024) et d'elwatannews 6846541 (2025) |
+| **cabinet.gov.eg**, **asa.gov.eg** | Communiqués du Conseil des ministres (Takāful 2016, assurance santé) ; liste des textes du ministère de l'Électricité | Moyenne | **Non, de façon instable** : la connexion TLS est coupée, avec curl comme avec curl_cffi. C'est sans doute un **filtrage par IP** ; asa.gov.eg a répondu une fois sur deux le 24/12. Un navigateur sur la même connexion échouera sans doute aussi |
+| **Portails du logement social** (cservices.shmff.gov.eg, assign.newcities.gov.eg) | Cahiers des charges, plafonds de revenu | Moyenne | **Oui** : chromium sans tête (`--headless=new --dump-dom`) |
+| **Wayback Machine** / archive.today | Copies anciennes de tout ce qui précède, y compris les pages `TashTxt` d'Al-Amiria | Variable | **Oui mais instable** : « Temporarily Offline » par intermittence le 24/12, et des 429 renvoyés au client Python (pas à curl). archive.ph répond |
+| **Dépôt DSpace de la MELES** | *Waqa'i'* 2021-2022, JO 2024, suppléments | Haute | **Non** : abonnement. Piste close par l'utilisateur (11/12) |
+| **Recherche Brave** (`web_search`) | Trouver les nœuds manshurat et les URL `TashTxt` (`site:alamiria.com`) | Indispensable pour localiser les documents | Oui, tant qu'il reste du **crédit** (épuisé à plusieurs reprises, recharge par `/web-tools`) |
+
+## 2. Démarches possibles, classées par rapport coût humain / bénéfice pour les guides
+
+Le coût compte surtout la pénibilité pour l'humain ; le temps de développement d'un agent est noté à part. Le
+bénéfice se mesure aux pages qui y gagnent. Les guides exigent la *Gazette* pour tout barème : passer d'une
+annonce de presse à un texte officiel vaut donc beaucoup.
+
+| Rang | Démarche | Coût humain | Bénéfice | Débloque |
+|---|---|---|---|---|
+| 1 | **curl_cffi dans la chaîne de capture** : option `CAPTURER_IMPERSONATE=chrome` dans `capturer.sh` / `web.py`, ou repli automatique sur 403 Cloudflare | **Nul** (≈ 1 h d'agent) | Moyen | Toute la presse derrière Cloudflare « passif » (les 5 articles de la tâche Humain, et les suivants), sans personne |
+| 2 | **Chaîne de repli systématique** : direct → curl_cffi → Wayback (`id_`, via curl) → archive.today, avec trace de la voie dans `capture.txt` | **Nul** (≈ 1-2 h d'agent, au socle : générique) | Moyen | URL mortes ou bloquées, y compris les `TashTxt` d'Al-Amiria déjà archivées |
+| 3 | **Dossier de dépôt** pour l'humain : extension SingleFile (ou « Enregistrer sous ») vers `~/Téléchargements/ppg-depot/`, que la session ingère avec `importer_local.py` (liste TSV : fichier, nom cible, URL, note) | Très faible : 1 clic par page ; réglage unique de 5 min | Moyen | Tout ce qu'un navigateur ordinaire ouvre et que l'automate ne peut pas ouvrir |
+| 4 | **Piloter le navigateur de l'humain** (Chrome/Chromium lancé avec `--remote-debugging-port=9222` et un profil dédié ; un script Playwright/CDP s'y attache). L'humain franchit Turnstile (et se connecte s'il le faut) une fois par session ; l'agent enchaîne ensuite les recherches laalaws et les captures | Faible : ≈ 2 min par session de travail, mais il faut être présent au lancement | **Très haut** | Le moteur d'Al-Amiria : décisions du Pétrole 139, 339, 581/2022, 140/2023 ; butane 3001/2024, 3752/2025, 3945/2026 ; électricité 342/2023, 146/2024, 160/2022, 8/2023 et les décisions d'avril et d'août 2026 ; décision du PM 151/2026 ; logement 4/35/2026. Les tableaux énergie passent de la presse au texte officiel |
+| 5 | **Recherche manuelle sur laalaws** par l'humain, qui rapporte les URL `TashTxt` (la tâche Humain actuelle) | Moyen à élevé : ≈ 30-60 min pour une quinzaine de textes, interface en arabe | Très haut (le même que 4) | Comme 4, sans développement, mais à refaire à chaque nouveau besoin |
+| 6 | **Sortie par une IP égyptienne** (VPN commercial avec sortie en Égypte, ou proxy) pour cabinet.gov.eg et asa.gov.eg | Faible en temps, mais **payant** et soumis à décision. À vérifier d'abord : l'humain ouvre cabinet.gov.eg dans son navigateur ; si cela échoue aussi, le blocage est bien géographique | Moyen | Communiqués du Conseil des ministres (Takāful 2016, assurance santé), textes du ministère de l'Électricité |
+| 7 | **Abonnement Al-Amiria** (archives `Sec/Archive.aspx`) ou **eastlaws** | Payant + inscription (formalités égyptiennes possibles) ; décision de l'utilisateur | Haut | *Waqa'i'* anciens, textes consolidés ; recoupe en partie 4 |
+| 8 | **MELES DSpace** | Payant ; refusé le 11/12 | Haut | *Waqa'i'* 2021-2022, JO 2024 — clos |
+
+**Recommandation** : 1 et 2 tout de suite (aucun coût humain ; je peux les faire). Ensuite 4, dont le bénéfice est
+le plus fort ; à défaut 5, une seule fois. 3 sert de filet pour le reste. 6 seulement après le test gratuit. 7 et 8
+seulement si 4 montre que laalaws exige un compte payant pour les textes visés.
+
+Ce qui changerait l'ordre :
+- si laalaws exige un compte abonné, 4 et 5 s'effondrent sur 7 ;
+- si Cloudflare durcit la presse (Turnstile), 1 cède la place à 3 ou 4 ;
+- si la Wayback reste hors ligne, 2 perd une partie de son intérêt.
+
+## 3. Ce qu'il faut à 4 (piloter le navigateur)
+
+1. `uv add --dev playwright` dans sources-mena ; pas besoin de `playwright install` si l'on s'attache au Chrome de
+   l'utilisateur par CDP (`chromium.connect_over_cdp("http://localhost:9222")`).
+2. Lancement par l'humain : `chromium-browser --remote-debugging-port=9222 --user-data-dir=$HOME/.ppg-navigateur`.
+   Il ouvre alamiria-ai.laalaws.com, coche la case Cloudflare, se connecte si demandé.
+3. Script `scripts/navigateur.py chercher <type> <numéro> <année>` : remplit le formulaire de recherche, relève les
+   URL `TashTxt`. Puis `capturer.sh` (curl -k sur alamiria.com, qui n'est pas derrière Cloudflare) consigne chaque
+   texte.
+4. Limites : le jeton Cloudflare (`cf_clearance`) est lié à l'IP et à l'empreinte du navigateur ; il ne se recopie
+   pas dans curl. Tout doit donc passer par le navigateur attaché.
+
+## 4. Mémo pour les agents
+
+- Avant de déclarer une page « bloquée par Cloudflare » : essayer `uv run --with curl_cffi` (`impersonate="chrome"`),
+  puis l'API `archive.org/wayback/available?url=…`, puis la capture `web.archive.org/web/<horodatage>id_/<url>`
+  par curl.
+- Al-Amiria : `curl -k` sur alamiria.com ; le moteur laalaws reste hors de portée de l'automate.
+- manshurat : chercher le nœud par moteur de recherche (titre arabe exact de la loi, numéro et année) ; le PDF est
+  en `/file/N`, souvent à faible résolution : contrôler à l'image (`pdftoppm -r 300`).
