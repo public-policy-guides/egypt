@@ -206,7 +206,7 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       والخدمات المتكاملة), quota d'emploi des personnes handicapées (5 %), travailleurs irréguliers
       (العمالة غير المنتظمة), paquet de protection sociale (حزمة الحماية الاجتماعية), directive
       présidentielle (توجيهات رئاسية).
-- [ ] (2026-12-23 : FAIT sur la branche benjello/egypte-outils, commit 6b762cf, NON POUSSÉ — `--update`, appariement url puis fichier dans la section pays, jamais de baisse de statut sans `--force` ; limite : l'outil ne voit que les entrées de premier niveau `nom:`, pas les sous-listes `textes:` ; push et PR en attente d'accord) Socle (worktree benjello/egypte-outils) : `ppg-registry-merge` n'ajoute que des entrées ; il ne sait
+- [x] (2026-12-25 : vérifié — socle PR #7 fusionnée le 23/12, `--update/--force` disponibles) (2026-12-23 : FAIT sur la branche benjello/egypte-outils, commit 6b762cf, NON POUSSÉ — `--update`, appariement url puis fichier dans la section pays, jamais de baisse de statut sans `--force` ; limite : l'outil ne voit que les entrées de premier niveau `nom:`, pas les sous-listes `textes:` ; push et PR en attente d'accord) Socle (worktree benjello/egypte-outils) : `ppg-registry-merge` n'ajoute que des entrées ; il ne sait
       pas MONTER le statut d'une entrée existante (a_verifier → verifie après lecture sur image). Fait à la
       main le 2026-12-22 pour 111/1980, 147/1984, 3/2022 (champ `lecture_2026_12_22`). Option `--update`
       (appariement par url/fichier) à ajouter.
@@ -565,6 +565,9 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       lignée. 46/1978 (« تحقيق العدالة الضريبية », 57 art.) : texte sur eastlaws (articlesT/349, injoignable d'ici) et laweg
       (non localisé) ; à lire pour le taux à la veille de 157/1981. 146/1950 : nœud manshurat 34506 toujours sans PDF.
       Firefox dédié : profil resté ouvert (fenêtre de l'essai laalaws) → travailler sur une copie (PROFIL=… firefox_vpn.py).
+      2026-12-23 (relance) : 46/1978 retentée — eastlaws : DNS non résolu (curl_cffi) ; Wayback : aucune copie ; archive.ph :
+      CAPTCHA. Seules sources trouvées : arrêts (laweg, aldhshan) et un manuel universitaire (du.edu.eg) → secondaires, non
+      citables pour un taux. Indécidable d'ici sans le JO de 1978.
 
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
@@ -1494,4 +1497,5 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       prix 9/17/20/29/39/68/78 piastres, différents du décret 2259/2015 lu au JO (7,5/14,5/16/30,5/40,5/71/84) ; pastille
       « août 2014 ». Non publiée. Si l'on veut documenter les redevances et timbres de la facture (service clients 1-30 EGP,
       timbre de fourniture, taxe de radio de la loi 77/1968), chercher les textes eux-mêmes.
+- [x] (2026-12-23) archive.today répond 200 avec une page reCAPTCHA (« One more step ») que `ppg-recover` prenait pour un succès : corrigé (socle PR #49, rejet « page CAPTCHA », test). Voie archive_today donc éprouvée : bloquée par CAPTCHA d'ici.
 - [ ] voie archive_today non éprouvée (aucun cas où les deux premières voies échouent) ; web.py non modifié.
