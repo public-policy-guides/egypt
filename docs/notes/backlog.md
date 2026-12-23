@@ -432,6 +432,38 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       asa.gov.eg (liste des textes du ministère de l'Électricité) injoignable d'ici (TLS) ; 342/2023, 146/2024 et les
       décisions de 2026 toujours introuvables.
 
+## Passe du 2026-12-24, vague 7 (3 juristes + 1 « fantôme » ; notes doc-ct-3, doc-transferts-2, doc-logement-2, doc-juriste-reprise-vague7-2026-12-24.md)
+
+- [x] IS : sociétés hors plafond (art. 52/1 ; décision 126/2006 complétée par 137/2016, affacturage, Waqa'i 74 تابع du
+      29/3/2016, lue sur reproduction) ; lois 2019-2026 modifiant 91/2005 (26/2020, 199/2020… ; aucune ne touche les art. 53
+      et 55 d'après les textes lus).
+- [x] Transferts : premières cartes (presse : 22/7/2019, 500 000 ; 782 211 en avril 2021) ; avis du Conseil d'État 58/1/653
+      du 7/9/2021 (majoration 50 %, reproduction, ne date pas le départ) ; aide aux irréguliers 2020 (prolongation,
+      1 600 216 travailleurs, 3,2 Md ; totaux 4,3 / 5,3 Md exposés sans conciliation ; PM 2183/2020 non lue) ; 2025 :
+      communiqué « six fois par an » contre presse « par mois » (les deux exposés), 35-40 Md (presse) ; paquet de février
+      2024 (CNN Arabic : 180 Md, 5,5 Md, 41 Md, 74 Md / 13 M de pensionnés).
+- [x] Logement : aucun règlement d'exécution de 93/2018 par le PM (art. 5 de promulgation : décisions du ministre) ;
+      décisions 575 et 576/2021 (finances, contrats du Fonds ; reproduction, sans critère ni montant) ; دعم نقدي : presse
+      seulement (120 000 → 160 000 le 10/7/2025 ; 15 000-160 000 Skan 8 ; « jusqu'à 180 000 » en 2026) ; initiatives BCE
+      2014, 19/12/2019 (8 %, 50 Md) et modification du 4/10/2021 (presse).
+- [ ] Vague 7, reste — IS : décision de juin 2020 sur le financement à la consommation (numéro, Waqa'i) ; texte de la
+      décision 126/2006 ; circulaire sur le calendrier 4/3/2 et 2022 ; décision du PM (151/2026) ; 10/2019 et 182/2020 sur
+      image du JO.
+- [ ] Vague 7, reste — transferts : décision PM sur les formulaires de la carte ; texte de 2183/2020 ; décision du Conseil
+      des ministres du 17/4/2025 ; circulaire fiscale sur le départ de la majoration ; original de l'avis 58/1/653 (site
+      du Conseil d'État) ; périmètres des 4,3 / 5,3 Md ; date 26 ou 27/2/2025 de la conférence ; maspero non cherché ;
+      almasryalyoum 1937386 (Cloudflare) ; « حد الإعفاء » 45 000 → 60 000 (presse 2024) à rapprocher du chapitre IR.
+- [ ] Vague 7, reste — logement : barème du دعم نقدي par tranche et décisions du conseil du Fonds ; cahiers 2024-2025
+      (plafonds 2024 : 10 000/13 000 non confirmés, presse nov. 2024 12 000/15 000 non lue) ; circulaires BCE 19/12/2019
+      et 4/10/2021 (cbe.org.eg « Request Rejected ») ; février 2014 et octobre 2025 ; numéro des Waqa'i de 575-576/2021 ;
+      shmff.gov.eg (pages d'aide en erreur 500, « 5 000 à 120 000 EGP » non lu) ; clé almasryalyoum 2014 sans entrée au
+      registre.
+- [ ] Pi (outil, hors guide) — CORRIGE la note de la vague 5 : le 24/12, « Agent is already processing » a donné un
+      statut « error » à 0,2 s ET un agent bien réel, invisible (pas de fichier de sortie, impossible à piloter), qui a
+      fait la tâche avec un autre texte (le relais) et écrasé des fragments des autres agents (ct-3, logement-2, rétablis
+      par la session). Règle : après ce message, NE PAS relancer ; attendre et surveiller les fichiers du dépôt
+      (find -newermt) ; noms de fragments uniques par agent.
+
 ## Tâches qui demandent un navigateur (essayées le 2026-12-24 ; reste pour l'humain)
 
 Essayé d'ici : chromium sans tête (`chromium-browser --headless=new --dump-dom`), curl sans vérification TLS.

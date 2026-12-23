@@ -1,0 +1,18 @@
+# Candidats au registre (sources-mena/sources/registre.yml), lot ct-3 du 2026-12-24 (vague 7) : art. 53 et 55 de la loi 91/2005 après 2018.
+- nom: "Consolidation non officielle de la loi 91/2005 sur l'impôt sur le revenu (aldhshan.com, à jour de la loi 7/2024)"
+  url: "https://www.aldhshan.com/2026/12/91-2005.html"
+  pilier: "fiscalite"
+  statut: "reproduction"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/aldhshan-loi-91-2005-ir-consolidee-ar.html"
+  notes: "Reproduction non officielle, annotée par article (mentions de 206/2020, 199/2020, 175/2023, 7/2024 ; aucune de 151/2026). sha256 cf1a865147e2845b49186293eb42b3c02337d845e2d7baf939a3c8601602bbe6. Art. 53 : « مستبدلة بموجب قانون رقم 76 لسنة 2017 » avec le texte antérieur ; art. 55 : deux alinéas, sans annotation de modification. Sert de corroboration au balayage des lois modificatives 2019-2026 (aucune ne touche 53 ou 55) ; ne pas citer comme texte."
+# Reconstitué par le juriste ct-3 (session de reprise) : le fragment du juriste ct-3 parallèle a été écrasé par erreur
+# (même nom de fichier) ; entrée refaite d'après l'image archivée. Son candidat « 199/2020 » était un doublon de
+# eta-loi-199-2020-ir-timbre-ar.pdf (même sha256, selon doc-ct-3) : à ne pas reverser.
+- nom: "Décision du ministre des Finances 137/2016 : sociétés d'affacturage ajoutées à la décision 126/2006 (art. 52 pt 1 de la loi 91/2005)"
+  url: "https://www.almasdar.com/42242"
+  pilier: "fiscalite"
+  statut: "reproduction"
+  verifie_le: "2026-12-24"
+  fichier: "corpus/egypte/almasdar-decision-mof-137-2016-waqai74-2016-03-29-ar.jpg"
+  notes: "Image de la page des الوقائع المصرية reproduite par al-Masdar (filigrane). En-tête : العدد 74 (تابع) du 29/3/2016, p. 2. Art. 1 : ajoute un point (3) « شركات التخصيم » à l'art. 1 de la décision 126/2006 ; art. 2 : publication aux Waqa'i', effet le lendemain (30/3/2016). L'article de presse écrit « العدد 47 » : coquille, l'image fait foi. Décision 126/2006 elle-même non lue."

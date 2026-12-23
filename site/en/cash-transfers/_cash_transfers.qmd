@@ -279,9 +279,10 @@ Minister within the same three months
 [@egypte-decision-pm-2733-2018-reglement-handicapes, decision, art. 3 and 5, *Gazette* p. 4]. The
 card itself rests on art. 5 of the law, in force since 20 February 2018.
 
-<!-- TODO (juriste) : date effective de délivrance des cartes (formulaire de l'art. 11 fixé par une
-décision du PM, non retrouvée ; premières cartes émises par le ministère de la Solidarité) : à établir
-par un texte ou un communiqué officiel. 24/3/2019 = application du règlement, par calcul sur l'art. 5. -->
+<!-- TODO (juriste) : date effective de délivrance des cartes : seule la presse (youm7 21/7/2019) donne le début de la
+première série (lundi 22/7/2019, bureaux de poste) ; aucun texte ni communiqué officiel retrouvé. La décision du PM fixant
+les formulaires (art. 3 de 2733/2018, dans les trois mois) n'est pas retrouvée (recherches : portail du Conseil des
+ministres, presse, 2019) ; indécidable ici. 24/3/2019 = application du règlement, par calcul sur l'art. 5. -->
 ### The card of proof of disability and integrated services
 
 Entitlement to every advantage of the law runs through one document. The Ministry of Social
@@ -308,6 +309,13 @@ A national database of persons with disabilities, built by the Ministry of Healt
 Ministry of Social Solidarity and the National Council, requires every public or private body
 to deal with the person through the card [@egypte-decision-pm-2733-2018-reglement-handicapes,
 regulation, art. 13, *Gazette* p. 20].
+
+No legal act found dates the first issue of cards. According to the press, the Ministry of Social
+Solidarity was to start issuing a first batch of 500,000 cards on Monday 22 July 2019, through post
+offices, for people who had already had the functional medical examination or who already received
+the Karāma pension [@youm7-2019-07-21-card-first-batch]. In April 2021, the Cabinet's statement,
+reported by the press, counted 782,211 cards issued since 2019
+[@elnabaa-2021-04-14-card-second-phase].
 
 ### Cash and tax advantages
 
@@ -388,13 +396,21 @@ Because the increase is a share of the personal exemption in force, its amount f
 change of that exemption of wage earners: 7,000 EGP a year when Law No. 10 of 2018 comes into force,
 9,000 EGP from 8 May 2020, 15,000 EGP from 1 July 2023 and 20,000 EGP from 1 March 2024
 ([Personal income tax](../income-tax/_income_tax.html#sec-it-state-of-law)) [@loi11-2013;
-@loi26-2020; @loi30-2023; @loi7-2024]. No text states the increased amounts.
+@loi26-2020; @loi30-2023; @loi7-2024]. No text states the increased amounts. In an opinion of 7 September 2021 (file 58/1/653), read
+on a reproduction, the general assembly of the Legislation and Opinion sections of the Council of
+State held that a member of the Council, who cares for a son with severe autism and holds an
+integrated services card, is entitled to the 50 % increase, which his employer applies under art. 63
+of the regulations; the opinion does not fix a start date
+[@conseil-etat-fatwa-2021-58-1-653].
 
 <!-- TODO (juriste) : deux lectures de la date de départ de la majoration : dès l'entrée en vigueur de la
 loi 10/2018 (20/2/2018) ou seulement à l'application du règlement (24/3/2019, art. 63 : conditions de
-justification et déclaration trimestrielle). Montant de 2018-2020 (7 000) à dater selon la lecture retenue ; la majoration de
-5 % par salarié au-delà du quota (art. 23, employeur) n'est pas chiffrée. Une modification de
-l'exonération personnelle après mars 2024 n'a pas été recherchée. -->
+justification et déclaration trimestrielle). Éléments nouveaux, qui ne tranchent pas : l'art. 10 du règlement fait de la
+carte une condition de tout service, et les premières cartes sont annoncées pour le 22/7/2019 (presse) ; l'avis du Conseil
+d'État du 7/9/2021 (58/1/653, lu sur reproduction) ne date pas le départ (demande du requérant : « à partir de
+septembre 2019 »). Sans circulaire de la Direction des impôts ni texte, laisser le TODO ; montant de 2018-2020 (7 000) à
+dater selon la lecture retenue ; la majoration de 5 % par salarié au-delà du quota (art. 23, employeur) n'est pas chiffrée.
+Une modification de l'exonération personnelle après mars 2024 n'a pas été recherchée. -->
 ### Quotas in employment, housing and transport
 
 The law also reserves shares of jobs and services. Every public or non-governmental body, and
@@ -444,17 +460,32 @@ three months [@youm7-2020-04-07-irregular-grant]; the payments for the second ph
 to 10 May 2020, are again described as 500 EGP a month for three months
 [@youm7-2020-04-23-irregular-grant]. In November 2020, the Minister of Finance said that 2.3 million
 people met the conditions of a fourth series, at 1.2 billion EGP a month, or 3.6 billion EGP for
-December to February [@youm7-2020-12-04-irregular-grant]. According to the press, the Minister of
-Finance's package of 27 February 2025 raised the grant to 1,500 EGP a month, at 2 billion EGP to
-June 2026 [@dostor-2025-02-27-package].
+December to February [@youm7-2020-12-04-irregular-grant]. Before that series, in September 2020, the
+press reported a presidential directive extending the grant to the end of 2020, at 500 EGP a month
+from September to December, for 1,600,216 workers and more than 3.2 billion EGP; the first three
+payments had cost 2.4 billion EGP [@amwalalghad-2020-09-27-irregular-grant; @elwatan-2020-10-08-irregular-grant].
+A decision of the Prime Minister, No. 2183 of 2020, formed a ministerial committee to support the workers
+hit by the pandemic and to prepare a national strategy for irregular workers; its text has not been
+read, and is known from the press [@elwatan-2023-10-05-irregular-grant]. On the total paid, two press
+figures differ: a Cabinet statement of 14 February 2021 speaks of more than 4.3 billion EGP
+transferred since the start of the pandemic [@youm7-2021-02-14-irregular-grant], and a 2023 article
+of more than 5.3 billion EGP, for a grant of 1,500 EGP in three months until February 2021
+[@elwatan-2023-10-05-irregular-grant]; the sources do not say what the two totals cover. For the
+package of 27 February 2025, the Cabinet's release gives 1,500 EGP per irregular worker, paid six
+times a year [@egypte-conseil-ministres-hazma-himaya-2025-02]; the press report of the same press
+conference speaks of 1,500 EGP a month, at 2 billion EGP to June 2026 [@dostor-2025-02-27-package]. On 17 April 2025, the Cabinet approved the
+financing of the increase, from the Ministry of Finance to the Ministry of Manpower: the release
+reproduced by the press speaks of periodic grants of 1,500 EGP, six a year, for the irregular workers
+registered with the Ministry [@amwalalghad-2025-04-17-irregular-grant; @youm7-2025-04-17-irregular-grant].
 
-<!-- TODO (bibliographe) : clés à verser, non archivables (Cloudflare, Wayback hors service) :
-almasryalyoum 1937386 (début des versements) ; elwatannews 4997962 du 8/10/2020 (prolongation jusqu'à
-fin 2020 ; 1 600 216 travailleurs, 2,4 Md EGP) ; elwatannews 6846541 du 5/10/2023 (plus de 5,3 Md EGP
-versés jusqu'en février 2021 ; décision PM 2183/2020) ; maspero.eg et amwalalghad du 17/4/2025 (primes
-périodiques de 1 500 EGP). Le « 1,5 million de bénéficiaires » attribué à youm7 2020/4/7 ne figure pas
-dans l'article archivé ; l'article youm7 du 27/4/2020 n'a pas été retrouvé (remplacé par celui du
-23/4/2020). Aucune de ces valeurs n'est publiée. -->
+<!-- TODO (bibliographe) : almasryalyoum 1937386 (début des versements) toujours non archivable (Cloudflare). Le « 1,5 million
+de bénéficiaires » attribué à youm7 2020/4/7 ne figure pas dans l'article archivé ; l'article youm7 du 27/4/2020 n'a pas
+été retrouvé (remplacé par celui du 23/4/2020). Mensuel (al-Dostor, 27/2/2025) ou six versements par an (communiqué du
+Conseil des ministres, lu sur la copie Wayback) : lecture du communiqué retenue, mais le 17/4/2025 (presse) parle de
+« منح دورية » sans le rythme dans le texte lu ; décision du Conseil des ministres du 17/4/2025 elle-même à lire. Texte de la
+décision PM 2183/2020 non trouvé (seules des descriptions de presse : elwatannews 2023, nahr-alamal) : à reconstituer via le
+JO ou le portail du Conseil des ministres. Écart 4,3 Md (14/2/2021) / 5,3 Md (2023) : périmètres non précisés. Conférence de
+presse du PM datée du 26/2/2025 par le communiqué du 17/4/2025, du 27/2 dans le tableau : à rapprocher. -->
 ### Social protection packages, 2023-2026
 
 | Announced | Form of the decision | Cash components for households | Announced cost |
@@ -494,16 +525,21 @@ month for all State employees and pensioners, a minimum wage raised from 2,700 t
 income-tax exemption raised from 24,000 to 30,000 EGP [@youm7-2022-10-26-package]. For the package of
 March 2023, the press gives a cost of 400 billion EGP over a year [@youm7-2023-03-10-package]. For
 the package of February 2025, the press gives about 170 billion EGP for the wage and pension
-increases [@dostor-2025-02-27-package]. The Cabinet spokesman presented in February 2026 a package of
+increases [@dostor-2025-02-27-package], and 35 to 40 billion EGP for the measures from the start of Ramadan to the end of June, the Minister of Finance said [@almasdar-2025-02-26-package; @dostor-2025-02-28-package]. The Cabinet spokesman presented in February 2026 a package of
 40.3 billion EGP to 30 June 2026, with 400 EGP per ration card in two payments and 4 billion EGP more
-for Takāful, the child pension and the pioneers [@youm7-2026-02-16-package]. These values come from
-the press; none is read in a legal act.
+for Takāful, the child pension and the pioneers [@youm7-2026-02-16-package]. For the package of
+February 2024, the presidential spokesman's statement reproduced by the press gives 180 billion EGP
+from 1 March 2024, of which 5.5 billion EGP for the 15 % increase of Takāful and Karāma, and
+41 billion EGP for Takāful and Karāma in 2024/25 [@cnn-arabic-2024-02-07-package]; the 15 % pension
+increase concerns about 13 million people, at 74 billion EGP [@cnn-arabic-2024-02-08-package]. These
+values come from the press; none is read in a legal act.
 
-<!-- TODO (bibliographe) : clés à verser (non archivables : Cloudflare) : CNN Arabic 2024/02/07 et
-aljarida 53246 (paquet de février 2024 : 180 Md EGP ; salaire minimum 6 000 EGP ; exonération
-60 000 EGP, 5 Md EGP par an). Valeurs de 2024 non publiées. Le coût « 35-40 Md EGP » du paquet de février
-2025 ne figure pas dans le communiqué lu. Textes d'exécution à lire : décisions du Conseil national des
-salaires, décision PM 2183/2020. --><!-- RECHERCHE introuvable-egypte-paquets-2022-2024-communiques : communiqués de la présidence et du
+<!-- TODO (juriste) : paquet de février 2024, la presse parle d'un « حد الإعفاء الضريبي » porté de 45 000 à
+60 000 EGP (5 Md EGP par an, al-Masdar 7/2/2024, clé almasdar-2024-02-07-package) ; le tableau donne la tranche
+à taux zéro portée à 40 000 EGP (loi 7/2024) : rapprocher les deux notions dans le chapitre de l'impôt sur le
+revenu avant de publier le chiffre de la presse. Salaire minimum de 6 000 EGP : secteur public seulement. Le coût « 35-40 Md EGP » du paquet de février
+2025 vient de la presse (al-Masdar, al-Dostor), non du communiqué du Conseil des ministres lu. Textes d'exécution à lire :
+décisions du Conseil national des salaires, décision PM 2183/2020 (non trouvée). --><!-- RECHERCHE introuvable-egypte-paquets-2022-2024-communiques : communiqués de la présidence et du
 Conseil des ministres sur les paquets 2022-2024 (voir docs/notes/doc-handicap-aides.md, § 2.2) -->
 
 ## Who receives: household survey evidence {#sec-ct-incidence}

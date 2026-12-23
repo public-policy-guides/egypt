@@ -1,0 +1,254 @@
+[
+ {
+  "id": "cnn-arabic-2024-02-07-package",
+  "type": "article-newspaper",
+  "title": "مصر.. السيسي يرفع الحد الأدنى للأجور بنسبة 50% ليصل إلى 194 دولارًا شهريًا",
+  "container-title": "CNN Arabic",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; package of 180 billion EGP from 1 March 2024; Takāful and Karāma +15 %.",
+  "URL": "https://arabic.cnn.com/middle-east/article/2024/02/07/egypt-sisi-announces-raising-minimum-wage-for-all-workers-by-50"
+ },
+ {
+  "id": "cnn-arabic-2024-02-08-package",
+  "type": "article-newspaper",
+  "title": "مصر.. زيادة الحد الأدنى لأجور العاملين بالحكومة للمرة الثالثة خلال عام قبل التعويم",
+  "container-title": "CNN Arabic",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     8
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; beneficiaries and costs of the February 2024 package.",
+  "URL": "https://arabic.cnn.com/middle-east/article/2024/02/08/egypt-minimum-wage-gov-workers"
+ },
+ {
+  "id": "almasdar-2024-02-07-package",
+  "type": "article-newspaper",
+  "title": "الرئيس السيسي يقرر رفع الحد الأدنى للأجور إلى 6 آلاف جنيه",
+  "container-title": "Al-Masdar",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; detail of the February 2024 package, annual cost of the higher tax exemption.",
+  "URL": "https://www.almasdar.com/138413"
+ },
+ {
+  "id": "amwalalghad-2020-09-27-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة تقرر صرف 2000 جنيه منحة للعمالة غير المنتظمة في 4 أشهر",
+  "container-title": "Amwal Al-Ghad",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     27
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; extension to December 2020, 1,600,216 workers.",
+  "URL": "https://amwalalghad.com/2020/09/27/%D9%85%D9%86%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B8%D9%85%D8%A9/"
+ },
+ {
+  "id": "amwalalghad-2025-04-17-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة توافق على زيادة قيمة المنح الدورية للعمالة غير المنتظمة إلى 1500 جنيه",
+  "container-title": "Amwal Al-Ghad",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     17
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press, from the Cabinet release; 1,500 EGP, six grants a year.",
+  "URL": "https://amwalalghad.com/2025/04/17/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%AF/"
+ },
+ {
+  "id": "youm7-2025-04-17-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الوزراء يوافق على زيادة منحة العمالة غير المنتظمة لـ1500جنيه بـ6 منح سنوية",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     17
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press, from the Cabinet release; 1,500 EGP, six grants a year.",
+  "URL": "https://www.youm7.com/story/2025/4/17/x/6957231"
+ },
+ {
+  "id": "youm7-2019-07-21-card-first-batch",
+  "type": "article-newspaper",
+  "title": "\"التضامن\" تبدأ إصدار 500 ألف بطاقة للخدمات المتكاملة لذوى الإعاقة غدًا",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; first batch of 500,000 cards from Monday (22 July 2019) at post offices; 40 EGP fee.",
+  "URL": "https://www.youm7.com/story/2019/7/21/x/4341351"
+ },
+ {
+  "id": "elnabaa-2021-04-14-card-second-phase",
+  "type": "article-newspaper",
+  "title": "قرار جديد لمجلس الوزراء بشأن بطاقة الخدمات المتكاملة",
+  "container-title": "Al-Nabaa",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     14
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Cabinet statement: second phase of medical examination; 782,211 cards issued since 2019.",
+  "URL": "https://www.elnabaa.net/884324"
+ },
+ {
+  "id": "conseil-etat-fatwa-2021-58-1-653",
+  "type": "legal_case",
+  "title": "فتوى الجمعية العمومية لقسمي الفتوى والتشريع، ملف 58/1/653 (7 سبتمبر 2021): زيادة الإعفاء الشخصي بنسبة 50% لذوي الإعاقة (المادة 23/1 من القانون 10 لسنة 2018)",
+  "container-title": "Council of State, general assembly of the Legislation and Opinion sections",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Opinion read on a reproduction (blog); quotes arts. 2, 3, 5, 23 of Law 10/2018 and arts. 1, 10, 63, 84 of Decision 2733/2018; does not fix a start date.",
+  "URL": "https://almawsueuh2021.blogspot.com/2021/10/blog-post_73.html"
+ },
+ {
+  "id": "elwatan-2020-10-08-irregular-grant",
+  "type": "article-newspaper",
+  "title": "تفاصيل منحة الـ500 جنيه الرابعة للعمالة غير المنتظمة",
+  "container-title": "Al-Watan",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     8
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; union official: about 1.6 million beneficiaries (1,600,216), about 2.4 billion EGP in three payments.",
+  "URL": "https://www.elwatannews.com/news/details/4997962"
+ },
+ {
+  "id": "elwatan-2023-10-05-irregular-grant",
+  "type": "article-newspaper",
+  "title": "مجهود الدولة لمساندة العمالة غير المنتظمة في 9 سنوات بعهد الرئيس السيسي",
+  "container-title": "Al-Watan",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     10,
+     5
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; PM decision 2183/2020 (ministerial committee); more than 5.3 billion EGP transferred; 1,500 EGP in three months until February 2021.",
+  "URL": "https://www.elwatannews.com/news/details/6846541"
+ },
+ {
+  "id": "youm7-2021-02-14-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة: 4.3 مليار جنيه منح استثنائية للعمالة غير المنتظمة منذ بداية كورونا",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     14
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Cabinet Media Center: more than 4.3 billion EGP transferred since the start of the pandemic.",
+  "URL": "https://www.youm7.com/story/2021/2/14/x/5205324"
+ },
+ {
+  "id": "almasdar-2025-02-26-package",
+  "type": "article-newspaper",
+  "title": "وزير المالية يعلن تفاصيل الحزمة الاجتماعية الجديدة وزيادة الأجور والمعاشات",
+  "container-title": "Al-Masdar",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     26
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Minister of Finance: cost 35 to 40 billion EGP from the start of Ramadan to end of June.",
+  "URL": "https://www.almasdar.com/152839"
+ },
+ {
+  "id": "dostor-2025-02-28-package",
+  "type": "article-newspaper",
+  "title": "بتكلفة 40 مليار جنيه.. 7 فئات مستفيدة من الحزمة الاجتماعية 2025",
+  "container-title": "Al-Dostor",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     28
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; cost 35 to 40 billion EGP to end of June; minimum wage 7,000 EGP from July 2025.",
+  "URL": "https://www.dostor.org/4982477"
+ }
+]

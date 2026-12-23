@@ -3768,6 +3768,24 @@
   "jurisdiction": "EG"
  },
  {
+  "id": "dec-mof-137-2016",
+  "type": "legislation",
+  "title": "قرار وزير المالية رقم 137 لسنة 2016 بشأن تعديل القرار الوزاري رقم 126 لسنة 2006 بتحديد الشركات التي تباشر نشاط التمويل ولا يسري عليها حكم البند (1) من المادة (52) من قانون الضريبة على الدخل",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     3,
+     29
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Al-Waqa'i' al-Misriyya No. 74 (supplement), 29 March 2016, p. 2; read on a reproduction of the Gazette page published by Al-Masdar.",
+  "URL": "https://www.almasdar.com/42242"
+ },
+ {
   "id": "loi182-2020",
   "type": "legislation",
   "title": "Law No. 182 of 2020 cancelling the exemption of the yields of Treasury bills and bonds, and of the capital gains on dealings in them, from income tax",
@@ -4444,6 +4462,127 @@
   "URL": "https://www.eta.gov.eg/sites/default/files/2024-03/law_no.91-2005.pdf"
  },
  {
+  "id": "cairo24-2025-07-10-dawm-naqdi-160",
+  "type": "article-newspaper",
+  "title": "صندوق الإسكان يرفع الدعم النقدي لوحدات سكن لكل المصريين لـ 160 ألف جنيه لأصحاب الدخل المنخفض",
+  "container-title": "Cairo24",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     10
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; statement of the chief executive of the Fund: cash support 160,000 EGP instead of 120,000, low income only; total support about 60 %.",
+  "URL": "https://www.cairo24.com/2242719"
+ },
+ {
+  "id": "egyin-skan8-dawm-naqdi",
+  "type": "article-newspaper",
+  "title": "دعم نقدي يصل إلى 160 ألف جنيه.. تفاصيل حجز شقق سكن لكل المصريين 8",
+  "container-title": "Egy In",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; cash support between 15,000 and 160,000 EGP according to income, Skan 8 (Port Said). Date approximate (December 2026), page not dated in the extract.",
+  "URL": "https://www.egyin.com/article/164886/"
+ },
+ {
+  "id": "elwatan-dawm-naqdi-180",
+  "type": "article-newspaper",
+  "title": "دعم نقدي حتى 180 ألف جنيه للإسكان الاجتماعي.. كيف تتحدد قيمته في الطرح القادم؟",
+  "container-title": "Al-Watan",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     1
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; cash support up to 180,000 EGP. Read as a search extract only (site blocked by Cloudflare); date approximate.",
+  "URL": "https://www.elwatannews.com/news/details/8389136"
+ },
+ {
+  "id": "almasryalyoum-bce-initiative-2014-02",
+  "type": "article-newspaper",
+  "title": "«المركزي» يصدر ضوابط جديدة لمبادرة التمويل العقاري (التفاصيل)",
+  "container-title": "Al-Masry Al-Youm",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     1,
+     1
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; refers to the Central Bank mortgage initiative issued in February 2014. Extract only; article date to be checked.",
+  "URL": "https://www.almasryalyoum.com/news/details/1372321"
+ },
+ {
+  "id": "albawab-bce-2022-06-05-initiative-8",
+  "type": "article-newspaper",
+  "title": "البنك المركزي يُدخل تعديلات جديدة لمبادرة التمويل العقاري لمتوسطي الدخل",
+  "container-title": "Al-Bawaba News",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     6,
+     5
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press, read in full; quotes the Central Bank: initiative of 19 December 2019, 50 billion EGP, 8 % declining; board decision of 31 May 2022 (maintenance deposit up to 10 %).",
+  "URL": "https://www.albawabhnews.com/4591889"
+ },
+ {
+  "id": "febanks-bce-2021-10-04-initiative-8",
+  "type": "article-newspaper",
+  "title": "بالتفاصيل.. البنك المركزي ينشر تعديل شروط مبادرة التمويل العقاري لمتوسطي الدخل",
+  "container-title": "Federation of Egyptian Banks",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     10,
+     4
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Secondary (federation of banks), read in full; amendments of 4 Oct 2021 to the 19 Dec 2019 initiative: price 2.5 m, 25 years; income 40,000 single / 50,000 family (monthly).",
+  "URL": "https://febanks.com/46076/"
+ },
+ {
+  "id": "hdb-programme-credits-immobiliers",
+  "type": "document",
+  "title": "برامج قروض التمويل العقاري (1) مبادرة البنك المركزي المصري",
+  "author": [
+   {
+    "literal": "بنك التعمير والإسكان"
+   }
+  ],
+  "language": "ar",
+  "note": "Secondary (bank product sheet, undated, after Law 148/2019): the Fund grants a cash support per dwelling to low-income households, set according to its announcement; maximum income and price set by the Fund's board.",
+  "URL": "https://www.hdb-egy.com/uploads/files/169Mortgage-A.pdf"
+ },
+ {
   "id": "shmff-kurrasa-skan-8-tarh3-2026",
   "type": "report",
   "title": "كراسة شروط حجز وحدات سكنية — سكن لكل المصريين (8) الطرح الثالث — لمنخفضي الدخل بنظام التمويل العقاري",
@@ -4504,6 +4643,36 @@
   "note": "Booklet of conditions, 53 p. (scanned); income ceilings p. 5.",
   "URL": "https://cservices.shmff.gov.eg/shmff-api/uploads/brochures/ce4c308e199e4d599d93313b4cd40fe5.pdf",
   "language": "ar"
+ },
+ {
+  "id": "decision-575-2021-fund-finance",
+  "type": "legislation",
+  "title": "قرار وزير الإسكان والمرافق والمجتمعات العمرانية رقم 575 لسنة 2021 بلائحة الشئون المالية لصندوق الإسكان الاجتماعي ودعم التمويل العقاري",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Unofficial reproduction; Gazette (الوقائع المصرية) issue not identified.",
+  "URL": "https://www.aldhshan.com/2026/12/575-2021.html"
+ },
+ {
+  "id": "decision-576-2021-fund-contracts",
+  "type": "legislation",
+  "title": "قرار وزير الإسكان والمرافق والمجتمعات العمرانية رقم 576 لسنة 2021 بلائحة تنظيم التعاقدات التي يبرمها صندوق الإسكان الاجتماعي ودعم التمويل العقاري",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Unofficial reproduction; Gazette (الوقائع المصرية) issue not identified.",
+  "URL": "https://www.aldhshan.com/2026/12/576-2021.html"
  },
  {
   "id": "egypte-bce-circulaire-2021-07-13-initiative-immobiliere",
@@ -5579,6 +5748,258 @@
   },
   "note": "الجريدة الرسمية No. 24 (تابع) of 15 June 2023, pp. 23-28; in force on 16 June 2023 (art. 9), except the provisions on Law No. 24 of 1999 (thirty days later). Art. 1: art. 50, points 1-3 of the Stamp Duty Law replaced. Read on page images of the Gazette republished by manshurat.org (reproduction). Replaces the earlier entry of the same id.",
   "URL": "https://manshurat.org/sites/default/files/alamiria_2023_31.pdf"
+ },
+ {
+  "id": "cnn-arabic-2024-02-07-package",
+  "type": "article-newspaper",
+  "title": "مصر.. السيسي يرفع الحد الأدنى للأجور بنسبة 50% ليصل إلى 194 دولارًا شهريًا",
+  "container-title": "CNN Arabic",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; package of 180 billion EGP from 1 March 2024; Takāful and Karāma +15 %.",
+  "URL": "https://arabic.cnn.com/middle-east/article/2024/02/07/egypt-sisi-announces-raising-minimum-wage-for-all-workers-by-50"
+ },
+ {
+  "id": "cnn-arabic-2024-02-08-package",
+  "type": "article-newspaper",
+  "title": "مصر.. زيادة الحد الأدنى لأجور العاملين بالحكومة للمرة الثالثة خلال عام قبل التعويم",
+  "container-title": "CNN Arabic",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     8
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; beneficiaries and costs of the February 2024 package.",
+  "URL": "https://arabic.cnn.com/middle-east/article/2024/02/08/egypt-minimum-wage-gov-workers"
+ },
+ {
+  "id": "almasdar-2024-02-07-package",
+  "type": "article-newspaper",
+  "title": "الرئيس السيسي يقرر رفع الحد الأدنى للأجور إلى 6 آلاف جنيه",
+  "container-title": "Al-Masdar",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; detail of the February 2024 package, annual cost of the higher tax exemption.",
+  "URL": "https://www.almasdar.com/138413"
+ },
+ {
+  "id": "amwalalghad-2020-09-27-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة تقرر صرف 2000 جنيه منحة للعمالة غير المنتظمة في 4 أشهر",
+  "container-title": "Amwal Al-Ghad",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     27
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; extension to December 2020, 1,600,216 workers.",
+  "URL": "https://amwalalghad.com/2020/09/27/%D9%85%D9%86%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B8%D9%85%D8%A9/"
+ },
+ {
+  "id": "amwalalghad-2025-04-17-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة توافق على زيادة قيمة المنح الدورية للعمالة غير المنتظمة إلى 1500 جنيه",
+  "container-title": "Amwal Al-Ghad",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     17
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press, from the Cabinet release; 1,500 EGP, six grants a year.",
+  "URL": "https://amwalalghad.com/2025/04/17/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%AF/"
+ },
+ {
+  "id": "youm7-2025-04-17-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الوزراء يوافق على زيادة منحة العمالة غير المنتظمة لـ1500جنيه بـ6 منح سنوية",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     4,
+     17
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press, from the Cabinet release; 1,500 EGP, six grants a year.",
+  "URL": "https://www.youm7.com/story/2025/4/17/x/6957231"
+ },
+ {
+  "id": "youm7-2019-07-21-card-first-batch",
+  "type": "article-newspaper",
+  "title": "\"التضامن\" تبدأ إصدار 500 ألف بطاقة للخدمات المتكاملة لذوى الإعاقة غدًا",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     7,
+     21
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; first batch of 500,000 cards from Monday (22 July 2019) at post offices; 40 EGP fee.",
+  "URL": "https://www.youm7.com/story/2019/7/21/x/4341351"
+ },
+ {
+  "id": "elnabaa-2021-04-14-card-second-phase",
+  "type": "article-newspaper",
+  "title": "قرار جديد لمجلس الوزراء بشأن بطاقة الخدمات المتكاملة",
+  "container-title": "Al-Nabaa",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     4,
+     14
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Cabinet statement: second phase of medical examination; 782,211 cards issued since 2019.",
+  "URL": "https://www.elnabaa.net/884324"
+ },
+ {
+  "id": "conseil-etat-fatwa-2021-58-1-653",
+  "type": "legal_case",
+  "title": "فتوى الجمعية العمومية لقسمي الفتوى والتشريع، ملف 58/1/653 (7 سبتمبر 2021): زيادة الإعفاء الشخصي بنسبة 50% لذوي الإعاقة (المادة 23/1 من القانون 10 لسنة 2018)",
+  "container-title": "Council of State, general assembly of the Legislation and Opinion sections",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     9,
+     7
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Opinion read on a reproduction (blog); quotes arts. 2, 3, 5, 23 of Law 10/2018 and arts. 1, 10, 63, 84 of Decision 2733/2018; does not fix a start date.",
+  "URL": "https://almawsueuh2021.blogspot.com/2021/10/blog-post_73.html"
+ },
+ {
+  "id": "elwatan-2020-10-08-irregular-grant",
+  "type": "article-newspaper",
+  "title": "تفاصيل منحة الـ500 جنيه الرابعة للعمالة غير المنتظمة",
+  "container-title": "Al-Watan",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     10,
+     8
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; union official: about 1.6 million beneficiaries (1,600,216), about 2.4 billion EGP in three payments.",
+  "URL": "https://www.elwatannews.com/news/details/4997962"
+ },
+ {
+  "id": "elwatan-2023-10-05-irregular-grant",
+  "type": "article-newspaper",
+  "title": "مجهود الدولة لمساندة العمالة غير المنتظمة في 9 سنوات بعهد الرئيس السيسي",
+  "container-title": "Al-Watan",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     10,
+     5
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; PM decision 2183/2020 (ministerial committee); more than 5.3 billion EGP transferred; 1,500 EGP in three months until February 2021.",
+  "URL": "https://www.elwatannews.com/news/details/6846541"
+ },
+ {
+  "id": "youm7-2021-02-14-irregular-grant",
+  "type": "article-newspaper",
+  "title": "الحكومة: 4.3 مليار جنيه منح استثنائية للعمالة غير المنتظمة منذ بداية كورونا",
+  "container-title": "Youm7",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     2,
+     14
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Cabinet Media Center: more than 4.3 billion EGP transferred since the start of the pandemic.",
+  "URL": "https://www.youm7.com/story/2021/2/14/x/5205324"
+ },
+ {
+  "id": "almasdar-2025-02-26-package",
+  "type": "article-newspaper",
+  "title": "وزير المالية يعلن تفاصيل الحزمة الاجتماعية الجديدة وزيادة الأجور والمعاشات",
+  "container-title": "Al-Masdar",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     26
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; Minister of Finance: cost 35 to 40 billion EGP from the start of Ramadan to end of June.",
+  "URL": "https://www.almasdar.com/152839"
+ },
+ {
+  "id": "dostor-2025-02-28-package",
+  "type": "article-newspaper",
+  "title": "بتكلفة 40 مليار جنيه.. 7 فئات مستفيدة من الحزمة الاجتماعية 2025",
+  "container-title": "Al-Dostor",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     28
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Press; cost 35 to 40 billion EGP to end of June; minimum wage 7,000 EGP from July 2025.",
+  "URL": "https://www.dostor.org/4982477"
  },
  {
   "id": "youm7-2020-04-07-irregular-grant",
