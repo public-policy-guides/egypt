@@ -4,8 +4,8 @@ from decimal import Decimal
 from pathlib import Path
 
 import pytest
-from socle import cache
-from socle.serie import charger_catalogue
+from ppg_core import cache
+from ppg_core.serie import charger_catalogue
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data/seriescache"
