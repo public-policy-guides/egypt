@@ -1,10 +1,10 @@
 # Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
 [agents]
-socles = ["../../socle-socio-fiscal"]
+socles = ["../core"]
 ecartes = []
 
 [session]
-voisins = ["../../socle-socio-fiscal", "${POLICY_GUIDES_SOURCES}/mena"]
+voisins = ["../core", "${POLICY_GUIDES_SOURCES}/mena"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
