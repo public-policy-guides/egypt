@@ -1469,8 +1469,8 @@ PIB ; six tableaux marqués `.tableau-prose`. Reports :
 Texte complet de l'entrée d'origine (socle, retirée car périmée pour le reste) :
 
 > - [x] (périmée, nuit 20/12, A4) Adoptions : Maroc (tableaux riches faits le 2026-12-12, non commités, attendent le push du socle ; reste glossaire vide, `dispositifs/`, `socle.cache`) ; Égypte
->       (structure-*.yml, `socle-assembler --optimiser`, golden, recette ; `socle.monnaie_constante`
->       et `socle.denominateurs` au lieu de `series_eg` ; `socle-bibliographie`) ; Tunisie (169
+>       (structure-*.yml, `ppg-assemble --optimize`, golden, recette ; `socle.monnaie_constante`
+>       et `socle.denominateurs` au lieu de `series_eg` ; `ppg-bibliography`) ; Tunisie (169
 >       tableaux ; 3 copies locales d'onglet itables : `entreprises_publiques/figures/carte_controle.py`,
 >       `education/figures/fig_educ_scolaire.py`, `fig_educ_depense.py`) ; Jordanie (1 tableau).
 

@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path.cwd().parents[1]))  # site/ : series_eg.py
 from IPython.display import Markdown
 import pandas as pd
 import series_eg as s
-from socle.quarto import figure_series
+from ppg_core.quarto import figure_series
 
 POSTES = {
     "timbre_total": "Stamp duty, total",
