@@ -1618,4 +1618,12 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       commande générique « indexer un DSpace »). Déjà tirés : 325/2025 (pensions), loi 12/2025. À chercher dans l'index :
       décret du PM de l'art. 14 de la loi 12/2025, décision de la formule, décisions tarifaires de l'électricité (août 2024,
       avril et août 2026), copie officielle de 271/2026 (après mai 2026 : absente), 183/2024 (dans la lacune).
+- [x] 2026-12-27 : réserve sur l'art. 25 al. 2 de la loi 10/2018 LEVÉE : la loi 99/2018 (art. 4, relu sur l'image) AJOUTE le
+      renvoi à la loi 90/1975 (lecture du 23/12 inversée : « تستبدل عبارة X بعبارة Y الواردة » = Y remplacé par X) ; page
+      cash-transfers corrigée (« extended to pensions under the military regime ») ; témoin indépendant : transcription du
+      1/3/2018 ; note relecture-jo-10-93-2018-2026-12-26.md § 7 ; sources PR #12. Leçon pour les juristes : vérifier le sens
+      de « استبدال … بـ » sur la phrase « الواردة » (celle qui figure au texte modifié).
+- [ ] Procédé sources : `git stash; git pull; git stash drop` dans ~/data jette les lignes de provenance capturées entre la PR
+      et la synchronisation (par un sous-agent, p. ex.). À remplacer par une commande du socle (« synchroniser un dépôt de
+      sources » : pull puis réajout des lignes locales absentes de main) — à proposer à core.
 
