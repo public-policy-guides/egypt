@@ -23,3 +23,7 @@ quarto_version = "1.6.39"
 [verifier]
 # Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
 working_notes_blocking = true
+
+# Pays au manifeste de ~/data (ppg-sanity, contrôle data) : clé « egypte ».
+[sanity]
+country = "egypte"

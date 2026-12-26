@@ -19,6 +19,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.conso_publique
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Consommation finale des administrations publiques'
@@ -37,6 +38,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.fbc
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Formation brute de capital'
@@ -55,6 +57,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.investissement_public
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Investissement public'
@@ -73,6 +76,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.investissement_prive
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Investissement privé'
@@ -91,6 +95,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.variation_stocks
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Variation des stocks'
@@ -109,6 +114,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.exportations
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Exportations de biens et services'
@@ -127,6 +133,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.importations
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Importations de biens et services'
@@ -145,6 +152,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_courant.pib
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : PIB aux prix du marché'
@@ -163,6 +171,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_constant_2021_22.conso_privee
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Consommation finale privée'
@@ -181,6 +190,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_constant_2021_22.conso_publique
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Consommation finale des administrations publiques'
@@ -199,6 +209,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_constant_2021_22.fbc
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Formation brute de capital'
@@ -217,6 +228,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_constant_2021_22.exportations
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Exportations de biens et services'
@@ -235,6 +247,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_constant_2021_22.importations
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Importations de biens et services'
@@ -253,6 +266,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_pib_depenses_constant_2021_22.pib
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : PIB aux prix du marché'
@@ -271,6 +285,7 @@
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
     et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.agriculture
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Agriculture, sylviculture, pêche'
@@ -288,6 +303,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.industries_extractives
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Industries extractives'
@@ -305,6 +321,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.petrole
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont pétrole'
@@ -322,6 +339,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.gaz
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont gaz'
@@ -339,6 +357,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.autres_extractives
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont autres extractions'
@@ -356,6 +375,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.industries_manufacturieres
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Industries manufacturières'
@@ -373,6 +393,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.raffinage
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont raffinage du pétrole'
@@ -390,6 +411,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.autres_manufacturieres
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont autres industries manufacturières'
@@ -407,6 +429,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.electricite
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Électricité'
@@ -424,6 +447,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.eau_assainissement
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Eau, assainissement, dépollution'
@@ -441,6 +465,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.construction
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Construction'
@@ -458,6 +483,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.transports
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Transports et entreposage'
@@ -475,6 +501,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.communication
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Communication'
@@ -492,6 +519,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.information
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Information'
@@ -509,6 +537,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.canal_suez
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Canal de Suez'
@@ -526,6 +555,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.commerce
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Commerce de gros et de détail'
@@ -543,6 +573,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.finance
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Intermédiation financière et services auxiliaires'
@@ -560,6 +591,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.securite_sociale_assurance
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Sécurité sociale et assurance'
@@ -577,6 +609,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.hebergement_restauration
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Hébergement et restauration'
@@ -594,6 +627,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.immobilier
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Activités immobilières'
@@ -611,6 +645,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.immobilier_propriete
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont propriété immobilière'
@@ -628,6 +663,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.services_aux_entreprises
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont services aux entreprises'
@@ -645,6 +681,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.administration_publique
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Administration publique'
@@ -662,6 +699,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.services_sociaux
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Services sociaux'
@@ -679,6 +717,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.education
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont éducation'
@@ -696,6 +735,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.sante
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont santé'
@@ -713,6 +753,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.autres_services
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : dont autres services'
@@ -730,6 +771,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_total.total
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Total (valeur ajoutée brute totale)'
@@ -747,6 +789,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.agriculture
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Agriculture, sylviculture, pêche'
@@ -764,6 +807,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.industries_extractives
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Industries extractives'
@@ -781,6 +825,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.petrole
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont pétrole'
@@ -798,6 +843,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.gaz
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont gaz'
@@ -815,6 +861,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.autres_extractives
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont autres extractions'
@@ -832,6 +879,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.industries_manufacturieres
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Industries manufacturières'
@@ -849,6 +897,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.raffinage
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont raffinage du pétrole'
@@ -866,6 +915,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.autres_manufacturieres
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont autres industries manufacturières'
@@ -883,6 +933,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.electricite
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Électricité'
@@ -900,6 +951,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.eau_assainissement
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Eau, assainissement, dépollution'
@@ -917,6 +969,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.construction
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Construction'
@@ -934,6 +987,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.transports
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Transports et entreposage'
@@ -951,6 +1005,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.communication
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Communication'
@@ -968,6 +1023,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.information
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Information'
@@ -985,6 +1041,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.canal_suez
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Canal de Suez'
@@ -1002,6 +1059,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.commerce
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Commerce de gros et de détail'
@@ -1019,6 +1077,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.finance
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Intermédiation financière et services auxiliaires'
@@ -1036,6 +1095,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.securite_sociale_assurance
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Sécurité sociale et assurance'
@@ -1053,6 +1113,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.hebergement_restauration
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Hébergement et restauration'
@@ -1070,6 +1131,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.immobilier
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Activités immobilières'
@@ -1087,6 +1149,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.immobilier_propriete
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont propriété immobilière'
@@ -1104,6 +1167,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.services_aux_entreprises
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont services aux entreprises'
@@ -1121,6 +1185,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.administration_publique
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Administration publique'
@@ -1138,6 +1203,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.services_sociaux
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Services sociaux'
@@ -1155,6 +1221,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.education
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont éducation'
@@ -1172,6 +1239,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.sante
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont santé'
@@ -1189,6 +1257,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.autres_services
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : dont autres services'
@@ -1206,6 +1275,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_public.total
   famille: eg.mped_vab_activites_courant_public
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur public : Total (valeur ajoutée brute totale)'
@@ -1223,6 +1293,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.agriculture
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Agriculture, sylviculture, pêche'
@@ -1240,6 +1311,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.industries_extractives
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Industries extractives'
@@ -1257,6 +1329,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.petrole
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont pétrole'
@@ -1274,6 +1347,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.gaz
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont gaz'
@@ -1291,6 +1365,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.autres_extractives
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont autres extractions'
@@ -1308,6 +1383,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.industries_manufacturieres
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Industries manufacturières'
@@ -1325,6 +1401,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.raffinage
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont raffinage du pétrole'
@@ -1342,6 +1419,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.autres_manufacturieres
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont autres industries manufacturières'
@@ -1359,6 +1437,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.electricite
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Électricité'
@@ -1376,6 +1455,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.eau_assainissement
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Eau, assainissement, dépollution'
@@ -1393,6 +1473,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.construction
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Construction'
@@ -1410,6 +1491,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.transports
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Transports et entreposage'
@@ -1427,6 +1509,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.communication
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Communication'
@@ -1444,6 +1527,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.information
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Information'
@@ -1461,6 +1545,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.canal_suez
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Canal de Suez'
@@ -1478,6 +1563,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.commerce
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Commerce de gros et de détail'
@@ -1495,6 +1581,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.finance
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Intermédiation financière et services auxiliaires'
@@ -1512,6 +1599,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.securite_sociale_assurance
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Sécurité sociale et assurance'
@@ -1529,6 +1617,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.hebergement_restauration
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Hébergement et restauration'
@@ -1546,6 +1635,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.immobilier
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Activités immobilières'
@@ -1563,6 +1653,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.immobilier_propriete
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont propriété immobilière'
@@ -1580,6 +1671,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.services_aux_entreprises
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont services aux entreprises'
@@ -1597,6 +1689,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.administration_publique
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Administration publique'
@@ -1614,6 +1707,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.services_sociaux
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Services sociaux'
@@ -1631,6 +1725,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.education
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont éducation'
@@ -1648,6 +1743,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.sante
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont santé'
@@ -1665,6 +1761,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.autres_services
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : dont autres services'
@@ -1682,6 +1779,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.mped_vab_activites_courant_prive.total
   famille: eg.mped_vab_activites_courant_prive
   titre: 'Valeur ajoutée brute au coût des facteurs, secteur privé : Total (valeur ajoutée brute totale)'
@@ -1699,6 +1797,7 @@
   - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.recettes
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Recettes'
@@ -1715,6 +1814,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.impots
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Impôts'
@@ -1731,6 +1831,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.cotisations_sociales
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Cotisations sociales'
@@ -1747,6 +1848,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.dons_recus
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Dons reçus'
@@ -1763,6 +1865,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.autres_recettes
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Autres recettes'
@@ -1779,6 +1882,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.depenses_courantes
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Dépenses courantes (expense)'
@@ -1795,6 +1899,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.remuneration_salaries
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Rémunération des salariés'
@@ -1811,6 +1916,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.biens_services
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Utilisation de biens et services'
@@ -1827,6 +1933,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.interets
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Intérêts payés'
@@ -1843,6 +1950,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.subventions
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Subventions'
@@ -1859,6 +1967,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.dons_verses
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Dons versés'
@@ -1875,6 +1984,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.prestations_sociales
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Prestations sociales'
@@ -1891,6 +2001,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.autres_depenses
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Autres dépenses'
@@ -1907,6 +2018,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.investissement_non_financier
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Investissement en actifs non financiers'
@@ -1923,6 +2035,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.depenses_totales
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Dépenses totales (expenditure)'
@@ -1939,6 +2052,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.capacite_besoin_financement
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Capacité / besoin de financement'
@@ -1955,6 +2069,7 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.solde_primaire
   famille: eg.fmi_gfs_s13_tresorerie
   titre: 'Administrations publiques (S.13), flux de trésorerie : Solde primaire'
@@ -1971,3 +2086,4 @@
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'

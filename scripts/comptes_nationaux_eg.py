@@ -289,6 +289,9 @@ def main() -> int:
         w = csv.writer(f)
         w.writerow(["serie", "periode", "attendu", "calcule", "ecart", "tolerance", "resultat", "regle"])
         w.writerows(controles)
+    # Séries de contrôle (recoupements, tests/test_recoupements.py) : aucune page ne les trace (ppg-sanity).
+    for e in catalog:
+        e.setdefault("caveats", []).append("Série de contrôle (recoupements) : tracée dans aucune page.")
     cat = yaml.safe_dump(catalog, allow_unicode=True, sort_keys=False, width=140)
     ent = ("# Catalogue des séries de l'Égypte. Validé par socle.serie.charger_catalogue().\n"
            "# Entrées des comptes nationaux GÉNÉRÉES par scripts/comptes_nationaux_eg.py (ne pas éditer à la main).\n"
