@@ -1813,7 +1813,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.impots
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1830,7 +1831,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.cotisations_sociales
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1847,7 +1849,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.dons_recus
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1864,7 +1867,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.autres_recettes
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1881,7 +1885,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.depenses_courantes
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1898,7 +1903,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.remuneration_salaries
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1915,7 +1921,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.biens_services
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1932,7 +1939,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.interets
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1949,7 +1957,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.subventions
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1966,7 +1975,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.dons_verses
   famille: eg.fmi_gfs_s13_tresorerie
@@ -1983,7 +1993,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.prestations_sociales
   famille: eg.fmi_gfs_s13_tresorerie
@@ -2000,7 +2011,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.autres_depenses
   famille: eg.fmi_gfs_s13_tresorerie
@@ -2017,7 +2029,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.investissement_non_financier
   famille: eg.fmi_gfs_s13_tresorerie
@@ -2034,7 +2047,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.depenses_totales
   famille: eg.fmi_gfs_s13_tresorerie
@@ -2051,7 +2065,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.capacite_besoin_financement
   famille: eg.fmi_gfs_s13_tresorerie
@@ -2068,7 +2083,8 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'
 - id: eg.fmi_gfs_s13_tresorerie.solde_primaire
   famille: eg.fmi_gfs_s13_tresorerie
@@ -2085,5 +2101,42 @@
   caveats:
   - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
-  - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
+  - 'Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source,
+    non versés.'
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
+- id: eg.fmi_gfs_s1311b_tresorerie.depenses_totales
+  famille: eg.fmi_gfs_s1311b_tresorerie
+  titre: 'Administration centrale budgétaire (S.1311B), flux de trésorerie : Dépenses totales (expenditure)'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: 'Égypte, administration centrale budgétaire (S.1311B : budget de l''État, collectivités locales comprises) ; année civile du FMI
+    = fin de l''exercice juil.-juin'
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: GFS 2M
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - Égal au budget de l'État (البيان المالي) à 0,5 Md EGP près ; S.13 ajoute la NIB et les caisses de sécurité sociale, consolidées (FMI, CR 10/94
+    p. 30).
+  - 'Série de contrôle (recoupements) : tracée dans aucune page.'
+- id: eg.fmi_gfs_s1311b_tresorerie.interets
+  famille: eg.fmi_gfs_s1311b_tresorerie
+  titre: 'Administration centrale budgétaire (S.1311B), flux de trésorerie : Intérêts payés'
+  unite: millions de livres égyptiennes (EGP)
+  perimetre: 'Égypte, administration centrale budgétaire (S.1311B : budget de l''État, collectivités locales comprises) ; année civile du FMI
+    = fin de l''exercice juil.-juin'
+  frequence: A
+  base: GFS base caisse (GFSM 2001/2014)
+  code_scn: D.41
+  sources:
+  - nom: FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)
+    url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
+    consulte_le: '2026-12-22'
+  caveats:
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - Égal au budget de l'État (البيان المالي) à 0,5 Md EGP près ; S.13 ajoute la NIB et les caisses de sécurité sociale, consolidées (FMI, CR 10/94
+    p. 30).
   - 'Série de contrôle (recoupements) : tracée dans aucune page.'

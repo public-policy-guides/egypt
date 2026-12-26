@@ -54,7 +54,7 @@ def test_controles_sans_echec_hors_exceptions():
 
 def test_catalogue_valide_et_cache_complet():
     cat = charger_catalogue(RACINE / "catalog.yml")
-    assert len(cat) == 116   # 3 colonnes « N/A » en prix constants (investissement public, privé, stocks) : pas de série
+    assert len(cat) == 118   # dont 2 séries S1311B (2026-12-26) ; 3 colonnes « N/A » en prix constants (investissement public, privé, stocks) : pas de série
     for s in cat:
         assert (CACHE / f"{s.id}.csv").exists()
         assert s.sources and s.unite and s.base

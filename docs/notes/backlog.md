@@ -1558,9 +1558,15 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [x] 3. Recoupements : `tests/test_recoupements.py` (PIB annuaires/notes contre série MPED à 0,4 Md ; impôts du
       budget contre le tableau des impôts et contre le FMI GFS à 1 M EGP). Constat : la série MPED aux prix courants
       juxtapose les bases (identique aux annuaires 2006/07, 2016/17, 2021/22) : caveat du catalogue précisé.
-- [ ] 3 (reste). Dépenses totales et intérêts : FMI GFS S13 (base caisse) contre budget (JO/البيان), 2008/09-2014/15 :
-      dépenses GFS +1,5 à +9,6 %, intérêts GFS −7 à −17 % ; écarts de périmètre NON expliqués (aucune source lue) ;
-      à documenter avant toute utilisation conjointe.
+- [x] 3 (reste). Dépenses totales et intérêts, GFS contre budget : EXPLIQUÉ le 2026-12-26 (note gfs-perimetre-2026-12-26.md).
+      Le budget de l'État est le sous-secteur S1311B (administration centrale budgétaire) du FMI, non S13, qui ajoute la
+      NIB et les caisses de sécurité sociale, consolidées (FMI, CR 10/94 p. 29-30 ; CR 15/33 p. 32). S1311B = budget à
+      0,2 M EGP près (2012/13 : 502 M en dépenses, 132 M en intérêts, version du البيان المالي). Famille
+      `eg.fmi_gfs_s1311b_tresorerie` versée au catalogue, test `test_budget_fmi_gfs_s1311b`.
+- [ ] GFS, reste : cause des intérêts S13 inférieurs (élimination des intérêts versés entre unités publiques, budget → NIB :
+      `a_verifier`, aucune source explicite) ; sous-secteurs S13112/S1314 absents du JSON après 2011 ; 2012/13 (version du
+      البيان المالي à confirmer) ; à capturer : fiche HLS 2024 du FMI (403), page SDDS/DQAF (JS) ; GFS Yearbook et rapport
+      financier mensuel du MoF non trouvés.
 - [x] 4. Citations : chaque volume a ses clés ; 31 paragraphes chiffrés sans clé repérés par heuristique, presque tous
       des constats résumant la figure ou le tableau sourcé qui suit ; un vrai manque corrigé (cash-transfers, octobre
       2023 : ICR p. 84 et Al-Dostor).
