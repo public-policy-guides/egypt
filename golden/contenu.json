@@ -103,11 +103,11 @@
    ]
   },
   "en/cash-transfers/_cash_transfers.html": {
-   "empreinte": "540f5b09fd43baf5ae73f685e68fa1e55d453b42",
-   "empreinte_cellules": "e7295ff01182506214a4b4aac204f580f722452a",
+   "empreinte": "10443badad7fdd32d01757d32f82a923f0c15bfc",
+   "empreinte_cellules": "0fe5ed3e2d9b6a4ce5eaef277d34a621471276de",
    "empreinte_titres": "29f88d511f1abd17b08607a9990af858029b94f9",
    "figures": 0,
-   "mots_prose": 8863,
+   "mots_prose": 8757,
    "n_cellules": 365,
    "titres": [
     "Table of contents",
