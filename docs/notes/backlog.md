@@ -1504,8 +1504,14 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       Ancien libellé : porter `recuperer.py` (curl_cffi → Wayback id_ → archive.today) au socle, en commande générique (`ppg-recuperer`,
       avec tests à `fetch` injectable comme `socle.wayback`) pour les autres dépôts de sources ; aujourd'hui dans
       sources-mena seulement, en option (`CAPTURER_REPLI`), sans effet pour qui ne la pose pas.
-- [ ] capturer.sh → `ppg-recover` : vérifié le 2026-12-24, sources-mena n'a ni pyproject ni environnement où le socle est
-      installé ; capturer.sh garde scripts/recuperer.py. À faire quand sources-mena montera le socle (choix commun aux pays).
+- [x] capturer.sh → socle : FAIT le 2026-12-26 dans le dépôt de sources egypt (PR #5) : capturer.sh, capturer_lot.sh et
+      recuperer.py retirés (convention `capture-des-sources.md` : plus de script de capture) ; captures par
+      `ppg-capture` depuis l'environnement du guide (AGENTS.md) ; capmas.py appelle ppg-capture. PR #6 :
+      couche_texte.py importait `socle.couche_texte` (module disparu), passé à `ppg_core.couche_texte`.
+- [ ] Scripts génériques encore locaux au dépôt de sources egypt, sans équivalent au socle (signalé à core le
+      2026-12-26) : `importer_local.py` (verse au corpus des fichiers déjà téléchargés ; écrit capture.txt et SHA256SUMS
+      mais PAS provenance.csv : à compléter à la main tant que le socle n'a pas d'équivalent) et `firefox_vpn.py`
+      (pages par un Firefox à profil dédié et VPN). À retirer quand core les portera.
 - [ ] Repli automatique (sans variable) : non fait, pour ne pas changer le comportement de la capture dans les blocs
       d'autres pays de sources-mena ; à décider avec ceux qui les tiennent.
 - [ ] Affiche EgyptERA « factures domestiques à partir d'août 2015 » (registre sources-mena, statut reproduction) :
