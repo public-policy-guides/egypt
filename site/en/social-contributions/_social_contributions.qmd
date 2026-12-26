@@ -247,7 +247,7 @@ to a pension and when, how the pension is computed between a floor and a ceiling
 increased each year, how it is shared among survivors, and the other cash benefits paid on
 retirement and death. The articles are read in the *Official Gazette* No. 33 bis (a) of
 19 August 2019; the yearly increases are read in decisions of the President of the Republic, some
-two of them only in a retyped reproduction, as stated under @tbl-sc-increases.
+one of them only in a retyped reproduction, as stated under @tbl-sc-increases.
 
 The cash benefits other than pensions, read on the facsimile of the *Gazette*, are as follows.
 *Work injury* (art. 49): during the absence caused by the injury, the compensation equals the full
@@ -563,17 +563,18 @@ PIB ; coût des hausses antérieures. -->
 
 : Yearly increases of pensions under Law No. 148 of 2019, 2020-2026 {#tbl-sc-increases}
 
-Source and reading of each line: 2020, 2021 and 2025, decisions read in the *Gazette* (No. 26 bis (a) of
-28 June 2020; No. 24 bis (a) of 22 June 2021; No. 25 bis (d) of 24 June 2025, in the electronic copy of
-the National Printing Office) [@president-decision-371-2020; @president-decision-260-2021;
+Source and reading of each line: 2020, 2021, 2023 and 2025, decisions read in the *Gazette* (No. 26 bis (a) of
+28 June 2020; No. 24 bis (a) of 22 June 2021; No. 18 bis (c) of 10 May 2023, which also sets a floor of
+170 EGP; No. 25 bis (d) of 24 June 2025, in the electronic copy of the National Printing Office)
+[@president-decision-371-2020; @president-decision-260-2021; @president-decision-187-2023;
 @president-decision-325-2025]: the increase is the rate of the year, or the top-up to the minimum
 pension of article 24 if larger, and at most the rate of the year times the maximum monthly
 contribution wage on 30 June; 2026, decision read in images of the *Gazette* No. 25 bis (b) of
 24 June 2026 reproduced by the press, with the same rule [@president-decision-271-2026]; 2022, decision read in the *Gazette* (No. 14 bis (e) of 11 April 2022), which also sets a floor of
 120 EGP [@president-decision-139-2022], bounds as announced by the Authority on 21 March 2022
 [@nosi-pension-increase-2022];
-2023 and 2024, decisions read in a retyped reproduction of their full text, not in the *Gazette*
-[@president-decision-187-2023; @president-decision-183-2024]. Maximum increase: 2022 and 2026 as
+2024, decision read in a retyped reproduction of its full text, not in the *Gazette*
+[@president-decision-183-2024]. Maximum increase: 2022 and 2026 as
 published by the Authority [@nosi-pension-increase-2026]; 2020, 2021 and 2025
 computed by the rule of the decision (14 % of 7,000 EGP; 13 % of 8,100 EGP; 15 % of 14,500 EGP); 2023 and 2024
 computed as 15 % of the maximum monthly contribution wage on the day before the increase (10,900 and
@@ -581,8 +582,8 @@ computed as 15 % of the maximum monthly contribution wage on the day before the 
 the rate of the year times the maximum contribution wage of that year (13 % of 9,400 EGP; 15 % of
 16,700 EGP). "…" marks an amount not available.
 
-<!-- TODO (juriste) : confronter 187/2023 et 183/2024 au fac-similé du JO (371/2020, 260/2021, 139/2022,
-325/2025 et 271/2026 lus au JO ; 271/2026 sur images reproduites par la presse : copie officielle à
+<!-- TODO (juriste) : confronter 183/2024 au fac-similé du JO n° 21 مكرر du 25/5/2024 (absent de manshurat et
+du dépôt du SIS) (371/2020, 260/2021, 139/2022, 187/2023, 325/2025 et 271/2026 lus au JO ; 271/2026 sur images reproduites par la presse : copie officielle à
 reprendre quand le dépôt du SIS l'aura versée). -->
 
 ### Survivors' pensions

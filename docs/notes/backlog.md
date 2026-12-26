@@ -1393,8 +1393,9 @@ aussi depuis la même connexion).
       tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
       et objet de la loi 9/2024 ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
 - [ ] Prestations 148/2019 — documentaliste/bibliographe : copie officielle de 271/2026 quand le dépôt du SIS
-      l'aura versée (lue sur images de presse le 2026-12-27) ; fac-similé de 187/2023 et 183/2024 (chercher au dépôt
-      du SIS, JO n° 18 مكرر ? de mai 2023 et mai 2024) ;
+      l'aura versée (lue sur images de presse le 2026-12-27) ; fac-similé de 183/2024 (JO n° 21 مكرر du 25/5/2024 :
+      absent de manshurat et du dépôt du SIS, qui saute du 11/5 au 27/6/2024) ; 187/2023 lue au JO le 2026-12-27
+      (n° 18 مكرر (ج) du 10/5/2023, fac-similé manshurat, sources PR #10) ;
       décision du PM de l'art. 41 (calendrier 60 → 65, fiche F1-age-65 d'`introuvables.md`) ; recapture
       NOSI 21/3/2022 ; facteur de rente viagère (art. 40).
 - [ ] Prestations 148/2019 — données : nombre de pensionnés et pension moyenne (série) ; coût des
