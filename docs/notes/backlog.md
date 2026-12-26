@@ -51,8 +51,12 @@
       universelle, ticket modérateur ; 15 entrées), liés dans cotisations.qmd. Synonymes arabes :
       seulement ceux lus dans la page (pas de terme arabe relevé pour le ticket modérateur, tableau 3
       de 2/2018 à relire).
-- [ ] Ancres de registre `#r-…` pour les dates de réforme (règle 18a), lignée
-      `dispositifs/takaful-karama.yml` (socle.dispositif).
+- [x] Ancres de registre `#r-…` pour les dates de réforme (règle 18a), Takāful et Karāma : FAIT le 2026-12-25
+      (registre replié « texts and amounts, 2015-2026 », 8 lignes `#r-tk-*`, liens depuis le tableau des étapes et la
+      prose ; faits repris de la page seule ; golden recapturé).
+- [ ] Lignée `dispositifs/takaful-karama.yml` (socle.dispositif) : le guide n'a pas de dossier `dispositifs/`
+      (ppg-agreement « not applicable », pas de modèle OpenFisca) ; utile seulement si l'on veut les figures de lignée
+      du socle.
 
 ## Plan d'extension (2026-12-22, décidé par l'humain : suivre les recommandations)
 
@@ -1462,7 +1466,11 @@ PIB ; six tableaux marqués `.tableau-prose`. Reports :
 #### 5. `series_eg` au lieu des modules du socle (reste de L. 1307) — cible `docs/notes/backlog.md`
 
 
-- [ ] À reverser : « Utiliser `socle.monnaie_constante` (ou `socle.constant_currency`) et `socle.denominateurs`
+- [x] FAIT le 2026-12-25 : `series_eg` calcule la monnaie constante par `ppg_core.constant_currency`
+  (`link_index` backward pour le raccord de l'IPC base janvier 2010 ; `to_constant_frame` pour `en_constants` et
+  les bornes en EGP de 2025) ; sorties des 23 fonctions identiques avant/après. `denominateurs` du socle est un
+  contrôleur de registre, pas une API de calcul : `_pct` et `en_part_du_pib` restent (simples divisions).
+  Entrée d'origine : « Utiliser `socle.monnaie_constante` (ou `socle.constant_currency`) et `socle.denominateurs`
   au lieu de `series_eg` ; `series_eg` est lu par 5 qmd (A4, 20/12 ; inventaire lot C5) ». Recoupe D13 et D19
   (code mort de `series_eg.py` supprimé après passage dans les qmd).
 
