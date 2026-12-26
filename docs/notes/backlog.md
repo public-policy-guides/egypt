@@ -1377,7 +1377,11 @@ aussi depuis la même connexion).
       `president-decision-371-2020`, `president-decision-260-2021`, plafonds 980 et 1 053 EGP (règle de la décision) ;
       325/2025 : article almasdar 157611 capturé (reproduit le texte), clé `almasdar-pensions-2025`, JO non trouvé en ligne.
       `ppg-check-home` branché en CI (bloquant). 139/2022 lue au JO le 2026-12-26 (n° 14 مكرر (هـ) du 11/4/2022, plancher
-      120 EGP). Reste : JO 25 مكرر (د) du 24/6/2025 (325/2025), JO de 271/2026.
+      120 EGP). FAIT le 2026-12-27 : 325/2025 lue au JO (n° 25 مكرر (د) du 24/6/2025, copie électronique de
+      l'Imprimerie nationale déposée au dépôt numérique du SIS, mediadr.sis.gov.eg handle 101138 ; plafond calculé
+      2 175 EGP) ; 271/2026 lue sur images du JO n° 25 مكرر (ب) du 24/6/2026 reproduites par al-Dostor (5612217) ;
+      clés `president-decision-325-2025`, `-271-2026` ; sources PR #9. Piste : le dépôt du SIS (DSpace, collection
+      69244, « دوريات وزارة الصناعة ») verse JO et Waqa'i jusqu'à mai 2026 — source de fac-similés pour d'autres textes.
 - [x] 2026-12-22 : section « The benefits of Law No. 148 of 2019 » (`#sec-sc-benefits`, cotisations) :
       ouverture du droit (art. 1, 21, 25, 26), tableau 5 (extrait), bornes de pension 2020-2026
       (calculées : 65 % du plancher, 80 % du plafond), revalorisations 2020-2026 (`tbl-sc-increases`),
@@ -1388,8 +1392,9 @@ aussi depuis la même connexion).
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
       tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
       et objet de la loi 9/2024 ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
-- [ ] Prestations 148/2019 — documentaliste/bibliographe : textes JO des décisions 325/2025,
-      271/2026 (371/2020, 260/2021 et 139/2022 lues au JO le 2026-12-26) ; fac-similé de 187/2023 et 183/2024 ;
+- [ ] Prestations 148/2019 — documentaliste/bibliographe : copie officielle de 271/2026 quand le dépôt du SIS
+      l'aura versée (lue sur images de presse le 2026-12-27) ; fac-similé de 187/2023 et 183/2024 (chercher au dépôt
+      du SIS, JO n° 18 مكرر ? de mai 2023 et mai 2024) ;
       décision du PM de l'art. 41 (calendrier 60 → 65, fiche F1-age-65 d'`introuvables.md`) ; recapture
       NOSI 21/3/2022 ; facteur de rente viagère (art. 40).
 - [ ] Prestations 148/2019 — données : nombre de pensionnés et pension moyenne (série) ; coût des
