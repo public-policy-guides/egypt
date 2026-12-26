@@ -1549,7 +1549,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       Wayback (références) ; CBE AnnualReport2011-2012 (capturé par Wayback, provenance) ; youm7 7310491 (capturé).
 - [ ] 5 (reste). 404 sans copie ni archive : youm7 7630515 (`youm7-export-rates-2026`), youm7 7355148
       (`youm7-metro-tarifs-2026`), aleqaria 355263 (`aleqaria-2026-subsidy-budget`) : valeurs de presse sans trace ;
-      à remplacer par une autre source ou à retirer (décision éditoriale, pas de nouvelle collecte pour l'instant).
+      décision de l'auteur (2026-12-26) : GARDER les trois références (la mention presse est déjà dite telle) ;
+      les remplacer dès qu'une source officielle ou une archive apparaît (pas de nouvelle collecte pour l'instant).
 - [x] 6. Intégrité : `ppg-catalog check` du corpus egypt propre (341 binaires, 0 sans SHA256) ; 487 SHA256 de
       `provenance.csv` recalculés, 0 écart ; aucun SHA256SUMS dans le dépôt egypt (règle Q83 : rien à supprimer).
       `ppg-doctor --data` : avertissements hors egypt (disque 94 %, tunisia, paraguay, mena non catalogué, data-guard
