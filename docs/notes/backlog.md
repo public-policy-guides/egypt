@@ -1366,12 +1366,17 @@ aussi depuis la même connexion).
       arrêtés du ministre des Finances pris en application (art. 3, 60 jours).
 - [x] Ancres de registre `#r-…` posées à la main : le socle les contrôle désormais (`ppg-check-home --root . --site-dir
       site`, 2026-12-26) ; 3 écarts : `#r-sc-inc-2020`, `-2021`, `-2025` (social-contributions) citent « (press) » sans clé.
-- [ ] DÉCISION (auteur) : ces 3 lignes (hausses de pensions 371/2020, 260/2021, 325/2025, registre `annonce`, articles
+- [x] DÉCISION (auteur) : ces 3 lignes (hausses de pensions 371/2020, 260/2021, 325/2025, registre `annonce`, articles
       jamais capturés) n'ont pas de clé. Options : (a) capturer les 3 articles (almasryalyoum 2360134, almasdar 157611,
       amwalalghad 30/6/2020) et créer les références — collecte légère, contraire à la pause ; (b) laisser l'écart
       (texte déjà dit « press ») et ne pas brancher `ppg-check-home` en CI ; (c) retirer les ancres — casse 3 liens.
       Recommandé : (b) jusqu'à la reprise de la collecte, puis (a) ; ensuite brancher `ppg-check-home` en CI.
       TRANCHÉ par l'auteur le 2026-12-26 : (b). Écart laissé ; à la reprise de la collecte, (a) puis CI.
+      FAIT le 2026-12-26 (reprise de la collecte) : 371/2020 et 260/2021 LUES AU JO (fac-similés manshurat, JO n° 26 مكرر (أ)
+      du 28/6/2020 et n° 24 مكرر (أ) du 22/6/2021 ; 260/2021 par Wayback, manshurat filtrant par moments) : clés
+      `president-decision-371-2020`, `president-decision-260-2021`, plafonds 980 et 1 053 EGP (règle de la décision) ;
+      325/2025 : article almasdar 157611 capturé (reproduit le texte), clé `almasdar-pensions-2025`, JO non trouvé en ligne.
+      `ppg-check-home` branché en CI (bloquant). Reste : JO 25 مكرر (د) du 24/6/2025 (325/2025), JO de 139/2022 et 271/2026.
 - [x] 2026-12-22 : section « The benefits of Law No. 148 of 2019 » (`#sec-sc-benefits`, cotisations) :
       ouverture du droit (art. 1, 21, 25, 26), tableau 5 (extrait), bornes de pension 2020-2026
       (calculées : 65 % du plancher, 80 % du plafond), revalorisations 2020-2026 (`tbl-sc-increases`),
@@ -1382,8 +1387,8 @@ aussi depuis la même connexion).
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
       tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
       et objet de la loi 9/2024 ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
-- [ ] Prestations 148/2019 — documentaliste/bibliographe : textes JO des décisions 371/2020,
-      260/2021, 139/2022, 325/2025, 271/2026 (clés à créer) ; fac-similé de 187/2023 et 183/2024 ;
+- [ ] Prestations 148/2019 — documentaliste/bibliographe : textes JO des décisions 139/2022, 325/2025,
+      271/2026 (371/2020 et 260/2021 lues au JO le 2026-12-26) ; fac-similé de 187/2023 et 183/2024 ;
       décision du PM de l'art. 41 (calendrier 60 → 65, fiche F1-age-65 d'`introuvables.md`) ; recapture
       NOSI 21/3/2022 ; facteur de rente viagère (art. 40).
 - [ ] Prestations 148/2019 — données : nombre de pensionnés et pension moyenne (série) ; coût des

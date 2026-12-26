@@ -50,6 +50,9 @@ jobs:
         env:
           PPG_HIDDEN_SOURCES: ${{ secrets.PPG_HIDDEN_SOURCES }}
         run: uv run ppg-verify-all --no-render
+      # Domicile unique : chaque ligne de registre (#r-…) cite sa référence (bloquant depuis le 2026-12-26).
+      - name: Domicile unique des références (ppg-check-home)
+        run: uv run ppg-check-home
 
       - name: Assembler le multi-book
         run: uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize
