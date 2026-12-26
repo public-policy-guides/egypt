@@ -10,6 +10,7 @@ from __future__ import annotations
 from pathlib import Path
 
 import pandas as pd
+from ppg_core.constant_currency import link_index, to_constant_frame
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "series"
 
@@ -154,16 +155,15 @@ def ipc() -> pd.DataFrame:
     Contrôles : dans chaque base, indices publiés et taux publiés concordent à 0,15 point près.
     """
     d = pd.read_csv(DATA / "ipc-urbain-exercice.csv").set_index("exercice")
-    idx = d["indice_2018_19"].copy()
-    chaine = idx.isna()
+    chaine = d["indice_2018_19"].isna()
     for col in ("indice_2018_19", "indice_jan2010"):
         publie = d[col].dropna()
         for a, b in zip(publie.index[:-1], publie.index[1:]):
             assert abs(publie[a] * (1 + d.loc[b, "taux_pct"] / 100) - publie[b]) <= 0.15, (col, a, b)
-    b10 = d["indice_jan2010"]
-    commun = d.index[b10.notna() & d["indice_2018_19"].notna()][0]  # 2015/16
-    raccord = b10 * d.loc[commun, "indice_2018_19"] / b10[commun]
-    idx = idx.fillna(raccord)
+    # Base janvier 2010 raccordée derrière la base 2018/19 au premier exercice de celle-ci (2015/16).
+    lie = link_index(d["indice_2018_19"].dropna().to_dict(), d["indice_jan2010"].dropna().to_dict(),
+                     direction="backward")
+    idx = pd.Series(lie).reindex(d.index)
     assert idx.notna().all(), list(idx.index[idx.isna()])
     return pd.DataFrame({"indice": idx / idx[BASE_CONSTANTS] * 100, "chaine": chaine})
 
@@ -172,10 +172,7 @@ def en_constants(t: pd.DataFrame, axe: str = "columns") -> pd.DataFrame:
     """Convertit des montants courants en EGP de BASE_CONSTANTS (valeurs calculées).
 
     `axe` désigne où se trouvent les exercices : "columns" ou "index"."""
-    i = ipc()["indice"]
-    if axe == "columns":
-        return t * 100 / i.reindex(t.columns).values
-    return t.mul(100 / i.reindex(t.index).values, axis=0)
+    return to_constant_frame(t, ipc()["indice"].to_dict(), BASE_CONSTANTS, axis=axe)
 
 
 # --- Prix : IPC urbain de CAPMAS en année civile (montants fixés au 1er janvier) ---------------
@@ -202,7 +199,7 @@ def _bornes() -> pd.DataFrame:
 
 def _civil_constants(v: pd.Series) -> pd.Series:
     """Montants courants de l'année civile en EGP de BASE_CIVILE (NaN si l'indice manque)."""
-    return (v * 100 / ipc_civil().reindex(v.index)).round(-1)
+    return to_constant_frame(v.to_frame(), ipc_civil().to_dict(), BASE_CIVILE, axis="index").iloc[:, 0].round(-1)
 
 
 def bornes_salaire() -> pd.DataFrame:
