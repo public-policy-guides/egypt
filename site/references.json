@@ -5545,6 +5545,23 @@
   "URL": "https://www.almasdar.com/157611"
  },
  {
+  "id": "president-decision-139-2022",
+  "type": "legislation",
+  "title": "Presidential decision No. 139 of 2022 increasing pensions from 1 April 2022",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     4,
+     11
+    ]
+   ]
+  },
+  "note": "Official Gazette No. 14 bis (e), 11 April 2022, p. 2-3 (facsimile). 13 % increase, at least EGP 120; floor: top-up to the minimum of art. 24; ceiling: 13 % of the maximum monthly contribution wage on 31 March 2022.",
+  "URL": "https://manshurat.org/content/zyd-lmsht-tbr-mn-bryl-2022"
+ },
+ {
   "id": "almasryalyoum-2020-04-12-irregular-grant",
   "type": "article-newspaper",
   "title": "وزير القوى العاملة: غدًا بدء صرف الإعانة للعمالة غير المنتظمة بقيمة 500 جنيه",

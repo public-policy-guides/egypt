@@ -842,23 +842,23 @@ Law No. 93 of 2018 "issuing the Law on Social Housing and Mortgage Finance Suppo
 published in the *Official Gazette* No. 23 مكرر (أ) of the same day; it enters into force on the
 day after its publication [@egypte-loi-93-2018-logement-social, arts 1 and 6]. It consists of six
 promulgating articles and an annexed law of twenty articles. The *Gazette* is available only as a
-facsimile without a text layer: articles 1 to 6 of the promulgating law and articles 13 and 15 of
-the annexed law are read here on the facsimile; the other articles are read on an unofficial
-reproduction.
+facsimile without a text layer, on which the articles cited here are read (promulgating law,
+*Gazette* pp. 35-36; annexed law, pp. 37-52).
 
 The Fund is created "to manage the affairs of social housing and mortgage finance support"; it is
 attached to the minister in charge of housing, utilities and urban communities and is a **public
 service authority** (هيئة عامة خدمية) with legal personality [@egypte-loi-93-2018-logement-social,
 art. 1]. The minister issues the implementing decisions "after the approval of the board of the
-Fund" [@egypte-loi-93-2018-logement-social, art. 5]. According to the reproduction, the annexed
-law defines the programme as dwellings for low-income households and, for middle-income
+Fund" [@egypte-loi-93-2018-logement-social, art. 5]. The annexed law defines the programme as dwellings for low-income households and, for middle-income
 households, plots of up to 400 m² and dwellings of up to 120 m² in the new cities, allocated
 directly or by lottery; it limits the benefit to one dwelling per person or family (spouses and
 minor children), requires personal occupation for at least five years and forbids any transfer
-without the approval of the Fund's board (annexed law, arts 2-4). The Fund has an independent
+before that term without the approval of the Fund's board, on pain of nullity (annexed law, arts 2-4,
+*Gazette* pp. 37-38). The Fund has an independent
 budget, on the model of service authorities, annexed to the State budget; false declarations are
-punished by imprisonment and a fine of 50,000 to 100,000 EGP, with restitution of the dwelling and
-of the support (annexed law, arts 17 and 19).
+punished by imprisonment and a fine of 50,000 to 100,000 EGP, or by one of these two penalties, and
+the court orders the dwelling or plot and the support to be returned to the Fund in one payment
+(annexed law, arts 17 and 19, *Gazette* pp. 51-52).
 
 Article 15 of the annexed law lists the resources of the Fund. They include 1 % of the proceeds of
 sales of land owned by the State and public authorities, other than local units and the New Urban
@@ -866,22 +866,21 @@ Communities Authority; 25 % of the proceeds of sales of land owned by local unit
 proceeds of sales of units and land of the New Urban Communities Authority not allocated to the
 social housing programme, "with a minimum of 3.67 billion EGP a year", any amount above being
 agreed between the ministers of Finance and Housing; the proceeds of sale, rental and use of the
-Fund's own land and buildings; and a subscription of mortgage lenders and investors, of at most
-2 % of the instalment or rent, to guarantee the instalments of defaulting borrowers
-[@egypte-loi-93-2018-logement-social, annexed law, art. 15 (a)-(d)]. Allocations from the State
-budget are another resource, according to the reproduction (art. 15 (e)).
+Fund's own land and buildings; a subscription of mortgage lenders and investors, of at most
+2 % of the instalment or rent, to guarantee the instalments of defaulting borrowers;
+and the allocations of the State to the Fund [@egypte-loi-93-2018-logement-social, annexed law,
+art. 15 (a)-(e), *Gazette* pp. 49-50].
 
 ### What the law leaves to the Fund's board: income ceilings and cash support
 
-The law fixes no amount. Under the reproduction of article 8 (ز) of the annexed law, the annual
+The law fixes no amount. Under article 8 (ز) of the annexed law (*Gazette* p. 41), the annual
 income of eligible low- and middle-income households must not exceed a ceiling "set by decision of
 the board of the Fund", taking into account prices, incomes and inflation; under article 8 (ح),
 the board also sets the selling prices, which may not be lower than the estimated or actual cost
-or the market price, except in border and remote areas. Article 13 (ج), read on the facsimile,
-gives the board the power to set "the value of the support and its rate", as a share of the total
+or the market price, except in border and remote areas. Article 13 (ج) (p. 45) gives the board the power to set "the value of the support and its rate", as a share of the total
 value of the dwelling, of the mortgage instalment or of the rent, "within limits appropriate to low
 incomes" and up to a ceiling decided by the board [@egypte-loi-93-2018-logement-social, annexed
-law, art. 13 (ج)]. The income ceilings and the scale of the cash support are therefore matters
+law, arts 8 (ز), 8 (ح) and 13 (ج)]. The income ceilings and the scale of the cash support are therefore matters
 for decisions of the Fund's board, not for the law; they are applied through the booklets of
 conditions (كراسات الشروط) of each call for applications.
 
