@@ -180,7 +180,7 @@ def main() -> int:
                                 frequence="A", base=base, code_scn=code, exercice="juillet-juin (« 2025/26 » = juil. 2025-juin 2026)",
                                 sources=[dict(nom="MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)", url=MPED_URL, consulte_le=DATE)],
                                 caveats=["Brut : " + _cite(fichier), "Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).",
-                                         "Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv)."]))
+                                         "Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu'en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py)."]))
         bilan[fam] = n
         # contrôles
         for p in sorted(t["Private consumption"], key=lambda s: int(s[:4])):
