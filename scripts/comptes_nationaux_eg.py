@@ -245,13 +245,18 @@ def main() -> int:
     obs = [o["id"] for o in s["dimensions"]["observation"][0]["values"]]
     scales = [v["id"] for a in s["attributes"]["series"] if a["id"] == "SCALE" for v in a["values"]]
     gfs: dict[str, dict[str, Decimal | None]] = {}
+    gfs_b: dict[str, dict[str, Decimal | None]] = {}  # S1311B : administration centrale budgétaire
     for k, v in d["dataSets"][0]["series"].items():
         ix = [int(i) for i in k.split(":")]
         sec, ind, tr = dims[1]["values"][ix[1]]["id"], dims[3]["values"][ix[3]]["id"], dims[4]["values"][ix[4]]["id"]
-        if sec != "S13" or tr != "XDC" or ind not in GFS:
+        if sec not in ("S13", "S1311B") or tr != "XDC" or ind not in GFS:
             continue
         # valeurs en EGP (unités), imprimées en millions d'EGP (6 zéros finaux) ; l'attribut SCALE ne sert pas
-        gfs[ind] = {obs[int(o)]: (Decimal(str(x[0])) if x[0] is not None else None) for o, x in v["observations"].items()}
+        valeurs = {obs[int(o)]: (Decimal(str(x[0])) if x[0] is not None else None) for o, x in v["observations"].items()}
+        if sec == "S13":
+            gfs[ind] = valeurs
+        else:
+            gfs_b[ind] = valeurs
     fam = "eg.fmi_gfs_s13_tresorerie"
     n = 0
     for ind, (var, code, fr) in GFS.items():
@@ -263,7 +268,22 @@ def main() -> int:
                             frequence="A", base="GFS base caisse (GFSM 2001/2014)", code_scn=code,
                             sources=[dict(nom="FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)", url=FMI_URL, consulte_le=DATE)],
                             caveats=["Brut : " + _cite("fmi-gfs-ssuc-egy-2026-12-22-en.json"), "Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.",
-                                     "Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache."]))
+                                     "Sous-secteurs : S1311B versé (dépenses totales, intérêts, famille eg.fmi_gfs_s1311b_tresorerie) ; S13112, S1314, S1321 disponibles à la source, non versés."]))
+    bilan[fam] = n
+    # S1311B (administration centrale budgétaire) : périmètre du budget de l'État (FMI, CR 10/94 p. 29-30) ;
+    # seuls les postes qui ne se recoupent pas avec S13 (dépenses totales, intérêts) sont versés.
+    fam = "eg.fmi_gfs_s1311b_tresorerie"
+    n = 0
+    for ind in ("G2M_TCB_CAB", "G24_TCB_CAB"):
+        var, code, fr = GFS[ind]
+        vals = {p: (x / 10**6 if x is not None else None) for p, x in gfs_b.get(ind, {}).items()}
+        sid = f"{fam}.{var}"
+        n += ecrire(sid, vals, "GFS (base caisse)", f"FMI, GFS, Statement of Sources and Uses of Cash, S1311B, Égypte, consulté le {DATE}")
+        catalog.append(dict(id=sid, famille=fam, titre=f"Administration centrale budgétaire (S.1311B), flux de trésorerie : {fr}", unite="millions de livres égyptiennes (EGP)",
+                            perimetre="Égypte, administration centrale budgétaire (S.1311B : budget de l'État, collectivités locales comprises) ; année civile du FMI = fin de l'exercice juil.-juin",
+                            frequence="A", base="GFS base caisse (GFSM 2001/2014)", code_scn=code,
+                            sources=[dict(nom="FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)", url=FMI_URL, consulte_le=DATE)],
+                            caveats=["Brut : " + _cite("fmi-gfs-ssuc-egy-2026-12-22-en.json"), "Égal au budget de l'État (البيان المالي) à 0,5 Md EGP près ; S.13 ajoute la NIB et les caisses de sécurité sociale, consolidées (FMI, CR 10/94 p. 30)."]))
     bilan[fam] = n
     g = lambda i, p: gfs[i].get(p)
     ind = {"R": "G1_TCB_CAB", "T": "G11_TCB_CAB", "C": "G12_TCB_CAB", "D": "G13_TCB_CAB", "A": "G14_TCB_CAB", "E": "G2_TCB_CAB",

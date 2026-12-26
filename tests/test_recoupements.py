@@ -6,8 +6,10 @@ Chaque contrôle compare deux sources indépendantes, à l'arrondi de leur publi
 - recettes fiscales : loi de règlement / البيان المالي (budget-realise.csv) contre le total du tableau des
   impôts (impots-realise.csv), à 1 M EGP, et contre le FMI GFS S13 base caisse, à 1 M EGP (exercice t/t+1 = t+1).
 
-Les dépenses totales et les intérêts ne se recoupent PAS avec le GFS (écarts de périmètre non expliqués,
-voir le backlog, « Contrôles du 2026-12-26 ») : non testés ici.
+Dépenses totales et intérêts : le budget de l'État est le sous-secteur S1311B (administration centrale
+budgétaire) du FMI, non S13, qui ajoute la NIB et les caisses de sécurité sociale, consolidées (FMI, CR 10/94
+p. 29-30 ; note docs/notes/gfs-perimetre-2026-12-26.md) : contrôle contre S1311B, à 1 M EGP, sauf 2012/13
+(version du البيان المالي : 0,50 Md EGP d’écart en dépenses).
 """
 from pathlib import Path
 
@@ -51,3 +53,14 @@ def test_impots_budget_fmi_gfs(exercice):
     gfs = _cache("eg.fmi_gfs_s13_tresorerie.impots")
     annee = int(exercice[:4]) + 1
     assert abs(_budget("impots")[exercice] - gfs[annee]) <= 1.0
+
+
+@pytest.mark.parametrize("poste,variable", [("depenses", "depenses_totales"), ("interets", "interets")])
+def test_budget_fmi_gfs_s1311b(poste, variable):
+    gfs = _cache(f"eg.fmi_gfs_s1311b_tresorerie.{variable}")
+    budget = _budget(poste)
+    paires = {ex: int(ex[:4]) + 1 for ex in budget.index if int(ex[:4]) + 1 in gfs.index and pd.notna(gfs[int(ex[:4]) + 1])}
+    assert len(paires) >= 6
+    for ex, an in paires.items():
+        tol = 600.0 if ex == "2012/13" else 1.0  # millions d'EGP
+        assert abs(budget[ex] - gfs[an]) <= tol, (ex, budget[ex], gfs[an])
