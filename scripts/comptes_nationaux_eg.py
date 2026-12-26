@@ -1,6 +1,6 @@
 """Comptes nationaux de l'Égypte : instantanés (data/seriescache/) + catalogue + contrôles.
 
-Lit les JSON bruts capturés dans ${POLICY_GUIDES_SOURCES:-~/data/policy-guides-sources}/mena/corpus/egypte/ :
+Lit les JSON bruts capturés dans ${POLICY_GUIDES_SOURCES:-~/data/policy-guides-sources}/egypt/corpus/<producteur>/ :
   mped-*  : MPED « National Accounts Data », POST /GrossDomestic/GetReport (PIB par dépenses ; VAB par activité)
   fmi-gfs-ssuc-egy-* : FMI GFS (SDMX), flux de trésorerie des administrations publiques S13.
 Une valeur « N/A » ou absente reste une case vide (jamais imputée). Une série par variable, une famille
@@ -22,7 +22,17 @@ from pathlib import Path
 import yaml
 
 RACINE = Path(__file__).resolve().parent.parent
-CORPUS = Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data/policy-guides-sources")) / "mena/corpus/egypte"
+CORPUS = Path(os.environ.get("POLICY_GUIDES_SOURCES", Path.home() / "data/policy-guides-sources")) / "egypt/corpus"
+
+
+def _trouver(nom: str) -> Path:
+    """Fichier brut sous corpus/<producteur>/ du dépôt de sources de l'Égypte."""
+    return next(CORPUS.rglob(nom), CORPUS / nom)
+
+
+def _cite(nom: str) -> str:
+    """Chemin cité dans le catalogue : corpus/<producteur>/<nom>."""
+    return "corpus/" + _trouver(nom).relative_to(CORPUS).as_posix()
 CACHE = RACINE / "data/seriescache"
 CONTROLES = RACINE / "data/controles"
 DATE = "2026-12-22"
@@ -100,7 +110,7 @@ def periode(lbl: str) -> str:
 
 
 def charge_mped(nom: str) -> dict:
-    return json.loads((CORPUS / nom).read_text(), parse_float=Decimal, parse_int=Decimal)
+    return json.loads((_trouver(nom)).read_text(), parse_float=Decimal, parse_int=Decimal)
 
 
 def table_mped(nom: str) -> tuple[list[str], dict[str, dict[str, Decimal | None]]]:
@@ -169,7 +179,7 @@ def main() -> int:
             catalog.append(dict(id=sid, famille=fam, titre=f"{ttl} : {fr}", unite=unite, perimetre="Égypte, économie totale (S.1)",
                                 frequence="A", base=base, code_scn=code, exercice="juillet-juin (« 2025/26 » = juil. 2025-juin 2026)",
                                 sources=[dict(nom="MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 1)", url=MPED_URL, consulte_le=DATE)],
-                                caveats=["Brut : corpus/egypte/" + fichier, "Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).",
+                                caveats=["Brut : " + _cite(fichier), "Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).",
                                          "Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv)."]))
         bilan[fam] = n
         # contrôles
@@ -203,7 +213,7 @@ def main() -> int:
                                 perimetre=f"Égypte, {lib_s}" + (" (distinction publique/privée MPED, non un secteur institutionnel SCN)" if k != "total" else ""),
                                 frequence="A", base="prix courants", code_scn="B.1g par activité (au coût des facteurs MPED, à confirmer)",
                                 exercice="juillet-juin", sources=[dict(nom="MPED — National Accounts Data (Gross Domestic Product, GetReport sheet 2)", url=MPED_URL, consulte_le=DATE)],
-                                caveats=["Brut : corpus/egypte/" + fichier, "Cases « N/A » vides" + ("; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé." if k != "total" else "."), "Publique/privée = propriété de l'unité, pas S.13/S.11."]))
+                                caveats=["Brut : " + _cite(fichier), "Cases « N/A » vides" + ("; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé." if k != "total" else "."), "Publique/privée = propriété de l'unité, pas S.13/S.11."]))
         bilan[fam] = n
     t = tabs["total"]
     mains = [v[0] for l, v in ACTIVITES.items() if v[2] is None and l != "Total GDP (Total Gross Value Added)"]
@@ -229,7 +239,7 @@ def main() -> int:
             if None not in (a, b, c):
                 contr(controles, "vab_public_prive", p + "|" + l, a, b + c, Decimal("0.15"), "public + privé = total")
     # ---- FMI GFS S13 ----
-    d = json.loads((CORPUS / "fmi-gfs-ssuc-egy-2026-12-22-en.json").read_text(), parse_float=Decimal, parse_int=Decimal)
+    d = json.loads((_trouver("fmi-gfs-ssuc-egy-2026-12-22-en.json")).read_text(), parse_float=Decimal, parse_int=Decimal)
     s = d["structure"]
     dims = s["dimensions"]["series"]
     obs = [o["id"] for o in s["dimensions"]["observation"][0]["values"]]
@@ -252,7 +262,7 @@ def main() -> int:
                             perimetre="Égypte, administrations publiques (S.13) ; année notée en année civile par le FMI (exercice juil.-juin non précisé)",
                             frequence="A", base="GFS base caisse (GFSM 2001/2014)", code_scn=code,
                             sources=[dict(nom="FMI — Government Finance Statistics, GFS_SSUC (SDMX, api.imf.org)", url=FMI_URL, consulte_le=DATE)],
-                            caveats=["Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json", "Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.",
+                            caveats=["Brut : " + _cite("fmi-gfs-ssuc-egy-2026-12-22-en.json"), "Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.",
                                      "Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache."]))
     bilan[fam] = n
     g = lambda i, p: gfs[i].get(p)
