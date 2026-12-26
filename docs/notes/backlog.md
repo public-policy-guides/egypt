@@ -1507,3 +1507,15 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       timbre de fourniture, taxe de radio de la loi 77/1968), chercher les textes eux-mêmes.
 - [x] (2026-12-23) archive.today répond 200 avec une page reCAPTCHA (« One more step ») que `ppg-recover` prenait pour un succès : corrigé (socle PR #49, rejet « page CAPTCHA », test). Voie archive_today donc éprouvée : bloquée par CAPTCHA d'ici.
 - [ ] voie archive_today non éprouvée (aucun cas où les deux premières voies échouent) ; web.py non modifié.
+
+## Sources par pays (INF-22, pilote du 2026-12-26)
+
+- [x] Dépôt `~/data/policy-guides-sources/egypt` (remote `benjello/policy-guides-sources-egypt`, commit e5566dc) :
+      registre (bloc `egypte`), séries, scripts, tests, `corpus/<producteur>/` en liens physiques, `corpus/provenance.csv` ;
+      guide branché dessus (PR #47). Mode opératoire et tables : `docs/notes/inf22/`.
+- [ ] EN ATTENTE (accord de l'auteur, après une passe de sauvegarde A vérifiée) : PR dans `mena` (bloc `egypte` remplacé
+      par un renvoi, scripts `egypte_*` et séries `egypte-*` retirés) ; suppression de `mena/corpus/egypte`.
+- [ ] Séries sans entrée au registre (`egypte-chapitre4-transport-bayan-2026-27`, `egypte-nosi-annuite-art111`,
+      `egypte-nosi-pensions-capmas`) : à rattacher, désormais dans le registre du dépôt `egypt` (sans écriture dans mena).
+- [ ] Producteurs « à vérifier » dans `corpus/provenance.csv` (`alamiria-decision-2047-2025`, `alamiria-decision-207-2023`,
+      `manshurat-reglement-ss-148-2019`) : JO ou Waqa'i, à lire sur le document.
