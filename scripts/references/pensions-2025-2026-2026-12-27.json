@@ -1,0 +1,22 @@
+[
+ {
+  "id": "president-decision-325-2025",
+  "type": "legislation",
+  "title": "Presidential decision No. 325 of 2025 increasing pensions from 1 July 2025",
+  "jurisdiction": "Egypt",
+  "issued": {"date-parts": [[2025, 6, 23]]},
+  "note": "Official Gazette No. 25 bis (d), 24 June 2025, p. 3-5 (electronic copy of the National Printing Office, deposited in the digital repository of the State Information Service). 15 % increase; floor: top-up to the minimum of art. 24; ceiling: 15 % of the maximum monthly contribution wage on 30 June 2025.",
+  "language": "ar",
+  "URL": "https://mediadr.sis.gov.eg/xmlui/handle/123456789/101138"
+ },
+ {
+  "id": "president-decision-271-2026",
+  "type": "legislation",
+  "title": "Presidential decision No. 271 of 2026 increasing pensions from 1 July 2026",
+  "jurisdiction": "Egypt",
+  "issued": {"date-parts": [[2026, 6, 24]]},
+  "note": "Official Gazette No. 25 bis (b), 24 June 2026, p. 2-4, read in images of the pages reproduced by Al-Dostor. 15 % increase; floor: top-up to the minimum of art. 24; ceiling: 15 % of the maximum monthly contribution wage on 30 June 2026.",
+  "language": "ar",
+  "URL": "https://www.dostor.org/5612217"
+ }
+]
