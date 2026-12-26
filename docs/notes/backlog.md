@@ -1579,6 +1579,10 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       entre budget, NIB et caisses sont éliminés en consolidation. MONTANT indécidable : chercher la ventilation des
       intérêts par détenteur dans le البيان المالي ou les comptes définitifs 2008/09-2010/11 ; art. IV 2005-2008 non lus ;
       unité/année du tableau des détentions de CR 26/224 non imprimées. Formulation publiable proposée dans la note.
+      2026-12-27 (suite, note gfs-interets-detenteur-2026-12-27.md) : le البيان المالي donne la ligne « فوائد صكوك صناديق
+      المعاشات » (intérêts des titres des caisses de pension) : 16 179 M (budget révisé 2011/12) et 17 600 M (projet 2012/13),
+      vérifiés sur image (édition 2012/13, folio 57) ; 2009/10-2010/11 ≈ 16 100 M en couche texte seule (images non rendues) ;
+      AUCUNE ligne NIB. Reste : réalisé (comptes définitifs), 2008/09 (Bayan 2009/10, non capturé), autre copie 2010/11.
 - [x] 4. Citations : chaque volume a ses clés ; 31 paragraphes chiffrés sans clé repérés par heuristique, presque tous
       des constats résumant la figure ou le tableau sourcé qui suit ; un vrai manque corrigé (cash-transfers, octobre
       2023 : ICR p. 84 et Al-Dostor).
@@ -1622,6 +1626,10 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       commande générique « indexer un DSpace »). Déjà tirés : 325/2025 (pensions), loi 12/2025. À chercher dans l'index :
       décret du PM de l'art. 14 de la loi 12/2025, décision de la formule, décisions tarifaires de l'électricité (août 2024,
       avril et août 2026), copie officielle de 271/2026 (après mai 2026 : absente), 183/2024 (dans la lacune).
+      2026-12-27 (suite) : 2e indexeur lancé en ordre inverse (/tmp/sis_fulltext_rev.py) ; commande « ppg-dspace » proposée
+      à la session core (intercom). Électricité, partie indexée (27/6-déc. 2024) : le Waqa'i ne publie que les décisions de
+      licences du جهاز تنظيم مرفق الكهرباء (n° 190, 208, 238 de 2024), AUCUNE décision tarifaire (« تعريفة », « أسعار بيع
+      الطاقة الكهربائية », « شرائح » : rien).
 - [x] 2026-12-27 : réserve sur l'art. 25 al. 2 de la loi 10/2018 LEVÉE : la loi 99/2018 (art. 4, relu sur l'image) AJOUTE le
       renvoi à la loi 90/1975 (lecture du 23/12 inversée : « تستبدل عبارة X بعبارة Y الواردة » = Y remplacé par X) ; page
       cash-transfers corrigée (« extended to pensions under the military regime ») ; témoin indépendant : transcription du
@@ -1629,5 +1637,5 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       de « استبدال … بـ » sur la phrase « الواردة » (celle qui figure au texte modifié).
 - [ ] Procédé sources : `git stash; git pull; git stash drop` dans ~/data jette les lignes de provenance capturées entre la PR
       et la synchronisation (par un sous-agent, p. ex.). À remplacer par une commande du socle (« synchroniser un dépôt de
-      sources » : pull puis réajout des lignes locales absentes de main) — à proposer à core.
+      sources » : pull puis réajout des lignes locales absentes de main) — proposée à core le 2026-12-27 (intercom).
 
