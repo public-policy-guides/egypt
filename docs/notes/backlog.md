@@ -1390,8 +1390,13 @@ aussi depuis la même connexion).
       complémentaire ; registre replié `r-sc-ben-*`, `r-sc-inc-*`. Source : `doc-prestations-148-2019.md`.
 - [ ] Prestations 148/2019 — juriste : relire sur fac-similé les articles lus en traduction seule
       (FAIT le 2026-12-27 pour 21 fin, 22, 24-26, 31 et tableau 6, 32-33, 44, 99, 104-107, 156, 157, 163 : note
-      doc-prestations-relecture-jo-2026-12-27.md, 7 corrections versées à la page ; reste 35-40, 45-62, 70-84, 85-93,
-      94-97, 100-103 ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
+      doc-prestations-relecture-jo-2026-12-27.md, 7 corrections versées à la page ; FAIT le 2026-12-27 (2e passe, note
+      doc-prestations-relecture-jo-2026-12-27-b.md) pour 35-41, 45-62, 70-93, 94-97, 100-103 : ~19 précisions versées ;
+      art. 35 : la hausse est fixée par le président du conseil de l'Autorité sur rapports d'experts (JO p. 35, vérifié
+      sur image) — fondement des décisions présidentielles 2020-2026 à lire dans leurs visas ; art. 39 (taux total
+      vieillesse-invalidité-décès) contre règlement 2437/2021 art. 59 et 133 (10 % à la charge de l'assuré) : les deux
+      dits dans la page ; « one year, renewable » = règlement art. 60 ; facteur de rente (art. 40) : décision du
+      président de l'Autorité, non trouvée ; décision de l'art. 55 dernier alinéa : non trouvée ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
       seulement ? règlement à lire) ;
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
       tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019

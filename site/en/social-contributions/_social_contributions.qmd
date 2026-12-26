@@ -123,7 +123,8 @@ the degree of risk of the activity of the firm. The implementing regulations rep
 but publish no scale of risk classes (art. 60). The rate is halved for the State administration,
 public bodies, the public sector and the public business sector, which pay the wage compensation
 and travel costs themselves. It is also halved for other employers whom the head of the Authority
-allows to do the same, for one year, renewable. The sickness rate of the employer is 3 % or
+allows to do the same (law, art. 46); the regulations grant this licence for one year, renewed
+each year (art. 60). The sickness rate of the employer is 3 % or
 3.25 % according to the category of employee. Where the comprehensive health insurance
 applies, its own contributions replace the medical care contributions (@sec-sc-uhi). The
 gratuity contributions are paid into a personal account of the insured person.
@@ -137,10 +138,13 @@ annexed to the regulations. For irregular workers (fourth category), the contrib
 the minimum contribution wage, and the Treasury adds 12 %.
 
 An employee whose wage exceeds the maximum contribution wage may join a [*supplementary pension*](#g-pension-complementaire)
-(المعاش الإضافى), on request, before reaching old age. The employee alone pays 10 % of the part
-of the wage above the maximum, and this part counts only up to the maximum itself. Employers and
-self-employed persons may join if they contribute on the highest income of the schedule. The
-contributions go to a personal account (regulations, art. 59 and 132-133; law, art. 38).
+(المعاش الإضافى), on request, before reaching old age. The law sets the contribution on the part
+of the wage above the maximum, counted only up to the maximum itself, "at the total rate of the
+contributions due for old age, disability and death" (art. 39); the implementing regulations set it
+at 10 %, paid by the insured person alone (art. 59 and 133). Employers and self-employed persons may
+join if they contribute on the highest income of the schedule (regulations, art. 132). The
+contributions go to a personal account (law, art. 38) [@loi148-2019, *Gazette* p. 36;
+@dec2437-2021].
 
 <!-- TODO (juriste) : barème des classes de risque des accidents du travail (le règlement 2437/2021
 n'en publie pas : arrêté du président de l'Autorité ?) ; date effective de la première hausse
@@ -252,18 +256,20 @@ one of them only in a retyped reproduction, as stated under @tbl-sc-increases.
 The cash benefits other than pensions, read on the facsimile of the *Gazette*, are as follows.
 *Work injury* (art. 49): during the absence caused by the injury, the compensation equals the full
 contribution wage; a total disability or a death caused by work injury gives a pension of 80 % of
-the settlement wage of art. 22, increased by 1 % a year until the insured person reaches the age
-of 60, in fact or by deeming (art. 51); a permanent partial disability of 35 % or more gives
+the settlement wage of art. 22, increased, where the disability or death ended the service, by 1 % a
+year until the insured person reaches the age of 60, in fact or by deeming, each increase counting in
+the pension on which the next is computed (art. 51); a permanent partial disability of 35 % or more gives
 the same share of that pension (art. 52); below 35 %, a single payment of four years of that
 share (art. 53) [@loi148-2019, *Gazette* pp. 41-42]. A *work injury* (art. 2, item 15) is an
 occupational disease listed in table No. 1, an accident that occurs during or because of the work, or
 an accident on the way to or from work, provided the journey is not interrupted or diverted
-[@loi148-2019, *Gazette* p. 7]. The cover reaches all employees of art. 2 and also private-sector
+[@loi148-2019, *Gazette* p. 7]. The cover reaches the employees of the first category of art. 2 and also private-sector
 workers under 18, apprentices and industrial pupils, students in summer employment, persons doing
 public service and persons employed after retirement age, who are not covered for old age,
-disability and death (art. 45) [@loi148-2019, *Gazette* p. 39]. After an earlier injury, the new
-compensation takes the earlier one into account, the 35 % threshold applying to the disability left
-by all injuries together (art. 56); the partial disability is rated by table No. 2 or, failing that,
+disability and death (art. 45) [@loi148-2019, *Gazette* p. 39]. After an earlier injury, if the
+disability left by all injuries together stays below 35 %, the new injury alone is compensated; at
+35 % or more, the pension is computed on all injuries together, less any lump sum already paid and
+never below the earlier pension (art. 56); the partial disability is rated by table No. 2 or, failing that,
 by the loss of earning capacity shown in the medical certificate (art. 55) [@loi148-2019, *Gazette*
 pp. 42-43]. Where the disability ends the employment because the employer has no other work for the insured
 person, the pension is raised as in the last paragraph of art. 51 (art. 52). An insured person who draws no
@@ -274,18 +280,23 @@ table has no entry, the degree is rated by the loss of earning capacity shown in
 and where the disability bears specially on the person's main trade, the work done must be described so
 as to raise the degree (art. 55, points 1 to 3). The president of the Authority may, on a proposal of the
 board, raise the percentages or add cases by a decision that fixes its date of effect (art. 55, last
-paragraph). No compensation is due for a self-inflicted injury, serious misconduct, an act done under
+paragraph). No compensation is due for a self-inflicted injury, gross and deliberate misconduct, an act done under
 alcohol or drugs, or a plain breach of safety notices posted at the workplace, unless the injury
-causes death or a permanent disability above 25 % of total disability (art. 57). The degree of
-disability may be reassessed every six months in the first year and once a year for the next three
-years, never after four years (art. 58); the pension is adjusted from the next month, and stopped
+causes death or a permanent disability above 25 % of total disability; the facts must be proved by
+the inquiry of art. 61-62 (art. 57). The degree of disability may be reassessed, at the request of
+the insured person, the place of treatment or the Authority, every six months in the first year and
+once a year for the next three years, never after four years, save the cases where the regulations
+allow a longer period on medical grounds (art. 58); the pension is adjusted from the next month, and stopped
 with a single payment under art. 53 if the disability falls below 35 % (art. 59); it is stopped if
-the insured person does not attend a requested examination (art. 60) [@loi148-2019, *Gazette*
+the insured person does not attend a requested examination, unless the Authority accepts his reasons
+(art. 60) [@loi148-2019, *Gazette*
 pp. 44-45]. *Sickness* (art. 73-77): the insured person
 must have contributed for three consecutive months, or six months not consecutive of which the last
-two are consecutive; the compensation is 75 % of the daily wage for ninety days, then 85 %, for at most
+two are consecutive, periods of care at the employer's expense counting; this condition does not
+apply to the groups of items 1 and 2 of art. 2 or to pensioners (art. 73); the compensation is 75 % of the daily wage for ninety days, then 85 %, for at most
 180 days in a calendar year, and never below the legal minimum wage; in the case of a chronic
-disease it equals the contribution wage for the whole illness (art. 76); maternity leave is paid
+disease it equals the contribution wage until the insured person recovers, is stable enough to resume
+work, or is found totally disabled (art. 76); maternity leave is paid
 at 75 % of the wage, after at least ten months of contribution (art. 77) [@loi148-2019,
 *Gazette* pp. 50-52]. *Unemployment* (art. 85-93): it covers only two of the groups of employees listed in the first clause
 of art. 2: workers of public-sector and public-business-sector units and their affiliated economic units
@@ -296,18 +307,23 @@ are excluded, notably contracting workers, itinerant day-labour gangs (*tarahil*
 and those in loading and unloading, road transport, farming and fishing; the insured person must not
 be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54]. It is financed by 1 % of
 wages paid by the employer (art. 86); it requires a year of contribution, of which the six months
-before each spell of unemployment are continuous, no resignation, and registration at the
-employment office (art. 87); it is paid from the eighth day for twelve weeks, or twenty-eight
-weeks for a first spell after more than 36 months of contribution (art. 88), at 75 %, 65 % and 55 % of the last
+before each spell of unemployment are continuous, no resignation, no dismissal following a final
+conviction for a crime or misdemeanour against honour, trust or public morals, or for a false
+identity or forged papers, and registration at the employment office with reporting on the dates
+the Minister sets (art. 87); it is paid from the eighth day for twelve weeks, or twenty-eight
+weeks for a first spell after more than 36 months of contribution, and also during vocational
+training ordered by the office (art. 88), at 75 %, 65 % and 55 % of the last
 contribution wage for each period of four weeks, then 45 % (art. 89), and at 40 % when the
-dismissal is due to one of the faults listed in art. 90 (serious loss caused to the employer,
+dismissal is due to one of the faults listed in art. 90 (serious loss caused to the employer and
+reported to the authorities within 24 hours,
 breach of posted safety rules, failure of essential duties, disclosure of work secrets, drunkenness
 or drugs at work, assault on the employer or a superior). The right lapses if the insured person
 refuses a suitable job (paid at least 75 % of the wage on which the allowance is based, fitting his
 skills and in the same governorate), works on his own account or for others at a wage at least equal to the
-allowance, draws a pension at least equal to it, emigrates or reaches retirement age (art. 91); the
+allowance, draws a pension at least equal to it (subject to art. 69, point 2), emigrates or reaches retirement age (art. 91); the
 payment stops, and resumes when the cause ceases, if he fails to report to the employment office or
-refuses the training it orders (art. 92). When the cause of the end of service is disputed, 40 % of
+refuses the training it orders; it is also suspended during military service, and where he earns a
+wage or draws a pension below the allowance only the difference is paid (art. 92). When the cause of the end of service is disputed, 40 % of
 the last wage is paid for four weeks while the labour office gives its opinion, and sums wrongly paid
 are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58].
 
@@ -517,17 +533,18 @@ A pension settled once would lose its value with prices. Art. 35 provides that t
 rate follows inflation and 15 % is a ceiling, not a fixed rate. The increase of a pension may not
 exceed the same proportion of the maximum monthly contribution wage on 30 June. It is added to the
 base of later increases; the fund bears it for the part of the pension it owes, the Treasury for
-the rest; after the increase, no pension falls below the minimum of art. 24. Pensions for partial
-disability that did not end the employment are excluded [@loi148-2019, art. 35, *Gazette*
-pp. 34-35]. The same article adds a *disability allowance* (إعانة العجز) of 20 % of the pension,
-increases included, for a pensioner totally and permanently disabled, or a child unable to earn a
-living, whom the health authority finds in need of permanent help [@loi148-2019, *Gazette*
-p. 35].
+the rest; after the increase, no pension falls below the minimum of art. 24 on the date of the
+decision, a floor that does not apply to pensions for partial work-injury disability that did not
+end the service [@loi148-2019, art. 35, *Gazette* pp. 34-35]. The same article adds a *disability
+allowance* (إعانة العجز) of 20 % of the pension, increases included, for the holder of a pension for
+total permanent disability, or a child unable to earn a living, whom the universal health insurance
+authority finds in need of permanent help; it stops if he takes up work, when the need ends, or at
+death [@loi148-2019, *Gazette* p. 35]. Art. 35 entrusts the rate of the increase to the president
+of the Authority's board, on the reports of an experts' committee [@loi148-2019, *Gazette* p. 35];
+the yearly decisions listed below are decisions of the President of the Republic.
 
-<!-- TODO (juriste) : autorité qui fixe la hausse de l'art. 35 (le texte arabe lu évoque une
-décision prise sur rapports d'un comité d'experts ; la traduction non officielle dit « décret
-présidentiel » ; les hausses 2020-2026 sont des décisions du Président de la République) : relire
-l'alinéa sur le fac-similé. -->
+<!-- TODO (juriste) : fondement juridique des décisions présidentielles de hausse 2020-2026 (l'art. 35
+promulgué désigne le président de l'Autorité) : lire leurs visas (loi 18/2023 ? loi 9/2024 ?). -->
 
 Each year since 2020, a decision of the President of the Republic sets the increase
 (@tbl-sc-increases). It applies to pensions under Law No. 148 of 2019 and to the exceptional
@@ -632,8 +649,9 @@ test being repeated at each change in the pension (art. 101) [@loi148-2019, *Gaz
 A survivor who meets the conditions for several pensions from the Authority and the Treasury receives
 only one, in this order of priority: the pension due on his own account, then as spouse, as parent,
 as child, as brother or sister; within one category, the earlier pension prevails, and the other is
-paid only for the difference (art. 102). The pension is suspended while the survivor works for a net
-income at least equal to it, the difference being paid when the income is lower, or practises a
+paid only for the difference, which follows the later changes of each pension (art. 102). The pension is suspended while the survivor works for a net
+income at least equal to it, the difference being paid when the income is lower and readjusted each
+January ("net income" is defined by the regulations), or practises a
 regulated profession, commercial or not, for more than five years, continuous or not; it resumes the month
 after the work or the profession ends (art. 103) [@loi148-2019, *Gazette* pp. 61-62]. The
 rule against cumulation gives way to six exceptions (art. 104): several pensions may be added up to
@@ -682,8 +700,9 @@ return, whose balance is paid when a pension falls due or a lump-sum compensatio
 [*supplementary pension*](#g-pension-complementaire), open to wages above the maximum contribution
 wage (@sec-sc-rates), is also built on a personal account: the part of the wage above the
 maximum, counted up to the maximum itself, is credited with the contributions; on entitlement,
-the balance is divided by a life annuity factor, revised every five years, to give the pension
-(art. 38-40) [@loi148-2019, *Gazette* pp. 36-37].
+the balance is divided by a life annuity factor, set by an experts' committee and fixed by a decision
+of the president of the Authority with the board's approval, revised every five years, to give the
+pension, which is added to the main pension and shares in its yearly increases (art. 38-40) [@loi148-2019, *Gazette* pp. 36-37].
 
 For the periods before 2020, the gratuity is one month of wage for each year of contribution, on the
 basic wage of art. 156; for periods under the gratuity scheme of art. 34 of Law No. 79 of 1975, it is
@@ -701,8 +720,8 @@ sick, disabled and elderly pensioners at home, leisure and trips, and agreements
 extra benefits (art. 96). A decision of the Prime Minister, on the proposal of the head of the
 Authority, grants pensioners reduced fares on rail and on state-owned urban public transport, reduced
 entry to clubs, museums, cinemas and theatres owned by the state, reduced stays in the treatment homes of the state administration and
-trips organised by public bodies, and priorities in air travel and in the facilities of the national social
-bank; the reduction never exceeds 75 % of the official price (art. 97) [@loi148-2019, *Gazette*
+trips organised by the state at home and abroad, and priorities on EgyptAir and in the facilities of
+Nasser Social Bank and other banks; the reduction never exceeds 75 % of the official price (art. 97) [@loi148-2019, *Gazette*
 pp. 58-60].
 
 <!-- TODO (juriste) : facteur de rente viagère de l'art. 40 (valeurs) à trouver. Le texte de l'art. 163
