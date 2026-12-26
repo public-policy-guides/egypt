@@ -1577,3 +1577,5 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       les 116 séries du catalogue déclarées « série de contrôle » (générateur `comptes_nationaux_eg.py`, contrôles
       inchangés : 1 130 dont 6 écarts). Restent 3 « dates futures » du backlog : dates d'effet de lois (âge de 65 ans
       en 2040, taux de 2029, hausse présumée de 2027), faux positifs signalés à core.
+- [x] 2026-12-26 : ppg-core monté (bee3336, core#221, PR #53) : les 3 faux positifs et l'avertissement de la ligne
+      d'état du catalogue ont disparu ; `ppg-sanity --no-network` : 0 erreur, 0 avertissement, 7 infos.
