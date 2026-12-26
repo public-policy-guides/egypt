@@ -36,11 +36,11 @@ it.
 
 | Date | Text | Nature | What changes |
 |:------|:--------|:----|:------------------------------|
-| March 2015 | Decision No. 540 of 2015 | break | creation of Takāful and Karāma, alongside the social security pension |
+| [March 2015](#r-tk-2015) | Decision No. 540 of 2015 | break | creation of Takāful and Karāma, alongside the social security pension |
 | 2023/24 | State budget | adjustment | increase of about 25 % in the three benefits |
 | 2024/25 | State budget | adjustment | Takāful raised from 530 to 736 EGP per household; gradual transfer of households from the pension to the programme |
-| April 2025 | Government decision (legal basis not identified) | adjustment | increase of 25 %; schedule by components |
-| April 2025 (in force: July 2025) | Law No. 12 of 2025 | break | single legislative basis: Takāful, Karāma and social security aid; repeal of Law No. 137 of 2010 |
+| [April 2025](#r-tk-2025) | Government decision (legal basis not identified) | adjustment | increase of 25 %; schedule by components |
+| April 2025 (in force: [July 2025](#r-tk-2025-law)) | Law No. 12 of 2025 | break | single legislative basis: Takāful, Karāma and social security aid; repeal of Law No. 137 of 2010 |
 
 : Takāful and Karāma: founding law and main stages {#tbl-etapes}
 
@@ -74,7 +74,7 @@ facsimile) [@dec540-2015]; 2022/23 to 2024/25: البيان المالي [@bayan
 The supplement per pupil applies to three children at most (2015, 2022/23); Karāma is paid to
 three persons at most per household.
 
-An earlier increase was approved by the Cabinet on 29 May 2017: the pension paid under Takāful
+An earlier increase was approved by the Cabinet on [29 May 2017](#r-tk-2017): the pension paid under Takāful
 and Karāma was raised by 100 EGP at most, about 30 %, for some 1.7 million eligible cases
 [@cabinet-paquet-social-2017-05]. The Cabinet's release announces the decision; the act that
 applied it has not been found.
@@ -88,21 +88,21 @@ to work, and 437.50 EGP for orphans and for divorced, widowed or abandoned women
 It also sets the supplements at 75 EGP per child under 6, 100, 125 and 175 EGP per primary,
 preparatory and secondary school pupil, and 200 EGP per university student. Under Takāful,
 cash support now covers two children at most per household (three in 2015). This is the 25 %
-increase decided in March 2023 by the President. The
+increase decided in [March 2023](#r-tk-2023) by the President. The
 programme's completion report gives the same amounts (406, 562, 437) for March 2023
 [@worldbank-icr2024, p. 84].
 
 Three further increases followed, each announced as a presidential directive without a published
 act being found:
 
-- +15 % from October 2023 (the ministry put the cumulative increase for the year at 40 %)
+- +15 % from [October 2023](#r-tk-2023-10) (the ministry put the cumulative increase for the year at 40 %)
   [@youm7-tk-2023-10]; on 20 September 2023 the Minister of Social Solidarity met the programme's
   team to apply the President's directive, the second increase after the 25 % of March, and put
   the programme's annual budget at about 36 billion EGP after the increase [@cabinet-2023-09-20-tk-15];
-- +15 % from March 2024 [@dostor-tk-2024-03], approved by the Council of Ministers at its meeting
+- +15 % from [March 2024](#r-tk-2024) [@dostor-tk-2024-03], approved by the Council of Ministers at its meeting
   No. 276 of 8 February 2024 within the urgent social protection package, at a cost of 5.5 billion
   EGP, which brought the increase over one year to 55 % [@cabinet-cm276-2024-02-08];
-- +25 % from April 2025, announced by the Minister of Finance as permanent [@amay-tk-2025-04;
+- +25 % from [April 2025](#r-tk-2025), announced by the Minister of Finance as permanent [@amay-tk-2025-04;
   @egypte-conseil-ministres-hazma-himaya-2025-02], at a cost of about 16 billion EGP to June 2026
   [@cabinet-2025-03-19-package].
 
@@ -192,6 +192,21 @@ et art. 16-43 (pp. 14-24, fin de la loi). Collation avec la page : rien à corri
 Toujours aucun montant dans la loi. Restent : fac-similé officiel du JO ; sens de « أيهما أصغر » ; décret du PM art. 14 ; 584/648.
 Hausse de 400 EGP (mars 2026) : masrawy lu (annonce) ; base juridique non citée (décision du gouvernement/Conseil des ministres ?) ;
 maspero.eg 935304 : 404, non lu ; durée exacte (dates de versement) à confirmer sur le communiqué du Conseil des ministres. -->
+
+::: {.chronologie-repliable titre="Takāful and Karāma: texts and amounts, 2015-2026"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| March 2015 []{#r-tk-2015} | break | Decision No. 540 of 2015, art. 1 (*Gazette* No. 10 مكرر (د) of 11 March 2015) [@dec540-2015] | Takāful created: 325 EGP per household + 60 / 80 / 100 EGP per primary, preparatory and secondary school pupil (three children at most); Karāma 350 EGP per person (three persons at most per household) |
+| 29 May 2017 []{#r-tk-2017} | adjustment | Cabinet decision (implementing act not found) [@cabinet-paquet-social-2017-05] | Pension paid under Takāful and Karāma raised by 100 EGP at most (about 30 %), some 1.7 million cases |
+| March 2023 []{#r-tk-2023} | step | Prime Minister's decision No. 2703 of 2023 of 13 July 2023 (*Gazette* No. 28 تابع of 3 August 2023), replacing art. 1-3 of decision No. 540 (read on a reproduction) [@dec2703-2023] | Takāful 406.25 EGP; Karāma 562.50 EGP (aged 65 or over, disability) and 437.50 EGP (orphans, women without children); supplements 75 (under 6) / 100 / 125 / 175 / 200 EGP (university); two children at most (three before) |
+| October 2023 []{#r-tk-2023-10} | adjustment | Presidential directive (act not found) [@youm7-tk-2023-10; @cabinet-2023-09-20-tk-15] | +15 % |
+| March 2024 []{#r-tk-2024} | adjustment | Council of Ministers, meeting No. 276 of 8 February 2024 (act not found) [@cabinet-cm276-2024-02-08] | +15 %; 55 % over one year |
+| April 2025 []{#r-tk-2025} | adjustment | Government decision (act not found) [@amay-tk-2025-04; @bayan2025] | +25 %; schedule by components: Takāful 584 or 648 EGP + 94 EGP per child under 6 + 125 / 156 / 219 / 375 EGP per pupil or student; Karāma 884 / 705 / 648 EGP |
+| July 2025 []{#r-tk-2025-law} | break | Law No. 12 of 2025 (*Gazette* No. 14 تابع of 3 April 2025), in force the day after three months from publication (art. 6 of the promulgation law) [@loi12-2025-pdf-jo-repro] | Single legislative basis for Takāful, Karāma and social security aid; two children at most; 80 % school attendance; amounts set by decree of the Prime Minister (art. 14); Law No. 137 of 2010 repealed |
+| 29 June 2026 []{#r-tk-2026-reg} | adjustment | Decision No. 522 of 2026 of the Ministry of Social Solidarity (*Waqā'i'* No. 138 تابع (ب) of 28 June 2026), in force the day after publication [@dec522-2026] | Implementing regulations: proxy-means test (art. 3); review of the amounts every three years (art. 11-12); no amount in EGP; regulations of 2010 (decision No. 451) repealed |
+
+:::
 
 ## The 2025 social security law
 

@@ -29,3 +29,4 @@ site/*/about_files/
 site/*/contribute.html
 site/*/contribute_files/
 **/.render-times.json
+build/

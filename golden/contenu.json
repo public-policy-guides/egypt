@@ -103,12 +103,12 @@
    ]
   },
   "en/cash-transfers/_cash_transfers.html": {
-   "empreinte": "8962a28a29170d610a6bb1f9478ac235eed81ddd",
-   "empreinte_cellules": "8c7eba5a73ae4e777624c98eecb1a67d429ea320",
+   "empreinte": "540f5b09fd43baf5ae73f685e68fa1e55d453b42",
+   "empreinte_cellules": "e7295ff01182506214a4b4aac204f580f722452a",
    "empreinte_titres": "29f88d511f1abd17b08607a9990af858029b94f9",
    "figures": 0,
-   "mots_prose": 8847,
-   "n_cellules": 329,
+   "mots_prose": 8849,
+   "n_cellules": 365,
    "titres": [
     "Table of contents",
     "1 Cash transfers: Takāful and Karāma",
@@ -178,7 +178,7 @@
    "empreinte_cellules": "055cf2cd4c2c14ae0d45d2e0616c0f36231ca919",
    "empreinte_titres": "a6bd078585f2fa94cea58d1d59b9b477210bdbd9",
    "figures": 1,
-   "mots_prose": 8314,
+   "mots_prose": 9031,
    "n_cellules": 480,
    "titres": [
     "Table of contents",
@@ -256,7 +256,7 @@
    "empreinte_cellules": "8498b4cf49b98bdc4e773b5c845173cbe07e1d7c",
    "empreinte_titres": "1d33358451c38a3227ecdee424fb9118edbd32ea",
    "figures": 1,
-   "mots_prose": 11200,
+   "mots_prose": 11380,
    "n_cellules": 469,
    "titres": [
     "Table of contents",
@@ -395,7 +395,7 @@
    "empreinte_cellules": "8bf644ea88e73414a8dd53bc11197f68031002b5",
    "empreinte_titres": "6e210d7da74c488bf0c9820416805e1429400186",
    "figures": 0,
-   "mots_prose": 11174,
+   "mots_prose": 11224,
    "n_cellules": 607,
    "titres": [
     "Table of contents",
@@ -461,7 +461,7 @@
    "empreinte_cellules": "82ac815c1306204a70c4b3273c2d566d9bbb0d46",
    "empreinte_titres": "6d39f902b4dcd2309455ebdb5a761a3b6a2c4e75",
    "figures": 1,
-   "mots_prose": 10513,
+   "mots_prose": 11107,
    "n_cellules": 1047,
    "titres": [
     "Table of contents",
@@ -530,7 +530,7 @@
    "empreinte_cellules": "499c369dcd5de3c2d9981feec7674f65047ab49b",
    "empreinte_titres": "ae680c88b37930c2d96a5e6d571b8dd97206c1b9",
    "figures": 1,
-   "mots_prose": 9671,
+   "mots_prose": 9789,
    "n_cellules": 335,
    "titres": [
     "Table of contents",
