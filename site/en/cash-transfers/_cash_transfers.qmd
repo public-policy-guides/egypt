@@ -157,41 +157,15 @@ household receiving Takāful who meets the conditions of a Karāma category (art
 They cite the law's articles 8 (conditions of Takāful), 9 (deductions) and 10 (Karāma
 categories), which is the numbering used in this page.
 
-<!-- TODO (juriste, 24/12/2026, 2e lecture) : loi 12/2025 relue sur un PDF des pages typographiées du JO n° 14 تابع
-(en-tête « الجريدة الرسمية – العدد 14 (تابع) في 3 أبريل سنة 2025 », pp. 2-13 ; hébergé par lawhub.info, retraité par
-iLovePDF le 6/4/2025 : ce n'est PAS le fac-similé officiel mais la mise en page du JO) ; lu à l'image : loi de promulgation
-art. 1-6 (p. 2-3), loi annexée art. 1 déf. 8 (p. 5), art. 4 (calendrier grégorien, p. 8), art. 8 (p. 9), art. 9 (pp. 9-10),
-art. 10 (pp. 10-11), art. 12-13 (p. 12), art. 14 (p. 13). Collation avec la reproduction lawyeregypt : AUCUNE différence de fond
-sur ces articles. « أيهما أصغر » : identique, sens toujours non précisé (indécidable par le texte ; relève de la
-pratique/du règlement). Article de promulgation : art. 4, al. 2 = maintien des bénéficiaires un an, prorogeable une fois
-(p. 3) ; art. 5 = règlement dans les six mois ; art. 6 = entrée en vigueur au lendemain de trois mois. Décret du PM de
-l'art. 14 : aucun texte officiel trouvé (presse seule, qui répète l'art. 14). Séance du Conseil des ministres du 17/4/2025
-(youm7, statut annonce) : point 1 = financement des 6 primes annuelles de 1 500 EGP pour les travailleurs irréguliers
-(Finances -> Main-d'œuvre) ; rien sur Takāful/Karāma ni sur l'art. 14. Communiqué cabinet.gov.eg non joignable d'ici
-(échec de connexion). Fac-similé officiel du JO : toujours à obtenir. -->
-
-<!-- TODO (juriste, 24/12/2026) : loi 12/2025 LUE sur reproduction non officielle (lawyeregypt.net) : « أيهما أصغر »
-= art. 1, définition 8 (Takāful, deux enfants au plus), sens (deux plus jeunes ou deux au plus) non précisé
-par le texte ; art. 8, 9, 10, 12, 14 confirmés (numérotation du règlement) ; art. 14 : décret du PM sur
-proposition du ministre et du ministre des Finances ; art. 4 de la loi de promulgation : droits conservés
-un an après l'entrée en vigueur, prorogeable une fois, rien sur 584/648. Fac-similé du JO n° 14 تابع
-INTROUVABLE (manshurat.org : recherche vide, node/14433 = loi de 1964 ; alamiria : redirection) ; à
-collationner sur le fac-similé ; presse « 9-10 » inexpliquée. -->
-
-<!-- TODO (juriste) : règlement 522/2026 LU (24/12/2026) dans le fac-similé des Waqa'i n° 138 تابع (ب), 44 p.
-(copie « صورة إلكترونية لا يعتد بها عند التداول ») ; pas de « أيهما أصغر », ni 584/648, ni montant, ni
-disposition transitoire dans le règlement. Restent ouverts : (1) sens de « أيهما أصغر » (loi lue sur reproduction, voir le TODO
-précédent : non précisé ; fac-similé du JO n° 14 تابع du 3/4/2025 non lu) ; (2) barème 584/648 : aucune base trouvée dans le
-règlement, source du bayan seule ; (3) décret du PM de l'art. 14 (introuvable) ; (4) décision
-ministérielle de la formule (art. 3 du règlement) introuvable ; (5) numérotation de la loi : le
-règlement cite art. 8, 9, 10, 11, 16, 32, 38 de la loi, cohérent avec la loi (reproduction) ; la presse de 2026
-(9-10) reste inexpliquée, à vérifier sur le fac-similé de la loi. -->
-
-<!-- TODO (juriste, 24/12/2026, 3e lecture) : loi 12/2025 : PDF lu à l'image aussi pour la déf. 14-23 (p. 6), art. 2 (p. 7), art. 3 (p. 8)
-et art. 16-43 (pp. 14-24, fin de la loi). Collation avec la page : rien à corriger ; la page ne disait rien des art. 16-43 (ajoutés).
-Toujours aucun montant dans la loi. Restent : fac-similé officiel du JO ; sens de « أيهما أصغر » ; décret du PM art. 14 ; 584/648.
-Hausse de 400 EGP (mars 2026) : masrawy lu (annonce) ; base juridique non citée (décision du gouvernement/Conseil des ministres ?) ;
-maspero.eg 935304 : 404, non lu ; durée exacte (dates de versement) à confirmer sur le communiqué du Conseil des ministres. -->
+<!-- TODO (juriste) : loi 12/2025 : copie électronique officielle du JO n° 14 (تابع) du 3/4/2025 (dépôt du SIS,
+handle 94714) collationnée le 2026-12-27 avec le PDF lawhub lu à l'image le 24/12 (pp. 2-24) : couches texte identiques
+au mot près (seul l'ordre de lecture diffère). Restent ouverts : (1) sens de « أيهما أصغر » (art. 1, déf. 8 : deux plus
+jeunes ou deux au plus ; indécidable par le texte, relève de la pratique) ; (2) barème 584/648 : aucune base dans la loi
+ni dans le règlement 522/2026 (Waqa'i n° 138 تابع (ب), lu), source du bayan seule ; (3) décret du PM de l'art. 14
+(introuvable) ; (4) décision ministérielle de la formule (art. 3 du règlement) ; (5) presse de 2026 « 9-10 » inexpliquée
+(la loi et le règlement citent art. 8, 9, 10) ; (6) hausse de 400 EGP (mars 2026) : base juridique non citée (masrawy,
+annonce), communiqué du Conseil des ministres à lire. Le dépôt du SIS verse JO et Waqa'i de mai 2024 à mai 2026 : y
+chercher les décisions du PM (art. 14) et de la formule. -->
 
 ::: {.chronologie-repliable titre="Takāful and Karāma: texts and amounts, 2015-2026"}
 
@@ -203,7 +177,7 @@ maspero.eg 935304 : 404, non lu ; durée exacte (dates de versement) à confirme
 | October 2023 []{#r-tk-2023-10} | adjustment | Presidential directive (act not found) [@youm7-tk-2023-10; @cabinet-2023-09-20-tk-15] | +15 % |
 | March 2024 []{#r-tk-2024} | adjustment | Council of Ministers, meeting No. 276 of 8 February 2024 (act not found) [@cabinet-cm276-2024-02-08] | +15 %; 55 % over one year |
 | April 2025 []{#r-tk-2025} | adjustment | Government decision (act not found) [@amay-tk-2025-04; @bayan2025] | +25 %; schedule by components: Takāful 584 or 648 EGP + 94 EGP per child under 6 + 125 / 156 / 219 / 375 EGP per pupil or student; Karāma 884 / 705 / 648 EGP |
-| July 2025 []{#r-tk-2025-law} | break | Law No. 12 of 2025 (*Gazette* No. 14 تابع of 3 April 2025), in force the day after three months from publication (art. 6 of the promulgation law) [@loi12-2025-pdf-jo-repro] | Single legislative basis for Takāful, Karāma and social security aid; two children at most; 80 % school attendance; amounts set by decree of the Prime Minister (art. 14); Law No. 137 of 2010 repealed |
+| July 2025 []{#r-tk-2025-law} | break | Law No. 12 of 2025 (*Gazette* No. 14 تابع of 3 April 2025), in force the day after three months from publication (art. 6 of the promulgation law) [@loi12-2025] | Single legislative basis for Takāful, Karāma and social security aid; two children at most; 80 % school attendance; amounts set by decree of the Prime Minister (art. 14); Law No. 137 of 2010 repealed |
 | 29 June 2026 []{#r-tk-2026-reg} | adjustment | Decision No. 522 of 2026 of the Ministry of Social Solidarity (*Waqā'i'* No. 138 تابع (ب) of 28 June 2026), in force the day after publication [@dec522-2026] | Implementing regulations: proxy-means test (art. 3); review of the amounts every three years (art. 11-12); no amount in EGP; regulations of 2010 (decision No. 451) repealed |
 
 :::
@@ -212,15 +186,14 @@ maspero.eg 935304 : 404, non lu ; durée exacte (dates de versement) à confirme
 
 Law No. 12 of 2025 (*Gazette* No. 14 (تابع) of 3 April 2025, in force the day after three months
 from its publication, art. 6 of the promulgation law) gives the programme its legislative basis.
-The text below is read in a PDF of the typeset Gazette pages (pp. 2-13, with the Gazette running
-header) hosted by a legal website [@loi12-2025-pdf-jo-repro], collated with an unofficial reproduction of the
-text [@loi12-2025-repro]; the official facsimile has not been consulted. The articles cited are those of
+The text below is read in the electronic copy of the *Gazette* issued by the National Printing Office
+[@loi12-2025]. The articles cited are those of
 the annexed law, except where stated:
 
 - Takāful is paid for **at most two children** per household, "أيهما أصغر" (art. 1, definition of
   conditional cash support); the sentence names the dependent children (up to 26, or until the end
   of university studies) and the two-child limit, and does not say more on how the two children
-  are chosen [@loi12-2025-pdf-jo-repro, art. 1, item 8, *Gazette* p. 5];
+  are chosen [@loi12-2025, art. 1, item 8, *Gazette* p. 5];
 - payment is conditional on health requirements and **80 % school attendance** (art. 8), failing
   which deductions of 30, 60 or 90 % apply, and the support stops at the fourth failure (art. 9);
 - Karāma is individual; eight categories give entitlement to it, and a person in several
@@ -239,7 +212,7 @@ The other articles of the annexed law, read in the same PDF, add the following. 
 measured from the poverty map, its indicators and a proxy means test, as the regulations set
 (art. 3, *Gazette* p. 8); ages follow the Gregorian calendar (art. 4); and the Prime Minister may
 add categories or programmes on the proposal of the competent minister (art. 6)
-[@loi12-2025-pdf-jo-repro, *Gazette* p. 8]. Any citizen below the national poverty line and outside
+[@loi12-2025, *Gazette* p. 8]. Any citizen below the national poverty line and outside
 social insurance may apply for cash support (art. 2, *Gazette* p. 7). Where a beneficiary fails to
 collect the support for two consecutive months, the social unit investigates within fifteen days
 and the cash support committee decides whether to stop payment; an amount not collected within six
@@ -247,7 +220,7 @@ months of its due date is lost unless the administration accepts an excuse (art.
 The support cannot be assigned or attached (art. 18), and each beneficiary must update the
 household's situation before the end of February each year, failing which payment is suspended for
 at most two months and then stopped (art. 19); after a stop, a new application may be made once the
-cause has ceased (art. 20) [@loi12-2025-pdf-jo-repro, *Gazette* p. 15]. Beneficiaries may obtain the
+cause has ceased (art. 20) [@loi12-2025, *Gazette* p. 15]. Beneficiaries may obtain the
 subsidised-goods and bread card (art. 21), and the children of beneficiary households are exempt
 from school expenses and from tuition-group fees, and from fees at public universities (art. 22,
 *Gazette* pp. 15-16). A complaint is lodged with a fee of 1 to 2 % of the monthly amount claimed,
@@ -259,7 +232,7 @@ to work refuse three times without valid excuse the jobs offered (people with a 
 disability, the severely chronically ill and the elderly are excepted); a household whose head is
 convicted keeps 75 % of its amount for three months (art. 33, *Gazette* pp. 19-20). Checks are
 done by sampling at least 30 % of cases each March, April and May (art. 24), 10 % a year (art. 25), 2 % by
-the directorate (art. 26) and 0.5 % by a central unit (art. 27) [@loi12-2025-pdf-jo-repro,
+the directorate (art. 26) and 0.5 % by a central unit (art. 27) [@loi12-2025,
 *Gazette* pp. 16-17]. Overpayments may be waived only if the recipient is shown to be poor and
 income did not exceed four times the aid; repayment may be spread over at most 24 months, and
 the claim lapses after five years (art. 34, *Gazette* p. 20). Exceptional aid, in one payment or
@@ -277,7 +250,7 @@ tax law (art. 42, *Gazette* pp. 23-24). Knowingly obtaining aid on false or with
 of a registered notice, is punishable by up to six months' prison and a fine of 2,000 to 6,000 EGP,
 or one of the two, with repayment; the
 case ends on repayment with compensation of half the amount (art. 43, *Gazette* p. 24)
-[@loi12-2025-pdf-jo-repro]. The law sets no amount of benefit in any of these articles.
+[@loi12-2025]. The law sets no amount of benefit in any of these articles.
 
 ## Appropriations and households covered
 
@@ -625,7 +598,7 @@ presse du PM datée du 26/2/2025 par le communiqué du 17/4/2025, du 27/2 dans l
 : Cash components for households of the social protection packages, March 2023-June 2026 (current EGP) {#tbl-ct-packages}
 
 *Sources and status*: March 2023: Prime Minister's decision No. 2703 of 2023, text read in a
-reproduction [@dec2703-2023]; presidential decision No. 187 of 2023, text read in a reproduction
+reproduction [@dec2703-2023]; presidential decision No. 187 of 2023, read in the *Gazette*
 [@president-decision-187-2023]. October 2023: press [@youm7-tk-2023-10]. February 2024: press for
 Takāful and Karāma [@dostor-tk-2024-03]; presidential decision No. 183 of 2024, text read in a
 reproduction [@president-decision-183-2024]; Law No. 7 of 2024, text read in a reproduction

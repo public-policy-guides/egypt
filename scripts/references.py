@@ -318,7 +318,10 @@ REFS = [
      "note": "Two pages: increase per bracket in piastres per kWh, monthly bill borne by the user and by the State at eleven levels of consumption.",
      "URL": "https://egyptera.org/ar/Images/TN2026.pdf"},
     loi("loi12-2025", "Law No. 12 of 2025 on social security (الضمان الاجتماعي)",
-        (2025, 4, 3), "الجريدة الرسمية No. 14 (تابع) of 3 April 2025; repeals Law No. 137 of 2010."),
+        (2025, 4, 3), "الجريدة الرسمية No. 14 (تابع) of 3 April 2025, pp. 2-24 (electronic copy of the National "
+        "Printing Office, deposited in the digital repository of the State Information Service); repeals Law "
+        "No. 137 of 2010.",
+        "https://mediadr.sis.gov.eg/xmlui/handle/123456789/94714"),
     loi("loi91-2005", "Law No. 91 of 2005 on income tax",
         (2005, 6, 9), "الجريدة الرسمية No. 23 تابع of 9 June 2005. "
         "Implementing regulations: decree No. 991 of 2005.",

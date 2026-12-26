@@ -512,8 +512,9 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
 - [ ] Vague 10, reste — IS : lois modificatives de 157/1981 entre 1983 et 2005 pas toutes recensées (manshurat 1998-2004 non
       interrogé ; 90/1996, 162/1997, 90/2000 : voir doc-ct-6) : ne pas écrire que l'art. 112 de 1983 reste inchangé jusqu'en
       2005 ; loi 14/1939 non lue.
-- [ ] Vague 10, reste — transferts : fac-similé du JO n° 14 تابع du 3/4/2025 (loi 12/2025) introuvable (manshurat, alamiria
-      302) : collationner ; décret PM de l'art. 14 ; origine de 584/648 ; presse « 9-10 » ; CM 17/4/2025 non traité.
+- [ ] Vague 10, reste — transferts : fac-similé du JO n° 14 تابع du 3/4/2025 (loi 12/2025) TROUVÉ le 2026-12-27 (copie
+      électronique, dépôt du SIS, handle 94714) et collationné avec la copie lawhub : identique ; clé `loi12-2025`
+      citée à la place de `loi12-2025-pdf-jo-repro` (sources PR #11) ; restent : décret PM de l'art. 14 ; origine de 584/648 ; presse « 9-10 » ; CM 17/4/2025 non traité.
 
 ## Passe du 2026-12-24, vague 11 (2 juristes ; notes doc-ct-7, doc-transferts-5-2026-12-24.md)
 
@@ -1607,3 +1608,14 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       en 2040, taux de 2029, hausse présumée de 2027), faux positifs signalés à core.
 - [x] 2026-12-26 : ppg-core monté (bee3336, core#221, PR #53) : les 3 faux positifs et l'avertissement de la ligne
       d'état du catalogue ont disparu ; `ppg-sanity --no-network` : 0 erreur, 0 avertissement, 7 infos.
+
+## Dépôt numérique du SIS (2026-12-27)
+
+- [ ] `mediadr.sis.gov.eg` (DSpace du Service d'information de l'État, collection 69244 « دوريات وزارة الصناعة ») verse
+      les copies électroniques de l'Imprimerie nationale du JO et des Waqa'i, de mai 2024 à mai 2026 (1 681 numéros, lacune
+      du 11/5 au 27/6/2024). Certificat TLS incomplet : `ppg-capture --insecure`. Plein texte non indexé par le serveur ;
+      index local en cours (script /tmp/sis_fulltext.py, textes /tmp/sis-txt/<handle>.txt, à verser au socle si utile :
+      commande générique « indexer un DSpace »). Déjà tirés : 325/2025 (pensions), loi 12/2025. À chercher dans l'index :
+      décret du PM de l'art. 14 de la loi 12/2025, décision de la formule, décisions tarifaires de l'électricité (août 2024,
+      avril et août 2026), copie officielle de 271/2026 (après mai 2026 : absente), 183/2024 (dans la lacune).
+
