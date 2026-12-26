@@ -4,7 +4,7 @@ socles = ["../core"]
 ecartes = []
 
 [session]
-voisins = ["../core", "${POLICY_GUIDES_SOURCES}/mena"]
+voisins = ["../core", "${POLICY_GUIDES_SOURCES}/egypt"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10

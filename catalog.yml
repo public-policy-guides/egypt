@@ -15,7 +15,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.conso_publique
@@ -32,7 +32,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.fbc
@@ -49,7 +49,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.investissement_public
@@ -66,7 +66,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.investissement_prive
@@ -83,7 +83,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.variation_stocks
@@ -100,7 +100,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.exportations
@@ -117,7 +117,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.importations
@@ -134,7 +134,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_courant.pib
@@ -151,7 +151,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_constant_2021_22.conso_privee
@@ -168,7 +168,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_constant_2021_22.conso_publique
@@ -185,7 +185,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_constant_2021_22.fbc
@@ -202,7 +202,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_constant_2021_22.exportations
@@ -219,7 +219,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_constant_2021_22.importations
@@ -236,7 +236,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_pib_depenses_constant_2021_22.pib
@@ -253,7 +253,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
   - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
 - id: eg.mped_vab_activites_courant_total.agriculture
@@ -270,7 +270,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.industries_extractives
@@ -287,7 +287,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.petrole
@@ -304,7 +304,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.gaz
@@ -321,7 +321,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.autres_extractives
@@ -338,7 +338,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.industries_manufacturieres
@@ -355,7 +355,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.raffinage
@@ -372,7 +372,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.autres_manufacturieres
@@ -389,7 +389,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.electricite
@@ -406,7 +406,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.eau_assainissement
@@ -423,7 +423,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.construction
@@ -440,7 +440,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.transports
@@ -457,7 +457,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.communication
@@ -474,7 +474,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.information
@@ -491,7 +491,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.canal_suez
@@ -508,7 +508,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.commerce
@@ -525,7 +525,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.finance
@@ -542,7 +542,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.securite_sociale_assurance
@@ -559,7 +559,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.hebergement_restauration
@@ -576,7 +576,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.immobilier
@@ -593,7 +593,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.immobilier_propriete
@@ -610,7 +610,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.services_aux_entreprises
@@ -627,7 +627,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.administration_publique
@@ -644,7 +644,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.services_sociaux
@@ -661,7 +661,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.education
@@ -678,7 +678,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.sante
@@ -695,7 +695,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.autres_services
@@ -712,7 +712,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_total.total
@@ -729,7 +729,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.agriculture
@@ -746,7 +746,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.industries_extractives
@@ -763,7 +763,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.petrole
@@ -780,7 +780,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.gaz
@@ -797,7 +797,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.autres_extractives
@@ -814,7 +814,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.industries_manufacturieres
@@ -831,7 +831,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.raffinage
@@ -848,7 +848,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.autres_manufacturieres
@@ -865,7 +865,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.electricite
@@ -882,7 +882,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.eau_assainissement
@@ -899,7 +899,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.construction
@@ -916,7 +916,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.transports
@@ -933,7 +933,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.communication
@@ -950,7 +950,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.information
@@ -967,7 +967,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.canal_suez
@@ -984,7 +984,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.commerce
@@ -1001,7 +1001,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.finance
@@ -1018,7 +1018,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.securite_sociale_assurance
@@ -1035,7 +1035,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.hebergement_restauration
@@ -1052,7 +1052,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.immobilier
@@ -1069,7 +1069,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.immobilier_propriete
@@ -1086,7 +1086,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.services_aux_entreprises
@@ -1103,7 +1103,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.administration_publique
@@ -1120,7 +1120,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.services_sociaux
@@ -1137,7 +1137,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.education
@@ -1154,7 +1154,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.sante
@@ -1171,7 +1171,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.autres_services
@@ -1188,7 +1188,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_public.total
@@ -1205,7 +1205,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.agriculture
@@ -1222,7 +1222,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.industries_extractives
@@ -1239,7 +1239,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.petrole
@@ -1256,7 +1256,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.gaz
@@ -1273,7 +1273,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.autres_extractives
@@ -1290,7 +1290,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.industries_manufacturieres
@@ -1307,7 +1307,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.raffinage
@@ -1324,7 +1324,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.autres_manufacturieres
@@ -1341,7 +1341,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.electricite
@@ -1358,7 +1358,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.eau_assainissement
@@ -1375,7 +1375,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.construction
@@ -1392,7 +1392,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.transports
@@ -1409,7 +1409,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.communication
@@ -1426,7 +1426,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.information
@@ -1443,7 +1443,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.canal_suez
@@ -1460,7 +1460,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.commerce
@@ -1477,7 +1477,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.finance
@@ -1494,7 +1494,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.securite_sociale_assurance
@@ -1511,7 +1511,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.hebergement_restauration
@@ -1528,7 +1528,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.immobilier
@@ -1545,7 +1545,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.immobilier_propriete
@@ -1562,7 +1562,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.services_aux_entreprises
@@ -1579,7 +1579,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.administration_publique
@@ -1596,7 +1596,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.services_sociaux
@@ -1613,7 +1613,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.education
@@ -1630,7 +1630,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.sante
@@ -1647,7 +1647,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.autres_services
@@ -1664,7 +1664,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.mped_vab_activites_courant_prive.total
@@ -1681,7 +1681,7 @@
     url: https://mped.gov.eg/GrossDomestic?lang=en
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
+  - 'Brut : corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json'
   - Cases « N/A » vides; exercices 2022/23-2024/25 absents de la réponse MPED pour public et privé.
   - Publique/privée = propriété de l'unité, pas S.13/S.11.
 - id: eg.fmi_gfs_s13_tresorerie.recettes
@@ -1697,7 +1697,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.impots
@@ -1713,7 +1713,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.cotisations_sociales
@@ -1729,7 +1729,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.dons_recus
@@ -1745,7 +1745,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.autres_recettes
@@ -1761,7 +1761,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.depenses_courantes
@@ -1777,7 +1777,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.remuneration_salaries
@@ -1793,7 +1793,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.biens_services
@@ -1809,7 +1809,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.interets
@@ -1825,7 +1825,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.subventions
@@ -1841,7 +1841,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.dons_verses
@@ -1857,7 +1857,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.prestations_sociales
@@ -1873,7 +1873,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.autres_depenses
@@ -1889,7 +1889,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.investissement_non_financier
@@ -1905,7 +1905,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.depenses_totales
@@ -1921,7 +1921,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.capacite_besoin_financement
@@ -1937,7 +1937,7 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.
 - id: eg.fmi_gfs_s13_tresorerie.solde_primaire
@@ -1953,6 +1953,6 @@
     url: https://api.imf.org/external/sdmx/2.1/data/GFS_SSUC/EGY.*.*.*.*.*?startPeriod=1990
     consulte_le: '2026-12-22'
   caveats:
-  - 'Brut : corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json'
+  - 'Brut : corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json'
   - 'Base caisse, non SCN : pas de D.45/D.99 ni de consommation de capital fixe ; codes SCN indicatifs.'
   - Sous-secteurs (S1311B, S13112, S1314, S1321) disponibles à la source, non encore versés au cache.

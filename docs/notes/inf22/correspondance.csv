@@ -1,0 +1,491 @@
+ancien,nouveau,producteur,hebergeur,regle
+corpus/egypte/SHA256SUMS,corpus/SHA256SUMS,,,métadonnée du corpus (racine)
+corpus/egypte/ahram-hisab-khitami-2013-14-manah-ar.html,corpus/presse/ahram/ahram-hisab-khitami-2013-14-manah-ar.html,presse/ahram,ahram,presse (seul document détenu)
+corpus/egypte/alamiria-decision-2047-2025-carburants-ar.html,corpus/jo/alamiria-decision-2047-2025-carburants-ar.html,jo,alamiria,décision de prix des carburants du Premier ministre → JO (à vérifier)
+corpus/egypte/alamiria-decision-207-2023-electricite-ar.html,corpus/jo/alamiria-decision-207-2023-electricite-ar.html,jo,alamiria,décision rangée au registre avec les décisions du Premier ministre → JO (à vérifier)
+corpus/egypte/alamiria-waqai-194-2024-decision-217-ar.html,corpus/waqai/alamiria-waqai-194-2024-decision-217-ar.html,waqai,alamiria,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/alamiria-waqai-244-tabi-a-2023-decision-1269-2023-carburants-ar.html,corpus/waqai/alamiria-waqai-244-tabi-a-2023-decision-1269-2023-carburants-ar.html,waqai,alamiria,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/alamiria-waqai-81-tabi-2025-decision-166-2025-carburants-ar.html,corpus/waqai/alamiria-waqai-81-tabi-2025-decision-166-2025-carburants-ar.html,waqai,alamiria,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/aldhshan-decision-575-2021-fonds-logement-finances-ar.html,corpus/waqai/aldhshan-decision-575-2021-fonds-logement-finances-ar.html,waqai,aldhshan,décision du ministre du Logement → Waqa'i
+corpus/egypte/aldhshan-decision-576-2021-fonds-logement-contrats-ar.html,corpus/waqai/aldhshan-decision-576-2021-fonds-logement-contrats-ar.html,waqai,aldhshan,décision du ministre du Logement → Waqa'i
+corpus/egypte/aldhshan-loi-91-2005-ir-consolidee-ar.html,corpus/aldhshan/aldhshan-loi-91-2005-ir-consolidee-ar.html,aldhshan,aldhshan,consolidation ou recueil : auteur = qui l'a établi
+corpus/egypte/aleqaria-2026-budget-subvention-tamwin-178-milliards-ar.html,corpus/presse/aleqaria/aleqaria-2026-budget-subvention-tamwin-178-milliards-ar.html,presse/aleqaria,aleqaria,presse (seul document détenu)
+corpus/egypte/aljarida-2024-02-07-53246-salaire-minimum-ar.html,corpus/presse/aljarida/aljarida-2024-02-07-53246-salaire-minimum-ar.html,presse/aljarida,aljarida,presse (seul document détenu)
+corpus/egypte/allied-waqai-arrete-125-2021-reglement-tva-ar.pdf,corpus/waqai/allied-waqai-arrete-125-2021-reglement-tva-ar.pdf,waqai,allied,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/almal-nosi-cotisations-2025-26-ar.html,corpus/presse/almal/almal-nosi-cotisations-2025-26-ar.html,presse/almal,almal,presse (seul document détenu)
+corpus/egypte/almasdar-2023-03-02-decision-140-2023-carburants-ar.html,corpus/presse/almasdar/almasdar-2023-03-02-decision-140-2023-carburants-ar.html,presse/almasdar,almasdar,presse (seul document détenu)
+corpus/egypte/almasdar-2024-02-07-hazma-180-md-ar.html,corpus/presse/almasdar/almasdar-2024-02-07-hazma-180-md-ar.html,presse/almasdar,almasdar,presse (seul document détenu)
+corpus/egypte/almasdar-2025-02-26-152839-hazma-kouggak-ar.html,corpus/presse/almasdar/almasdar-2025-02-26-152839-hazma-kouggak-ar.html,presse/almasdar,almasdar,presse (seul document détenu)
+corpus/egypte/almasdar-2025-04-13-decision-166-2025-carburants-ar.html,corpus/presse/almasdar/almasdar-2025-04-13-decision-166-2025-carburants-ar.html,presse/almasdar,almasdar,presse (seul document détenu)
+corpus/egypte/almasdar-decision-mof-137-2016-waqai74-2016-03-29-ar.jpg,corpus/presse/almasdar/almasdar-decision-mof-137-2016-waqai74-2016-03-29-ar.jpg,presse/almasdar,almasdar,presse (seul document détenu)
+corpus/egypte/almasdar-loi-71-2024-uhia-compte-2022-23-ar.html,corpus/presse/almasdar/almasdar-loi-71-2024-uhia-compte-2022-23-ar.html,presse/almasdar,almasdar,presse (seul document détenu)
+corpus/egypte/almasryalyoum-2020-1937386-aide-irreguliers-ar.html,corpus/presse/almasryalyoum/almasryalyoum-2020-1937386-aide-irreguliers-ar.html,presse/almasryalyoum,almasryalyoum,presse (seul document détenu)
+corpus/egypte/almasryalyoum-2022-07-13-decision-581-2022-carburants-ar.html,corpus/presse/almasryalyoum/almasryalyoum-2022-07-13-decision-581-2022-carburants-ar.html,presse/almasryalyoum,almasryalyoum,presse (seul document détenu)
+corpus/egypte/almasryalyoum-2023-11-03-decision-1269-2023-carburants-ar.html,corpus/presse/almasryalyoum/almasryalyoum-2023-11-03-decision-1269-2023-carburants-ar.html,presse/almasryalyoum,almasryalyoum,presse (seul document détenu)
+corpus/egypte/almasryalyoum-2024-3261255-logement-social-ar.html,corpus/presse/almasryalyoum/almasryalyoum-2024-3261255-logement-social-ar.html,presse/almasryalyoum,almasryalyoum,presse (seul document détenu)
+corpus/egypte/almasryalyoum-2026-07-26-tarifs-electricite-ar.html,corpus/presse/almasryalyoum/almasryalyoum-2026-07-26-tarifs-electricite-ar.html,presse/almasryalyoum,almasryalyoum,presse (seul document détenu)
+corpus/egypte/almasryalyoum-2026-08-tarifs-electricite-ar.html,corpus/presse/almasryalyoum/almasryalyoum-2026-08-tarifs-electricite-ar.html,presse/almasryalyoum,almasryalyoum,presse (seul document détenu)
+corpus/egypte/alqaheratimes-2026-03-11-296609.html,corpus/presse/alqaheratimes/alqaheratimes-2026-03-11-296609.html,presse/alqaheratimes,alqaheratimes,presse (seul document détenu)
+corpus/egypte/alsolta-2022-08-04-decision-160-2022-electricite-ar.html,corpus/presse/alsolta/alsolta-2022-08-04-decision-160-2022-electricite-ar.html,presse/alsolta,alsolta,presse (seul document détenu)
+corpus/egypte/amiriya-loi-11-1991-ventes-recueil-2009-ar.pdf,corpus/amiriya/amiriya-loi-11-1991-ventes-recueil-2009-ar.pdf,amiriya,amiriya,consolidation ou recueil : auteur = qui l'a établi
+corpus/egypte/amwalalghad-2020-09-27-minha-irreguliers-prolongation-ar.html,corpus/presse/amwalalghad/amwalalghad-2020-09-27-minha-irreguliers-prolongation-ar.html,presse/amwalalghad,amwalalghad,presse (seul document détenu)
+corpus/egypte/amwalalghad-2025-04-17-minha-irreguliers-1500-ar.html,corpus/presse/amwalalghad/amwalalghad-2025-04-17-minha-irreguliers-1500-ar.html,presse/amwalalghad,amwalalghad,presse (seul document détenu)
+corpus/egypte/amwalalghad-2026-11-04-cabinet-aide-monetaire-buhaira-ar.html,corpus/presse/amwalalghad/amwalalghad-2026-11-04-cabinet-aide-monetaire-buhaira-ar.html,presse/amwalalghad,amwalalghad,presse (seul document détenu)
+corpus/egypte/andersen-loi-196-2008-property-tax-en.pdf,corpus/andersen/andersen-loi-196-2008-property-tax-en.pdf,andersen,andersen,traduction : auteur = traducteur
+corpus/egypte/andersen-loi-206-2020-unified-tax-procedures-en.pdf,corpus/andersen/andersen-loi-206-2020-unified-tax-procedures-en.pdf,andersen,andersen,traduction : auteur = traducteur
+corpus/egypte/andersen-loi-assurance-sociale-148-2019-en.pdf,corpus/andersen/andersen-loi-assurance-sociale-148-2019-en.pdf,andersen,andersen,traduction : auteur = traducteur
+corpus/egypte/andersen-loi-ir-91-2005-en.pdf,corpus/andersen/andersen-loi-ir-91-2005-en.pdf,andersen,andersen,traduction : auteur = traducteur
+corpus/egypte/arab-reform-initiative-takaful-karama-2025-04-en.pdf,corpus/arab-reform-initiative/arab-reform-initiative-takaful-karama-2025-04-en.pdf,arab-reform-initiative,arab,producteur = préfixe
+corpus/egypte/asa-mee-rusum-damghat-fawatir-2015-08-ar.pdf,corpus/asa/asa-mee-rusum-damghat-fawatir-2015-08-ar.pdf,asa,asa,producteur = préfixe
+corpus/egypte/bm-per-developpement-humain-2022-en.pdf,corpus/worldbank/bm-per-developpement-humain-2022-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2014-15-en.pdf,corpus/worldbank/bm-sssnp-audit-2014-15-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2015-16-en.pdf,corpus/worldbank/bm-sssnp-audit-2015-16-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2016-17-en.pdf,corpus/worldbank/bm-sssnp-audit-2016-17-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2017-18-en.pdf,corpus/worldbank/bm-sssnp-audit-2017-18-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2019-20-en.pdf,corpus/worldbank/bm-sssnp-audit-2019-20-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2020-21-en.pdf,corpus/worldbank/bm-sssnp-audit-2020-21-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2021-22-en.pdf,corpus/worldbank/bm-sssnp-audit-2021-22-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2022-23-en.pdf,corpus/worldbank/bm-sssnp-audit-2022-23-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-audit-2023-24-en.pdf,corpus/worldbank/bm-sssnp-audit-2023-24-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-icr-2024-en.pdf,corpus/worldbank/bm-sssnp-icr-2024-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-lettre-decaissement-2015-en.pdf,corpus/worldbank/bm-sssnp-lettre-decaissement-2015-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/bm-sssnp-lettre-decaissement-af-2019-en.pdf,corpus/worldbank/bm-sssnp-lettre-decaissement-af-2019-en.pdf,worldbank,bm,producteur = préfixe
+corpus/egypte/budget-rapport-compte-definitif-2022-12-ar.pdf,corpus/mof/budget-rapport-compte-definitif-2022-12-ar.pdf,mof,budget,producteur = préfixe
+corpus/egypte/cabinet-2017-05-29-news-5961-takaful-ir-ar.html,corpus/cabinet/cabinet-2017-05-29-news-5961-takaful-ir-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2022-10-31-news-36370-tamin-sihhi-ar.html,corpus/cabinet/cabinet-2022-10-31-news-36370-tamin-sihhi-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2023-09-20-news-68685-takaful-15-ar.html,corpus/cabinet/cabinet-2023-09-20-news-68685-takaful-15-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2024-02-08-meeting-11772-cm276-ar.html,corpus/cabinet/cabinet-2024-02-08-meeting-11772-cm276-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2025-02-27-news-78727-hazma-ar.html,corpus/cabinet/cabinet-2025-02-27-news-78727-hazma-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2025-02-hazma-himaya-ijtimaiya-ministre-finances-wayback-ar.html,corpus/cabinet/cabinet-2025-02-hazma-himaya-ijtimaiya-ministre-finances-wayback-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2025-03-19-news-80868-hazma-ar.html,corpus/cabinet/cabinet-2025-03-19-news-80868-hazma-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2026-02-15-news-84966-hazma-mof-ar.html,corpus/cabinet/cabinet-2026-02-15-news-84966-hazma-mof-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2026-02-15-news-84967-hazma-pm-ar.html,corpus/cabinet/cabinet-2026-02-15-news-84967-hazma-pm-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2026-03-10-news-85066-madd-ar.html,corpus/cabinet/cabinet-2026-03-10-news-85066-madd-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-2026-03-10-news-85071-pm-madd-ar.html,corpus/cabinet/cabinet-2026-03-10-news-85071-pm-madd-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cabinet-nosi-compte-definitif-2022-23-ar.html,corpus/cabinet/cabinet-nosi-compte-definitif-2022-23-ar.html,cabinet,cabinet,producteur = préfixe
+corpus/egypte/cairo24-2026-03-10-2385815.html,corpus/presse/cairo24/cairo24-2026-03-10-2385815.html,presse/cairo24,cairo24,presse (seul document détenu)
+corpus/egypte/cairo24-2026-03-18-2390135.html,corpus/presse/cairo24/cairo24-2026-03-18-2390135.html,presse/cairo24,cairo24,presse (seul document détenu)
+corpus/egypte/capmas-hiecs-2023-24-volume-1-ar.pdf,corpus/capmas/capmas-hiecs-2023-24-volume-1-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-2023-24-volume-2-ar.pdf,corpus/capmas/capmas-hiecs-2023-24-volume-2-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-2023-24-volume-3-ar.pdf,corpus/capmas/capmas-hiecs-2023-24-volume-3-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-2023-24-volume-4-ar.pdf,corpus/capmas/capmas-hiecs-2023-24-volume-4-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-2023-24-volume-5-ar.pdf,corpus/capmas/capmas-hiecs-2023-24-volume-5-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-indicateurs-pauvrete-2019-20-ar.pdf,corpus/capmas/capmas-hiecs-indicateurs-pauvrete-2019-20-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-indicateurs-subventions-2019-20-ar.pdf,corpus/capmas/capmas-hiecs-indicateurs-subventions-2019-20-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-note-explicative-2023-24-ar.pdf,corpus/capmas/capmas-hiecs-note-explicative-2023-24-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-pauvrete-multidimensionnelle-2021-22-ar.pdf,corpus/capmas/capmas-hiecs-pauvrete-multidimensionnelle-2021-22-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-hiecs-resultats-2023-24-ar.pdf,corpus/capmas/capmas-hiecs-resultats-2023-24-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2012-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2012-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2013-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2013-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2014-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2014-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2015-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2015-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2016-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2016-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2017-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2017-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2018-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2018-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2019-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2019-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2020-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2020-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2021-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2021-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2022-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2022-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ihsaat-khadamat-ijtimaiya-2024-ar.pdf,corpus/capmas/capmas-ihsaat-khadamat-ijtimaiya-2024-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2012-01-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2012-01-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2012-02-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2012-02-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2012-03-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2012-03-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2012-04-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2012-04-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2012-05-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2012-05-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2012-06-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2012-06-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2013-01-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2013-01-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2013-06-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2013-06-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2014-06-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2014-06-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2015-06-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2015-06-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2015-07-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2015-07-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2016-07-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2016-07-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2019-12-en.pdf,corpus/capmas/capmas-ipc-bulletin-2019-12-en.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2020-07-en.pdf,corpus/capmas/capmas-ipc-bulletin-2020-07-en.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2022-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2022-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2025-12-ar.pdf,corpus/capmas/capmas-ipc-bulletin-2025-12-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-ipc-bulletin-2026-10-ar.xlsx,corpus/capmas/capmas-ipc-bulletin-2026-10-ar.xlsx,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-kitab-ihsai-2011-ar.pdf,corpus/capmas/capmas-kitab-ihsai-2011-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-kitab-ihsai-2012-ar.pdf,corpus/capmas/capmas-kitab-ihsai-2012-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-kitab-ihsai-2021-ar.pdf,corpus/capmas/capmas-kitab-ihsai-2021-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-kitab-ihsai-2024-ar.pdf,corpus/capmas/capmas-kitab-ihsai-2024-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-kitab-ihsai-2025-ar.pdf,corpus/capmas/capmas-kitab-ihsai-2025-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-misr-fi-arqam-2023-ar.pdf,corpus/capmas/capmas-misr-fi-arqam-2023-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-misr-fi-arqam-2026-ar.pdf,corpus/capmas/capmas-misr-fi-arqam-2026-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-nachra-khadamat-ijtimaiya-2023-ar.pdf,corpus/capmas/capmas-nachra-khadamat-ijtimaiya-2023-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-nachra-khadamat-ijtimaiya-2024-ar.pdf,corpus/capmas/capmas-nachra-khadamat-ijtimaiya-2024-ar.pdf,capmas,capmas,producteur = préfixe
+corpus/egypte/capmas-statistiques-services-sociaux-2023-ar.txt,corpus/capmas/capmas-statistiques-services-sociaux-2023-ar.txt,capmas,capmas,producteur = préfixe
+corpus/egypte/capture.txt,corpus/capture.txt,,,métadonnée du corpus (racine)
+corpus/egypte/cbe-circulaire-2021-07-13-initiative-3pct-wayback-ar.pdf,corpus/cbe/cbe-circulaire-2021-07-13-initiative-3pct-wayback-ar.pdf,cbe,cbe,producteur = préfixe
+corpus/egypte/cbe-msb-2012-07-en.pdf,corpus/cbe/cbe-msb-2012-07-en.pdf,cbe,cbe,producteur = préfixe
+corpus/egypte/cbe-rapport-annuel-2011-12-en.pdf,corpus/cbe/cbe-rapport-annuel-2011-12-en.pdf,cbe,cbe,producteur = préfixe
+corpus/egypte/cc-loi-15-2023-developpement-ar.html,corpus/jo/cc-loi-15-2023-developpement-ar.html,jo,cc,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/cc-loi-153-2018-developpement-ar.html,corpus/jo/cc-loi-153-2018-developpement-ar.html,jo,cc,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/cc-loi-90-2004-developpement-ar.html,corpus/jo/cc-loi-90-2004-developpement-ar.html,jo,cc,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/cm-communique-2023-08-17-electricite-ar.pdf,corpus/cabinet/cm-communique-2023-08-17-electricite-ar.pdf,cabinet,cm,producteur = préfixe
+corpus/egypte/cnn-arabic-2024-02-07-hazma-180-md-ar.html,corpus/presse/cnn/cnn-arabic-2024-02-07-hazma-180-md-ar.html,presse/cnn,cnn,presse (seul document détenu)
+corpus/egypte/cnn-arabic-2024-02-08-hazma-beneficiaires-ar.html,corpus/presse/cnn/cnn-arabic-2024-02-08-hazma-beneficiaires-ar.html,presse/cnn,cnn,presse (seul document détenu)
+corpus/egypte/cnn-arabic-2026-07-13-850000-cartes-radiees-ar.html,corpus/presse/cnn/cnn-arabic-2026-07-13-850000-cartes-radiees-ar.html,presse/cnn,cnn,presse (seul document détenu)
+corpus/egypte/conseil-etat-fatwa-58-1-653-2021-09-07-exoneration-handicap-ar.html,corpus/conseil-etat/conseil-etat-fatwa-58-1-653-2021-09-07-exoneration-handicap-ar.html,conseil-etat,conseil,producteur = préfixe
+corpus/egypte/dostor-2024-05-30-decision-mosili-prix-pain-20-piastres-ar.html,corpus/presse/dostor/dostor-2024-05-30-decision-mosili-prix-pain-20-piastres-ar.html,presse/dostor,dostor,presse (seul document détenu)
+corpus/egypte/dostor-2024-10-15-decision-157-2024-boulangeries-ar.html,corpus/presse/dostor/dostor-2024-10-15-decision-157-2024-boulangeries-ar.html,presse/dostor,dostor,presse (seul document détenu)
+corpus/egypte/dostor-2025-02-27-4982477-hazma-7-fiat-ar.html,corpus/presse/dostor/dostor-2025-02-27-4982477-hazma-7-fiat-ar.html,presse/dostor,dostor,presse (seul document détenu)
+corpus/egypte/dostor-2025-02-27-hazma-kouggak-ar.html,corpus/presse/dostor/dostor-2025-02-27-hazma-kouggak-ar.html,presse/dostor,dostor,presse (seul document détenu)
+corpus/egypte/dostor-2026-04-03-khobara-dariba-ihfa-60000-ar.html,corpus/presse/dostor/dostor-2026-04-03-khobara-dariba-ihfa-60000-ar.html,presse/dostor,dostor,presse (seul document détenu)
+corpus/egypte/eces-economic-profile-statistics-2024-en.pdf,corpus/eces/eces-economic-profile-statistics-2024-en.pdf,eces,eces,producteur = préfixe
+corpus/egypte/eda-jo-loi-151-2019-achats-medicaux-ar.pdf,corpus/jo/eda-jo-loi-151-2019-achats-medicaux-ar.pdf,jo,eda,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eehc-rapport-annuel-2024-25-ar.pdf,corpus/eehc/eehc-rapport-annuel-2024-25-ar.pdf,eehc,eehc,producteur = préfixe
+corpus/egypte/eehc-rapport-annuel-2024-25-en.pdf,corpus/eehc/eehc-rapport-annuel-2024-25-en.pdf,eehc,eehc,producteur = préfixe
+corpus/egypte/eehc-rapport-annuel-2024-en.pdf,corpus/eehc/eehc-rapport-annuel-2024-en.pdf,eehc,eehc,producteur = préfixe
+corpus/egypte/egylawsite-decision-mof-126-2006-ar.html,corpus/waqai/egylawsite-decision-mof-126-2006-ar.html,waqai,egylawsite,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/egyls-mof-consumer-finance-interest-2020-06-07-ar.html,corpus/mof/egyls-mof-consumer-finance-interest-2020-06-07-ar.html,mof,egyls,communiqué du ministère des Finances (reproduction)
+corpus/egypte/egyptera-communique-2026-08-tarifs-electricite-ar.pdf,corpus/egyptera/egyptera-communique-2026-08-tarifs-electricite-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-decision-101-2025-ar.pdf,corpus/egyptera/egyptera-decision-101-2025-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-decision-111-2019-tarif-ar.pdf,corpus/egyptera/egyptera-decision-111-2019-tarif-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-decision-1539-2025-ar.pdf,corpus/egyptera/egyptera-decision-1539-2025-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-decision-157-2018-tarif-ar.pdf,corpus/egyptera/egyptera-decision-157-2018-tarif-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-decision-673-2025-ar.pdf,corpus/egyptera/egyptera-decision-673-2025-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-extend-date-ar.pdf,corpus/egyptera/egyptera-extend-date-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-loi-87-2015-electricite-ar.pdf,corpus/jo/egyptera-loi-87-2015-electricite-ar.pdf,jo,egyptera,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/egyptera-tarif-2014-2015-ar.pdf,corpus/egyptera/egyptera-tarif-2014-2015-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2015-2016-ar.pdf,corpus/egyptera/egyptera-tarif-2015-2016-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2016-2017-ar.pdf,corpus/egyptera/egyptera-tarif-2016-2017-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2017-2018-ar.pdf,corpus/egyptera/egyptera-tarif-2017-2018-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2020-2025-ar.pdf,corpus/egyptera/egyptera-tarif-2020-2025-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2024-01-page-ar.html,corpus/egyptera/egyptera-tarif-2024-01-page-ar.html,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2024-08-page-ar.html,corpus/egyptera/egyptera-tarif-2024-08-page-ar.html,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2026-04-en-2026-12-11.html,corpus/egyptera/egyptera-tarif-2026-04-en-2026-12-11.html,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-2026-04-page-ar.html,corpus/egyptera/egyptera-tarif-2026-04-page-ar.html,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-decision-2023-2024-ar.pdf,corpus/egyptera/egyptera-tarif-decision-2023-2024-ar.pdf,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/egyptera-tarif-menu-2026-12-10-ar.html,corpus/egyptera/egyptera-tarif-menu-2026-12-10-ar.html,egyptera,egyptera,document de l'EgyptERA
+corpus/egypte/elmuashir-2023-01-24-decision-8-2023-electricite-ar.html,corpus/presse/elmuashir/elmuashir-2023-01-24-decision-8-2023-electricite-ar.html,presse/elmuashir,elmuashir,presse (seul document détenu)
+corpus/egypte/elnabaa-2021-04-14-carte-services-integres-2e-phase-ar.html,corpus/presse/elnabaa/elnabaa-2021-04-14-carte-services-integres-2e-phase-ar.html,presse/elnabaa,elnabaa,presse (seul document détenu)
+corpus/egypte/elwatan-2020-10-08-4997962-4e-minha-ar.html,corpus/presse/elwatan/elwatan-2020-10-08-4997962-4e-minha-ar.html,presse/elwatan,elwatan,presse (seul document détenu)
+corpus/egypte/elwatan-2023-10-05-6846541-irreguliers-9-ans-ar.html,corpus/presse/elwatan/elwatan-2023-10-05-6846541-irreguliers-9-ans-ar.html,presse/elwatan,elwatan,presse (seul document détenu)
+corpus/egypte/elwatan-2026-04-22-8270649.html,corpus/presse/elwatan/elwatan-2026-04-22-8270649.html,presse/elwatan,elwatan,presse (seul document détenu)
+corpus/egypte/escwa-ophi-egypt-mpi-rapport-2024-en.pdf,corpus/escwa/escwa-ophi-egypt-mpi-rapport-2024-en.pdf,escwa,escwa,producteur = préfixe
+corpus/egypte/escwa-social-protection-egypt-national-review-2025-en.pdf,corpus/escwa/escwa-social-protection-egypt-national-review-2025-en.pdf,escwa,escwa,producteur = préfixe
+corpus/egypte/eta-arrete-417-2025-reglement-tva-ar.pdf,corpus/waqai/eta-arrete-417-2025-reglement-tva-ar.pdf,waqai,eta,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/eta-arrete-418-2025-reglement-tva-ar.pdf,corpus/waqai/eta-arrete-418-2025-reglement-tva-ar.pdf,waqai,eta,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/eta-arrete-420-2025-reglement-tva-ar.pdf,corpus/waqai/eta-arrete-420-2025-reglement-tva-ar.pdf,waqai,eta,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/eta-arrete-450-2026-litiges-fiscaux-ar.pdf,corpus/waqai/eta-arrete-450-2026-litiges-fiscaux-ar.pdf,waqai,eta,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/eta-arrete-66-2017-reglement-tva-ar.pdf,corpus/waqai/eta-arrete-66-2017-reglement-tva-ar.pdf,waqai,eta,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/eta-dl-101-2012-ir-ar.pdf,corpus/jo/eta-dl-101-2012-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-dl-53-2014-ir-ar.pdf,corpus/jo/eta-dl-53-2014-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-dl-96-2015-ir-ar.pdf,corpus/jo/eta-dl-96-2015-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-10-2019-ir-ar.pdf,corpus/jo/eta-loi-10-2019-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-11-2013-ir-ar.pdf,corpus/jo/eta-loi-11-2013-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-148-2026-developpement-ar.pdf,corpus/jo/eta-loi-148-2026-developpement-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-153-2026-timbre-ar.pdf,corpus/jo/eta-loi-153-2026-timbre-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-158-2018-ir-ar.pdf,corpus/jo/eta-loi-158-2018-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-17-2015-ir-ar.pdf,corpus/jo/eta-loi-17-2015-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-196-2008-impot-foncier-ar.pdf,corpus/jo/eta-loi-196-2008-impot-foncier-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-199-2020-ir-timbre-ar.pdf,corpus/jo/eta-loi-199-2020-ir-timbre-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-199-2020-jo39-mkr-z-2020-09-30-ar.pdf,corpus/jo/eta-loi-199-2020-jo39-mkr-z-2020-09-30-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-206-2020-procedures-ar.pdf,corpus/jo/eta-loi-206-2020-procedures-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-26-2020-jo19-tabi-2020-05-07-ar.pdf,corpus/jo/eta-loi-26-2020-jo19-tabi-2020-05-07-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-6-2025-regime-simplifie-ar.pdf,corpus/jo/eta-loi-6-2025-regime-simplifie-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-76-2017-ir-ar.pdf,corpus/jo/eta-loi-76-2017-ir-ar.pdf,jo,eta,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/eta-loi-tva-67-2016-en.pdf,corpus/eta/eta-loi-tva-67-2016-en.pdf,eta,eta,traduction : auteur = traducteur
+corpus/egypte/eta-recueil-loi-ir-91-2005-amendements-2018-ar.pdf,corpus/eta/eta-recueil-loi-ir-91-2005-amendements-2018-ar.pdf,eta,eta,consolidation ou recueil : auteur = qui l'a établi
+corpus/egypte/eta-reglement-tva-2016-en.pdf,corpus/eta/eta-reglement-tva-2016-en.pdf,eta,eta,traduction : auteur = traducteur
+corpus/egypte/fmi-gfs-ssuc-egy-2026-12-22-en.json,corpus/imf/fmi-gfs-ssuc-egy-2026-12-22-en.json,imf,fmi,producteur = préfixe
+corpus/egypte/fmi-ifs-egp-usd-moyenne-mensuelle.json,corpus/imf/fmi-ifs-egp-usd-moyenne-mensuelle.json,imf,fmi,producteur = préfixe
+corpus/egypte/gafi-investment-incentives-sep-2026-en.pdf,corpus/gafi/gafi-investment-incentives-sep-2026-en.pdf,gafi,gafi,document de la GAFI
+corpus/egypte/gafi-loi-72-2017-consolide-reglement-2023-ar.pdf,corpus/gafi/gafi-loi-72-2017-consolide-reglement-2023-ar.pdf,gafi,gafi,consolidation ou recueil : auteur = qui l'a établi
+corpus/egypte/idsc-catalogue-2026-12-24.tsv,corpus/idsc-catalogue-2026-12-24.tsv,,,métadonnée du corpus (racine)
+corpus/egypte/imf-cr-26-224-egypte.pdf,corpus/imf/imf-cr-26-224-egypte.pdf,imf,imf,producteur = préfixe
+corpus/egypte/imf-cr10-94-egypte-article-iv-2010-en.pdf,corpus/imf/imf-cr10-94-egypte-article-iv-2010-en.pdf,imf,imf,producteur = préfixe
+corpus/egypte/imf-cr15-33-egypte-article-iv-2014-en.pdf,corpus/imf/imf-cr15-33-egypte-article-iv-2014-en.pdf,imf,imf,producteur = préfixe
+corpus/egypte/jo-18-mukarrar-2008-05-05-loi-114-2008-manshurat-ar.pdf,corpus/jo/jo-18-mukarrar-2008-05-05-loi-114-2008-manshurat-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-21-tabi-2010-05-27-loi-73-2010-budget-manshurat-ar.pdf,corpus/jo/jo-21-tabi-2010-05-27-loi-73-2010-budget-manshurat-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-24-mukarrar-b-2011-06-21-decret-loi-49-2011-ventes-manshurat-ar.pdf,corpus/jo/jo-24-mukarrar-b-2011-06-21-decret-loi-49-2011-ventes-manshurat-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-dl-117-2014-impot-foncier-ar.pdf,corpus/jo/jo-dl-117-2014-impot-foncier-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-istidrak-lois-149-150-151-2026-ar.pdf,corpus/jo/jo-istidrak-lois-149-150-151-2026-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-13-2020-tva-amendement-ar.pdf,corpus/jo/jo-loi-13-2020-tva-amendement-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-137-2011-compte-definitif-2009-10-ar.pdf,corpus/jo/jo-loi-137-2011-compte-definitif-2009-10-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-149-2026-ar.pdf,corpus/jo/jo-loi-149-2026-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-151-2026-ir-ar.pdf,corpus/jo/jo-loi-151-2026-ir-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-157-2025-tva-amendement-ar.pdf,corpus/jo/jo-loi-157-2025-tva-amendement-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-177-2023-tva-amendement-ar.pdf,corpus/jo/jo-loi-177-2023-tva-amendement-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-208-2017-tva-amendement-ar.pdf,corpus/jo/jo-loi-208-2017-tva-amendement-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-24-2023-tva-ar.pdf,corpus/jo/jo-loi-24-2023-tva-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-3-2022-tva-amendement-ar.pdf,corpus/jo/jo-loi-3-2022-tva-amendement-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-30-2023-ir-ar.pdf,corpus/jo/jo-loi-30-2023-ir-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-91-2005-ir-ar.pdf,corpus/jo/jo-loi-91-2005-ir-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-compte-definitif-2011-12-ar.pdf,corpus/jo/jo-loi-compte-definitif-2011-12-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-compte-definitif-2012-13-ar.pdf,corpus/jo/jo-loi-compte-definitif-2012-13-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-compte-definitif-2019-20-ar.pdf,corpus/jo/jo-loi-compte-definitif-2019-20-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-compte-definitif-2020-21-ar.pdf,corpus/jo/jo-loi-compte-definitif-2020-21-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-compte-definitif-2021-22-ar.pdf,corpus/jo/jo-loi-compte-definitif-2021-22-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-compte-definitif-2023-24-ar.pdf,corpus/jo/jo-loi-compte-definitif-2023-24-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-compte-definitif-2024-25-ar.pdf,corpus/jo/jo-loi-compte-definitif-2024-25-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/jo-loi-tva-67-2016-ar.pdf,corpus/jo/jo-loi-tva-67-2016-ar.pdf,jo,jo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/lai-qanun-10-2018-huquq-dhawi-iaqa-manshurat-ar.pdf,corpus/jo/lai-qanun-10-2018-huquq-dhawi-iaqa-manshurat-ar.pdf,jo,lai,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/laweg-qarar-ra-wuzara-1558-2019-tasir-talqai-ar.html,corpus/jo/laweg-qarar-ra-wuzara-1558-2019-tasir-talqai-ar.html,jo,laweg,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/lawhub-jo-14-tabi-2025-04-03-loi-12-2025-ar.pdf,corpus/jo/lawhub-jo-14-tabi-2025-04-03-loi-12-2025-ar.pdf,jo,lawhub,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/lawhub-jo-loi-155-2026-uhi-ar.pdf,corpus/jo/lawhub-jo-loi-155-2026-uhi-ar.pdf,jo,lawhub,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/lawhub-loi-111-1980-timbre-consolide-ar.html,corpus/lawhub/lawhub-loi-111-1980-timbre-consolide-ar.html,lawhub,lawhub,consolidation ou recueil : auteur = qui l'a établi
+corpus/egypte/lawhub-waqai-arrete-190-2025-reglement-tva-ar.pdf,corpus/waqai/lawhub-waqai-arrete-190-2025-reglement-tva-ar.pdf,waqai,lawhub,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/lawhub-waqai-arrete-639-2026-reglement-tva-ar.pdf,corpus/waqai/lawhub-waqai-arrete-639-2026-reglement-tva-ar.pdf,waqai,lawhub,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/lawyeregypt-loi-12-2025-daman-ijtimai-ar.html,corpus/jo/lawyeregypt-loi-12-2025-daman-ijtimai-ar.html,jo,lawyeregypt,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/lawyeregypt-loi-155-2002-tanmiyat-tasdir-ar.html,corpus/jo/lawyeregypt-loi-155-2002-tanmiyat-tasdir-ar.html,jo,lawyeregypt,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/loi-73-2010-budget-2010-11-ar.pdf,corpus/jo/loi-73-2010-budget-2010-11-ar.pdf,jo,?,loi → JO (hébergeur inconnu)
+corpus/egypte/manshurat-1558-2019-presse-ar.html,corpus/presse/non-identifie/manshurat-1558-2019-presse-ar.html,presse/non-identifie,manshurat,"article de presse reproduit, titre non identifié"
+corpus/egypte/manshurat-2021-07-23-decision-1483-2021-carburants-presse-ar.html,corpus/presse/non-identifie/manshurat-2021-07-23-decision-1483-2021-carburants-presse-ar.html,presse/non-identifie,manshurat,"article de presse reproduit, titre non identifié"
+corpus/egypte/manshurat-2021-10-08-decision-1680-2021-carburants-presse-ar.html,corpus/presse/non-identifie/manshurat-2021-10-08-decision-1680-2021-carburants-presse-ar.html,presse/non-identifie,manshurat,"article de presse reproduit, titre non identifié"
+corpus/egypte/manshurat-decision-pm-1625-2002-reglement-zes-ar.pdf,corpus/jo/manshurat-decision-pm-1625-2002-reglement-zes-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-decision-pm-2310-2017-reglement-investissement-jo-43-mukarrar-a-ar.pdf,corpus/jo/manshurat-decision-pm-2310-2017-reglement-investissement-jo-43-mukarrar-a-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-decret-loi-101-2012-ir-ar.pdf,corpus/jo/manshurat-decret-loi-101-2012-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-decret-loi-44-2014-ir-temporaire-ar.pdf,corpus/jo/manshurat-decret-loi-44-2014-ir-temporaire-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-decret-loi-51-2011-budget-ir-ar.pdf,corpus/jo/manshurat-decret-loi-51-2011-budget-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-dl-104-2012-timbre-ar.pdf,corpus/jo/manshurat-dl-104-2012-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-dl-27-2015-modif-zones-speciales-jo-25-mukarrar-d-ar.pdf,corpus/jo/manshurat-dl-27-2015-modif-zones-speciales-jo-25-mukarrar-d-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-10-ghayr-i3tiyadi-1939-01-26-loi-14-1939-ir-ar.pdf,corpus/jo/manshurat-jo-10-ghayr-i3tiyadi-1939-01-26-loi-14-1939-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-109-1942-06-11-loi-19-1942-ir-ar.pdf,corpus/jo/manshurat-jo-109-1942-06-11-loi-19-1942-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-20-tabi-a-2000-05-18-loi-90-2000-ir-ar.pdf,corpus/jo/manshurat-jo-20-tabi-a-2000-05-18-loi-90-2000-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-24-tabi-1991-06-13-loi-20-1991-ir-ar.pdf,corpus/jo/manshurat-jo-24-tabi-1991-06-13-loi-20-1991-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-25-mukarrar-1996-06-30-loi-90-1996-ir-ar.pdf,corpus/jo/manshurat-jo-25-mukarrar-1996-06-30-loi-90-1996-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-25-tabi-a-2008-06-19-loi-128-2008-ar.pdf,corpus/jo/manshurat-jo-25-tabi-a-2008-06-19-loi-128-2008-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-27-mukarrar-1996-07-14-loi-226-1996-ir-ar.pdf,corpus/jo/manshurat-jo-27-mukarrar-1996-07-14-loi-226-1996-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-27-tabi-j-1983-07-07-loi-87-1983-ir-ar.pdf,corpus/jo/manshurat-jo-27-tabi-j-1983-07-07-loi-87-1983-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-3-1993-01-14-loi-1-1993-ir-ar.pdf,corpus/jo/manshurat-jo-3-1993-01-14-loi-1-1993-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-37-tabi-1981-09-10-loi-157-1981-ir-ar.pdf,corpus/jo/manshurat-jo-37-tabi-1981-09-10-loi-157-1981-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-52-mukarrar-1993-12-31-loi-187-1993-ir-ar.pdf,corpus/jo/manshurat-jo-52-mukarrar-1993-12-31-loi-187-1993-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-52-mukarrar-1997-12-28-loi-162-1997-ir-ar.pdf,corpus/jo/manshurat-jo-52-mukarrar-1997-12-28-loi-162-1997-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-89-1950-09-11-loi-155-1950-surtaxe-ir-ar.pdf,corpus/jo/manshurat-jo-89-1950-09-11-loi-155-1950-surtaxe-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-96-1951-10-20-loi-174-1951-ir-ar.pdf,corpus/jo/manshurat-jo-96-1951-10-20-loi-174-1951-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-decision-pm-2733-2018-reglement-handicapes-ar.pdf,corpus/jo/manshurat-jo-decision-pm-2733-2018-reglement-handicapes-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-dl-86-2012-assurance-enfants-ar.pdf,corpus/jo/manshurat-jo-dl-86-2012-assurance-enfants-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-loi-39-1975-rehabilitation-handicapes-ar.pdf,corpus/jo/manshurat-jo-loi-39-1975-rehabilitation-handicapes-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-loi-91-2005-ir-ar.pdf,corpus/jo/manshurat-jo-loi-91-2005-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-loi-99-1992-assurance-eleves-ar.pdf,corpus/jo/manshurat-jo-loi-99-1992-assurance-eleves-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-jo-loi-99-2018-pensions-handicapes-ar.pdf,corpus/jo/manshurat-jo-loi-99-2018-pensions-handicapes-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-10-2000-timbre-ar.pdf,corpus/jo/manshurat-loi-10-2000-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-104-1987-timbre-ar.pdf,corpus/jo/manshurat-loi-104-1987-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-11-1995-timbre-ar.pdf,corpus/jo/manshurat-loi-11-1995-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-11-2013-ir-ar.pdf,corpus/jo/manshurat-loi-11-2013-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-111-1980-timbre-ar.pdf,corpus/jo/manshurat-loi-111-1980-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-114-2008-ir-ar.pdf,corpus/jo/manshurat-loi-114-2008-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-115-1980-timbre-ar.pdf,corpus/jo/manshurat-loi-115-1980-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-115-2008-timbre-ar.pdf,corpus/jo/manshurat-loi-115-2008-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-138-2019-timbre-ar.pdf,corpus/jo/manshurat-loi-138-2019-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-141-2019-modif-investissement-jo-30-mukarrar-d-ar.pdf,corpus/jo/manshurat-loi-141-2019-modif-investissement-jo-30-mukarrar-d-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-143-2006-timbre-ar.pdf,corpus/jo/manshurat-loi-143-2006-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-146-2006-developpement-ar.pdf,corpus/jo/manshurat-loi-146-2006-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-147-1984-developpement-ressources-ar.pdf,corpus/jo/manshurat-loi-147-1984-developpement-ressources-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-153-2018-developpement-ar.pdf,corpus/jo/manshurat-loi-153-2018-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-155-2002-tanmiyat-tasdir-ar.pdf,corpus/jo/manshurat-loi-155-2002-tanmiyat-tasdir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-156-2004-timbre-ar.pdf,corpus/jo/manshurat-loi-156-2004-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-160-2023-modif-investissement-jo-29-mukarrar-ar.pdf,corpus/jo/manshurat-loi-160-2023-modif-investissement-jo-29-mukarrar-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-161-2004-developpement-ar.pdf,corpus/jo/manshurat-loi-161-2004-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-169-1998-timbre-ar.pdf,corpus/jo/manshurat-loi-169-1998-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-175-2023-ir-ar.pdf,corpus/jo/manshurat-loi-175-2023-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-182-2020-bons-tresor-ar.pdf,corpus/jo/manshurat-loi-182-2020-bons-tresor-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-2-1993-timbre-ar.pdf,corpus/jo/manshurat-loi-2-1993-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-2-1998-timbre-ar.pdf,corpus/jo/manshurat-loi-2-1998-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-2-2018-assurance-sante-ar.pdf,corpus/jo/manshurat-loi-2-2018-assurance-sante-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-224-1989-timbre-ar.pdf,corpus/jo/manshurat-loi-224-1989-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-231-1989-developpement-ar.pdf,corpus/jo/manshurat-loi-231-1989-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-25-1994-developpement-ar.pdf,corpus/jo/manshurat-loi-25-1994-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-26-2020-ir-ar.pdf,corpus/jo/manshurat-loi-26-2020-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-3-2021-modifie-182-2020-ar.pdf,corpus/jo/manshurat-loi-3-2021-modifie-182-2020-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-3-2022-tva-timbre-ar.pdf,corpus/jo/manshurat-loi-3-2022-tva-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-30-2023-ir-ar.pdf,corpus/jo/manshurat-loi-30-2023-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-31-2023-timbre-ar.pdf,corpus/jo/manshurat-loi-31-2023-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-4-1997-developpement-ar.pdf,corpus/jo/manshurat-loi-4-1997-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-5-1986-developpement-ar.pdf,corpus/jo/manshurat-loi-5-1986-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-7-2024-ir-ar.pdf,corpus/jo/manshurat-loi-7-2024-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-72-2017-investissement-jo-21-mukarrar-j-ar.pdf,corpus/jo/manshurat-loi-72-2017-investissement-jo-21-mukarrar-j-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-8-1997-garanties-incitations-jo-19-mukarrar-ar.pdf,corpus/jo/manshurat-loi-8-1997-garanties-incitations-jo-19-mukarrar-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-8-2024-ss-ar.pdf,corpus/jo/manshurat-loi-8-2024-ss-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-82-2017-ir-ar.pdf,corpus/jo/manshurat-loi-82-2017-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-83-2002-zones-economiques-speciales-jo-22-mukarrar-a-ar.pdf,corpus/jo/manshurat-loi-83-2002-zones-economiques-speciales-jo-22-mukarrar-a-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-83-2020-developpement-ar.pdf,corpus/jo/manshurat-loi-83-2020-developpement-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-9-2013-timbre-ar.pdf,corpus/jo/manshurat-loi-9-2013-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-91-2005-consolidee-2026-12-24-ar.txt,corpus/manshurat/manshurat-loi-91-2005-consolidee-2026-12-24-ar.txt,manshurat,manshurat,consolidation ou recueil : auteur = qui l'a établi
+corpus/egypte/manshurat-loi-92-1996-timbre-ar.pdf,corpus/jo/manshurat-loi-92-1996-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-95-1986-timbre-ar.pdf,corpus/jo/manshurat-loi-95-1986-timbre-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-97-2018-ir-ar.pdf,corpus/jo/manshurat-loi-97-2018-ir-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-loi-ss-148-2019-ar.pdf,corpus/jo/manshurat-loi-ss-148-2019-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-qarar-1012-2018-tarifa-miyah-ar.pdf,corpus/jo/manshurat-qarar-1012-2018-tarifa-miyah-ar.pdf,jo,manshurat,décision du Premier ministre 1012/2018 → JO
+corpus/egypte/manshurat-qarar-ra-wuzara-917-2024-butagaz-ar.pdf,corpus/jo/manshurat-qarar-ra-wuzara-917-2024-butagaz-ar.pdf,jo,manshurat,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/manshurat-reglement-ss-148-2019-ar.pdf,corpus/jo/manshurat-reglement-ss-148-2019-ar.pdf,jo,manshurat,règlement d'exécution de la loi 148/2019 → JO (à vérifier)
+corpus/egypte/manshurat-reglement-uhi-909-2018-ar.pdf,corpus/jo/manshurat-reglement-uhi-909-2018-ar.pdf,jo,manshurat,décret du Premier ministre 909/2018 → JO
+corpus/egypte/manshurat-waqai-arrete-125-2015-droit-cigarettes-ar.pdf,corpus/waqai/manshurat-waqai-arrete-125-2015-droit-cigarettes-ar.pdf,waqai,manshurat,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/manshurat-waqai-arrete-249-2023-reglement-tva-ar.pdf,corpus/waqai/manshurat-waqai-arrete-249-2023-reglement-tva-ar.pdf,waqai,manshurat,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/masrawy-2026-03-10-2955381.txt,corpus/presse/masrawy/masrawy-2026-03-10-2955381.txt,presse/masrawy,masrawy,presse (seul document détenu)
+corpus/egypte/michaelnabil-waqai-arrete-93-2025-reglement-tva-ar.pdf,corpus/waqai/michaelnabil-waqai-arrete-93-2025-reglement-tva-ar.pdf,waqai,michaelnabil,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/mksegypt-decision-pm-2703-2023-takaful-karama-ar.html,corpus/jo/mksegypt-decision-pm-2703-2023-takaful-karama-ar.html,jo,mksegypt,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/mksegypt-decision-pr-183-2024-augmentation-pensions-ar.html,corpus/jo/mksegypt-decision-pr-183-2024-augmentation-pensions-ar.html,jo,mksegypt,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/mksegypt-decision-pr-187-2023-augmentation-pensions-ar.html,corpus/jo/mksegypt-decision-pr-187-2023-augmentation-pensions-ar.html,jo,mksegypt,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/moere-communique-2026-04-04-ar.pdf,corpus/moere/moere-communique-2026-04-04-ar.pdf,moere,moere,producteur = préfixe
+corpus/egypte/moere-communique-2026-08-02-ar.pdf,corpus/moere/moere-communique-2026-08-02-ar.pdf,moere,moere,producteur = préfixe
+corpus/egypte/mof-bayan-ihsai-2026-27-ar.pdf,corpus/mof/mof-bayan-ihsai-2026-27-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2010-11-ar.pdf,corpus/mof/mof-bayan-maly-2010-11-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2011-12-manshurat-ar.pdf,corpus/mof/mof-bayan-maly-2011-12-manshurat-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2011-12-p1-1-ar.pdf,corpus/mof/mof-bayan-maly-2011-12-p1-1-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2011-12-p1-10-ar.pdf,corpus/mof/mof-bayan-maly-2011-12-p1-10-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2011-12-p1-14-ar.pdf,corpus/mof/mof-bayan-maly-2011-12-p1-14-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2011-12-p2-1-ar.pdf,corpus/mof/mof-bayan-maly-2011-12-p2-1-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2011-12-p3-3-ar.pdf,corpus/mof/mof-bayan-maly-2011-12-p3-3-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2011-12-publication-ar.pdf,corpus/mof/mof-bayan-maly-2011-12-publication-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2012-13-ar.pdf,corpus/mof/mof-bayan-maly-2012-13-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2013-14-ar.pdf,corpus/mof/mof-bayan-maly-2013-14-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2014-15-ar.pdf,corpus/mof/mof-bayan-maly-2014-15-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2015-16-ar.pdf,corpus/mof/mof-bayan-maly-2015-16-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2016-17-ar.pdf,corpus/mof/mof-bayan-maly-2016-17-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2017-18-ar.pdf,corpus/mof/mof-bayan-maly-2017-18-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2018-19-ar.pdf,corpus/mof/mof-bayan-maly-2018-19-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2019-20-ar.pdf,corpus/mof/mof-bayan-maly-2019-20-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2020-21-ar.pdf,corpus/mof/mof-bayan-maly-2020-21-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2021-22-ar.pdf,corpus/mof/mof-bayan-maly-2021-22-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2022-23-ar.pdf,corpus/mof/mof-bayan-maly-2022-23-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2023-24-ar.pdf,corpus/mof/mof-bayan-maly-2023-24-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2024-25-ar.pdf,corpus/mof/mof-bayan-maly-2024-25-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2025-26-projet-ar.pdf,corpus/mof/mof-bayan-maly-2025-26-projet-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-maly-2026-27-ar.pdf,corpus/mof/mof-bayan-maly-2026-27-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-tahlili-2022-23-ar.pdf,corpus/mof/mof-bayan-tahlili-2022-23-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-tahlili-2023-24-ar.pdf,corpus/mof/mof-bayan-tahlili-2023-24-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-tahlili-2024-25-ar.pdf,corpus/mof/mof-bayan-tahlili-2024-25-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-tahlili-2025-26-ar.pdf,corpus/mof/mof-bayan-tahlili-2025-26-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-bayan-tahlili-2026-27-ar.pdf,corpus/mof/mof-bayan-tahlili-2026-27-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-budget-citoyen-2026-27-detaille-ar.pdf,corpus/mof/mof-budget-citoyen-2026-27-detaille-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-budget-citoyen-2026-27-resume-ar.pdf,corpus/mof/mof-budget-citoyen-2026-27-resume-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-circulaire-budget-2026-27-ar.pdf,corpus/mof/mof-circulaire-budget-2026-27-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2010-11-ar.pdf,corpus/mof/mof-compte-definitif-2010-11-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2013-14-ar.pdf,corpus/mof/mof-compte-definitif-2013-14-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2014-15-ar.pdf,corpus/mof/mof-compte-definitif-2014-15-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2015-16-ar.pdf,corpus/mof/mof-compte-definitif-2015-16-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2016-17-ar.pdf,corpus/mof/mof-compte-definitif-2016-17-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2017-18-ar.pdf,corpus/mof/mof-compte-definitif-2017-18-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2018-19-administratif-ar.pdf,corpus/mof/mof-compte-definitif-2018-19-administratif-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2018-19-ar.pdf,corpus/mof/mof-compte-definitif-2018-19-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2019-20-administratif-ar.pdf,corpus/mof/mof-compte-definitif-2019-20-administratif-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2019-20-economique-ar.pdf,corpus/mof/mof-compte-definitif-2019-20-economique-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-compte-definitif-2021-22-ar.pdf,corpus/mof/mof-compte-definitif-2021-22-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-hisab-khitami-2013-14-manshurat-ar.pdf,corpus/mof/mof-hisab-khitami-2013-14-manshurat-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-jo-loi-3-2017-tva-ar.pdf,corpus/mof/mof-jo-loi-3-2017-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-loi-128-2008-budget-composition-ar.pdf,corpus/mof/mof-loi-128-2008-budget-composition-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-loi-budget-2022-23-ar.pdf,corpus/mof/mof-loi-budget-2022-23-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-loi-budget-2024-25-ar.pdf,corpus/mof/mof-loi-budget-2024-25-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-loi-budget-2025-26-ar.pdf,corpus/mof/mof-loi-budget-2025-26-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-loi-budget-2026-27-ar.pdf,corpus/mof/mof-loi-budget-2026-27-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-monitor-2009-09-en.pdf,corpus/mof/mof-monitor-2009-09-en.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-monitor-2010-06-en.pdf,corpus/mof/mof-monitor-2010-06-en.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-monthly-2009-12-t11-en.pdf,corpus/mof/mof-monthly-2009-12-t11-en.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-rapport-mensuel-2012-02-en.pdf,corpus/mof/mof-rapport-mensuel-2012-02-en.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-resultats-compte-definitif-final-2018-19-ar.pdf,corpus/mof/mof-resultats-compte-definitif-final-2018-19-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-waqai-arrete-160-2020-reglement-tva-ar.pdf,corpus/mof/mof-waqai-arrete-160-2020-reglement-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-waqai-arrete-181-2022-reglement-tva-ar.pdf,corpus/mof/mof-waqai-arrete-181-2022-reglement-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-waqai-arrete-197-2020-reglement-tva-ar.pdf,corpus/mof/mof-waqai-arrete-197-2020-reglement-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-waqai-arrete-337-2019-reglement-tva-ar.pdf,corpus/mof/mof-waqai-arrete-337-2019-reglement-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-waqai-arrete-343-2020-reglement-tva-ar.pdf,corpus/mof/mof-waqai-arrete-343-2020-reglement-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-waqai-arrete-594-2020-reglement-tva-ar.pdf,corpus/mof/mof-waqai-arrete-594-2020-reglement-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mof-waqai-arrete-780-2019-reglement-tva-ar.pdf,corpus/mof/mof-waqai-arrete-780-2019-reglement-tva-ar.pdf,mof,mof,producteur = préfixe
+corpus/egypte/mop-chronologie-industrie-ar.html,corpus/mop/mop-chronologie-industrie-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2019-07-05-ar.html,corpus/mop/mop-communique-2019-07-05-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2020-04-10-ar.html,corpus/mop/mop-communique-2020-04-10-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2021-07-23-ar.html,corpus/mop/mop-communique-2021-07-23-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2021-10-08-ar.html,corpus/mop/mop-communique-2021-10-08-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2022-02-04-ar.html,corpus/mop/mop-communique-2022-02-04-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2022-04-15-ar.html,corpus/mop/mop-communique-2022-04-15-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2022-07-13-ar.pdf,corpus/mop/mop-communique-2022-07-13-ar.pdf,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2022-10-22-ar.pdf,corpus/mop/mop-communique-2022-10-22-ar.pdf,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2023-03-01-ar.pdf,corpus/mop/mop-communique-2023-03-01-ar.pdf,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2023-05-04-ar.pdf,corpus/mop/mop-communique-2023-05-04-ar.pdf,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2023-11-03-ar.html,corpus/mop/mop-communique-2023-11-03-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2024-03-22-ar.pdf,corpus/mop/mop-communique-2024-03-22-ar.pdf,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2025-04-11-ar.html,corpus/mop/mop-communique-2025-04-11-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mop-communique-2025-10-17-ar.html,corpus/mop/mop-communique-2025-10-17-ar.html,mop,mop,producteur = préfixe
+corpus/egypte/mped-gdp-note-q4-2023-24-en.pdf,corpus/mped/mped-gdp-note-q4-2023-24-en.pdf,mped,mped,producteur = préfixe
+corpus/egypte/mped-gdp-note-q4-2024-25-en.pdf,corpus/mped/mped-gdp-note-q4-2024-25-en.pdf,mped,mped,producteur = préfixe
+corpus/egypte/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json,corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json,mped,mped,producteur = préfixe
+corpus/egypte/mped-pib-depenses-prix-courants-2026-12-22-en.json,corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json,mped,mped,producteur = préfixe
+corpus/egypte/mped-vab-activites-prive-prix-courants-2026-12-22-en.json,corpus/mped/mped-vab-activites-prive-prix-courants-2026-12-22-en.json,mped,mped,producteur = préfixe
+corpus/egypte/mped-vab-activites-public-prix-courants-2026-12-22-en.json,corpus/mped/mped-vab-activites-public-prix-courants-2026-12-22-en.json,mped,mped,producteur = préfixe
+corpus/egypte/mped-vab-activites-total-prix-courants-2026-12-22-en.json,corpus/mped/mped-vab-activites-total-prix-courants-2026-12-22-en.json,mped,mped,producteur = préfixe
+corpus/egypte/nosi-communique-augmentation-pensions-2022-03-21-ar.html,corpus/nosi/nosi-communique-augmentation-pensions-2022-03-21-ar.html,nosi,nosi,producteur = préfixe
+corpus/egypte/nosi-communique-augmentation-pensions-2026-06-25-ar.html,corpus/nosi/nosi-communique-augmentation-pensions-2026-06-25-ar.html,nosi,nosi,producteur = préfixe
+corpus/egypte/nosi-communique-bornes-salaire-cotisation-2022-ar.html,corpus/nosi/nosi-communique-bornes-salaire-cotisation-2022-ar.html,nosi,nosi,producteur = préfixe
+corpus/egypte/nosi-communique-bornes-salaire-cotisation-2024-ar.html,corpus/nosi/nosi-communique-bornes-salaire-cotisation-2024-ar.html,nosi,nosi,producteur = préfixe
+corpus/egypte/nosi-communique-bornes-salaire-cotisation-2026-ar.html,corpus/nosi/nosi-communique-bornes-salaire-cotisation-2026-ar.html,nosi,nosi,producteur = préfixe
+corpus/egypte/nosi-statistiques-fonds-gouvernemental-2009-ar.html,corpus/nosi/nosi-statistiques-fonds-gouvernemental-2009-ar.html,nosi,nosi,producteur = préfixe
+corpus/egypte/nosi-statistiques-generales-2009-ar.html,corpus/nosi/nosi-statistiques-generales-2009-ar.html,nosi,nosi,producteur = préfixe
+corpus/egypte/qanun-10-2018-huquq-dhawi-iaqa-manshurat-ar.pdf,corpus/jo/qanun-10-2018-huquq-dhawi-iaqa-manshurat-ar.pdf,jo,qanun,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qanun-93-2018-iskan-ijtimai-manshurat-ar.pdf,corpus/jo/qanun-93-2018-iskan-ijtimai-manshurat-ar.pdf,jo,qanun,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-1130-2018-mahruqat-manshurat-ar.pdf,corpus/jo/qarar-ra-wuzara-1130-2018-mahruqat-manshurat-ar.pdf,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-1160-2014-banzin-ar.pdf,corpus/jo/qarar-ra-wuzara-1160-2014-banzin-ar.pdf,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-1435-2017-mahruqat-ar.pdf,corpus/jo/qarar-ra-wuzara-1435-2017-mahruqat-ar.pdf,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-1552-2019-mahruqat-laweg-ar.html,corpus/jo/qarar-ra-wuzara-1552-2019-mahruqat-laweg-ar.html,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-1553-2019-butagaz-laweg-ar.html,corpus/jo/qarar-ra-wuzara-1553-2019-butagaz-laweg-ar.html,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-2764-2018-lajnat-tasir-manshurat-ar.pdf,corpus/jo/qarar-ra-wuzara-2764-2018-lajnat-tasir-manshurat-ar.pdf,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-2807-2016-mahruqat-laweg-ar.html,corpus/jo/qarar-ra-wuzara-2807-2016-mahruqat-laweg-ar.html,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/qarar-ra-wuzara-540-2015-takaful-karama-manshurat-ar.pdf,corpus/jo/qarar-ra-wuzara-540-2015-takaful-karama-manshurat-ar.pdf,jo,qarar,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/sczone-faq-2026-12-24-en.html,corpus/sczone/sczone-faq-2026-12-24-en.html,sczone,sczone,producteur = préfixe
+corpus/egypte/shmff-kirasa-sakan-8-tarh2-moutawassiti-portfouad-2026-12-ar.pdf,corpus/shmff/shmff-kirasa-sakan-8-tarh2-moutawassiti-portfouad-2026-12-ar.pdf,shmff,shmff,producteur = préfixe
+corpus/egypte/shmff-kirasa-sakan-8-tarh3-mounkhafidi-2026-12-ar.pdf,corpus/shmff/shmff-kirasa-sakan-8-tarh3-mounkhafidi-2026-12-ar.pdf,shmff,shmff,producteur = préfixe
+corpus/egypte/uhia-chronologie-deploiement-2025-08-03-ar.html,corpus/uhia/uhia-chronologie-deploiement-2025-08-03-ar.html,uhia,uhia,producteur = préfixe
+corpus/egypte/uhia-rapport-gouvernance-durabilite-2025-ar.pdf,corpus/uhia/uhia-rapport-gouvernance-durabilite-2025-ar.pdf,uhia,uhia,producteur = préfixe
+corpus/egypte/un-amd-main-aggregates-2024-en.pdf,corpus/un/un-amd-main-aggregates-2024-en.pdf,un,un,producteur = préfixe
+corpus/egypte/usda-gain-eg2024-0013-pain-subventionne-prix-20-piastres-en.pdf,corpus/usda/usda-gain-eg2024-0013-pain-subventionne-prix-20-piastres-en.pdf,usda,usda,producteur = préfixe
+corpus/egypte/waqai-138-tabi-b-2026-06-28-decision-522-2026-reglement-loi-12-2025-ar.pdf,corpus/waqai/waqai-138-tabi-b-2026-06-28-decision-522-2026-reglement-loi-12-2025-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-159-tabe-a-2024-07-24-ar.pdf,corpus/waqai/waqai-159-tabe-a-2024-07-24-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-185-tabe-2024-08-25-ar.pdf,corpus/waqai/waqai-185-tabe-2024-08-25-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-190-2024-08-31-ar.pdf,corpus/waqai/waqai-190-2024-08-31-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-208-2024-09-22-ar.pdf,corpus/waqai/waqai-208-2024-09-22-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-229-tabe-2024-10-17-ar.pdf,corpus/waqai/waqai-229-tabe-2024-10-17-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-270-tabe-b-2023-12-03-ar.pdf,corpus/waqai/waqai-270-tabe-b-2023-12-03-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-280-tabe-2023-12-14-ar.pdf,corpus/waqai/waqai-280-tabe-2023-12-14-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-283-tabe-d-2025-12-16-ar.pdf,corpus/waqai/waqai-283-tabe-d-2025-12-16-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-291-tabe-b-2025-12-25-ar.pdf,corpus/waqai/waqai-291-tabe-b-2025-12-25-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-57-tabe-2026-03-10-ar.pdf,corpus/waqai/waqai-57-tabe-2026-03-10-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-67-2026-03-26-ar.pdf,corpus/waqai/waqai-67-2026-03-26-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-68-tabe-a-2024-03-21-ar.pdf,corpus/waqai/waqai-68-tabe-a-2024-03-21-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-98-tabe-d-2023-05-03-ar.pdf,corpus/waqai/waqai-98-tabe-d-2023-05-03-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/waqai-arrete-329-2017-reglement-tva-ar.pdf,corpus/waqai/waqai-arrete-329-2017-reglement-tva-ar.pdf,waqai,waqai,arrêté ou règlement ministériel → al-Waqa'i al-Misriyya
+corpus/egypte/wider-wp2026-27-protection-sociale-egypte-en.pdf,corpus/unu-wider/wider-wp2026-27-protection-sociale-egypte-en.pdf,unu-wider,wider,producteur = préfixe
+corpus/egypte/wipo-decret-991-2005-reglement-ir-ar.pdf,corpus/jo/wipo-decret-991-2005-reglement-ir-ar.pdf,jo,wipo,"loi, décret-loi, décision PM/PR → al-Jarida al-Rasmiyya"
+corpus/egypte/wipo-decret-991-2005-reglement-ir-en.pdf,corpus/wipo/wipo-decret-991-2005-reglement-ir-en.pdf,wipo,wipo,traduction : auteur = traducteur
+corpus/egypte/wipo-loi-ir-91-2005-consolide-2019-ar.pdf,corpus/wipo/wipo-loi-ir-91-2005-consolide-2019-ar.pdf,wipo,wipo,consolidation ou recueil : auteur = qui l'a établi
+corpus/egypte/wipo-loi-ir-91-2005-en.pdf,corpus/wipo/wipo-loi-ir-91-2005-en.pdf,wipo,wipo,traduction : auteur = traducteur
+corpus/egypte/worldbank-egypt-ccdr-background-people-centered-2022-en.pdf,corpus/worldbank/worldbank-egypt-ccdr-background-people-centered-2022-en.pdf,worldbank,worldbank,producteur = préfixe
+corpus/egypte/worldbank-egypt-human-development-per-2022-en.pdf,corpus/worldbank/worldbank-egypt-human-development-per-2022-en.pdf,worldbank,worldbank,producteur = préfixe
+corpus/egypte/worldbank-p507129-reform-national-pension-system-egypt-2025-en.pdf,corpus/worldbank/worldbank-p507129-reform-national-pension-system-egypt-2025-en.pdf,worldbank,worldbank,producteur = préfixe
+corpus/egypte/worldbank-pwp8824-fiscal-policy-inequality-egypt-2019-en.pdf,corpus/worldbank/worldbank-pwp8824-fiscal-policy-inequality-egypt-2019-en.pdf,worldbank,worldbank,producteur = préfixe
+corpus/egypte/youm7-2019-07-21-cartes-services-integres-1ere-serie-ar.html,corpus/presse/youm7/youm7-2019-07-21-cartes-services-integres-1ere-serie-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2020-04-07-sissi-minha-500-irreguliers-ar.html,corpus/presse/youm7/youm7-2020-04-07-sissi-minha-500-irreguliers-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2020-04-23-minha-irreguliers-2e-phase-ar.html,corpus/presse/youm7/youm7-2020-04-23-minha-irreguliers-2e-phase-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2020-12-04-minha-irreguliers-4e-serie-ar.html,corpus/presse/youm7/youm7-2020-12-04-minha-irreguliers-4e-serie-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2021-02-14-4-3-md-irreguliers-ar.html,corpus/presse/youm7/youm7-2021-02-14-4-3-md-irreguliers-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2022-02-04-decision-139-2022-carburants-ar.html,corpus/presse/youm7/youm7-2022-02-04-decision-139-2022-carburants-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2022-04-15-decision-339-2022-carburants-ar.html,corpus/presse/youm7/youm7-2022-04-15-decision-339-2022-carburants-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2022-10-26-hazma-3000-300-30000-ar.html,corpus/presse/youm7/youm7-2022-10-26-hazma-3000-300-30000-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2023-03-10-hazma-400-md-ar.html,corpus/presse/youm7/youm7-2023-03-10-hazma-400-md-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2024-02-11-projet-loi-ir-seuil-60000-ar.html,corpus/presse/youm7/youm7-2024-02-11-projet-loi-ir-seuil-60000-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2025-04-17-conseil-ministres-8-decisions.html,corpus/presse/youm7/youm7-2025-04-17-conseil-ministres-8-decisions.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2025-04-17-minha-irreguliers-1500-ar.html,corpus/presse/youm7/youm7-2025-04-17-minha-irreguliers-1500-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2026-02-16-hazma-hamsani-ar.html,corpus/presse/youm7/youm7-2026-02-16-hazma-hamsani-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2026-02-19-7310491.html,corpus/presse/youm7/youm7-2026-02-19-7310491.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2026-04-04-tarifs-electricite-ar.html,corpus/presse/youm7/youm7-2026-04-04-tarifs-electricite-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/youm7-2026-08-01-tarifs-electricite-ar.html,corpus/presse/youm7/youm7-2026-08-01-tarifs-electricite-ar.html,presse/youm7,youm7,presse (seul document détenu)
+corpus/egypte/ocr/bm-sssnp-audit-2017-18-en.txt,corpus/worldbank/ocr/bm-sssnp-audit-2017-18-en.txt,worldbank/ocr,,texte dérivé de bm-sssnp-audit-2017-18-en.pdf
+corpus/egypte/ocr/bm-sssnp-audit-2020-21-en.txt,corpus/worldbank/ocr/bm-sssnp-audit-2020-21-en.txt,worldbank/ocr,,texte dérivé de bm-sssnp-audit-2020-21-en.pdf
+corpus/egypte/ocr/bm-sssnp-lettre-decaissement-af-2019-en.txt,corpus/worldbank/ocr/bm-sssnp-lettre-decaissement-af-2019-en.txt,worldbank/ocr,,texte dérivé de bm-sssnp-lettre-decaissement-af-2019-en.pdf
+corpus/egypte/ocr/capmas-ihsaat-khadamat-ijtimaiya-2014-ar.txt,corpus/capmas/ocr/capmas-ihsaat-khadamat-ijtimaiya-2014-ar.txt,capmas/ocr,,texte dérivé de capmas-ihsaat-khadamat-ijtimaiya-2014-ar.pdf
+corpus/egypte/ocr/capmas-ihsaat-khadamat-ijtimaiya-2015-ar.txt,corpus/capmas/ocr/capmas-ihsaat-khadamat-ijtimaiya-2015-ar.txt,capmas/ocr,,texte dérivé de capmas-ihsaat-khadamat-ijtimaiya-2015-ar.pdf
+corpus/egypte/ocr/capmas-ihsaat-khadamat-ijtimaiya-2016-ar.txt,corpus/capmas/ocr/capmas-ihsaat-khadamat-ijtimaiya-2016-ar.txt,capmas/ocr,,texte dérivé de capmas-ihsaat-khadamat-ijtimaiya-2016-ar.pdf
+corpus/egypte/ocr/capmas-ihsaat-khadamat-ijtimaiya-2018-ar.txt,corpus/capmas/ocr/capmas-ihsaat-khadamat-ijtimaiya-2018-ar.txt,capmas/ocr,,texte dérivé de capmas-ihsaat-khadamat-ijtimaiya-2018-ar.pdf
+corpus/egypte/ocr/jo-loi-compte-definitif-2019-20-ar.txt,corpus/jo/ocr/jo-loi-compte-definitif-2019-20-ar.txt,jo/ocr,,texte dérivé de jo-loi-compte-definitif-2019-20-ar.pdf
+corpus/egypte/ocr/jo-loi-compte-definitif-2020-21-ar.txt,corpus/jo/ocr/jo-loi-compte-definitif-2020-21-ar.txt,jo/ocr,,texte dérivé de jo-loi-compte-definitif-2020-21-ar.pdf
+corpus/egypte/ocr/jo-loi-compte-definitif-2021-22-ar.txt,corpus/jo/ocr/jo-loi-compte-definitif-2021-22-ar.txt,jo/ocr,,texte dérivé de jo-loi-compte-definitif-2021-22-ar.pdf
+corpus/egypte/ocr/jo-loi-compte-definitif-2023-24-ar.txt,corpus/jo/ocr/jo-loi-compte-definitif-2023-24-ar.txt,jo/ocr,,texte dérivé de jo-loi-compte-definitif-2023-24-ar.pdf
+corpus/egypte/ocr/jo-loi-compte-definitif-2024-25-ar.txt,corpus/jo/ocr/jo-loi-compte-definitif-2024-25-ar.txt,jo/ocr,,texte dérivé de jo-loi-compte-definitif-2024-25-ar.pdf
+corpus/egypte/ocr/manshurat-loi-ss-148-2019-ar.txt,corpus/jo/ocr/manshurat-loi-ss-148-2019-ar.txt,jo/ocr,,texte dérivé de manshurat-loi-ss-148-2019-ar.pdf
+corpus/egypte/ocr/mof-compte-definitif-2014-15-ar.txt,corpus/mof/ocr/mof-compte-definitif-2014-15-ar.txt,mof/ocr,,texte dérivé de mof-compte-definitif-2014-15-ar.pdf
+corpus/egypte/ocr/mof-compte-definitif-2015-16-ar.txt,corpus/mof/ocr/mof-compte-definitif-2015-16-ar.txt,mof/ocr,,texte dérivé de mof-compte-definitif-2015-16-ar.pdf
+corpus/egypte/ocr/mof-compte-definitif-2016-17-ar.txt,corpus/mof/ocr/mof-compte-definitif-2016-17-ar.txt,mof/ocr,,texte dérivé de mof-compte-definitif-2016-17-ar.pdf
+corpus/egypte/ocr/mof-compte-definitif-2017-18-ar.txt,corpus/mof/ocr/mof-compte-definitif-2017-18-ar.txt,mof/ocr,,texte dérivé de mof-compte-definitif-2017-18-ar.pdf
+corpus/egypte/ocr/mof-compte-definitif-2018-19-ar.txt,corpus/mof/ocr/mof-compte-definitif-2018-19-ar.txt,mof/ocr,,texte dérivé de mof-compte-definitif-2018-19-ar.pdf
+corpus/egypte/ocr/mof-loi-budget-2022-23-ar.txt,corpus/mof/ocr/mof-loi-budget-2022-23-ar.txt,mof/ocr,,texte dérivé de mof-loi-budget-2022-23-ar.pdf
+corpus/egypte/ocr/wipo-decret-991-2005-reglement-ir-ar.txt,corpus/jo/ocr/wipo-decret-991-2005-reglement-ir-ar.txt,jo/ocr,,texte dérivé de wipo-decret-991-2005-reglement-ir-ar.pdf
+corpus/egypte/ocr/wipo-loi-ir-91-2005-consolide-2019-ar.txt,corpus/wipo/ocr/wipo-loi-ir-91-2005-consolide-2019-ar.txt,wipo/ocr,,texte dérivé de wipo-loi-ir-91-2005-consolide-2019-ar.pdf

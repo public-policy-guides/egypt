@@ -1,18 +1,18 @@
 """Grandes masses du budget de l'État réalisé (EGP), lues dans les lois de règlement.
 
-Chaque valeur est recopiée du registre de sources-mena (entrée « Ministère des Finances —
+Chaque valeur est recopiée du registre des sources de l'Égypte (policy-guides-sources/egypt) (entrée « Ministère des Finances —
 budgets », tableau 1 « الصورة الإجمالية » ou articles 1-4 des lois de règlement) ; le script
 vérifie les sommes publiées et écrit data/series/budget-realise.csv. Aucune valeur calculée
 n'est écrite, sauf les contrôles affichés.
 
 Avant 2015/16 (pas de compte définitif lu au JO), les exercices 2008/09-2014/15
 viennent du البيان المالي, tableau « المصروفات والإيرادات », colonnes « فعلى » (réalisé), en
-millions d'EGP : instantané sources-mena/sources/series/egypte-budget-realise-bayan.csv
-(scripts/egypte_budget_bayan.py de sources-mena), dernière édition qui donne l'exercice. Les
+millions d'EGP : instantané policy-guides-sources/egypt/sources/series/egypte-budget-realise-bayan.csv
+(scripts/egypte_budget_bayan.py du dépôt de sources de l'Égypte), dernière édition qui donne l'exercice. Les
 millions sont convertis en EGP (× 10⁶) ; les sommes sont contrôlées à l'arrondi de la
 publication (0,5 million par valeur en jeu). 2009/10 vient de l'édition 2011/12 (copie hébergée
 par manshurat.org), identique au tableau 11 du rapport financier mensuel de février 2012 ; ce
-rapport (instantané sources-mena/sources/series/egypte-budget-realise-rapport-mensuel.csv) ne
+rapport (instantané policy-guides-sources/egypt/sources/series/egypte-budget-realise-rapport-mensuel.csv) ne
 sert plus que pour un exercice absent de toutes les éditions du بيان (aucun aujourd'hui).
 
     uv run python scripts/budget_realise.py
@@ -25,8 +25,8 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 SOURCES = Path(os.environ.get("POLICY_GUIDES_SOURCES") or "~/data/policy-guides-sources").expanduser()  # racine commune des sources
 SORTIE = RACINE / "data" / "series" / "budget-realise.csv"
-BAYAN = SOURCES / "mena" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
-MENSUEL = SOURCES / "mena" / "sources" / "series" / "egypte-budget-realise-rapport-mensuel.csv"
+BAYAN = SOURCES / "egypt" / "sources" / "series" / "egypte-budget-realise-bayan.csv"
+MENSUEL = SOURCES / "egypt" / "sources" / "series" / "egypte-budget-realise-rapport-mensuel.csv"
 # poste du بيان → poste de la série
 POSTES_BAYAN = {"recettes_totales": "recettes", "recettes_fiscales": "impots",
                 "depenses_totales": "depenses"}
@@ -80,7 +80,7 @@ POSTES = ["recettes", "impots", "dons", "autres_recettes", "depenses", "salaires
           "biens_services", "interets", "subventions_prestations", "autres_depenses",
           "investissements"]
 # Écart propre au texte publié (somme des chapitres − total), en EGP. Aucun : l'écart de
-# 10 000 EGP noté pour 2019/20 dans le registre de sources-mena était une erreur d'addition
+# 10 000 EGP noté pour 2019/20 dans le registre des sources de l'Égypte (policy-guides-sources/egypt) était une erreur d'addition
 # (somme recalculée exacte le 2026-12-08).
 ECARTS_PUBLIES: dict[str, int] = {}
 

@@ -206,7 +206,7 @@ REFS = [
         (2026, 3, 9), "الوقائع المصرية No. 57 (تابع) of 10 March 2026; in force on 10 March 2026.",
         "https://mediadr.sis.gov.eg/handle/123456789/122933"),
     # Carburants : décisions du ministre du Pétrole 2022-2025 reproduites par la presse (texte
-    # officiel non ouvert ; captures dans sources-mena/corpus/egypte, *-decision-<n>-<a>-carburants-ar.html)
+    # officiel non ouvert ; captures dans policy-guides-sources/egypt/corpus/presse/<titre>/, *-decision-<n>-<a>-carburants-ar.html)
     *[{"id": id_, "type": "article-newspaper", "title": titre,
        "author": [{"literal": journal}], "container-title": journal_ar,
        "issued": {"date-parts": [list(date)]}, "accessed": {"date-parts": [[2026, 12, 11]]},
@@ -253,7 +253,7 @@ REFS = [
      "note": "Statement distributed by the State Information Service (SIS).",
      "URL": "https://mediadr.sis.gov.eg/handle/123456789/132446"},
     # Électricité : presse (grille d'août 2026, contredite par le communiqué du régulateur egyptera-tn-2026-08 ; captures dans
-    # sources-mena/corpus/egypte, youm7-2026-08-01- et almasryalyoum-2026-08-tarifs-electricite-ar.html)
+    # policy-guides-sources/egypt/corpus/presse/<titre>/, youm7-2026-08-01- et almasryalyoum-2026-08-tarifs-electricite-ar.html)
     {"id": "youm7-elec-2026-08", "type": "article-newspaper",
      "title": "تعرف على الأسعار الجديدة لشرائح الكهرباء بعد تطبيق زيادة 12% (new electricity bracket prices after the 12 % increase)",
      "author": [{"literal": "Rahma Ramadan"}], "container-title": "Youm7 (اليوم السابع)",
@@ -349,7 +349,7 @@ REFS = [
         (2016, 9, 7), "الجريدة الرسمية No. 35 مكرر (ج) of 7 September 2016; in force on 8 September 2016. "
         "Text published by the Egyptian Tax Authority (ETA).",
         "https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.67-2016.pdf"),
-    # Impôt sur le revenu : textes modifiant l'art. 8 de la loi 91/2005 (registre sources-mena)
+    # Impôt sur le revenu : textes modifiant l'art. 8 de la loi 91/2005 (registre des sources de l'Égypte)
     loi("loi196-2008", "Law No. 196 of 2008 issuing the Law on the Tax on Built Real Estate",
         (2008, 6, 23), "الجريدة الرسمية No. 25 مكرر (ج) of 23 June 2008, p. 2-19.",
         "https://www.eta.gov.eg/sites/default/files/2026-03/law.no_.196.of_.2008.pdf"),
