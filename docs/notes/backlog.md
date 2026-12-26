@@ -1364,7 +1364,13 @@ aussi depuis la même connexion).
       استدراك (JO n° 38 تابع du 20/9/2018 ; lu seulement sur Lexporta) ; confirmer au JO qu'aucune
       autre loi ne modifie 2/2018 (seule source : consolidation alhasswalawfirm) ;
       arrêtés du ministre des Finances pris en application (art. 3, 60 jours).
-- [ ] Ancres de registre `#r-…` posées à la main dans les blocs repliés (pas par `ppg-generate`).
+- [x] Ancres de registre `#r-…` posées à la main : le socle les contrôle désormais (`ppg-check-home --root . --site-dir
+      site`, 2026-12-26) ; 3 écarts : `#r-sc-inc-2020`, `-2021`, `-2025` (social-contributions) citent « (press) » sans clé.
+- [ ] DÉCISION (auteur) : ces 3 lignes (hausses de pensions 371/2020, 260/2021, 325/2025, registre `annonce`, articles
+      jamais capturés) n'ont pas de clé. Options : (a) capturer les 3 articles (almasryalyoum 2360134, almasdar 157611,
+      amwalalghad 30/6/2020) et créer les références — collecte légère, contraire à la pause ; (b) laisser l'écart
+      (texte déjà dit « press ») et ne pas brancher `ppg-check-home` en CI ; (c) retirer les ancres — casse 3 liens.
+      Recommandé : (b) jusqu'à la reprise de la collecte, puis (a) ; ensuite brancher `ppg-check-home` en CI.
 - [x] 2026-12-22 : section « The benefits of Law No. 148 of 2019 » (`#sec-sc-benefits`, cotisations) :
       ouverture du droit (art. 1, 21, 25, 26), tableau 5 (extrait), bornes de pension 2020-2026
       (calculées : 65 % du plancher, 80 % du plafond), revalorisations 2020-2026 (`tbl-sc-increases`),
@@ -1396,8 +1402,8 @@ passés en séries (`data/series/nosi-annuite-art111.csv`, `nosi-pensions-versee
 `chapitre4-transport-2026-27.csv`, recopiées de `sources-mena`) avec % de la dépense réalisée et % du
 PIB ; six tableaux marqués `.tableau-prose`. Reports :
 
-- [ ] Séries `sources-mena` créées sans entrée au registre (`source` = clé de référence) : rattacher
-      au registre (fichiers PDF, statut) par l'analyste des sources.
+- [x] Séries `sources-mena` créées sans entrée au registre : rattachées le 2026-12-26 dans le dépôt egypt
+      (voir « Sources par pays »).
 - [x] `tbl-sc-limits` et `tbl-sc-pension-bounds` : séries en monnaie constante (FAIT 2026-12-22, cliquet consigné).
 - [ ] `tbl-ct-rates`, `tbl-ct-bills` (exemptés : comparaison de textes, cellules textuelles) : escalier
       riche des taux (`tableau_valeurs` + `escalier: true`) à envisager.
@@ -1519,10 +1525,13 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [ ] EN ATTENTE du feu de roadmap (passe de sauvegarde A qui inclut egypt) : suppression de `mena/corpus/egypte`
       (liens physiques ; data-guard demande l'accord de l'auteur), des scripts et tests `egypte_*` et de `capmas.py`
       dans mena (les tests se sautent déjà sans corpus), par PR mena.
-- [ ] Séries sans entrée au registre (`egypte-chapitre4-transport-bayan-2026-27`, `egypte-nosi-annuite-art111`,
-      `egypte-nosi-pensions-capmas`) : à rattacher, désormais dans le registre du dépôt `egypt` (sans écriture dans mena).
-- [ ] Producteurs « à vérifier » dans `corpus/provenance.csv` (`alamiria-decision-2047-2025`, `alamiria-decision-207-2023`,
-      `manshurat-reglement-ss-148-2019`) : JO ou Waqa'i, à lire sur le document.
+- [x] 2026-12-26 : séries sans entrée au registre rattachées (sources-egypt PR #3, 08ffab7) : transport → entrée
+      « détail réalisé du chapitre 4 » (page 127 = page imprimée, 131 du PDF, contrôlée) ; pensions NOSI → entrée
+      CAPMAS « versements du ministère de la Solidarité » ; annuité art. 111 → entrée « Assurance sociale — loi 148/2019 ».
+- [x] 2026-12-26 : producteurs lus (sources-egypt PR #3) : règlement 2437/2021 → JO n° 38 مكرر (ب) (jo/ juste) ;
+      2047/2025 et 207/2023 = décisions ministérielles (« قرار وزارى ») → Waqa'i.
+- [ ] EN ATTENTE accord (écriture ~/data hors git) : déplacer `corpus/jo/alamiria-decision-2047-2025-carburants-ar.html`
+      et `corpus/jo/alamiria-decision-207-2023-electricite-ar.html` vers `corpus/waqai/` (et leur ligne de provenance).
 
 ## Contrôles du 2026-12-26 (9 contrôles de cote-divoire/docs/notes/consignes-controles.md)
 
