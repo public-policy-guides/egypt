@@ -17,7 +17,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.conso_publique
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Consommation finale des administrations publiques'
@@ -34,7 +35,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.fbc
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Formation brute de capital'
@@ -51,7 +53,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.investissement_public
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Investissement public'
@@ -68,7 +71,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.investissement_prive
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Investissement privé'
@@ -85,7 +89,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.variation_stocks
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Variation des stocks'
@@ -102,7 +107,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.exportations
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Exportations de biens et services'
@@ -119,7 +125,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.importations
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : Importations de biens et services'
@@ -136,7 +143,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_courant.pib
   famille: eg.mped_pib_depenses_courant
   titre: 'PIB par composante de la dépense, prix courants : PIB aux prix du marché'
@@ -153,7 +161,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-courants-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_constant_2021_22.conso_privee
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Consommation finale privée'
@@ -170,7 +179,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_constant_2021_22.conso_publique
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Consommation finale des administrations publiques'
@@ -187,7 +197,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_constant_2021_22.fbc
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Formation brute de capital'
@@ -204,7 +215,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_constant_2021_22.exportations
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Exportations de biens et services'
@@ -221,7 +233,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_constant_2021_22.importations
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : Importations de biens et services'
@@ -238,7 +251,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_pib_depenses_constant_2021_22.pib
   famille: eg.mped_pib_depenses_constant_2021_22
   titre: 'PIB par composante de la dépense, prix constants 2021/22 : PIB aux prix du marché'
@@ -255,7 +269,8 @@
   caveats:
   - 'Brut : corpus/mped/mped-pib-depenses-prix-constants-2021-22-2026-12-22-en.json'
   - Cases « N/A » de la source laissées vides ; SCN 1993 avec amendements 2008 (MPED).
-  - Base 2021/22 (constant) ; les prix courants antérieurs à la révision ne sont pas raccordés aux anciennes bases CAPMAS (voir pib-prix-marche.csv).
+  - 'Base 2021/22 (constant) ; aux prix courants, la série juxtapose les bases sans raccord : 2008/09-2024/25 identiques aux annuaires CAPMAS
+    et notes MPED de pib-prix-marche.csv (base 2006/07 jusqu''en 2009/10, 2016/17 de 2010/11 à 2021/22, 2021/22 ensuite ; recoupement tests/test_recoupements.py).'
 - id: eg.mped_vab_activites_courant_total.agriculture
   famille: eg.mped_vab_activites_courant_total
   titre: 'Valeur ajoutée brute au coût des facteurs, Total : Agriculture, sylviculture, pêche'

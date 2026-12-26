@@ -126,7 +126,7 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
 - [x] (6) fin : logement social [N] — RÉDIGÉ 2026-12-22 (reports ci-dessous restent ouverts) — note docs/notes/doc-logement-social.md (2026-12-22), registre +2
       (fac-similé 93/2018 manshurat, circulaire BCE 13/7/2021 via Wayback), 4 références + clé
       egypte-loi-93-2018-logement-social remplacée (fac-similé, JO 23 مكرر (أ)). À rédiger : section dans
-      subsidies (ligne logement_social du ch. 4) + renvoi depuis le TODO de cash-transfers (l. ~333).
+      subsidies (ligne logement_social du ch. 4) + renvoi depuis cash-transfers (§ « Quotas in employment, housing and transport »).
       RÉDIGÉ le 2026-12-22 : #sec-sub-housing (tbl-housing-cbe-2021 vérifié à l'image p. 1-2 ;
       tbl-housing-ceilings : 2025 presse (a), 2026 vide ; tbl-housing-serie) ; JO 23 مكرر (أ), art. 4 promulg.,
       13-ج, 15 (3,67 Md) lus sur fac-similé ; 8-ز sur reproduction ; renvoi depuis cash-transfers fait.
@@ -156,7 +156,7 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       .tableau-prose sur tbl-ct-rates, tbl-ct-bills, tbl-stamp-wages-1980, tbl-eau, tbl-sc-pension-bounds,
       tbl-metro (à relire). Glossaire : 11 entrées provisoires ancrées (export, transport, logement, NOSI,
       annuité, HIECS, seuil de pauvreté) ; annexes resynchronisées. Ancien libellé : : 6 tableaux bruts au-delà du cliquet
-      (corporate-tax l. 269, 375 « serie » ; other-taxes l. 268 « bareme » ; social-contributions 4 « serie »
+      (corporate-tax 2 « serie » ; other-taxes 1 « bareme » ; social-contributions 4 « serie »
       dont tbl-sc-annuity, tbl-sc-nosi-pensions ; subsidies « bareme », « parametre_date », 2 « serie ») :
       passer les séries en data/series (via sources-mena/sources/series) + series_eg.py. « golden » : à
       recapturer (décision 3).
@@ -1463,7 +1463,7 @@ PIB ; six tableaux marqués `.tableau-prose`. Reports :
 
 ## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
 
-#### 5. `series_eg` au lieu des modules du socle (reste de L. 1307) — cible `docs/notes/backlog.md`
+#### 5. `series_eg` au lieu des modules du socle (reste d'un point du backlog du socle) — cible `docs/notes/backlog.md`
 
 
 - [x] FAIT le 2026-12-25 : `series_eg` calcule la monnaie constante par `ppg_core.constant_currency`
@@ -1513,9 +1513,53 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [x] Dépôt `~/data/policy-guides-sources/egypt` (remote `benjello/policy-guides-sources-egypt`, commit e5566dc) :
       registre (bloc `egypte`), séries, scripts, tests, `corpus/<producteur>/` en liens physiques, `corpus/provenance.csv` ;
       guide branché dessus (PR #47). Mode opératoire et tables : `docs/notes/inf22/`.
-- [ ] EN ATTENTE (accord de l'auteur, après une passe de sauvegarde A vérifiée) : PR dans `mena` (bloc `egypte` remplacé
-      par un renvoi, scripts `egypte_*` et séries `egypte-*` retirés) ; suppression de `mena/corpus/egypte`.
+- [x] 2026-12-26 (Q81 tranchée par l'auteur, étape 1) : PR mena #6 fusionnée (afd9127) : bloc `egypte` du registre
+      remplacé par `egypte: []` et un renvoi commenté ; AGENTS.md de mena ; rien supprimé. Contrôle : 180 entrées
+      identiques dans le dépôt egypt aux chemins repathés près.
+- [ ] EN ATTENTE du feu de roadmap (passe de sauvegarde A qui inclut egypt) : suppression de `mena/corpus/egypte`
+      (liens physiques ; data-guard demande l'accord de l'auteur), des scripts et tests `egypte_*` et de `capmas.py`
+      dans mena (les tests se sautent déjà sans corpus), par PR mena.
 - [ ] Séries sans entrée au registre (`egypte-chapitre4-transport-bayan-2026-27`, `egypte-nosi-annuite-art111`,
       `egypte-nosi-pensions-capmas`) : à rattacher, désormais dans le registre du dépôt `egypt` (sans écriture dans mena).
 - [ ] Producteurs « à vérifier » dans `corpus/provenance.csv` (`alamiria-decision-2047-2025`, `alamiria-decision-207-2023`,
       `manshurat-reglement-ss-148-2019`) : JO ou Waqa'i, à lire sur le document.
+
+## Contrôles du 2026-12-26 (9 contrôles de cote-divoire/docs/notes/consignes-controles.md)
+
+- [x] 1. `ppg-verify-all --no-render` : OK, 0 avertissement de bibliographie (une seule `references.json` commune,
+      d'où « 1 volume ») ; 20 TODO en attente ; phrases « read on the facsimile / has not been found » signalées par
+      l'éditorial : ce sont les mentions de qualité de source exigées (« lu sur reproduction est dit tel »), gardées.
+- [x] 2. Catalogue ↔ caches : 116 séries, 116 caches, aucun orphelin. Les 6 familles (MPED, FMI GFS) ne sont tracées
+      dans aucune page : séries de contrôle (comptes_nationaux_eg.py, 1 130 contrôles, 6 écarts classés en exceptions).
+      Instantanés `data/series` contre le dépôt de sources : `ipc-urbain-exercice.csv` avait 4 colonnes (base janv.
+      2010) absentes de la source et `pib-prix-marche.csv` n'existait que dans le guide → versés (sources-egypt PR #1).
+      `budget-realise.csv` est dérivé par `scripts/budget_realise.py` (sources documentées).
+- [x] 3. Recoupements : `tests/test_recoupements.py` (PIB annuaires/notes contre série MPED à 0,4 Md ; impôts du
+      budget contre le tableau des impôts et contre le FMI GFS à 1 M EGP). Constat : la série MPED aux prix courants
+      juxtapose les bases (identique aux annuaires 2006/07, 2016/17, 2021/22) : caveat du catalogue précisé.
+- [ ] 3 (reste). Dépenses totales et intérêts : FMI GFS S13 (base caisse) contre budget (JO/البيان), 2008/09-2014/15 :
+      dépenses GFS +1,5 à +9,6 %, intérêts GFS −7 à −17 % ; écarts de périmètre NON expliqués (aucune source lue) ;
+      à documenter avant toute utilisation conjointe.
+- [x] 4. Citations : chaque volume a ses clés ; 31 paragraphes chiffrés sans clé repérés par heuristique, presque tous
+      des constats résumant la figure ou le tableau sourcé qui suit ; un vrai manque corrigé (cash-transfers, octobre
+      2023 : ICR p. 84 et Al-Dostor).
+- [x] 5. Liens (368 URL : registre, catalogue, références) : 306 × 200 ; 22 × 403 (filtrage : almasryalyoum, masrawy,
+      elwatan, imf, ahram, aljarida, hdb) ; 24 × 000 (cabinet.gov.eg et mediadr.sis.gov.eg filtrent l'IP, VPN) ;
+      9 × 503 (Wayback, limite de débit) ; 7 × 404 réels : cc.gov.eg 123034 et 426862 → remplacés par leurs instantanés
+      Wayback (références) ; CBE AnnualReport2011-2012 (capturé par Wayback, provenance) ; youm7 7310491 (capturé).
+- [ ] 5 (reste). 404 sans copie ni archive : youm7 7630515 (`youm7-export-rates-2026`), youm7 7355148
+      (`youm7-metro-tarifs-2026`), aleqaria 355263 (`aleqaria-2026-subsidy-budget`) : valeurs de presse sans trace ;
+      à remplacer par une autre source ou à retirer (décision éditoriale, pas de nouvelle collecte pour l'instant).
+- [x] 6. Intégrité : `ppg-catalog check` du corpus egypt propre (341 binaires, 0 sans SHA256) ; 487 SHA256 de
+      `provenance.csv` recalculés, 0 écart ; aucun SHA256SUMS dans le dépôt egypt (règle Q83 : rien à supprimer).
+      `ppg-doctor --data` : avertissements hors egypt (disque 94 %, tunisia, paraguay, mena non catalogué, data-guard
+      différent de la référence de ppg-core).
+- [x] 7. Backlog : 3 renvois par numéro de ligne remplacés par des titres ; aucune date future.
+- [x] 8. Branches : 34 locales et 37 distantes fusionnées supprimées (egypt) ; branches des PR sources fusionnées
+      supprimées ; restent `main` et `site` (déploiement).
+- [x] 9. Statuts du registre egypt : 84 verifie, 65 annonce (surtout presse et communiqués, statut juste), 18
+      reproduction, 12 a_verifier, 1 bloque. « reproduction » ajouté à l'en-tête ; 5 entrées lues sur reproduction
+      sorties d'« annonce » (sources-egypt PR #2).
+- [ ] 9 (reste). Lois 10/2018 et 93/2018 : fac-similés manshurat détenus (scans sans couche texte), articles lus sur
+      reproduction : OCR et relecture à l'image pour passer à `verifie` (lecture locale, sans collecte).
+

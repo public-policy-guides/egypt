@@ -107,8 +107,8 @@ act being found:
   [@cabinet-2025-03-19-package].
 
 For October 2023, the completion report gives 450 EGP for Takāful and 615 EGP for Karāma, which
-is less than 15 %. The press gives 646.88 EGP for Karāma, that is 562.50 × 1.15, then 743.91 EGP
-from March 2024. The amounts in the financial statement (530 in 2023/24, 736 in 2024/25 for
+is less than 15 % [@worldbank-icr2024, p. 84]. The press gives 646.88 EGP for Karāma, that is
+562.50 × 1.15, then 743.91 EGP from March 2024 [@dostor-tk-2024-03]. The amounts in the financial statement (530 in 2023/24, 736 in 2024/25 for
 Takāful) match neither series: they seem to start from a basic amount of 425 EGP that appears in
 no legal text that has been read.
 
