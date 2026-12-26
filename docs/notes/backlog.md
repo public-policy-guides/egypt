@@ -1371,6 +1371,7 @@ aussi depuis la même connexion).
       amwalalghad 30/6/2020) et créer les références — collecte légère, contraire à la pause ; (b) laisser l'écart
       (texte déjà dit « press ») et ne pas brancher `ppg-check-home` en CI ; (c) retirer les ancres — casse 3 liens.
       Recommandé : (b) jusqu'à la reprise de la collecte, puis (a) ; ensuite brancher `ppg-check-home` en CI.
+      TRANCHÉ par l'auteur le 2026-12-26 : (b). Écart laissé ; à la reprise de la collecte, (a) puis CI.
 - [x] 2026-12-22 : section « The benefits of Law No. 148 of 2019 » (`#sec-sc-benefits`, cotisations) :
       ouverture du droit (art. 1, 21, 25, 26), tableau 5 (extrait), bornes de pension 2020-2026
       (calculées : 65 % du plancher, 80 % du plafond), revalorisations 2020-2026 (`tbl-sc-increases`),
@@ -1522,7 +1523,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [x] 2026-12-26 (Q81 tranchée par l'auteur, étape 1) : PR mena #6 fusionnée (afd9127) : bloc `egypte` du registre
       remplacé par `egypte: []` et un renvoi commenté ; AGENTS.md de mena ; rien supprimé. Contrôle : 180 entrées
       identiques dans le dépôt egypt aux chemins repathés près.
-- [ ] EN ATTENTE du feu de roadmap (passe de sauvegarde A qui inclut egypt) : suppression de `mena/corpus/egypte`
+- [ ] EN ATTENTE du feu de roadmap (passe de sauvegarde A qui inclut egypt ; accord de l'auteur DONNÉ le 2026-12-26) : suppression de `mena/corpus/egypte`
       (liens physiques ; data-guard demande l'accord de l'auteur), des scripts et tests `egypte_*` et de `capmas.py`
       dans mena (les tests se sautent déjà sans corpus), par PR mena.
 - [x] 2026-12-26 : séries sans entrée au registre rattachées (sources-egypt PR #3, 08ffab7) : transport → entrée
@@ -1530,7 +1531,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       CAPMAS « versements du ministère de la Solidarité » ; annuité art. 111 → entrée « Assurance sociale — loi 148/2019 ».
 - [x] 2026-12-26 : producteurs lus (sources-egypt PR #3) : règlement 2437/2021 → JO n° 38 مكرر (ب) (jo/ juste) ;
       2047/2025 et 207/2023 = décisions ministérielles (« قرار وزارى ») → Waqa'i.
-- [ ] EN ATTENTE accord (écriture ~/data hors git) : déplacer `corpus/jo/alamiria-decision-2047-2025-carburants-ar.html`
+- [x] 2026-12-26 (accord de l'auteur ; sources-egypt PR #4) : déplacé `corpus/jo/alamiria-decision-2047-2025-carburants-ar.html`
       et `corpus/jo/alamiria-decision-207-2023-electricite-ar.html` vers `corpus/waqai/` (et leur ligne de provenance).
 
 ## Contrôles du 2026-12-26 (9 contrôles de cote-divoire/docs/notes/consignes-controles.md)
@@ -1572,4 +1573,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       sorties d'« annonce » (sources-egypt PR #2).
 - [ ] 9 (reste). Lois 10/2018 et 93/2018 : fac-similés manshurat détenus (scans sans couche texte), articles lus sur
       reproduction : OCR et relecture à l'image pour passer à `verifie` (lecture locale, sans collecte).
-
+- [x] 2026-12-26 : ppg-core monté (2257c27) ; `ppg-sanity --no-network` : `[sanity] country = "egypte"` ajouté ;
+      les 116 séries du catalogue déclarées « série de contrôle » (générateur `comptes_nationaux_eg.py`, contrôles
+      inchangés : 1 130 dont 6 écarts). Restent 3 « dates futures » du backlog : dates d'effet de lois (âge de 65 ans
+      en 2040, taux de 2029, hausse présumée de 2027), faux positifs signalés à core.
