@@ -413,7 +413,11 @@ wage or a replacement income, and resume with the wage, the instalment period be
 as much (art. 86); and that the instalments still to fall due lapse when a disability or death
 pension becomes payable (art. 85) [@dec2437-2021, *Gazette* pp. 61-62]. A purchased period counts
 in the length of contribution but not in the average wage on which the pension is settled
-(regulations, art. 103) [@dec2437-2021, *Gazette* p. 72].
+(regulations, art. 103) [@dec2437-2021, *Gazette* p. 72]. A pensioner who returns to work covered by
+the same insurance builds a new period of contribution that stands on its own and gives rights of its
+own; the minimum pension may not be obtained a second time for that period, and old-age, disability
+and death insurance no longer applies once the insured person is past the statutory age (art. 44)
+[@loi148-2019, *Gazette* p. 38].
 
 The percentages of table No. 3 apply to the average monthly wage on which contributions were paid under the law,
 up to the end of the month before the request, and to each year bought: the model request form annexed to the
@@ -443,7 +447,8 @@ age (art. 26) [@loi148-2019, *Gazette* pp. 27-28].
 The pension rests on the *settlement wage* (أجر التسوية), the monthly wage or income on which the
 pension is settled, defined by art. 22 for periods from 2020: the monthly average of the wages or incomes on which
 contributions were paid, without the first month unless it is complete and with the month in which
-service ended, raised by the average rate of inflation for each full year of effective contribution,
+service ended, raised by the average rate of inflation over the period from the start of insurance to the
+date the right arises, for each full year of effective contribution,
 provided that the average does not exceed the maximum contribution wage after the rise
 [@loi148-2019, art. 22, *Gazette* p. 25]. For each year of contribution from
 1 January 2020, the law settles the pension "at the rate of one part of the coefficient
@@ -638,15 +643,18 @@ survivor's own pension as an insured person or with his income, children's pensi
 and the pensions due on the same person [@loi148-2019, *Gazette* p. 63]. A survivor's pension stops from
 the month after his death, the marriage of a widow, widower, daughter or sister, a son's or brother's
 twenty-first birthday (except for disability, studies until the end of the school year in which 26 is
-reached, or a final diploma until 26 or 24 as above), or the right to a pension of higher priority.
+reached, or a final diploma until 26 or 24 as above, in each case until he starts work or a trade if
+that comes first), or the right to another pension, subject to arts 102 and 104.
 A son or brother whose pension stops for a reason other than death or a higher-priority pension, and
-a daughter or sister who marries, receives once a grant equal to one year of pension, at least
+a daughter or sister who marries, receives once only a grant equal to one year of pension, at least
 500 EGP (art. 105) [@loi148-2019, *Gazette* pp. 63-64]. When a survivor's pension is suspended or
 stops, his share passes to the other survivors of his group, failing whom to the other groups, within
 the maximum share set for each case by table No. 7; it is shared again if the cause of suspension
 ends. If the parents' pension stops in case 2 of the table, what remains of their share after the
 return to the spouse goes to brothers and sisters who qualify, up to one quarter (art. 106)
-[@loi148-2019, *Gazette* p. 64].
+[@loi148-2019, *Gazette* pp. 64-65]. The pension is shared again from the month after a daughter or
+sister is divorced or widowed, or a son or brother becomes unable to earn a living (art. 107)
+[@loi148-2019, *Gazette* p. 65].
 
 <!-- TODO (juriste) : règlement d'exécution (preuve du mariage art. 99, preuve de l'entretien art. 101,
 procédure de l'art. 102 et de la prime de l'art. 105) : non lu. -->
@@ -660,8 +668,9 @@ the wage or pension of the month of death and of the two following months is pai
 or the paying fund (art. 33) [@loi148-2019, *Gazette* p. 33]. When an insured person goes missing,
 the family receives from the month of disappearance an allowance equal to the pension that would
 be due on death; after four years, the date of disappearance counts as the end of service
-(art. 34) [@loi148-2019, *Gazette* p. 34]. On death or total disability, an additional
-compensation of a percentage of the annual wage, decreasing with age (art. 31 and table No. 6:
+(art. 34) [@loi148-2019, *Gazette* p. 34]. When service ends by death or by total or partial
+disability that gives a right to a pension, and on death or total disability caused by a work injury
+after service has ended, an additional compensation of a percentage of the annual wage, decreasing with the age at the date of death (art. 31 and table No. 6:
 267 % up to age 25, 200 % at 35, 100 % at 50, 33 % at 60, 25 % up to 62 and 20 % above; fractions of a
 year count as a full year) [@loi148-2019, *Gazette* pp. 32 and 153], is raised by 50 % when the event is a work injury and doubled when the deceased leaves no survivor
 [@loi148-2019, *Gazette* pp. 32-33].
@@ -677,7 +686,9 @@ the balance is divided by a life annuity factor, revised every five years, to gi
 (art. 38-40) [@loi148-2019, *Gazette* pp. 36-37].
 
 For the periods before 2020, the gratuity is one month of wage for each year of contribution, on the
-basic wage of art. 156 (art. 157) [@loi148-2019, *Gazette* p. 88]. Old-age, disability and death
+basic wage of art. 156; for periods under the gratuity scheme of art. 34 of Law No. 79 of 1975, it is
+paid on that basis on reaching pension age or on death, and in the other cases it is computed by table
+No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89]. Old-age, disability and death
 pensions due under the law are increased by an amount equal to the difference between 450 EGP and
 33 % of the whole pension at the date it falls due (art. 163) [@loi148-2019, *Gazette* p. 90].
 

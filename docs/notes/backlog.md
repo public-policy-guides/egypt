@@ -1389,7 +1389,10 @@ aussi depuis la même connexion).
       tableau 7 (survivants, relu sur image), prestations au décès, gratification, pension
       complémentaire ; registre replié `r-sc-ben-*`, `r-sc-inc-*`. Source : `doc-prestations-148-2019.md`.
 - [ ] Prestations 148/2019 — juriste : relire sur fac-similé les articles lus en traduction seule
-      (22, 26 cas, 31 tableau 6, 44, 45-62, 70-84, 85-93, 99, 104-107, 156, 157, 163, fin de l'art. 21) ;
+      (FAIT le 2026-12-27 pour 21 fin, 22, 24-26, 31 et tableau 6, 32-33, 44, 99, 104-107, 156, 157, 163 : note
+      doc-prestations-relecture-jo-2026-12-27.md, 7 corrections versées à la page ; reste 35-40, 45-62, 70-84, 85-93,
+      94-97, 100-103 ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
+      seulement ? règlement à lire) ;
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
       tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
       et objet de la loi 9/2024 ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
@@ -1571,10 +1574,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       NIB et les caisses de sécurité sociale, consolidées (FMI, CR 10/94 p. 29-30 ; CR 15/33 p. 32). S1311B = budget à
       0,2 M EGP près (2012/13 : 502 M en dépenses, 132 M en intérêts, version du البيان المالي). Famille
       `eg.fmi_gfs_s1311b_tresorerie` versée au catalogue, test `test_budget_fmi_gfs_s1311b`.
-- [ ] GFS, reste : cause des intérêts S13 inférieurs (élimination des intérêts versés entre unités publiques, budget → NIB :
-      `a_verifier`, aucune source explicite) ; sous-secteurs S13112/S1314 absents du JSON après 2011 ; 2012/13 (version du
-      البيان المالي à confirmer) ; à capturer : fiche HLS 2024 du FMI (403), page SDDS/DQAF (JS) ; GFS Yearbook et rapport
-      financier mensuel du MoF non trouvés.
+- [ ] GFS, reste (mis à jour le 2026-12-27, note gfs-interets-2026-12-27.md) : MÉCANISME sourcé (GFSM 2014 § 3.152 ;
+      DQAF Égypte GGO00 5.1.1 ; MoF Outlook 2024 note 7/ ; HLS 2024/005 ; tous capturés, sources PR #13) : les intérêts
+      entre budget, NIB et caisses sont éliminés en consolidation. MONTANT indécidable : chercher la ventilation des
+      intérêts par détenteur dans le البيان المالي ou les comptes définitifs 2008/09-2010/11 ; art. IV 2005-2008 non lus ;
+      unité/année du tableau des détentions de CR 26/224 non imprimées. Formulation publiable proposée dans la note.
 - [x] 4. Citations : chaque volume a ses clés ; 31 paragraphes chiffrés sans clé repérés par heuristique, presque tous
       des constats résumant la figure ou le tableau sourcé qui suit ; un vrai manque corrigé (cash-transfers, octobre
       2023 : ICR p. 84 et Al-Dostor).
