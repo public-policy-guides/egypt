@@ -1396,7 +1396,8 @@ aussi depuis la même connexion).
       sur image) — fondement des décisions présidentielles 2020-2026 à lire dans leurs visas ; art. 39 (taux total
       vieillesse-invalidité-décès) contre règlement 2437/2021 art. 59 et 133 (10 % à la charge de l'assuré) : les deux
       dits dans la page ; « one year, renewable » = règlement art. 60 ; facteur de rente (art. 40) : décision du
-      président de l'Autorité, non trouvée ; décision de l'art. 55 dernier alinéa : non trouvée ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
+      président de l'Autorité, non trouvée ; décision de l'art. 55 dernier alinéa : non trouvée ; visas de 325/2025 : loi 172/2023
+      « modifie certaines dispositions » de 148/2019 → juriste lancé le 27/12 (note doc-loi-172-2023-art35 attendue) ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
       seulement ? règlement à lire) ;
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
       tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
