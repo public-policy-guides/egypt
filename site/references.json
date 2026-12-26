@@ -5480,6 +5480,71 @@
   "URL": "https://egyptssp.ifpri.info/2024/09/09/higher-wheat-prices-push-egypt-to-increase-price-of-subsidized-bread-for-first-time-since-1989/"
  },
  {
+  "id": "president-decision-371-2020",
+  "type": "legislation",
+  "title": "Presidential decision No. 371 of 2020 increasing pensions from 1 July 2020",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     26
+    ]
+   ]
+  },
+  "note": "Official Gazette No. 26 bis (a), 28 June 2020, p. 3-4 (facsimile). 14 % increase; floor: top-up to the minimum of art. 24; ceiling: 14 % of the maximum monthly contribution wage on 30 June 2020.",
+  "URL": "https://manshurat.org/node/70483"
+ },
+ {
+  "id": "president-decision-260-2021",
+  "type": "legislation",
+  "title": "Presidential decision No. 260 of 2021 increasing pensions from 1 July 2021",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2021,
+     6,
+     22
+    ]
+   ]
+  },
+  "note": "Official Gazette No. 24 bis (a), 22 June 2021, p. 2-3 (facsimile). 13 % increase; floor: top-up to the minimum of art. 24; ceiling: 13 % of the maximum monthly contribution wage on 30 June 2021.",
+  "URL": "https://manshurat.org/node/73864"
+ },
+ {
+  "id": "almasdar-pensions-2025",
+  "type": "article-newspaper",
+  "title": "الرئيس السيسي يقرر زيادة المعاشات 15% اعتبارًا من أول يوليو 2025 (decision of the President No. 325 of 2025)",
+  "author": [
+   {
+    "literal": "Al-Masdar"
+   }
+  ],
+  "container-title": "Al-Masdar (المصدر)",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     25
+    ]
+   ]
+  },
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     26
+    ]
+   ]
+  },
+  "language": "ar",
+  "URL": "https://www.almasdar.com/157611"
+ },
+ {
   "id": "almasryalyoum-2020-04-12-irregular-grant",
   "type": "article-newspaper",
   "title": "وزير القوى العاملة: غدًا بدء صرف الإعانة للعمالة غير المنتظمة بقيمة 500 جنيه",
