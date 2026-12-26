@@ -482,12 +482,13 @@ The wording of the pension-combining rule changed within four months. Law No. 99
 promulgated on [23 June 2018]{.insecable} and published in the *Official Gazette* No. 25 (مكرر) of
 the same day, raised by 15 % from 1 July 2018 the pensions due before that date under the social
 insurance laws, and, in its art. 4, replaced the words "by exception to the provisions of the
-Social Insurance Law (Law No. 79 of 1975) and of the Law on Retirement, Insurance and Pensions of
-the Armed Forces (Law No. 90 of 1975)" with "by exception to the provisions of the Social
-Insurance Law (Law No. 79 of 1975)" in art. 25, para. 2 of Law No. 10 of 2018. The reference to
-the military regime was thus removed; the article applies from the day after the publication,
-while the rest of the law applies from 1 July 2018
-[@egypte-loi-99-2018-pensions-handicapes, art. 1, 4 and 5, *Gazette* pp. 8 and 10].
+Social Insurance Law (Law No. 79 of 1975)" in art. 25, para. 2 of Law No. 10 of 2018 with "by
+exception to the provisions of the Social Insurance Law (Law No. 79 of 1975) and of the Law on
+Retirement, Insurance and Pensions of the Armed Forces (Law No. 90 of 1975)". The original text
+cites only the civil social insurance law [@egypte-loi-10-2018-droits-handicapes, art. 25,
+*Gazette* p. 19]; the right to combine two pensions was thus extended to pensions under the military
+regime. Art. 4 applies from the day after the publication, while the rest of the law applies from
+1 July 2018 [@egypte-loi-99-2018-pensions-handicapes, art. 1, 4 and 5, *Gazette* pp. 8 and 10].
 
 Because the increase is a share of the personal exemption in force, its amount follows each
 change of that exemption of wage earners: 7,000 EGP a year when Law No. 10 of 2018 comes into force,
