@@ -949,6 +949,10 @@ aussi depuis la même connexion).
       dans vetogate 5685707 de 2026 : loi modificative ?).
 - [ ] Ligne Takāful-Karāma propre dans le budget (compte définitif détaillé, budget-programme) ;
       écarts versements CAPMAS / transferts audités (0,5 à 2,6 Md).
+      2026-12-27 (note tk-budget-ligne-2026-12-27.md) : INDÉCIDABLE sur le corpus (comptes définitifs, البيان التحليلي, lois
+      de budget : 0 occurrence) ; seul indice : ختامى موازنة البرامج والأداء 2023/24 (Wayback 20250725150845 de
+      assets.mof.gov.eg/files/8704b4b0-…pdf), p. 35, matrice « genre » : 12 125,7 M (part femmes, pas le total). Reste :
+      budget-programme ختامى des autres exercices ; comptes définitifs détaillés 2022/23-2024/25 ; rapports de l'ASA.
 - [ ] Colonnes CAPMAS 2016/17-2018/19 : exercice présumé (bulletins 2017-2019 à relire).
       2026-12-11 (38e session) : bulletins 2017 (p. 28), 2018 (p. 40), 2019 (p. 38) relus à
       l'image : le tableau T&K est titré « عن عام 2017/2018/2019 », alors que les pensions du
@@ -1594,7 +1598,9 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       AUCUNE ligne NIB. 2026-12-27 (soir) : RÉALISÉ lu sur image au compte définitif 2010/11 (p. 48, ligne 21320201
       « فوائد قروض تمويل الاستثمارات ») : 16 178,9 M (2010/11) et 16 099,8 M (2009/10) — équivalence avec la ligne des
       caisses déduite des montants ; 2008/09 : 15 823,9 M (متوقع, Bayan 2009/10 capturé, couche texte). Reste : comptes
-      définitifs 2008/09-2009/10, texte de l'équivalence. PUBLIÉ le 2026-12-27 (volume budget, § structure des
+      définitifs 2008/09-2009/10 (2026-12-27, note cd-2008-2010-interets : introuvables sur manshurat 11048-11059 ; page
+      MoF finalCalculation/60db212d5ad5dc000a3ebb84 « Final Account 2009/2010 » en 404, SPA ; pistes : loi 8/2010 au JO,
+      ASA), texte de l'équivalence. PUBLIÉ le 2026-12-27 (volume budget, § structure des
       dépenses : montants 2009/10-2010/11, ligne des caisses du البيان, regroupement FMI ; équivalence dite non établie).
 - [x] 4. Citations : chaque volume a ses clés ; 31 paragraphes chiffrés sans clé repérés par heuristique, presque tous
       des constats résumant la figure ou le tableau sourcé qui suit ; un vrai manque corrigé (cash-transfers, octobre
