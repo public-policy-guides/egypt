@@ -1721,6 +1721,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       modifiée par 273/2024) — ne pas le confondre ; fac-similé à chercher ailleurs (JO n° 21 مكرر du 25/5/2024).
       (2) Électricité 2024 : seulement des licences de l'EgyptERA (n° 190, 208, 238), aucune décision tarifaire du
       ministre ; confirme l'entrée ci-dessus. Piste SIS épuisée.
+- [x] 2026-12-27 : TXT-24 (veille du JO) en place : `ppg-dspace watch` au socle (core #296 : liste de motifs → relevé CSV,
+      colonne `new` par rapport au relevé précédent ; motifs regex à chiffres corrigés) ; fiche `docs/chaines/veille-jo.md`,
+      motifs `veille-jo-motifs.csv` (14 : pensions, Takāful-Karāma, IR, TVA, timbre, douane, électricité, carburants,
+      salaire minimum, assurance santé, budget, loi de règlement), premier relevé `veille-jo-releve.csv` (82 occurrences).
+      À faire à chaque passage : index → fulltext --since → watch, trier les `new=1`. Reste : 3 numéros en échec réseau.
 - [x] Décret PM 4586/2023 : FAIT 2026-12-27 (manshurat, JO n° 47 مكرر (د) du 28/11/2023, capturé, verifie ; publié dans
       social-contributions § UHI ; note pm-4586-2023-2026-12-27.md). Reste : base légale du taux de 5 % du salaire minimum
       (loi 2/2018, règlement 909/2018) ; barème annuel « 30 % les plus pauvres » du ministère ; décret 1948/2019 (abrogé).
