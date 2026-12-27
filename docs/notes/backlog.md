@@ -953,6 +953,10 @@ aussi depuis la même connexion).
       de budget : 0 occurrence) ; seul indice : ختامى موازنة البرامج والأداء 2023/24 (Wayback 20250725150845 de
       assets.mof.gov.eg/files/8704b4b0-…pdf), p. 35, matrice « genre » : 12 125,7 M (part femmes, pas le total). Reste :
       budget-programme ختامى des autres exercices ; comptes définitifs détaillés 2022/23-2024/25 ; rapports de l'ASA.
+      2026-12-27 (note tk-budget-programme-2026-12-27.md) : DÉCIDÉ pour 2023/24 — budget citoyen 2024/25 (MF), p. 31 :
+      T&K réalisé 32 499,0 M (somme des 12 mois refaite), ضمان 1 574,9 M ; capturé (sources PR #20), registre verifie, publié
+      (cash-transfers). Reste : budgets citoyens 2022/23, 2023/24 (ar), 2025/26 (réalisé de l'exercice précédent) ;
+      2026/27 prévu 55,2 Md inclut تكافؤ الفرص ; écart 34 073,9 vs 35 337 (البيان المالي, tableau 7) non expliqué.
 - [ ] Colonnes CAPMAS 2016/17-2018/19 : exercice présumé (bulletins 2017-2019 à relire).
       2026-12-11 (38e session) : bulletins 2017 (p. 28), 2018 (p. 40), 2019 (p. 38) relus à
       l'image : le tableau T&K est titré « عن عام 2017/2018/2019 », alors que les pensions du
@@ -1426,6 +1430,8 @@ aussi depuis la même connexion).
       2026-12-27 (après-midi) : INDÉCIDABLE côté CAPMAS pour l'instant — l'API (capmas.py lister 59 / 166) ne montre ni le
       bulletin « إحصاءات الخدمات الاجتماعية » 2025 (dernière édition 2024 = 2023/24) ni l'annuaire 2026 ; à relancer à leur
       parution. Pistes MF/NOSI déléguées (note pensionnes-2024-25-2026-12-27.md).
+      Résultat : INDÉCIDABLE (nosi.gov.eg derrière une connexion ; MF ne donne que la contribution du Trésor, 142 651 M en
+      2024/25). Périmètre CAPMAS (5,26 M ; 212 Md) vs NOSI presse (9,5 M dossiers ; 550 Md en 2025/26) non élucidé.
 - [ ] Prestations 148/2019 — terminologue : glossaire proposé (statutory old age, settlement wage,
       minimum pension, pension increase, early exit, lump-sum compensation, disability allowance,
       end-of-service gratuity, survivors' pension) ; ancres à poser dans la section.
@@ -1715,3 +1721,6 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       FAIT 2026-12-27 : roadmap PR #11 (non fusionnée, à roadmap) ; AGENTS.md nettoyé (PR #71). Incident : le sous-agent a
       basculé le checkout de roadmap (3 commits roadmap sur origin/donnees-egypt, réparé) ; suppression des branches
       donnees-egypt* à l'accord de roadmap. Règle : écrire dans roadmap par worktree seulement.
+- [ ] Fiche données Égypte (roadmap, message du 27/12, Q134) : à la prochaine PR de fiche, remplacer `a_verifier` par le
+      vocabulaire commun (verifie | non verifie | indecidable) ; choisir entre `lignee` et `editions[].lignee` (forme pilote :
+      cote-divoire) ; relever la loi statistique. Contrôle : `uv run python donnees.py --verifier` (roadmap). PR roadmap par worktree.
