@@ -1594,7 +1594,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       AUCUNE ligne NIB. 2026-12-27 (soir) : RÉALISÉ lu sur image au compte définitif 2010/11 (p. 48, ligne 21320201
       « فوائد قروض تمويل الاستثمارات ») : 16 178,9 M (2010/11) et 16 099,8 M (2009/10) — équivalence avec la ligne des
       caisses déduite des montants ; 2008/09 : 15 823,9 M (متوقع, Bayan 2009/10 capturé, couche texte). Reste : comptes
-      définitifs 2008/09-2009/10, texte de l'équivalence ; publier dans le volume budget (formulation de la note).
+      définitifs 2008/09-2009/10, texte de l'équivalence. PUBLIÉ le 2026-12-27 (volume budget, § structure des
+      dépenses : montants 2009/10-2010/11, ligne des caisses du البيان, regroupement FMI ; équivalence dite non établie).
 - [x] 4. Citations : chaque volume a ses clés ; 31 paragraphes chiffrés sans clé repérés par heuristique, presque tous
       des constats résumant la figure ou le tableau sourcé qui suit ; un vrai manque corrigé (cash-transfers, octobre
       2023 : ICR p. 84 et Al-Dostor).
