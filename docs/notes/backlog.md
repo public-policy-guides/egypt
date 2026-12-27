@@ -960,6 +960,10 @@ aussi depuis la même connexion).
       2026-12-27 (note tk-budgets-citoyens-2026-12-27.md) : éditions 2018/19-2022/23 (Wayback) = prévu, aucune ligne T&K
       réalisée en couche texte (tableaux non tous lus sur l'image) ; 2018/19 PDF tronqué ; 2023/24 arabe introuvable ;
       2025/26 non repérée (CDX en panne). Reste : relire sur l'image 2019/20-2022/23 ; trouver l'édition 2025/26 (réalisé 2024/25).
+      2026-12-27 (suite) : édition 2025/26 COURTE trouvée (assets.mof.gov.eg, capturée : sources PR #21, registre verifie) :
+      prévu 2025/26 seulement (54 Md T&K, p. 15), pas de réalisé 2024/25 ; CDX 2023 : pas d'édition arabe 2023/24 (indécidable).
+      Reste : édition LONGUE 2025/26 (page MF citizen-budget-6aaac5d56440ca00082da26c, ?page=2) ; réalisé 2024/25 par le
+      الحساب الختامي 2024/25 à sa parution ; relecture sur image 2019/20-2022/23 (faible valeur : budgets votés).
 - [ ] Colonnes CAPMAS 2016/17-2018/19 : exercice présumé (bulletins 2017-2019 à relire).
       2026-12-11 (38e session) : bulletins 2017 (p. 28), 2018 (p. 40), 2019 (p. 38) relus à
       l'image : le tableau T&K est titré « عن عام 2017/2018/2019 », alors que les pensions du
