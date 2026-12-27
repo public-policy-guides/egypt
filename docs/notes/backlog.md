@@ -1688,7 +1688,12 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       et non de 5,7 % (social-contributions, glossaire, subsidies). Reste : fac-similé de 183/2024 (JO n° 21 مكرر,
       dépôt IDSC dspace.id.com.eg handle 4047, PDF en HTTP 401 : compte IDSC ou archive de l'Imprimerie) ; texte actuel
       de l'art. 111 (base annuelle) ; contrôle du registre « 160,5 × 1,057^7 » à reprendre avec 5,9 % / 6 %.
-- [ ] Montée du socle (core #258 ppg-dspace, #259 ppg-corpus sync) ; verser l'index SIS via ppg-dspace. Registre :
-      pilier « protection_sociale » absent du registre (seulement dans des fragments docs/notes/registre-*.yml, déjà fusionnés).
-- [ ] Roadmap Q134 a : fiches « données » de l'Égypte dans roadmap/docs/notes/donnees/egypt/ (modèle cote-divoire), PR
+- [x] Montée du socle (core #258 ppg-dspace, #259 ppg-corpus sync) : FAIT 2026-12-27 (PR #72). Reste : rebâtir l'index
+      SIS avec `ppg-dspace index/fulltext` (remplace /tmp/sis-txt). Pilier « protection_sociale » : absent du registre
+      (seulement dans des fragments docs/notes/registre-*.yml déjà fusionnés), rien à corriger. Note : verify-all local
+      compare désormais le golden au site/_site local (périmé si non rendu) : faux échec sans rendu.
+- [x] Roadmap Q134 a : fiches « données » de l'Égypte dans roadmap/docs/notes/donnees/egypt/ (modèle cote-divoire), PR
       sans fusion ; déplacer les notes d'analyse de lots d'enquête du dépôt public. Q135 d : nettoyer AGENTS.md des doublons.
+      FAIT 2026-12-27 : roadmap PR #11 (non fusionnée, à roadmap) ; AGENTS.md nettoyé (PR #71). Incident : le sous-agent a
+      basculé le checkout de roadmap (3 commits roadmap sur origin/donnees-egypt, réparé) ; suppression des branches
+      donnees-egypt* à l'accord de roadmap. Règle : écrire dans roadmap par worktree seulement.
