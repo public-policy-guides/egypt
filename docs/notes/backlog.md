@@ -1396,12 +1396,15 @@ aussi depuis la même connexion).
       sur image) — fondement des décisions présidentielles 2020-2026 à lire dans leurs visas ; art. 39 (taux total
       vieillesse-invalidité-décès) contre règlement 2437/2021 art. 59 et 133 (10 % à la charge de l'assuré) : les deux
       dits dans la page ; « one year, renewable » = règlement art. 60 ; facteur de rente (art. 40) : décision du
-      président de l'Autorité, non trouvée ; décision de l'art. 55 dernier alinéa : non trouvée ; visas de 325/2025 : loi 172/2023
-      « modifie certaines dispositions » de 148/2019 → juriste lancé le 27/12 (note doc-loi-172-2023-art35 attendue) ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
+      président de l'Autorité, non trouvée ; décision de l'art. 55 dernier alinéa : non trouvée ; ~~visas de 325/2025 :
+      loi 172/2023~~ FAIT 2026-12-27 : 172/2023 modifie l'art. 112, non l'art. 35 ; la loi 25/2020 (JO 19 تابع du 7/5/2020,
+      fac-similé manshurat lu sur image, sources PR #14) réécrit l'art. 35 al. 1-2 (décision du Président, hausse ≥ inflation,
+      ≤ 15 %) : page corrigée (note doc-loi-172-2023-art35-2026-12-27.md) ; 8/2024 (et non 9/2024, loi sur les
+      allocations de la fonction publique, citée aux visas de 183/2024) modifie l'art. 112 ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
       seulement ? règlement à lire) ;
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
-      tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
-      et objet de la loi 9/2024 ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
+      tableau 5 ; ~~autorité décisionnaire de l'art. 35~~ (loi 25/2020) ; dispositions de la loi 18/2023 modifiant 148/2019
+      (art. 14 → art. 111, 6 %, lu sur reproduction) ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
 - [ ] Prestations 148/2019 — documentaliste/bibliographe : copie officielle de 271/2026 quand le dépôt du SIS
       l'aura versée (lue sur images de presse le 2026-12-27) ; fac-similé de 183/2024 (JO n° 21 مكرر du 25/5/2024 :
       absent de manshurat et du dépôt du SIS, qui saute du 11/5 au 27/6/2024) ; 187/2023 lue au JO le 2026-12-27
@@ -1645,3 +1648,22 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       et la synchronisation (par un sous-agent, p. ex.). À remplacer par une commande du socle (« synchroniser un dépôt de
       sources » : pull puis réajout des lignes locales absentes de main) — proposée à core le 2026-12-27 (intercom).
 
+- [x] 2026-12-27 (soir) : index plein texte du dépôt SIS COMPLET (1 667/1 670 numéros, 5/2024-5/2026 ; textes normalisés
+      /tmp/sisn, recherche /tmp/sisgrep.py). Résultats : (1) décret du PM de l'art. 14 de la loi 12/2025 : ABSENT (seuls
+      deux textes visent 12/2025 : PM 3535/2025, programme d'inclusion financière, Waqa'i 2/10/2025 ; PM 4331/2025,
+      inscription automatique des « غير القادرين » des bases d'aide monétaire dans l'assurance santé universelle, JO 47
+      مكرر (ب) du 26/11/2025 — à citer dans cash-transfers et health, handle 114642) ; (2) décision ministérielle de la
+      formule (522/2026 art. 3) : absente ; (3) électricité : aucune décision tarifaire sur toute la période (seulement PM
+      781/2020 visée, réduction industrielle ; tarif de recharge des véhicules, CM du 9/7/2025, handle 107420) ;
+      (4) assurance santé : aucune décision de démarrage par gouvernorat ; (5) décisions du président de l'Autorité visant
+      148/2019 : 4824/2025 (date d'entrée des marins, handle 109013), 451/2025 (modifie 3401/2021, commissions de
+      constat d'absence d'autre travail pour l'incapacité partielle permanente, handle 96150 — lien avec l'art. 55 à
+      vérifier) ; facteur de rente (art. 40) et décision de l'art. 55 dernier alinéa : absents de la période ;
+      (6) 271/2026 : absente (hors période).
+- [x] 2026-12-27 (soir) : loi 25/2020 lue au fac-similé (JO 19 تابع, sources PR #14), page « yearly increase » corrigée
+      (PR #66) ; loi 172/2023 art. 6 identifiée comme le texte qui a mis « كل عشرين عامًا » à l'art. 112 (reproduction
+      Imprimerie nationale, sources PR #15, clé `loi172-2023`) : TODO de la section Trésor levé. Note du juriste
+      (doc-loi-172-2023-art35) : sens de 8/2024 inversé dans sa note (« quinze → vingt ») — la page (vingt → quinze,
+      registre corrigé le 2026-12-10) fait foi.
+- [ ] Suite SIS : citer PM 4331/2025 (capture --insecure du handle 114642) dans cash-transfers/health ; lire 451/2025 et
+      3401/2021 contre l'art. 55 ; 4824/2025 (marins) pour la liste des catégories.

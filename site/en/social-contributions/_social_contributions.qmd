@@ -176,11 +176,9 @@ Art. 111 of Law No. 148 of 2019, in force the day after its publication, obliges
 Treasury to pay the National Organization for Social Insurance 160.5 billion EGP a year, increased
 by 5.7 % a year compounded, for fifty years. Law No. 8 of 2024 amends the rule for reviewing this
 payment (art. 112): the adequacy of the payment is reviewed every fifteen years instead of every
-twenty. In 2019, art. 112 provided for a single review after thirty years; the text that
-introduced the twenty-year review has not been identified. The contributions are unchanged.
-
-<!-- TODO (juriste) : texte qui a remplacé « بعد ثلاثين عاماً » (2019) par « كل عشرين عاماً »
-(art. 112), avant la loi 8/2024. -->
+twenty. In 2019, art. 112 provided for a single review after thirty years; Law No. 172 of 2023,
+which also grants pensioners an exceptional grant of 300 EGP a month, replaced it by a review every
+twenty years (art. 6) [@loi172-2023]. The contributions are unchanged.
 
 The budget does not pay this annuity in a single line. Each year, the
 [financial statement](#g-expose-financier) (البيان المالي) attached to the draft budget states the
@@ -529,7 +527,7 @@ pension already in payment moves afterwards with the yearly increases (@tbl-sc-i
 ### The yearly increase of pensions
 
 A pension settled once would lose its value with prices. Art. 35 provides that the pensions due on
-30 June are increased from 1 July of each year "at the rate of inflation, at most 15 %": the
+30 June are increased from 1 July of each year "at the rate of inflation, at most 15 %" (text as promulgated): the
 rate follows inflation and 15 % is a ceiling, not a fixed rate. The increase of a pension may not
 exceed the same proportion of the maximum monthly contribution wage on 30 June. It is added to the
 base of later increases; the fund bears it for the part of the pension it owes, the Treasury for
@@ -539,14 +537,19 @@ end the service [@loi148-2019, art. 35, *Gazette* pp. 34-35]. The same article a
 allowance* (إعانة العجز) of 20 % of the pension, increases included, for the holder of a pension for
 total permanent disability, or a child unable to earn a living, whom the universal health insurance
 authority finds in need of permanent help; it stops if he takes up work, when the need ends, or at
-death [@loi148-2019, *Gazette* p. 35]. Art. 35 entrusts the rate of the increase to the president
-of the Authority's board, on the reports of an experts' committee [@loi148-2019, *Gazette* p. 35];
-the yearly decisions listed below are decisions of the President of the Republic.
+death [@loi148-2019, *Gazette* p. 35]. As promulgated, art. 35 entrusted the rate of the increase
+to the president of the Authority's board, on the reports of an experts' committee
+[@loi148-2019, *Gazette* p. 35]. Law No. 25 of 2020, in force since 8 May 2020, rewrote its
+first two paragraphs (art. 2). The pensions due on 30 June are increased from 1 July by a rate
+"not less than the inflation rate and not more than 15 %", within the same ceiling in pounds; the
+increase is decided on a report of the experts' committee approved by the board, and the rate is
+set by a decision of the President of the Republic, on the proposal of the minister in charge of
+social insurance in coordination with the Minister of Finance and the president of the Authority.
+The same law defines the inflation rate as the relative change, over a year, of the national
+consumer price index published by CAPMAS, measured in April of each year
+[@loi25-2020, art. 2, *Gazette* p. 8].
 
-<!-- TODO (juriste) : fondement juridique des décisions présidentielles de hausse 2020-2026 (l'art. 35
-promulgué désigne le président de l'Autorité) : lire leurs visas (loi 18/2023 ? loi 9/2024 ?). -->
-
-Each year since 2020, a decision of the President of the Republic sets the increase
+Each year since 2020, a decision of the President of the Republic thus sets the increase
 (@tbl-sc-increases). It applies to pensions under Law No. 148 of 2019 and to the exceptional
 pensions of Law No. 71 of 1964; it is computed on the pension and the increases already added to
 it, excluding the disability allowance. The decisions of 2022, 2023 and 2024 also set a minimum
