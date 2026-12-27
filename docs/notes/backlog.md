@@ -1421,6 +1421,9 @@ aussi depuis la même connexion).
       2022 recapturé, 2024, 2025 capturés, sources PR #19 ; 2023 = rappel du communiqué 2024). Reste : titulaires et masse
       2024/25-2025/26 (bulletin CAPMAS 2025/26) ; rupture 2018/19 → 2019/20 du tableau 16-4 de l'annuaire (unité) ;
       coûts 2020-2021 (presse seule) ; coût rapporté aux dépenses et au PIB.
+      2026-12-27 (après-midi) : INDÉCIDABLE côté CAPMAS pour l'instant — l'API (capmas.py lister 59 / 166) ne montre ni le
+      bulletin « إحصاءات الخدمات الاجتماعية » 2025 (dernière édition 2024 = 2023/24) ni l'annuaire 2026 ; à relancer à leur
+      parution. Pistes MF/NOSI déléguées (note pensionnes-2024-25-2026-12-27.md).
 - [ ] Prestations 148/2019 — terminologue : glossaire proposé (statutory old age, settlement wage,
       minimum pension, pension increase, early exit, lump-sum compensation, disability allowance,
       end-of-service gratuity, survivors' pension) ; ancres à poser dans la section.
@@ -1653,6 +1656,9 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       à la session core (intercom). Électricité, partie indexée (27/6-déc. 2024) : le Waqa'i ne publie que les décisions de
       licences du جهاز تنظيم مرفق الكهرباء (n° 190, 208, 238 de 2024), AUCUNE décision tarifaire (« تعريفة », « أسعار بيع
       الطاقة الكهربائية », « شرائح » : rien).
+      2026-12-27 (après-midi) : index rebâti avec la commande du socle — `ppg-dspace index https://mediadr.sis.gov.eg
+      123456789/69244 -o ~/.cache/ppg/sis/idx.csv --insecure` (1 681 numéros), plein texte `ppg-dspace fulltext … --reverse`
+      vers ~/.cache/ppg/sis/txt (hors ~/data, persistant ; ~3 h) ; recherche : `ppg-dspace grep`. /tmp/sis-* abandonnés.
 - [x] 2026-12-27 : réserve sur l'art. 25 al. 2 de la loi 10/2018 LEVÉE : la loi 99/2018 (art. 4, relu sur l'image) AJOUTE le
       renvoi à la loi 90/1975 (lecture du 23/12 inversée : « تستبدل عبارة X بعبارة Y الواردة » = Y remplacé par X) ; page
       cash-transfers corrigée (« extended to pensions under the military regime ») ; témoin indépendant : transcription du
