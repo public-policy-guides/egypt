@@ -1,0 +1,15 @@
+id,pattern,regex,note
+pensions-148-2019,قانون التأمينات الاجتماعية والمعاشات الصادر بالقانون رقم 148 لسنة 2019,,textes pris en application de la loi 148/2019 (social-contributions, pensions)
+pensions-hausse,زيادة (المعاشات|قيمة المعاش),1,hausse annuelle des pensions (art. 35 de 148/2019)
+takaful-12-2025,(القانون|قانون) رقم 12 لسنة 2025,1,loi 12/2025 sur l'aide monétaire (cash-transfers)
+takaful-karama,تكافل وكرامة,,programme Takāful et Karāma
+ir-91-2005,قانون الضريبة على الدخل الصادر بالقانون رقم 91 لسنة 2005,,impôt sur le revenu (income-tax, corporate-tax)
+tva-67-2016,قانون الضريبة على القيمة المضافة,,TVA 67/2016 (vat)
+timbre-111-1980,قانون ضريبة الدمغة,,droit de timbre 111/1980 (other-taxes)
+douane,(التعريفة|التعريفه) الجمركية,1,tarif douanier (customs)
+electricite-tarif,(أسعار|تعريفة) (بيع )?(الطاقة الكهربائية|الكهرباء) .{0,40}(الشرائح|الاستهلاك المنزلي),1,tarifs de l'électricité (subsidies) ; les licences de l'EgyptERA citent « أسعار بيع الكهرباء » sans barème
+carburants,لجنة التسعير التلقائي|أسعار (البنزين|السولار|المنتجات البترولية),1,prix des carburants (subsidies)
+salaire-minimum,الحد الأدنى (للأجور|لأجر),1,salaire minimum (social-contributions)
+assurance-sante,قانون نظام التأمين الصحي الشامل,,assurance santé universelle 2/2018
+budget,بربط الموازنة العامة للدولة للسنة المالية 20\d\d/20\d\d,1,loi de budget (budget) ; les visas la citent souvent : trier
+compte-final,الحساب الختامي (للموازنة العامة|لموازنة),1,loi de règlement (budget)
