@@ -2397,6 +2397,23 @@
   "URL": "https://manshurat.org/node/61247"
  },
  {
+  "id": "loi79-1975",
+  "type": "legislation",
+  "title": "Law No. 79 of 1975 issuing the Social Insurance Law",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     1975,
+     8,
+     28
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 35 (تابع) of 28 August 1975; tables pp. 844-848.",
+  "URL": "https://manshurat.org/node/30710"
+ },
+ {
   "id": "dec2437-2021",
   "type": "legislation",
   "title": "Prime Minister's decree No. 2437 of 2021 issuing the implementing regulations of the Social Insurance and Pensions Law",

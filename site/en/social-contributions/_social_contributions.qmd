@@ -330,12 +330,39 @@ the last wage is paid for four weeks while the labour office gives its opinion, 
 are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58].
 
 Two tables annexed to the law support these benefits. Table No. 1, "occupational diseases", lists
-each disease by a code, its causative agent and the kinds of work that expose to it; it is grouped
-by type of agent (chemical, physical and biological factors, then diseases of the skin and mucous
-membranes, and others) [@loi148-2019, table No. 1, *Gazette* pp. 94-119]. Table No. 2, "assessment of
-the degree of disability", gives for each organic loss a percentage of disability, and, for loss of
-sight, a table by degree of vision; it is read with notes on how to rate the cases it does not name
-[@loi148-2019, table No. 2, *Gazette* pp. 120-140]. A few values of table No. 2:
+each disease by a code, its causative agent and the kinds of work that expose to it. It has 65 entries in
+two parts: diseases caused by agents arising from the work (chemical, physical and biological agents), then
+diseases by function and organ of the body (respiratory system, skin and mucous membranes, musculoskeletal
+disorders, mental and behavioural disorders, others); it has no separate part for occupational cancers
+(@tbl-sc-occupational-diseases) [@loi148-2019, table No. 1, *Gazette* pp. 94-119].
+
+| Part | Group | Entries | Examples |
+|:--|:--|--:|:--|
+| 1. Agents arising from the work | Chemical agents | 34 | Poisoning by lead, mercury, arsenic, petroleum and its derivatives, carbon monoxide; pesticides; pharmaceutical substances |
+| | Physical agents | 6 | Occupational deafness; vibration of the upper limbs; extreme heat or cold; ionising and non-ionising radiation; changes of atmospheric pressure |
+| | Biological agents | 8 | Anthrax, glanders, tuberculosis, brucellosis, hepatitis B or C, HIV, tetanus, other infectious agents scientifically linked to the work |
+| 2. By function and organ of the body | Respiratory system | 4 | Pneumoconioses (silica, asbestos); diseases due to cotton, flax, talc, hemp, sisal and sugar-cane dusts; occupational asthma; allergic alveolitis |
+| | Skin and mucous membranes | 3 | Contact dermatitis and urticaria; occupational vitiligo; fungal infections of the skin and nails |
+| | Musculoskeletal disorders | 5 | Diseases of the shoulder, elbow, hand or forearm (carpal tunnel syndrome), knee; chronic low-back disorders |
+| | Mental and behavioural disorders | 1 | Post-traumatic stress disorder |
+| | Other | 4 | Nystagmus; chronic eye inflammation and ulcers; varicose veins of the legs; direct inguinal hernia |
+
+: Occupational diseases by group, Law No. 148 of 2019, table No. 1 {#tbl-sc-occupational-diseases .tableau-prose}
+
+Source: Law No. 148 of 2019, table No. 1 (أمراض المهنة) [@loi148-2019, *Gazette* pp. 94-119]; count of the coded
+entries and summary of their titles. The third column of the table, the kinds of work exposed, is not summarised.
+
+<!-- Tableau 1 transcrit (codes et intitulés, sans la colonne des métiers) par deux lectures, écarts tranchés sur
+l'image le 27/12/2026 : série egypte-loi-148-2019-tableau1.csv du dépôt de sources. Codes imprimés 0101 + 0 + n°
+(« 0101010 » pour le 10e) ; coquilles du JO gardées (« whie finger », « السليليوم », « سليلكوزس » ; 020203 mêle
+« الالتهابات الفطرية » et « Occupational photodermatoses »). -->
+
+Table No. 2, "assessment of
+the degree of disability", has three parts: organic losses (about 340 lines, from amputations of the limbs,
+fingers and toes to injuries of the head, the senses, the trunk and the internal organs, some with a separate
+rate for the right and the left side, some with a range), loss of sight, and loss of hearing; it is read with
+notes on how to rate the cases it does not name [@loi148-2019, table No. 2, *Gazette* pp. 120-142]. A few
+values of table No. 2:
 
 | Loss | Degree of disability |
 |---|---|
@@ -348,12 +375,43 @@ sight, a table by degree of vision; it is read with notes on how to rate the cas
 
 : Degree of disability for some organic losses, Law No. 148 of 2019, table No. 2 {#tbl-sc-disability .tableau-prose}
 
-Source: Law No. 148 of 2019, table No. 2 [@loi148-2019, *Gazette* pp. 120 and 140]. These are
+Source: Law No. 148 of 2019, table No. 2 [@loi148-2019, *Gazette* p. 120]. These are
 selected lines, not the whole table.
+
+The notes to the first part set the general rules: the rates assume a healed stump without complications,
+and are raised for those that remain; for a left-handed person, injuries of the left upper limb are rated as
+those of the right; an organ that has wholly and permanently lost its function counts as lost, and a partial loss
+of function is rated in proportion; and, except in the cases of art. 52, point 3, the loss of part of an organ
+listed in the table is rated within the rate for the loss of that organ and may never exceed it [@loi148-2019,
+*Gazette* p. 139]. Loss of sight is rated eye by eye from the visual acuity (@tbl-sc-sight).
+
+| Visual acuity | 6/6 | 6/9 | 6/12 | 6/18 | 6/24 | 6/36 | 6/60 | 5/60 | 4/60 | 3/60 | 2/60 | 1/60 |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Vision (%) | 100 | 91 | 84 | 70 | 58 | 40 | 20 | 14 | 8 | 2 | 0 | 0 |
+| Loss of vision (%) | – | 9 | 16 | 30 | 42 | 60 | 80 | 86 | 92 | 98 | 100 | 100 |
+| Degree of disability (%) | – | 3 | 6 | 11 | 15 | 24 | 28 | 31 | 33 | 35 | 35 | 35 |
+
+: Degree of disability for loss of sight in one eye, Law No. 148 of 2019, table No. 2, second part {#tbl-sc-sight}
+
+Source: Law No. 148 of 2019, table No. 2, second part (فقد الإبصار) [@loi148-2019, *Gazette* p. 140].
+The disability is the difference between the rates for the sight before and after the injury where a record of
+the earlier sight exists, the eye being presumed sound (6/6) otherwise; the loss of sight of a single remaining
+eye counts as total disability [@loi148-2019, *Gazette* pp. 140-141].
+
+For hearing, an ear is sound up to a loss of 15 decibels; each decibel lost beyond 15 counts for 1.5 % of loss
+of hearing in that ear; an average loss of 85 decibels in both ears is a total loss, rated at 55 % disability;
+when the two ears are unequally hit, the loss for both is the loss of the better ear times five plus the loss of
+the worse ear, divided by six; without a record of earlier hearing, half a decibel is added for each year of age
+above 45. In every case the disability must have become stable, and the rate is rounded to the nearest whole
+percentage point [@loi148-2019, table No. 2, third part, *Gazette* pp. 141-142].
+
+<!-- Tableau 2 transcrit le 27/12/2026 (deux lectures identiques valeur à valeur, 336 lignes chiffrées + 12 lignes
+vue) : séries egypte-loi-148-2019-tableau2.csv et -tableau2-vue.csv du dépôt de sources. Partie 3 (ouïe) lue une
+fois sur image ; fréquences imprimées « de 125 à 100 » cycles (coquille probable) : non publiées. -->
 
 <!-- TODO (juriste) : art. 46 (cotisations accident du travail) relu : le taux de 0,5 % à 1 % selon le
 risque renvoie au règlement (voir le TODO sur les classes de risque). Tableaux 1 et 2 relus au
-fac-similé (2026-12-24) : codes du tableau 1 non reproduits (une centaine de lignes) ; articles qui
+fac-similé (2026-12-24) ; tableau 1 transcrit le 27/12 (65 codes, résumé par groupe ci-dessus) ; articles qui
 renvoient à ces tableaux : art. 52-55 relus (24/12) et cités dans le texte ; décision éventuelle du président de
 l'Autorité (art. 55, dernier alinéa) : à chercher au JO. -->
 
@@ -773,7 +831,28 @@ pension, which is added to the main pension and shares in its yearly increases (
 For the periods before 2020, the gratuity is one month of wage for each year of contribution, on the
 basic wage of art. 156; for periods under the gratuity scheme of art. 34 of Law No. 79 of 1975, it is
 paid on that basis on reaching pension age or on death, and in the other cases it is computed by table
-No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89]. Old-age, disability and death
+No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89].
+That table, "amounts due for counting a past period in the period of contribution", gives for each age an amount
+in pounds for each year of service counted in the insurance and for each pound of monthly wage: 2.100 EGP up to
+age 38, rising every year to 3.015 EGP at 59 and 3.126 EGP at 60 and over; a fraction of a year counts as a whole
+year (@tbl-sc-1975-table4) [@loi79-1975, *Gazette* p. 846].
+
+| Age | Up to 38 | 40 | 45 | 50 | 55 | 59 | 60 and over |
+|:----|----:|----:|----:|----:|----:|----:|----:|
+| EGP per year of service and per pound of monthly wage | 2.100 | 2.137 | 2.273 | 2.464 | 2.725 | 3.015 | 3.126 |
+
+: Amount for each year of service and each pound of monthly wage, by age, extract of table No. 4 of Law No. 79 of 1975 (1975 text) {#tbl-sc-1975-table4}
+
+Source: Law No. 79 of 1975, table No. 4 (تحديد المبالغ المستحقة لحساب المدة السابقة ضمن مدة الاشتراك)
+[@loi79-1975, *Gazette* p. 846]. The table gives every age from 38 to 60. Values as printed in 1975: the notes on
+the share of the amount due in particular cases were later replaced, and a later change of the amounts themselves
+has not been checked.
+
+<!-- TODO (juriste) : tableau 4 de 79/1975 lu au JO de 1975 (23 valeurs, deux lectures identiques ; série
+egypte-loi-79-1975-tableau4.csv). Notes 2-4 remplacées et note 5 ajoutée par la loi 107/1987, art. 8 (lu sur
+reproduction, texte des notes nouvelles non trouvé) ; modification ultérieure des valeurs non vérifiée. -->
+
+Old-age, disability and death
 pensions due under the law are increased by an amount equal to the difference between 450 EGP and
 33 % of the whole pension at the date it falls due (art. 163) [@loi148-2019, *Gazette* p. 90].
 The implementing regulations add the rules of payment: the 33 % are computed on the whole pension
