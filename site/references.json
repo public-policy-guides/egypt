@@ -5427,7 +5427,7 @@
  {
   "id": "dostor-2024-10-15-decision-157-pain",
   "type": "webpage",
-  "title": "وزير التموين يصدر قرارا وزاريا لضبط تطبيق منظومة الخبز البلدي المدعم (décision 157/2024)",
+  "title": "وزير التموين يصدر قرارا وزاريا لضبط تطبيق منظومة الخبز البلدي المدعم (décision 175/2024)",
   "author": [
    {
     "literal": "Al-Dostour"
@@ -5443,7 +5443,7 @@
    ]
   },
   "language": "ar",
-  "note": "Résumé de presse.",
+  "note": "Résumé de presse de la décision 175/2024 (l'article imprime « 157 »).",
   "URL": "https://www.dostor.org/4837877"
  },
  {
@@ -5553,6 +5553,23 @@
   "language": "en",
   "note": "Extrait de recherche seulement (page non lue) ; non national.",
   "URL": "https://egyptssp.ifpri.info/2024/09/09/higher-wheat-prices-push-egypt-to-increase-price-of-subsidized-bread-for-first-time-since-1989/"
+ },
+ {
+  "id": "egypt-decision-175-2024-pain",
+  "type": "legislation",
+  "title": "قرار وزير التموين والتجارة الداخلية رقم 175 لسنة 2024",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     10,
+     15
+    ]
+   ]
+  },
+  "note": "الوقائع المصرية، العدد 245، 5 نوفمبر 2024، ص 3-14 ; copie électronique de l'Imprimerie nationale (dépôt du Service d'information de l'État)",
+  "URL": "https://mediadr.sis.gov.eg/xmlui/bitstream/handle/123456789/77918/WQ245_20241105_1024.pdf?sequence=2&isAllowed=y"
  },
  {
   "id": "president-decision-371-2020",
