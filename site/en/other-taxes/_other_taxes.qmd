@@ -42,9 +42,9 @@ resources development duty**: Law No. 147 of 1984, read on the facsimile of the 
 enacted in 1984**, then amended by the laws of 1986 to 2026 listed in
 @tbl-development-amendments. **Tax on built real estate**: Law No. 196 of 2008, read in the *Gazette*
 No. 25 *bis* (C) of 23 June 2008 [@loi196-2008], and Decree-Law No. 117 of 2014, read in the
-*Gazette* No. 33 *bis* (A) of 17 August 2014 [@dl117-2014]; Law No. 3 of 2026 is known from
-reproductions of its text and from the press, and is marked as such where used
-[@egypt-loi-3-2026-immeubles-batis]. **Customs**: Law No. 207 of 2020 issuing the Customs Law,
+*Gazette* No. 33 *bis* (A) of 17 August 2014 [@dl117-2014], and Law No. 3 of 2026, read in the
+electronic copy of the *Gazette* No. 14 *continued* (A) of 2 April 2026 issued by the National
+Printing House [@egypt-loi-3-2026-immeubles-batis]. **Customs**: Law No. 207 of 2020 issuing the Customs Law,
 known from a reproduction of the *Gazette* No. 45 *bis* (D) of 11 November 2020
 [@egypt-loi-207-2020-douanes]. Amounts in Egyptian pounds (EGP, written £ in the texts of 1980 and
 1984); 1 pound = 100 piastres = 1,000 millièmes; ‰ = per thousand. Revenue: tables of taxes of
@@ -75,13 +75,13 @@ and the main later stages whose wording is established.
 | [17 August 2014]{.insecable}, Decree-Law No. 117 of 2014 | "amending certain provisions of the Law on the Tax on Built Real Estate" | Exemption below 6,000 EGP of rental value → principal residence below 24,000 EGP of *net* rental value | Exemption of business units below 1,200 EGP; tax due from 1 July 2013 |
 | [11 November 2020]{.insecable}, Law No. 207 of 2020 | "issuing the Customs Law" | – → a new customs code | – |
 | [26 January 2022]{.insecable}, Law No. 3 of 2022, art. 5 | "advertising services are subject to value added tax at 14 %" | Stamp duty on advertising (art. 60 and 64 of the Stamp Duty Law) → VAT at 14 % | – |
-| [2 April 2026]{.insecable}, Law No. 3 of 2026 | "amending certain provisions of the Law on the Tax on Built Real Estate" | Principal residence exemption raised (amount reported by the press only) | Indicative price maps before each new valuation (as reported) |
+| [2 April 2026]{.insecable}, Law No. 3 of 2026 | "amending certain provisions of the Law on the Tax on Built Real Estate" | Principal residence exemption: net rental value below 24,000 → 100,000 EGP | Indicative price maps published before each new valuation; rebates for timely returns |
 
 : Other taxes: founding laws and main stages, 1980-2026 {#tbl-other-taxes-stages}
 
 *Note*: "What the law seeks" quotes the title of the law, or, for Law No. 3 of 2022, its
-art. 5. –: not given by the texts cited. The row for 2026 rests on reproductions and on a law
-firm's summary, not on the *Gazette* [@egypt-loi-3-2026-immeubles-batis; @adsero-real-estate-tax-2026].
+art. 5. –: not given by the texts cited. The row for 2026 is read in the *Gazette*
+[@egypt-loi-3-2026-immeubles-batis, art. 1-2].
 
 <!-- TODO (juriste) : ancres de registre (#r-…) des réformes du volume à créer (dispositifs/*.yml) ; les dates ne sont pas encore liées. Antécédent de 196/2008 (impôt sur les immeubles bâtis antérieur) et de 207/2020 (loi 66/1963 ?) à établir. -->
 
@@ -96,7 +96,7 @@ firm's summary, not on the *Gazette* [@egypt-loi-3-2026-immeubles-batis; @adsero
   is traced from 1984 to 2026, and stock exchange trades are covered in the volume on income tax.
 - **The tax on buildings has kept its 2008 rate**: 10 % of the annual rental value after a 30 %
   (dwellings) or 32 % (other uses) allowance; its exemption threshold rose from 6,000 to
-  24,000 EGP of rental value in 2014, and again in 2026.
+  24,000 EGP of rental value in 2014, then to 100,000 EGP in 2026.
 - **Customs duties weigh less and less**: 8.6 % of all taxes in 2008/09, 4.3 % in 2020/21 and
   2021/22, 5.0 % in 2024/25.
 
@@ -455,36 +455,56 @@ units used for commerce, industry, administration or a profession whose net rent
 The threshold thus moves from a gross rental value of 6,000 EGP per dwelling unit to a net rental
 value of 24,000 EGP for one residence per family.
 
-| Element | 2008 (Law No. 196 of 2008) | From 18 August 2014 (Decree-Law No. 117 of 2014) |
-|:--|:--|:--|
-| Rate | 10 % of the rental value net of the allowance | unchanged |
-| Allowance | 30 % (dwellings), 32 % (other uses) | unchanged |
-| Validity of a valuation | 5 years | unchanged; first valuation used until the end of 2018 |
-| Cap on the increase at revaluation | 30 % (dwellings), 45 % (other uses) | unchanged |
-| Exemption of dwellings | dwelling unit with annual rental value below 6,000 EGP | principal residence of the family with net annual rental value below 24,000 EGP |
-| Exemption of business units | – | net annual rental value below 1,200 EGP |
-| Due date | 1 January of each year | first valuation due from 1 July 2013, then each 1 January |
+| Element | 2008 (Law No. 196 of 2008) | From 18 August 2014 (Decree-Law No. 117 of 2014) | From 3 April 2026 (Law No. 3 of 2026) |
+|:--|:--|:--|:--|
+| Rate | 10 % of the rental value net of the allowance | unchanged | unchanged |
+| Allowance | 30 % (dwellings), 32 % (other uses) | unchanged | unchanged |
+| Validity of a valuation | 5 years | unchanged; first valuation used until the end of 2018 | 5 years; indicative price map published at least 90 days before a new valuation applies |
+| Cap on the increase at revaluation | 30 % (dwellings), 45 % (other uses) | unchanged | unchanged |
+| Exemption of dwellings | dwelling unit with annual rental value below 6,000 EGP | principal residence of the family with net annual rental value below 24,000 EGP | principal residence of the family with net annual rental value below 100,000 EGP; the excess is taxed |
+| Exemption of business units | – | net annual rental value below 1,200 EGP | unchanged |
+| Rebate for a timely, complete return | – | – | 25 % of the tax due (dwellings), 10 % (other uses), each year |
+| Due date | 1 January of each year | first valuation due from 1 July 2013, then each 1 January | unchanged |
 
-: Tax on built real estate: rate, allowances and exemptions, 2008 and 2014 {#tbl-property-tax}
+: Tax on built real estate: rate, allowances and exemptions, 2008, 2014 and 2026 {#tbl-property-tax}
 
 Source: [@loi196-2008, art. 3-5, 12 and 18] (*Official Gazette* No. 25 *bis* (C), 23 June 2008,
-pp. 7-12); [@dl117-2014, art. 1-2] (*Official Gazette* No. 33 *bis* (A), 17 August 2014, pp. 3-7).
+pp. 7-12); [@dl117-2014, art. 1-2] (*Official Gazette* No. 33 *bis* (A), 17 August 2014, pp. 3-7);
+[@egypt-loi-3-2026-immeubles-batis, art. 1-2 and 8] (*Official Gazette* No. 14 *continued* (A),
+2 April 2026, pp. 3-10). "Unchanged" in the 2026 column: article not among those the law replaces.
 *Note*: amounts in current EGP of annual rental value; –: no such provision.
 
 ### The 2026 amendment {#sec-other-taxes-property-2026}
 
 Law No. 3 of 2026, published in the *Gazette* No. 14 *continued* (A) of 2 April 2026 and in force
-the next day, amends Law No. 196 of 2008; its date and title are known from reproductions
-[@egypt-loi-3-2026-immeubles-batis]. A law firm reports that the 10 % rate and the five-year cycle
-are kept, that indicative price maps are to be published 90 days before new valuations, that the
-principal residence threshold is raised, and that the regulations are to be amended within six
-months, with incentives for early filing and payment [@adsero-real-estate-tax-2026]. In February
-2026, the head of the Real Estate Tax Authority put the new threshold at
-100,000 EGP of net annual rental value, about 8 million EGP of market value, against 2 million
-before, and expected some 2 million taxable units out of 55 million; these figures are
-**statements reported by the press**, not values read in the law
-[@dailynewsegypt-property-tax-2026-02].
-<!-- TODO (juriste) : lire la loi 3/2026 au JO (art. 18 modifié : seuil de la résidence principale) ; concilier 24 000 EGP de valeur locative nette (117/2014) et « 2 M EGP de valeur vénale » (presse). -->
+the next day (art. 8), rewrites several articles of Law No. 196 of 2008 and adds new ones; the rate,
+the allowances and the caps on revaluation (art. 5 and 12) are not among them
+[@egypt-loi-3-2026-immeubles-batis, art. 1-2 and 8, *Gazette* pp. 3-10].
+
+- **Exemption of the principal residence** (art. 18, item د): the unit that the taxpayer uses as the
+  main residence of himself and his family — the taxpayer, the spouse and minor children — is exempt
+  when its **net** annual rental value is below 100,000 EGP; the excess is taxed. The Council of
+  Ministers may raise this threshold on the proposal of the Minister of Finance.
+- **Valuation cycle** (art. 4, first paragraph): a valuation still holds for five years, and a new
+  one is launched one to three years before the end of the period; the Authority must now publish the
+  indicative price map at least 90 days before a new valuation applies.
+- **Rebates** (new art. 14 *bis*): a taxpayer who files a complete return on time receives a rebate of
+  25 % of the tax due each year on dwellings and 10 % on other property; a ministerial decision may
+  add a rebate of up to 5 % for payment on account.
+- **Returns and appeals** (art. 14-17, 19-21): returns may be filed on paper or online, hotels and
+  owners' unions report their occupants, and utilities and public bodies must supply the data needed
+  for the census of properties; an appeal against a valuation costs a 50 EGP deposit, refunded if it
+  succeeds, and the appeal committee rules within 30 days.
+- **Transitional measures** (art. 3-6): late-payment charges are waived for taxpayers who have paid,
+  or who pay within six months; tax on properties never registered is waived for past periods if a
+  return is filed within one year; pending disputes may be settled by paying 70 % of the tax in
+  dispute. The implementing regulations are to be amended within six months (art. 7).
+
+[@egypt-loi-3-2026-immeubles-batis, art. 1-7, *Gazette* pp. 3-10]. In February 2026, before the law
+was passed, the head of the Real Estate Tax Authority put the 100,000 EGP threshold at about
+8 million EGP of market value, against 2 million before, and expected some 2 million taxable units
+out of 55 million; these figures are **statements reported by the press**, not values read in the
+law [@dailynewsegypt-property-tax-2026-02].
 
 ## The State resources development duty {#sec-other-taxes-development}
 

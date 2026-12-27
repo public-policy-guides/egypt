@@ -1726,6 +1726,16 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       motifs `veille-jo-motifs.csv` (14 : pensions, Takāful-Karāma, IR, TVA, timbre, douane, électricité, carburants,
       salaire minimum, assurance santé, budget, loi de règlement), premier relevé `veille-jo-releve.csv` (82 occurrences).
       À faire à chaque passage : index → fulltext --since → watch, trier les `new=1`. Reste : 3 numéros en échec réseau.
+- [x] 2026-12-27 : TXT-23 (textes au fac-similé), 1er lot : loi 3/2026 (immeubles bâtis) trouvée au dépôt SIS (handle 124706,
+      JO 14 تابع (أ) du 2/4/2026), capturée (sources PR #22), lue sur image (p. 3, 6, 7, 9), registre a_verifier → verifie ;
+      page other-taxes : § 2026 réécrit d'après le JO (seuil 100 000 EGP de valeur locative nette, carte des prix 90 jours
+      avant, réduction 25 %/10 %, mesures transitoires), colonne 2026 du tableau, TODO juriste levé ; Adsero n'est plus cité.
+      Inventaire TXT-23 : sur 63 « annonce », ~55 sont presse/communiqués (statut juste, pas de texte à lire) ; candidats
+      restants au fac-similé : 71 (décisions présidentielles 371/2020, 260/2021, 271/2026 ; 325/2025 déjà au JO), 90
+      (butane, PM 2024-2026 : le dépôt SIS ne cite pas « البوتاجاز » en ce sens), 84 (gouverneur 4691/2026 : absent du
+      dépôt), 20 et 154 (budget 2008/09, 8/2010), 150 (décision du 6/6/2020) ; « reproduction » : 52 (172/2023), 112-113
+      (électricité 160/2022, 8/2023), 124/149 (MF 137/2016, 126/2006), 146-147 (Logement 575-576/2021) ; a_verifier : 42-43
+      (pain 2024), 78 (douanes 207/2020).
 - [x] Décret PM 4586/2023 : FAIT 2026-12-27 (manshurat, JO n° 47 مكرر (د) du 28/11/2023, capturé, verifie ; publié dans
       social-contributions § UHI ; note pm-4586-2023-2026-12-27.md). Reste : base légale du taux de 5 % du salaire minimum
       (loi 2/2018, règlement 909/2018) ; barème annuel « 30 % les plus pauvres » du ministère ; décret 1948/2019 (abrogé).
