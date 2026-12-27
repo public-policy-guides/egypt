@@ -294,13 +294,20 @@ The State does not buy the bread: it pays the bakeries the difference between th
 and the selling price. The General Authority for Supply Commodities settles this difference "for
 each loaf sold on the system" into the bakery's bank account; the smart-card operator (شركة
 البطاقات الذكية, "Smart") computes the sums due each day and settles with the bakeries each week
-[@dostor-2024-05-30-decision-pain, art. 2]. A ministerial decision No. 157 of 15 October 2024 then
-lays down the obligations of *baladi* bakeries (use of the flour delivered for the licensed type
-of bread, weights and specifications, visit register), the acts prohibited to them (selling
-subsidised bread without the smart card, mixing ration flour with other flour), the offences and
-their penalties, among them the collection of smart cards without justification, and a grievance
-committee in each supply directorate [@dostor-2024-10-15-decision-157-pain]; it is known from a
-press summary and does not change the price.
+[@dostor-2024-05-30-decision-pain, art. 2]. Decision No. 175 of 2024 of the Minister of Supply and
+Internal Trade, issued on 15 October 2024 and published in the *Waqā'i' Miṣriyya* on 5 November
+2024, then lays down the obligations of *baladi* bakeries (use of the flour delivered for the
+licensed type of bread, weights and specifications, a notice showing the weight and price of the
+loaf, a visit register), the acts prohibited to them (selling subsidised bread without the smart
+ration card, mixing ration flour with other flour) [@egypt-decision-175-2024-pain, art. 2-3]. It
+lists eighteen offences and their measures, among them the collection of smart cards without
+justification and the sale of *baladi* bread above the official price: sums equal to twice, then
+four times, the cash value of the cost of subsidising the bread produced, a 25 % cut in the
+bakery's flour quota for three months, closure, withdrawal of the quota and referral to the public
+prosecutor [@egypt-decision-175-2024-pain, art. 4]. The sums are collected for the General Authority for Supply Commodities
+[@egypt-decision-175-2024-pain, art. 8]; a grievance committee in each supply directorate hears appeals lodged within fifteen
+days and rules within fifteen days, silence counting as rejection [@egypt-decision-175-2024-pain, art. 7]. The decision takes
+effect on the day after its publication [@egypt-decision-175-2024-pain, art. 9] and does not change the price.
 
 ### Bread points
 

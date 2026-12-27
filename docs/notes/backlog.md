@@ -1736,10 +1736,12 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       dépôt), 20 et 154 (budget 2008/09, 8/2010), 150 (décision du 6/6/2020) ; « reproduction » : 52 (172/2023), 112-113
       (électricité 160/2022, 8/2023), 124/149 (MF 137/2016, 126/2006), 146-147 (Logement 575-576/2021) ; a_verifier : 42-43
       (pain 2024), 78 (douanes 207/2020).
-- [ ] TXT-23, lot suivant : la décision du ministre de l'Approvisionnement du 15/10/2024 (système du pain, registre entrée
-      « الدستور, décision ministérielle 157/2024 », a_verifier) porte le n° **175**/2024 au Waqa'i n° 245 du 5/11/2024
-      (SIS handle 77918, p. 3) : capturer, lire sur image, corriger le numéro au registre (non cité en page). Puis :
-      décision du 30/5/2024 (prix du pain, lacune SIS 11/5-27/6/2024 : chercher ses citations par `ppg-dspace grep`).
+- [x] TXT-23 lot 2 : décision 175/2024 (système du pain, 15/10/2024) FAIT 2026-12-27 : Waqa'i n° 245 du 5/11/2024 capturé
+      (sources PR #23), en-tête lu sur image, corps sur la couche texte ; registre : entrée JO verifie, entrée presse
+      renommée (coquille « 157 ») ; page subsidies : paragraphe réécrit d'après le texte (art. 2-4, 7-9 ; 18 infractions,
+      mesures, recours 15 j), cite `egypt-decision-175-2024-pain` au lieu du résumé de presse.
+- [ ] TXT-23, lot suivant : décision du 30/5/2024 (prix du pain 20 piastres, lacune SIS 11/5-27/6/2024 : chercher ses
+      citations par `ppg-dspace grep` ; 175/2024 ne la vise pas).
 - [x] Décret PM 4586/2023 : FAIT 2026-12-27 (manshurat, JO n° 47 مكرر (د) du 28/11/2023, capturé, verifie ; publié dans
       social-contributions § UHI ; note pm-4586-2023-2026-12-27.md). Reste : base légale du taux de 5 % du salaire minimum
       (loi 2/2018, règlement 909/2018) ; barème annuel « 30 % les plus pauvres » du ministère ; décret 1948/2019 (abrogé).
