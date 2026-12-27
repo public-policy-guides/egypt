@@ -586,8 +586,15 @@ about 70 billion EGP for that of 2026, which reaches 11.5 million pensioners and
 of beneficiaries and a higher maximum increase; the Authority does not explain it. These are
 announcements, not outturns.
 
-<!-- TODO (donnees) : coût de la hausse de 2026 (70 Md EGP) en part des dépenses de l'État et du
-PIB ; coût des hausses antérieures. -->
+Set against GDP at market prices of the first fiscal year that each increase covers in full, the
+announced yearly cost is about 0.38 % of GDP for the increase of 2022 (2022/23), 0.40 % for that
+of 2023 (2023/24) and 0.36 % for that of 2024 (2024/25) (computed: announced cost ÷ GDP; GDP of
+2022/23 from the statistical yearbook 2024, table 17-2, and of 2023/24 and 2024/25 preliminary,
+from the quarterly notes of the Ministry of Planning, table 3) [@capmas-annuaire-2024;
+@mped-pib-2023-24; @mped-pib-2024-25]. GDP for 2025/26 is not yet published. The cost is borne by
+the Authority, not by the State budget, so it is not set against State expenditure.
+
+<!-- TODO (donnees) : coût de la hausse de 2025-2026 en part du PIB (PIB 2025/26) ; coûts 2020-2021 (presse seule). -->
 
 | Year | Rate | From | Decision of the President | Minimum increase<br>(EGP per month) | Maximum increase<br>(EGP per month) |
 |:----:|-----:|:-----|:--------------------------|------:|------:|
