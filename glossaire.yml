@@ -462,13 +462,13 @@ entries:
 
   - id: majoration-annuelle
     acronyme: null
-    statut: provisoire
-    source_definition: {ref: loi25-2020, locator: "art. 2 (art. 35 de la loi 148/2019)"}
+    statut: valide
+    source_definition: {ref: loi25-2020, locator: "art. 2 (art. 35 de la loi 148/2019), Gazette p. 8"}
     voir_aussi: [pension-minimale, allocation-invalidite]
     fr:
       terme: Majoration annuelle des pensions
       definition: >
-        Hausse au 1er juillet de chaque année des pensions dues au 30 juin, à un taux « au moins égal
+        Hausse (زيادة المعاشات) au 1er juillet de chaque année des pensions dues au 30 juin, à un taux « au moins égal
         au taux d'inflation et d'au plus 15 % » ; le taux est fixé chaque année par décision du
         Président de la République (loi 148/2019, art. 35, réécrit par la loi 25/2020).
       synonymes: [revalorisation annuelle]
@@ -482,13 +482,14 @@ entries:
 
   - id: sortie-anticipee
     acronyme: null
-    statut: provisoire
-    source_definition: {ref: loi148-2019, locator: "art. 21, point 6"}
+    statut: valide
+    source_definition: {ref: loi148-2019, locator: "art. 21, point 6 (Gazette p. 24)"}
     voir_aussi: [age-vieillesse, pension-minimale, salaire-liquidation]
     fr:
       terme: Sortie anticipée
       definition: >
-        Pension due avant l'âge légal à l'assuré qui cesse de travailler, demande la pension, n'est
+        Pension due avant l'âge légal (« انتهاء خدمة أو عمل أو نشاط المؤمن عليه لغير بلوغ سن الشيخوخة » :
+        la loi ne lui donne pas de nom) à l'assuré qui cesse de travailler, demande la pension, n'est
         plus soumis à l'assurance vieillesse, a cotisé au moins 240 mois (300 mois après cinq ans)
         et obtient au moins 50 % du dernier salaire de liquidation et la pension minimale (loi
         148/2019, art. 21, point 6).
@@ -544,22 +545,22 @@ entries:
 
   - id: pension-survivants
     acronyme: null
-    statut: provisoire
-    source_definition: {ref: loi148-2019, locator: "art. 98"}
+    statut: valide
+    source_definition: {ref: loi148-2019, locator: "art. 98 et tableau n° 5, note 2 (Gazette p. 60 et 152)"}
     voir_aussi: [pension-minimale, salaire-liquidation]
     fr:
       terme: Pension de survivants
       definition: >
-        Pension qui passe aux survivants au décès d'un assuré ou d'un pensionné, liquidée comme si
-        l'assuré avait atteint l'âge légal et partagée entre les groupes selon le tableau n° 7 (loi
-        148/2019, art. 98).
+        Pension due aux ayants droit (المستحقون في المعاش : veuve, veuf, enfants, parents, frères et
+        sœurs) au décès d'un assuré ou d'un pensionné, liquidée comme si l'assuré avait atteint l'âge
+        légal et partagée selon le tableau n° 7 (loi 148/2019, art. 98 et tableau n° 5, note 2).
       synonymes: [pension de réversion]
     en:
       terme: Survivors' pension
       definition: >
         Pension passing to the survivors on the death of an insured person or a pensioner, settled
         as if the insured person had reached the statutory age and shared among the groups of
-        survivors following table No. 7 (Law No. 148 of 2019, art. 98).
+        survivors following table No. 7 (Law No. 148 of 2019, art. 98 and table No. 5, note 2).
       synonymes: [survivor's pension]
 
   - id: impot-societes

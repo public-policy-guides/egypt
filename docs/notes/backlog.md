@@ -1440,8 +1440,8 @@ aussi depuis la même connexion).
       minimum pension, pension increase, early exit, lump-sum compensation, disability allowance,
       end-of-service gratuity, survivors' pension) ; ancres à poser dans la section.
       FAIT 2026-12-27 : 4 entrées réutilisées, 5 créées (provisoire : majoration-annuelle, sortie-anticipee,
-      allocation-invalidite, gratification-fin-service, pension-survivants), ancres posées. Reste : termes arabes du JO
-      pour sortie anticipée, majoration annuelle, pension de survivants (absents des notes), puis passer en `valide`.
+      allocation-invalidite, gratification-fin-service, pension-survivants), ancres posées. FAIT 2026-12-27 (PR #82) : termes arabes lus sur l'image du JO (148/2019 p. 24, 60,
+      152 ; 25/2020 p. 8), 3 entrées en `valide` ; la sortie anticipée n'a pas de nom dans la loi (cas de l'art. 21-6).
 - [ ] Lacunes documentaires : (décret-loi 96/2015 trouvé et lu le 2026-12-16) ; JO
       d'origine de la loi 11/1991 (celui de 91/2005 trouvé le 2026-12-10) ; fin de l'impôt temporaire de 44/2014.
 - [x] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) — faits le
