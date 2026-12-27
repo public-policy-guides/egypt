@@ -302,6 +302,10 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       de 900 EGP ni « une seule fois » ; art. 76 ; art. 87 ; art. 21 fin : Premier ministre ; art. 85 : champ =
       points 2 et 3 de l'art. 2, exclusion « ports » retirée ; art. 106 et non 98) ; erratum versé à
       doc-prestations-148-2019.md ; registre : `lecture_2026_12_23`.
+- [x] TXT-25, tableaux 3 et 4 de 148/2019 : FAIT 2026-12-27 — transcrits en entier (deux lectures indépendantes
+      identiques, 135 + 405 cellules), séries au dépôt de sources (PR #24), extraits publiés dans social-contributions
+      (@tbl-sc-purchase-cost, @tbl-sc-purchase-instalments), TODO juriste levé. Base du % du tableau 4 non dite par la loi.
+      Reste TXT-25 : tableau 1 (maladies professionnelles, liste) et tableau 4 de la loi 79/1975 (hors corpus).
 - [ ] Prestations, reste : décision du calendrier 60→65 ans (art. 41) introuvable ; tableaux 1-2 ; base des
       pourcentages du tableau 3 ; note 2 du tableau 4 (« 60 ans » pour les sous-tableaux 61-65) ; règlement
       2437/2021 ; origine du plancher de 900 EGP de la traduction.
@@ -1743,6 +1747,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [ ] TXT-23, lot suivant : décision du 30/5/2024 (prix du pain 20 piastres, lacune SIS 11/5-27/6/2024 : chercher ses
       citations par `ppg-dspace grep` ; 175/2024 ne la vise pas). Grep du 27/12 (2024, 2026 complets, 2025 partiel) :
       aucune citation (couche texte coupée par les tatweel, motifs de phrase peu fiables).
+- [x] TXT-23, bilan du 27/12 (après 175/2024) : les autres candidats de l'inventaire sont antérieurs à mi-2024 (dépôt SIS
+      couvert de 2024 à mai 2026 seulement : 346 numéros 2024, 919 en 2025, 402 en 2026) et déjà cherchés sur manshurat
+      (172/2023 : seulement les règles d'exécution ; électricité 160/2022, 8/2023 ; budget 2008/09 ; 6/6/2020) ; l'entrée
+      groupée « Revalorisations 2020, 2021, 2025, 2026 » (annonce) est résiduelle, chaque décision a son entrée verifie.
+      Restent ouverts : copie officielle de 271/2026 (quand le SIS la versera), fac-similé de 183/2024 (IDSC, 401).
 - [ ] Piste (grep SIS du 27/12, hors TXT-23) : décision du ministre de l'Approvisionnement 152/2025 du 31/8/2025
       (Waqa'i n° 221 du 2/10/2025, SIS handle 110036, p. 24 s.) : régime des épiciers d'approvisionnement et des
       cartes intelligentes (définitions de la carte, du titulaire, du bénéficiaire ; vise 483/1987, 215/2014, 312/2014,

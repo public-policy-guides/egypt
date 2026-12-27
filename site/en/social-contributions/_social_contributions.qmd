@@ -441,10 +441,53 @@ The percentages of table No. 3 apply to the average monthly wage on which contri
 up to the end of the month before the request, and to each year bought: the model request form annexed to the
 implementing regulations (form No. 8 and its instructions) gives the cost of a one-payment purchase as that
 average wage times the number of years times the age factor of table No. 3; art. 87 of the regulations sets the
-procedure [@dec2437-2021, art. 87 and form No. 8, *Gazette* pp. 63 and 216-217]. Table No. 3 gives, for
-instance, a factor of 671 % for an insured person aged 40 whose statutory age is 60 [@loi148-2019, table No. 3].
+procedure [@dec2437-2021, art. 87 and form No. 8, *Gazette* pp. 63 and 216-217]. The factor rises with the
+age at the request and falls as the statutory age rises: 671 % for an insured person aged 40 whose statutory age
+is 60, 387 % at the same age for a statutory age of 65 (@tbl-sc-purchase-cost).
 
-<!-- TODO (juriste) : grilles des tableaux 3 et 4 (art. 20) non reportées en entier (Gazette p. 143 et 145-150) ; seule la cellule 40 ans / âge légal 60 (671 %) est lue. Pas d'exemple chiffré calculé (règle : seuls les exemples publiés par un texte). -->
+| Age at the request | Statutory age 60 | 61 | 62 | 63 | 64 | 65 |
+|:-------------------|----:|----:|----:|----:|----:|----:|
+| 40 | 671 | 620 | 566 | 511 | 451 | 387 |
+| 45 | 690 | 644 | 596 | 546 | 492 | 435 |
+| 50 | 713 | 672 | 629 | 585 | 538 | 487 |
+| 55 | 740 | 704 | 667 | 628 | 586 | 542 |
+| 59 | 765 | 733 | 700 | 665 | 628 | 588 |
+| 60 | – | 741 | 708 | 675 | 639 | 600 |
+| 64 | – | – | – | – | – | 643 |
+
+: Cost of purchasing a period of contribution, by age at the request and statutory age, in % of the average monthly wage, extract of table No. 3 of Law No. 148 of 2019 {#tbl-sc-purchase-cost}
+
+Source: Law No. 148 of 2019, table No. 3 (تكلفة طلب حساب مدة إضافية ضمن مدة الاشتراك فى تأمين الشيخوخة والعجز
+والوفاة) [@loi148-2019, *Gazette* pp. 143-144]. The table gives every age from 40 to one year below the statutory
+age; "–" marks a case that does not arise. Notes: a fraction of a year counts as a whole year; the amounts are set
+on the age at the date of the request and the average monthly wage on which contributions were paid up to the end
+of the month before the request; the cost is rounded to the nearest pound.
+
+Table No. 4, which governs payment by instalments, has six sub-tables, one for each statutory age from 60 to 65,
+and gives for each age at the date of instalment a percentage for a repayment period of five, ten or fifteen years
+(@tbl-sc-purchase-instalments). It does not state the amount to which the percentage applies; its notes only say
+that the monthly instalment is the total of the instalments due divided by the number of whole months to the age
+of sixty, as quoted above [@loi148-2019, *Gazette* pp. 145-151].
+
+| Age at the date of instalment | 60: 5 years | 60: 10 years | 60: 15 years | 65: 5 years | 65: 10 years | 65: 15 years |
+|:------------------|----:|----:|----:|----:|----:|----:|
+| 40 | 13.6 | 8.1 | 6.4 | 7.8 | 4.7 | 3.7 |
+| 45 | 14.0 | 8.4 | 6.6 | 8.8 | 5.3 | 4.2 |
+| 50 | 14.4 | 8.7 | 6.8 | 9.8 | 5.9 | 4.7 |
+| 55 | 15.0 | 9.0 | 7.1 | 11.0 | 6.6 | 5.2 |
+| 59 | 15.5 | 9.3 | 7.3 | 11.9 | 7.1 | 5.6 |
+| 64 | – | – | – | 13.0 | 7.8 | 6.2 |
+
+: Instalments for purchasing a period of contribution, by statutory age (60 or 65), age at the date of instalment and repayment period, in %, extract of table No. 4 of Law No. 148 of 2019 {#tbl-sc-purchase-instalments}
+
+Source: Law No. 148 of 2019, table No. 4 (تحديد الأقساط الشهرية التى تقتطع من الأجر فى حالة اختيار المؤمن عليه
+أداء المبالغ المستحقة عليه بالتقسيط), sub-tables 1 and 6 [@loi148-2019, *Gazette* pp. 145 and 150]. Sub-tables 2 to
+5 (statutory ages 61 to 64) lie between the two columns shown; each sub-table runs from age 40 to one year below
+the statutory age.
+
+<!-- Tableaux 3 et 4 transcrits en entier (deux lectures indépendantes identiques, 27/12/2026) : séries
+egypte-loi-148-2019-tableau3.csv et -tableau4.csv du dépôt de sources. Base du pourcentage du tableau 4 non dite
+par la loi : ne pas publier d'exemple calculé. -->
 
 An insured person who leaves insurance without a right to a pension receives a single
 [*lump-sum compensation*](#g-indemnite-forfaitaire) (تعويض الدفعة الواحدة) of 15 % of the annual settlement wage (the
