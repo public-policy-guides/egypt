@@ -1,0 +1,263 @@
+# Dispositif « impôt sur le revenu des personnes physiques » (Égypte), loi n° 91 de 2005.
+# Chapitre site/en/income-tax/_income_tax.qmd (anglais). Faits repris de la page seule (registre replié
+# « Schedule of the income tax (art. 8 and 13), text by text, 2005-2024 », tableau @tbl-it-registre,
+# ancres #r-ir-*), chaque texte lu au Journal officiel sauf la loi 7/2024 (copie de l'ETA, retapée).
+# GUI-60 (2026-12-27) : lignée pour les figures et blocs du socle ; la page n'en tire encore aucun bloc.
+
+id: income-tax
+langue_origine: en
+titre: Personal income tax
+etapes:
+  - id: loi-2005
+    date_effet: "2005-07-01"
+    nature: >
+      Law No. 91 of 2005 levies the tax on the annual net income of residents at the rates of a
+      progressive schedule (art. 8), after a personal exemption granted to wage earners (art. 13).
+    portee: rupture
+    statut: verifie
+    avant: "Earlier law, not covered here."
+    apres: "Exempt up to 5,000 EGP; 10 % to 20,000; 15 % to 40,000; 20 % above; personal exemption 4,000 EGP."
+    textes:
+      - titre: Law No. 91 of 2005
+        article: art. 7, 8 and 13
+        cle: loi91-2005
+
+  - id: loi-2008
+    date_effet: "2008-05-05"
+    nature: >
+      Law No. 114 of 2008 repeals the exemptions of educational establishments under State
+      supervision (art. 36, point 1, and art. 50, point 2).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 114 of 2008
+        article: art. 12
+        cle: loi114-2008
+
+  - id: dl-2011
+    date_effet: "2011-07-01"
+    nature: >
+      Decree-law No. 51 of 2011, adopted with the budget, adds a rate of 25 % above 10,000,000 EGP.
+    portee: etape
+    rupture_de: loi-2005
+    statut: verifie
+    avant: "10 %, 15 %, 20 %."
+    apres: "Adds 25 % above 10,000,000 EGP."
+    textes:
+      - titre: Decree-law No. 51 of 2011
+        article: art. 12
+        cle: dl51-2011
+
+  # Décret-loi 101/2012 : jamais appliqué (reporté par la loi 11/2013) ; consigné sans date d'effet.
+  - id: dl-2012
+    periode: never applied
+    free_period: true
+    nature: >
+      Decree-law No. 101 of 2012 rewrites the schedule (0 to 5,000; 10 % to 30,000; 15 % to 45,000;
+      20 % to 1,000,000; 25 % above); it is postponed by Law No. 11 of 2013 and never applied.
+    statut: verifie
+    textes:
+      - titre: Decree-law No. 101 of 2012
+        article: art. 2
+        cle: dl101-2012
+
+  - id: loi-2013
+    date_effet: "2013-06-01"
+    nature: >
+      Law No. 11 of 2013 brings the threshold of the 25 % rate down to 250,000 EGP from June 2013
+      and raises the personal exemption to 7,000 EGP from 1 September 2013.
+    portee: etape
+    rupture_de: loi-2005
+    statut: verifie
+    apres: "25 % above 250,000 EGP; personal exemption 7,000 EGP from 1 September 2013."
+    textes:
+      - titre: Law No. 11 of 2013
+        article: art. 1-2
+        cle: loi11-2013
+
+  - id: dl-2014
+    date_effet: "2014-06-05"
+    nature: >
+      Decree-law No. 44 of 2014 adds a temporary tax of 5 % on income above 1,000,000 EGP, for
+      three years.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Decree-law No. 44 of 2014
+        cle: dl44-2014
+
+  - id: dl-2014b
+    date_effet: "2014-07-01"
+    nature: >
+      Decree-law No. 53 of 2014 rewrites the ceiling on exempt insurance contributions and premiums
+      (art. 13).
+    portee: ajustement
+    statut: verifie
+    avant: "15 % of net income or 3,000 EGP, whichever is greater."
+    apres: "15 % of net income or 10,000 EGP, whichever is less."
+    textes:
+      - titre: Decree-law No. 53 of 2014
+        article: art. 1
+        cle: dl53-2014
+
+  - id: dl-2015
+    date_effet: "2015-08-21"
+    nature: >
+      Decree-law No. 96 of 2015 rewrites art. 8: zero-rate band of 6,500 EGP, 10 % to 30,000,
+      15 % to 45,000, 20 % to 200,000 and 22.5 % above, the 25 % rate being removed; the temporary
+      tax of 2014 is limited to one year.
+    portee: ajustement
+    statut: verifie
+    apres: "Zero-rate band 6,500 EGP; 10 % to 30,000; 15 % to 45,000; 20 % to 200,000; 22.5 % above."
+    textes:
+      - titre: Decree-law No. 96 of 2015
+        article: art. 1 and 3
+        cle: dl96-2015
+
+  - id: loi-2017cg
+    date_effet: "2017-06-20"
+    nature: >
+      Law No. 76 of 2017 extends by three years the suspension of the tax on capital gains from
+      listed securities, suspended since 17 May 2015: it is not collected before 17 May 2020.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 76 of 2017
+        article: art. 1
+        cle: loi76-2017
+
+  - id: loi-2017
+    date_effet: "2017-07-01"
+    nature: >
+      Law No. 82 of 2017 keeps the brackets and rates of 2015 above a zero-rate band of 7,200 EGP
+      and adds a tax reduction that falls as income rises: 80 %, 40 % or 5 % of the tax according
+      to the highest bracket reached, none in the top bracket.
+    portee: rupture
+    statut: verifie
+    avant: "Four rates, 10 % to 22.5 %, above a zero-rate band of 6,500 EGP."
+    apres: "Same rates above a zero-rate band of 7,200 EGP; tax reduction of 80, 40 or 5 %."
+    textes:
+      - titre: Law No. 82 of 2017
+        cle: loi82-2017
+
+  - id: loi-2018
+    date_effet: "2018-07-01"
+    nature: >
+      Law No. 97 of 2018 raises the zero-rate band to 8,000 EGP and the reductions to 85, 45 and
+      7.5 %.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 97 of 2018
+        cle: loi97-2018
+
+  # Même loi, deux dates d'effet : l'exonération personnelle dès le 8 mai 2020, le barème au 1er juillet.
+  - id: loi-2020-exo
+    date_effet: "2020-05-08"
+    nature: >
+      Law No. 26 of 2020 raises the personal exemption to 9,000 EGP from 8 May 2020.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 26 of 2020
+        cle: loi26-2020
+
+  - id: loi-2020
+    date_effet: "2020-07-01"
+    nature: >
+      Law No. 26 of 2020 replaces the reductions by classes of total income: six rates, 2.5 % to
+      25 %, above a zero-rate band of 15,000 EGP; above 600,000 EGP the lower brackets are withdrawn
+      step by step.
+    portee: rupture
+    statut: verifie
+    avant: "One schedule with reductions."
+    apres: "Six rates, 2.5 % to 25 %, above a zero-rate band of 15,000 EGP; classes of total income."
+    textes:
+      - titre: Law No. 26 of 2020
+        cle: loi26-2020
+
+  - id: loi-2020cg
+    date_effet: "2020-10-01"
+    nature: >
+      Law No. 199 of 2020 taxes dividends at 10 % (5 % on listed securities) and residents' capital
+      gains on listed securities at 10 %, deferred to the end of 2021; non-residents' gains on
+      listed securities are exempt.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 199 of 2020
+        article: art. 2-4
+        cle: loi199-2020
+
+  - id: loi-2023cg
+    date_effet: "2023-06-16"
+    nature: >
+      Law No. 30 of 2023 taxes residents' capital gains on listed securities at 10 % with rules
+      for the acquisition cost and waives the tax unpaid since January 2022.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 30 of 2023
+        article: art. 1, 4
+        cle: loi30-2023
+
+  - id: loi-2023a
+    date_effet: "2023-07-01"
+    nature: >
+      Law No. 30 of 2023 raises the zero-rate band to 21,000 EGP, extends the classes up to
+      1,200,000 EGP, adds a rate of 27.5 % above 1,200,000 EGP and raises the personal exemption
+      to 15,000 EGP.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 30 of 2023
+        cle: loi30-2023
+
+  - id: loi-2023
+    date_effet: "2023-10-31"
+    nature: >
+      Law No. 175 of 2023 removes the 2.5 % bracket and raises the zero-rate band to 30,000 EGP.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 175 of 2023
+        cle: loi175-2023
+
+  # Loi 7/2024 lue dans la copie de l'Autorité fiscale (texte retapé, pagination du JO) : pas d'image du JO.
+  - id: loi-2024
+    date_effet: "2024-03-01"
+    nature: >
+      Law No. 7 of 2024 raises the zero-rate band to 40,000 EGP, sets 10 % to 55,000 and 15 % to
+      70,000 EGP, and raises the personal exemption to 20,000 EGP.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 7 of 2024
+        cle: loi7-2024
+        lecture: copie de l'ETA, texte retapé avec la pagination du JO ; pas d'image du JO
+
+parametres:
+  - id: tranche_taux_zero
+    libelle: Zero-rate band
+    glossaire: tranche-taux-zero
+    champ: annual net income; exempt band before 2015
+    unite: EGP
+    datation: paie
+    valeurs: {"2005-07-01": 5000, "2015-08-21": 6500, "2017-07-01": 7200, "2018-07-01": 8000,
+              "2020-07-01": 15000, "2023-07-01": 21000, "2023-10-31": 30000, "2024-03-01": 40000}
+  - id: exoneration_personnelle
+    libelle: Personal exemption
+    glossaire: exoneration-personnelle
+    champ: wage earners (art. 13, para. 1)
+    unite: EGP
+    datation: paie
+    etapes: {"2013-09-01": loi-2013}
+    valeurs: {"2005-07-01": 4000, "2013-09-01": 7000, "2020-05-08": 9000, "2023-07-01": 15000,
+              "2024-03-01": 20000}
+  - id: taux_marginal_superieur
+    libelle: Top marginal rate
+    champ: highest bracket of the schedule (art. 8)
+    unite: "%"
+    datation: paie
+    valeurs: {"2005-07-01": 0.20, "2011-07-01": 0.25, "2015-08-21": 0.225, "2020-07-01": 0.25,
+              "2023-07-01": 0.275}

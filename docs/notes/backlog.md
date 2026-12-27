@@ -54,9 +54,16 @@
 - [x] Ancres de registre `#r-…` pour les dates de réforme (règle 18a), Takāful et Karāma : FAIT le 2026-12-25
       (registre replié « texts and amounts, 2015-2026 », 8 lignes `#r-tk-*`, liens depuis le tableau des étapes et la
       prose ; faits repris de la page seule ; golden recapturé).
-- [ ] Lignée `dispositifs/takaful-karama.yml` (socle.dispositif) : le guide n'a pas de dossier `dispositifs/`
-      (ppg-agreement « not applicable », pas de modèle OpenFisca) ; utile seulement si l'on veut les figures de lignée
-      du socle.
+- [x] Lignée `dispositifs/` (GUI-60, 2026-12-27) : `takaful-karama.yml` (8 étapes, ruptures 2015 et 2025, 4 étapes
+      « annonce » sans acte lu) et `income-tax.yml` (18 étapes, ruptures 2005/2017/2020 ; paramètres tranche à taux
+      zéro, exonération personnelle, taux marginal supérieur), faits repris des registres repliés des pages. Effet
+      visible : la page Contribute liste les 4 textes cherchés (Takāful 2017, 10/2023, 3/2024, 4/2025).
+- [ ] Suites de GUI-60 (non faites, à décider page par page) : (a) remplacer les registres repliés écrits à la main
+      par les blocs engendrés (`registre`, `reformes`, `etat_du_droit`) — changerait le rendu, golden à recapturer ;
+      (b) marquer les ruptures sur @fig-it-revenue : `frise.marque_rupture` suppose un axe en années, la figure a des
+      exercices en catégories (« 2008/09 ») ; (c) figure en escalier de la tranche à taux zéro et de l'exonération
+      (`frise.fig_escalier`) ; (d) Takāful : pas de paramètres chiffrés tant que les montants d'octobre 2023 et mars
+      2024 ne sont pas établis.
 
 ## Plan d'extension (2026-12-22, décidé par l'humain : suivre les recommandations)
 

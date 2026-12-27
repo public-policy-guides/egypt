@@ -1,0 +1,125 @@
+# Dispositif « Takāful et Karāma » (Égypte) : transferts monétaires créés par la décision n° 540 de 2015,
+# inscrits dans la loi n° 12 de 2025 sur la sécurité sociale. Chapitre site/en/cash-transfers/_cash_transfers.qmd.
+# Faits repris de la page seule (registre replié « Takāful and Karāma: texts and amounts, 2015-2026 », ancres
+# #r-tk-*). GUI-60 (2026-12-27) : lignée pour les figures et blocs du socle ; la page n'en tire encore aucun bloc.
+# Pas de paramètres chiffrés : les montants d'octobre 2023 et de mars 2024 ne sont pas établis (rapport de la
+# Banque mondiale et presse divergent, aucun acte lu), une courbe en escalier serait fausse entre 2023 et 2025.
+
+id: takaful-karama
+langue_origine: en
+titre: Cash transfers Takāful and Karāma
+etapes:
+  - id: decision-2015
+    periode: March 2015
+    date_effet: "2015-03-11"
+    nature: >
+      Prime Minister's decision No. 540 of 2015 creates Takāful, a monthly transfer to poor
+      households with children, and Karāma, an individual allowance for persons aged 65 and over,
+      persons with disabilities and other vulnerable categories, alongside the social security
+      pension.
+    portee: rupture
+    statut: verifie
+    apres: "Takāful 325 EGP per household + 60 / 80 / 100 EGP per primary, preparatory and secondary school pupil (three children at most); Karāma 350 EGP per person (three persons at most per household)."
+    textes:
+      - titre: Prime Minister's decision No. 540 of 2015
+        article: art. 1
+        jo: Gazette No. 10 مكرر (د) of 11 March 2015
+        cle: dec540-2015
+
+  - id: hausse-2017
+    date_effet: "2017-05-29"
+    nature: >
+      The Cabinet raises the pension paid under Takāful and Karāma by 100 EGP at most, about 30 %,
+      for some 1.7 million cases; the act that applied it has not been found.
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Cabinet decision of 29 May 2017 (implementing act not found)
+        cle: cabinet-paquet-social-2017-05
+
+  - id: decision-2023
+    periode: March 2023
+    date_effet: "2023-03-01"
+    nature: >
+      Prime Minister's decision No. 2703 of 2023 replaces art. 1-3 of decision No. 540: the 25 %
+      increase decided in March 2023, and cash support for two children at most per household.
+    portee: etape
+    rupture_de: decision-2015
+    statut: verifie
+    avant: "Takāful 325 EGP; Karāma 350 EGP; three children at most."
+    apres: "Takāful 406.25 EGP; Karāma 562.50 EGP (aged 65 or over, disability) and 437.50 EGP (orphans, women without children); supplements 75 (under 6) / 100 / 125 / 175 / 200 EGP (university); two children at most."
+    textes:
+      - titre: Prime Minister's decision No. 2703 of 2023 of 13 July 2023
+        article: art. 1-3 of decision No. 540 replaced
+        jo: Gazette No. 28 تابع of 3 August 2023
+        cle: dec2703-2023
+        lecture: reproduction (al-Solta), pas le fac-similé du JO
+
+  - id: hausse-2023-10
+    periode: October 2023
+    date_effet: "2023-10-01"
+    nature: >
+      An increase of 15 % follows a presidential directive; no published act has been found.
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Presidential directive (act not found)
+        cle: youm7-tk-2023-10
+
+  - id: hausse-2024
+    periode: March 2024
+    date_effet: "2024-03-01"
+    nature: >
+      An increase of 15 %, approved by the Council of Ministers at its meeting No. 276 of
+      8 February 2024 within the urgent social protection package, brings the increase over one
+      year to 55 %; no published act has been found.
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: Council of Ministers, meeting No. 276 of 8 February 2024 (act not found)
+        cle: cabinet-cm276-2024-02-08
+
+  - id: hausse-2025
+    periode: April 2025
+    date_effet: "2025-04-01"
+    nature: >
+      An increase of 25 %, announced by the Minister of Finance as permanent, with a schedule by
+      components given by the financial statement; no published act has been found.
+    portee: ajustement
+    statut: annonce
+    apres: "Takāful 584 or 648 EGP + 94 EGP per child under 6 + 125 / 156 / 219 / 375 EGP per pupil or student; Karāma 884 / 705 / 648 EGP."
+    textes:
+      - titre: Government decision (act not found)
+        cle: amay-tk-2025-04
+      - titre: Financial statement 2025/26
+        cle: bayan2025
+
+  - id: loi-2025
+    periode: July 2025
+    date_effet: "2025-07-04"
+    nature: >
+      Law No. 12 of 2025 on social security gives Takāful, Karāma and social security aid a single
+      legislative basis and repeals Law No. 137 of 2010; Takāful supports two children at most and
+      requires 80 % school attendance; amounts are set by decree of the Prime Minister (art. 14).
+    portee: rupture
+    statut: verifie
+    avant: "Decision No. 540 of 2015 alongside the social security pension of Law No. 137 of 2010."
+    apres: "Single legislative basis; two children at most; 80 % school attendance; amounts set by decree of the Prime Minister (art. 14)."
+    textes:
+      - titre: Law No. 12 of 2025
+        article: art. 6 of the promulgation law (entry into force)
+        jo: Gazette No. 14 تابع of 3 April 2025
+        cle: loi12-2025
+
+  - id: reglement-2026
+    date_effet: "2026-06-29"
+    nature: >
+      Decision No. 522 of 2026 of the Ministry of Social Solidarity issues the implementing
+      regulations: proxy-means test (art. 3), review of the amounts every three years (art. 11-12),
+      no amount in EGP; the regulations of 2010 (decision No. 451) are repealed.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Decision No. 522 of 2026 of the Ministry of Social Solidarity
+        jo: Waqā'i' No. 138 تابع (ب) of 28 June 2026
+        cle: dec522-2026
