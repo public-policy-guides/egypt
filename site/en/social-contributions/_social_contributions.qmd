@@ -733,6 +733,17 @@ paid on that basis on reaching pension age or on death, and in the other cases i
 No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89]. Old-age, disability and death
 pensions due under the law are increased by an amount equal to the difference between 450 EGP and
 33 % of the whole pension at the date it falls due (art. 163) [@loi148-2019, *Gazette* p. 90].
+The implementing regulations add the rules of payment: the 33 % are computed on the whole pension
+without the disability allowance of art. 35 and the grant of Decision of the President No. 458 of
+1998; the increase is due only once, when the pension is first settled; it is not due on a partial
+work-injury disability pension while no old-age, disability or death entitlement arises, on an
+exceptional pension, or to a pensioner already entitled to the increase of art. 19 of Law No. 135
+of 2010 or of art. 165 of Law No. 79 of 1975; and it stops if the pensioner returns to work before
+the old-age pension age (regulations, art. 106). The same regulations require that the whole
+pension due be not less than 65 % of the minimum contribution wage at the date it falls due and
+not less than 900 EGP (art. 105, III-4) [@dec2437-2021, *Gazette* pp. 76-77]. The law speaks of an
+increase only: the difference is nil from a pension of about 1,364 EGP (450 ÷ 0.33), and neither
+text provides for a deduction above it.
 
 Pensioners also have a *social care account* inside the insurance fund, for the pensioners named by a
 decision of the head of the Authority after the board's approval (art. 94). Its resources are sums
@@ -747,10 +758,8 @@ trips organised by the state at home and abroad, and priorities on EgyptAir and 
 Nasser Social Bank and other banks; the reduction never exceeds 75 % of the official price (art. 97) [@loi148-2019, *Gazette*
 pp. 58-60].
 
-<!-- TODO (juriste) : facteur de rente viagère de l'art. 40 (valeurs) à trouver. Le texte de l'art. 163
-relu sur le fac-similé ne contient ni plancher de 900 EGP ni limite « une seule fois » (ils
-figuraient dans la traduction non officielle) : source éventuelle de ces deux règles à chercher
-(règlement ?) avant toute publication. -->
+<!-- TODO (juriste) : facteur de rente viagère de l'art. 40 (valeurs) : décision de l'Autorité 3227/2023,
+Waqa'i n° 218 du 2/10/2023 selon la presse (fascicule non lu). -->
 
 ::: {.chronologie-repliable titre="Benefits of Law No. 148 of 2019: entitlement rules and yearly increases of pensions, 2020-2040"}
 
