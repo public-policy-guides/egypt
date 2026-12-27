@@ -5747,6 +5747,23 @@
   "URL": "http://www.alamiria.com/Sec/TashTxt?id=Rwl+MEffEPg%3D"
  },
  {
+  "id": "pm-decree-4331-2025",
+  "type": "legislation",
+  "title": "Decree of the Prime Minister No. 4331 of 2025 on the automatic registration of persons unable to pay in the comprehensive health insurance system",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11,
+     26
+    ]
+   ]
+  },
+  "note": "الجريدة الرسمية No. 47 bis (b) of 26 November 2025, pp. 8-9 (electronic copy of the National Printing Office, deposited in the digital repository of the State Information Service). In force the day after its publication.",
+  "URL": "https://mediadr.sis.gov.eg/xmlui/handle/123456789/114642"
+ },
+ {
   "id": "capmas-hiecs-2023-24-vol4-expenditure",
   "type": "report",
   "title": "بحث الدخل والإنفاق والاستهلاك 2023/2024 — المجلد الرابع : متوسط الإنفاق (HIECS 2023/24, volume IV)",

@@ -961,7 +961,13 @@ above", including the national minimum wage, by 7 % a year.
 The Treasury pays the contributions of persons unable to pay, at 5 % of the national minimum wage
 (table 4). In the budget, this line amounts to 588 million EGP in 2023/24 and 2,399 million in
 2024/25 (actual), 4,979 million in the budget for 2025/26 and 15,725 million in the draft budget
-for 2026/27 [@bayan2026].
+for 2026/27 [@bayan2026]. Since a decree of the Prime Minister of 26 November 2025, the persons
+unable to pay, as defined by decree No. 4586 of 2023, who are listed in the databases of the cash
+support programmes of the Ministry of Social Solidarity are registered in the system automatically,
+with no step on their part. They are covered from the official start of the system in their
+governorate or from their entry in the authority's database of persons unable to pay, whichever
+comes later; the ministry passes the updated lists to the health insurance authority
+[@pm-decree-4331-2025, art. 1-3].
 
 Besides contributions, investment returns, the payments of the Treasury, fees for other services,
 grants, loans and donations, art. 40 allocates to the system a list of levies ("other sources"),

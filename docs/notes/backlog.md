@@ -1665,5 +1665,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       Imprimerie nationale, sources PR #15, clé `loi172-2023`) : TODO de la section Trésor levé. Note du juriste
       (doc-loi-172-2023-art35) : sens de 8/2024 inversé dans sa note (« quinze → vingt ») — la page (vingt → quinze,
       registre corrigé le 2026-12-10) fait foi.
-- [ ] Suite SIS : citer PM 4331/2025 (capture --insecure du handle 114642) dans cash-transfers/health ; lire 451/2025 et
-      3401/2021 contre l'art. 55 ; 4824/2025 (marins) pour la liste des catégories.
+- [x] 2026-12-27 : PM 4331/2025 capturé (copie électronique, lu sur image p. 8-9, sources PR #16, clé
+      `pm-decree-4331-2025`) et cité (social-contributions § UHI ; cash-transfers, après la loi 12/2025).
+- [ ] Suite SIS : lire 451/2025 et 3401/2021 contre l'art. 55 ; 4824/2025 (marins) pour la liste des catégories ;
+      décret PM 4586/2023 (définition des غير القادرين, hors période du dépôt : manshurat ?).
