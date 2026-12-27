@@ -74,7 +74,7 @@
    ]
   },
   "language": "ar",
-  "note": "Floor EGP 120, ceiling EGP 1,222 (search extract; page body to be re-captured).",
+  "note": "Floor EGP 120, ceiling EGP 1,222; 10.7 million beneficiaries; EGP 3.8 billion a month, EGP 38.4 billion a year; advance to April: EGP 11.4 billion.",
   "URL": "https://www.nosi.gov.eg/ar/News/Pages/21-3-2022.aspx"
  },
  {
@@ -127,5 +127,49 @@
   },
   "note": "الجريدة الرسمية No. 47 bis (b) of 26 November 2025, pp. 8-9 (electronic copy of the National Printing Office, deposited in the digital repository of the State Information Service). In force the day after its publication.",
   "URL": "https://mediadr.sis.gov.eg/xmlui/handle/123456789/114642"
+ },
+ {
+  "id": "nosi-pension-increase-2024",
+  "type": "webpage",
+  "title": "Pension increase of 15 % from March 2024 (press release)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     29
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Cost of the increase EGP 66 billion a year; advance from July to March about EGP 22 billion; recalls the costs of 2022 (EGP 38 billion) and 2023 (EGP 55 billion).",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/2024-02-29.aspx"
+ },
+ {
+  "id": "nosi-pension-increase-2025",
+  "type": "webpage",
+  "title": "Pension increase of 15 % from July 2025 (press release)",
+  "author": [
+   {
+    "literal": "National Organization for Social Insurance (Egypt)"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     25
+    ]
+   ]
+  },
+  "language": "ar",
+  "note": "Maximum increase EGP 2,175; about 11.5 million beneficiaries; EGP 70 billion a year.",
+  "URL": "https://www.nosi.gov.eg/ar/News/Pages/2025-06-25.aspx"
  }
 ]

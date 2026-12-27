@@ -1417,6 +1417,10 @@ aussi depuis la même connexion).
       NOSI 21/3/2022 ; facteur de rente viagère (art. 40).
 - [ ] Prestations 148/2019 — données : nombre de pensionnés et pension moyenne (série) ; coût des
       revalorisations en part des dépenses de l'État et du PIB (bornes de pension en monnaie constante : FAIT 2026-12-22).
+      2026-12-27 (note pensionnes-serie-2026-12-27.md) : coûts annoncés des hausses 2022-2026 publiés (communiqués NOSI
+      2022 recapturé, 2024, 2025 capturés, sources PR #19 ; 2023 = rappel du communiqué 2024). Reste : titulaires et masse
+      2024/25-2025/26 (bulletin CAPMAS 2025/26) ; rupture 2018/19 → 2019/20 du tableau 16-4 de l'annuaire (unité) ;
+      coûts 2020-2021 (presse seule) ; coût rapporté aux dépenses et au PIB.
 - [ ] Prestations 148/2019 — terminologue : glossaire proposé (statutory old age, settlement wage,
       minimum pension, pension increase, early exit, lump-sum compensation, disability allowance,
       end-of-service gratuity, survivors' pension) ; ancres à poser dans la section.
