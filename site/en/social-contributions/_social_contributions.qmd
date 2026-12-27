@@ -773,7 +773,28 @@ pension, which is added to the main pension and shares in its yearly increases (
 For the periods before 2020, the gratuity is one month of wage for each year of contribution, on the
 basic wage of art. 156; for periods under the gratuity scheme of art. 34 of Law No. 79 of 1975, it is
 paid on that basis on reaching pension age or on death, and in the other cases it is computed by table
-No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89]. Old-age, disability and death
+No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89].
+That table, "amounts due for counting a past period in the period of contribution", gives for each age an amount
+in pounds for each year of service counted in the insurance and for each pound of monthly wage: 2.100 EGP up to
+age 38, rising every year to 3.015 EGP at 59 and 3.126 EGP at 60 and over; a fraction of a year counts as a whole
+year (@tbl-sc-1975-table4) [@loi79-1975, *Gazette* p. 846].
+
+| Age | Up to 38 | 40 | 45 | 50 | 55 | 59 | 60 and over |
+|:----|----:|----:|----:|----:|----:|----:|----:|
+| EGP per year of service and per pound of monthly wage | 2.100 | 2.137 | 2.273 | 2.464 | 2.725 | 3.015 | 3.126 |
+
+: Amount for each year of service and each pound of monthly wage, by age, extract of table No. 4 of Law No. 79 of 1975 (1975 text) {#tbl-sc-1975-table4}
+
+Source: Law No. 79 of 1975, table No. 4 (تحديد المبالغ المستحقة لحساب المدة السابقة ضمن مدة الاشتراك)
+[@loi79-1975, *Gazette* p. 846]. The table gives every age from 38 to 60. Values as printed in 1975: the notes on
+the share of the amount due in particular cases were later replaced, and a later change of the amounts themselves
+has not been checked.
+
+<!-- TODO (juriste) : tableau 4 de 79/1975 lu au JO de 1975 (23 valeurs, deux lectures identiques ; série
+egypte-loi-79-1975-tableau4.csv). Notes 2-4 remplacées et note 5 ajoutée par la loi 107/1987, art. 8 (lu sur
+reproduction, texte des notes nouvelles non trouvé) ; modification ultérieure des valeurs non vérifiée. -->
+
+Old-age, disability and death
 pensions due under the law are increased by an amount equal to the difference between 450 EGP and
 33 % of the whole pension at the date it falls due (art. 163) [@loi148-2019, *Gazette* p. 90].
 The implementing regulations add the rules of payment: the 33 % are computed on the whole pension

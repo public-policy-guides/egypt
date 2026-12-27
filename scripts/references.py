@@ -547,6 +547,9 @@ REFS = [
     loi("loi148-2019", "Law No. 148 of 2019 on social insurance and pensions",
         (2019, 8, 19), "الجريدة الرسمية No. 33 bis (أ) of 19 August 2019.",
         "https://manshurat.org/node/61247"),
+    loi("loi79-1975", "Law No. 79 of 1975 issuing the Social Insurance Law", (1975, 8, 28),
+        "الجريدة الرسمية No. 35 (تابع) of 28 August 1975; tables pp. 844-848.",
+        "https://manshurat.org/node/30710"),
     loi("dec2437-2021", "Prime Minister's decree No. 2437 of 2021 issuing the implementing regulations of the "
         "Social Insurance and Pensions Law", (2021, 9, 28), "الجريدة الرسمية No. 38 مكرر (ب) of 28 September 2021.",
         "https://manshurat.org/node/74436"),

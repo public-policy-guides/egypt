@@ -306,6 +306,17 @@ exemples chiffrés publiés par un texte ou par l'ETA, cités dans la section co
       identiques, 135 + 405 cellules), séries au dépôt de sources (PR #24), extraits publiés dans social-contributions
       (@tbl-sc-purchase-cost, @tbl-sc-purchase-instalments), TODO juriste levé. Base du % du tableau 4 non dite par la loi.
       Reste TXT-25 : tableau 1 (maladies professionnelles, liste) et tableau 4 de la loi 79/1975 (hors corpus).
+- [x] TXT-25, tableau 4 de la loi 79/1975 : FAIT 2026-12-27 — fac-similé du JO de 1975 capturé (manshurat, n° 35
+      تابع du 28/8/1975, p. 846), 23 valeurs lues deux fois identiques, série egypte-loi-79-1975-tableau4.csv (sources
+      PR #25), publié @tbl-sc-1975-table4. Reste : notes 2-4 remplacées et note 5 ajoutée par la loi 107/1987 (art. 8,
+      lu sur reproduction ; texte nouveau introuvable) ; modification ultérieure des valeurs non vérifiée (juriste).
+- [x] SOC-26 FAIT 2026-12-27 (roadmap#59 : en-tête 1.1, loi_statistique.etat_vigueur/vigueur ; les `propre:` restants
+      — taux de pauvreté, effectifs annoncés — n'ont pas de champ en v1.1, laissés ; check --strict 0/0 avec core 947e6fe).
+      Consigne d'origine — SOC-26 / core#307 (reçu de roadmap le 27/12, sans urgence) : fiche données de l'Égypte au schéma
+      fiche-donnees/1.1 — reprendre dans les champs facultatifs ce qui était rangé sous `propre` (état de vigueur et
+      textes antérieurs, édition sans lignée, clé régionale locale, origine d'un lot, choix indécidable, séries
+      liées…), en-tête `schema: fiche-donnees/1.1`, check --strict 0/0 ; petite PR roadmap par worktree
+      (roadmap/docs/notes/donnees/egypt/ ; core docs/conventions/fiche-donnees-pays.md).
 - [ ] Prestations, reste : décision du calendrier 60→65 ans (art. 41) introuvable ; tableaux 1-2 ; base des
       pourcentages du tableau 3 ; note 2 du tableau 4 (« 60 ans » pour les sous-tableaux 61-65) ; règlement
       2437/2021 ; origine du plancher de 900 EGP de la traduction.
