@@ -19,6 +19,8 @@ manifestes = ["structure-en.yml"]   # assembly order (command-line order since s
 optimiser = true
 # Version de Quarto du CI = celle du poste (golden capturé en local).
 quarto_version = "1.6.39"
+# Contrôles supplémentaires du CI (core#301, SOC-25).
+check_steps = ["uv run ppg-check-home"]
 
 [verifier]
 # Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
