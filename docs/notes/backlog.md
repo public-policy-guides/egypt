@@ -1741,7 +1741,13 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       renommée (coquille « 157 ») ; page subsidies : paragraphe réécrit d'après le texte (art. 2-4, 7-9 ; 18 infractions,
       mesures, recours 15 j), cite `egypt-decision-175-2024-pain` au lieu du résumé de presse.
 - [ ] TXT-23, lot suivant : décision du 30/5/2024 (prix du pain 20 piastres, lacune SIS 11/5-27/6/2024 : chercher ses
-      citations par `ppg-dspace grep` ; 175/2024 ne la vise pas).
+      citations par `ppg-dspace grep` ; 175/2024 ne la vise pas). Grep du 27/12 (2024, 2026 complets, 2025 partiel) :
+      aucune citation (couche texte coupée par les tatweel, motifs de phrase peu fiables).
+- [ ] Piste (grep SIS du 27/12, hors TXT-23) : décision du ministre de l'Approvisionnement 152/2025 du 31/8/2025
+      (Waqa'i n° 221 du 2/10/2025, SIS handle 110036, p. 24 s.) : régime des épiciers d'approvisionnement et des
+      cartes intelligentes (définitions de la carte, du titulaire, du bénéficiaire ; vise 483/1987, 215/2014, 312/2014,
+      178/2017 catégories prioritaires, 183/2017, 156/2018), avec 151/2025 dans le même numéro. Utile à subsidies
+      (ration, critères) : capturer et lire si la page traite les obligations des épiciers ou les catégories.
 - [x] Décret PM 4586/2023 : FAIT 2026-12-27 (manshurat, JO n° 47 مكرر (د) du 28/11/2023, capturé, verifie ; publié dans
       social-contributions § UHI ; note pm-4586-2023-2026-12-27.md). Reste : base légale du taux de 5 % du salaire minimum
       (loi 2/2018, règlement 909/2018) ; barème annuel « 30 % les plus pauvres » du ministère ; décret 1948/2019 (abrogé).
