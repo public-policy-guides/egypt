@@ -957,6 +957,9 @@ aussi depuis la même connexion).
       T&K réalisé 32 499,0 M (somme des 12 mois refaite), ضمان 1 574,9 M ; capturé (sources PR #20), registre verifie, publié
       (cash-transfers). Reste : budgets citoyens 2022/23, 2023/24 (ar), 2025/26 (réalisé de l'exercice précédent) ;
       2026/27 prévu 55,2 Md inclut تكافؤ الفرص ; écart 34 073,9 vs 35 337 (البيان المالي, tableau 7) non expliqué.
+      2026-12-27 (note tk-budgets-citoyens-2026-12-27.md) : éditions 2018/19-2022/23 (Wayback) = prévu, aucune ligne T&K
+      réalisée en couche texte (tableaux non tous lus sur l'image) ; 2018/19 PDF tronqué ; 2023/24 arabe introuvable ;
+      2025/26 non repérée (CDX en panne). Reste : relire sur l'image 2019/20-2022/23 ; trouver l'édition 2025/26 (réalisé 2024/25).
 - [ ] Colonnes CAPMAS 2016/17-2018/19 : exercice présumé (bulletins 2017-2019 à relire).
       2026-12-11 (38e session) : bulletins 2017 (p. 28), 2018 (p. 40), 2019 (p. 38) relus à
       l'image : le tableau T&K est titré « عن عام 2017/2018/2019 », alors que les pensions du
