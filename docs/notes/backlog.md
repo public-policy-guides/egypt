@@ -1776,11 +1776,13 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       (172/2023 : seulement les règles d'exécution ; électricité 160/2022, 8/2023 ; budget 2008/09 ; 6/6/2020) ; l'entrée
       groupée « Revalorisations 2020, 2021, 2025, 2026 » (annonce) est résiduelle, chaque décision a son entrée verifie.
       Restent ouverts : copie officielle de 271/2026 (quand le SIS la versera), fac-similé de 183/2024 (IDSC, 401).
-- [ ] Piste (grep SIS du 27/12, hors TXT-23) : décision du ministre de l'Approvisionnement 152/2025 du 31/8/2025
-      (Waqa'i n° 221 du 2/10/2025, SIS handle 110036, p. 24 s.) : régime des épiciers d'approvisionnement et des
-      cartes intelligentes (définitions de la carte, du titulaire, du bénéficiaire ; vise 483/1987, 215/2014, 312/2014,
-      178/2017 catégories prioritaires, 183/2017, 156/2018), avec 151/2025 dans le même numéro. Utile à subsidies
-      (ration, critères) : capturer et lire si la page traite les obligations des épiciers ou les catégories.
+- [x] Décision 152/2025 (épiciers d'approvisionnement, 31/8/2025) : FAIT 2026-12-27 (TXT-23 lot 3) : Waqa'i n° 221 du
+      4/10/2025 (pas le 2/10 : en-tête lu) capturé (sources PR #27), en-tête et art. 12 lus sur image, registre verifie ;
+      page subsidies : paragraphe après 175/2024 (définitions, horaires, interdictions, barème en multiples de
+      l'incitation mensuelle, 2 000 / 500 EGP, recours, abrogations). Ne donne ni l'allocation par personne ni les
+      critères des cartes (RECHERCHE eg-ration-criteres-exclusion reste ouverte). Reste : art. 12 abroge « 313/2014 »
+      quand les visas citent 312/2014 (coquille du JO ou autre décision, non tranché) ; 183/2017 (catégories
+      prioritaires) abrogée : la règle des cartes des catégories prioritaires (178/2017) reste à lire.
 - [x] Décret PM 4586/2023 : FAIT 2026-12-27 (manshurat, JO n° 47 مكرر (د) du 28/11/2023, capturé, verifie ; publié dans
       social-contributions § UHI ; note pm-4586-2023-2026-12-27.md). Reste : base légale du taux de 5 % du salaire minimum
       (loi 2/2018, règlement 909/2018) ; barème annuel « 30 % les plus pauvres » du ministère ; décret 1948/2019 (abrogé).
