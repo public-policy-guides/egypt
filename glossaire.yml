@@ -818,15 +818,15 @@ entries:
       terme: Annuité du Trésor à l'organisme d'assurance sociale
       definition: >
         Versement annuel (القسط السنوي المستحق للهيئة) que le Trésor doit à l'organisme : 160,5
-        milliards de livres la première année, majorés de 5,7 % par an pendant cinquante ans (loi
-        148/2019, art. 111).
+        milliards de livres la première année, majorés chaque année pendant cinquante ans, de 5,7 %
+        dans le texte de 2019, de 5,9 % depuis 2020 et de 6 % depuis 2023 (loi 148/2019, art. 111).
       synonymes: [القسط السنوي المستحق للهيئة]
     en:
       terme: Treasury annuity
       definition: >
         Annual payment (القسط السنوي المستحق للهيئة) that the Treasury owes the Organization: 160.5
-        billion EGP in the first year, increased by 5.7 % a year for fifty years (Law No. 148 of
-        2019, art. 111).
+        billion EGP in the first year, increased each year for fifty years, by 5.7 % in the 2019
+        text, 5.9 % from 2020 and 6 % from 2023 (Law No. 148 of 2019, art. 111).
       synonymes: [annuity under art. 111]
 
   - id: hiecs

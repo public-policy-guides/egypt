@@ -1679,5 +1679,16 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       règlement 522/2026 (hors période : les deux « 522/2026 » du dépôt sont des décisions des ministres de l'Intérieur et
       du Logement), montants Takāful-Karāma, carburants (aucune décision de prix). Index local à verser au socle
       (commande « ppg-dspace » proposée à core) ; /tmp/sis-txt et /tmp/sisn sont volatils.
-- [ ] Suite SIS :
-      décret PM 4586/2023 (définition des غير القادرين, hors période du dépôt : manshurat ?).
+- [x] Décret PM 4586/2023 : FAIT 2026-12-27 (manshurat, JO n° 47 مكرر (د) du 28/11/2023, capturé, verifie ; publié dans
+      social-contributions § UHI ; note pm-4586-2023-2026-12-27.md). Reste : base légale du taux de 5 % du salaire minimum
+      (loi 2/2018, règlement 909/2018) ; barème annuel « 30 % les plus pauvres » du ministère ; décret 1948/2019 (abrogé).
+- [x] Lois 18/2023 et 9/2024 : FAIT 2026-12-27 (JO lus sur image, capturés, verifie ; note loi-18-2023-9-2024-2026-12-27.md) :
+      avancent la hausse des pensions (1/4/2023, 1/3/2024) sans fixer de taux ; 18/2023 art. 14 : art. 111, 5,9 % → 6 %.
+      CORRECTION publiée : l'annuité du Trésor croît de 5,9 % depuis 2020 (loi 25/2020 art. 3) et 6 % depuis le 1/4/2023,
+      et non de 5,7 % (social-contributions, glossaire, subsidies). Reste : fac-similé de 183/2024 (JO n° 21 مكرر,
+      dépôt IDSC dspace.id.com.eg handle 4047, PDF en HTTP 401 : compte IDSC ou archive de l'Imprimerie) ; texte actuel
+      de l'art. 111 (base annuelle) ; contrôle du registre « 160,5 × 1,057^7 » à reprendre avec 5,9 % / 6 %.
+- [ ] Montée du socle (core #258 ppg-dspace, #259 ppg-corpus sync) ; verser l'index SIS via ppg-dspace. Registre :
+      pilier « protection_sociale » absent du registre (seulement dans des fragments docs/notes/registre-*.yml, déjà fusionnés).
+- [ ] Roadmap Q134 a : fiches « données » de l'Égypte dans roadmap/docs/notes/donnees/egypt/ (modèle cote-divoire), PR
+      sans fusion ; déplacer les notes d'analyse de lots d'enquête du dépôt public. Q135 d : nettoyer AGENTS.md des doublons.
