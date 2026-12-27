@@ -1408,10 +1408,11 @@ aussi depuis la même connexion).
       loi 172/2023~~ FAIT 2026-12-27 : 172/2023 modifie l'art. 112, non l'art. 35 ; la loi 25/2020 (JO 19 تابع du 7/5/2020,
       fac-similé manshurat lu sur image, sources PR #14) réécrit l'art. 35 al. 1-2 (décision du Président, hausse ≥ inflation,
       ≤ 15 %) : page corrigée (note doc-loi-172-2023-art35-2026-12-27.md) ; 8/2024 (et non 9/2024, loi sur les
-      allocations de la fonction publique, citée aux visas de 183/2024) modifie l'art. 112 ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
-      seulement ? règlement à lire) ;
-      arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
-      tableau 5 ; ~~autorité décisionnaire de l'art. 35~~ (loi 25/2020) ; dispositions de la loi 18/2023 modifiant 148/2019
+      allocations de la fonction publique, citée aux visas de 183/2024) modifie l'art. 112 ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : FAIT 2026-12-27
+      (note doc-prestations-163-tableau5-2026-12-27.md : règlement art. 105 III-4 = plancher 900 EGP, art. 106 = une seule fois,
+      exclusions, arrêt au retour au travail ; lus sur image p. 76-77, publiés ; positivité = lecture, dite telle) ;
+      tableau 5 : FAIT (arithmétique au règlement art. 105, non 6-7 ; triangle sans valeur manquante ; valeurs du guide conformes) ;
+      facteur de rente art. 40 : décision 3227/2023, Waqa'i n° 218 du 2/10/2023 (presse ; dépôt SIS sans 2023) ; ~~autorité décisionnaire de l'art. 35~~ (loi 25/2020) ; dispositions de la loi 18/2023 modifiant 148/2019
       (art. 14 → art. 111, 6 % : FAIT 2026-12-27, lu sur l'image du JO, publié) ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
 - [ ] Prestations 148/2019 — documentaliste/bibliographe : copie officielle de 271/2026 quand le dépôt du SIS
       l'aura versée (lue sur images de presse le 2026-12-27) ; fac-similé de 183/2024 (JO n° 21 مكرر du 25/5/2024 :
