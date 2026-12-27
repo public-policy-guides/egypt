@@ -1408,7 +1408,7 @@ aussi depuis la même connexion).
       seulement ? règlement à lire) ;
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
       tableau 5 ; ~~autorité décisionnaire de l'art. 35~~ (loi 25/2020) ; dispositions de la loi 18/2023 modifiant 148/2019
-      (art. 14 → art. 111, 6 %, lu sur reproduction) ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
+      (art. 14 → art. 111, 6 % : FAIT 2026-12-27, lu sur l'image du JO, publié) ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
 - [ ] Prestations 148/2019 — documentaliste/bibliographe : copie officielle de 271/2026 quand le dépôt du SIS
       l'aura versée (lue sur images de presse le 2026-12-27) ; fac-similé de 183/2024 (JO n° 21 مكرر du 25/5/2024 :
       absent de manshurat et du dépôt du SIS, qui saute du 11/5 au 27/6/2024) ; 187/2023 lue au JO le 2026-12-27
