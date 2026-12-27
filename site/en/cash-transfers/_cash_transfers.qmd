@@ -318,9 +318,14 @@ The two records agree to within a few per cent in recent years (2022/23: 23.9 bi
 according to CAPMAS; 21.5 billion from Ministry of Finance funds plus 129.8 million dollars). In
 the budget, the programme's own share remains merged in the line "social security pension,
 Takāful and Karāma" of Chapter 4 ([Subsidies, grants and social benefits](../subsidies/_subsidies.html#sec-subventions)).
+The citizen budget of the Ministry of Finance gives the split for 2023/24, month by month: 32,499.0
+million EGP actually paid under Takāful and Karāma, to between 4.35 and 4.58 million beneficiaries
+a month, and 1,574.9 million under the social security pension, 34,073.9 million in all
+[@mof-citizen-budget-2024-25, p. 31]. The Takāful and Karāma amount is within 0.3 % of the
+payments recorded by CAPMAS for the same year (@tbl-versements).
 
-<!-- TODO (documentaliste) : compte définitif détaillé ou budget-programme du ministère de la
-Solidarité pour isoler la ligne Takāful-Karāma du budget ; écarts annuels de 0,5 à 2,6 milliards
+<!-- TODO (documentaliste) : réalisé Takāful-Karāma des autres exercices (budgets citoyens 2022/23, 2025/26 ;
+budget-programme ختامى) ; écarts annuels de 0,5 à 2,6 milliards
 entre versements CAPMAS et transferts audités, non expliqués. -->
 
 ## Persons with disabilities: Law No. 10 of 2018 {#sec-ct-disability}
