@@ -367,11 +367,11 @@
    ]
   },
   "en/social-contributions/_glossaire.html": {
-   "empreinte": "19a0abc475490eb557f7615680e1f7057cf0acb2",
+   "empreinte": "636cdeffc0723f940e8969eb0b4c7b65a53d61dd",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "fcf85cc4fc12b2d2e0b69f406d8101a3605124f2",
+   "empreinte_titres": "b07e9f0f5718c372ea18b2d01d529f4718825d1a",
    "figures": 0,
-   "mots_prose": 834,
+   "mots_prose": 1234,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -380,6 +380,9 @@
     "Co-payment",
     "Comprehensive health insurance",
     "Contribution wage",
+    "Disability allowance",
+    "Early exit",
+    "End-of-service gratuity",
     "Financial statement (البيان المالي)",
     "Lump-sum compensation",
     "Minimum pension",
@@ -387,7 +390,9 @@
     "Settlement wage",
     "Statutory old age",
     "Supplementary pension",
-    "Treasury annuity"
+    "Survivors' pension",
+    "Treasury annuity",
+    "Yearly increase of pensions"
    ]
   },
   "en/social-contributions/_social_contributions.html": {
