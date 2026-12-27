@@ -20,11 +20,11 @@ de la nature de la copie), au registre `sources-mena` et ici.
 - **Décret-loi 53/2014** : dernier alinéa de l'art. 13 de la loi 91/2005 (plafond des primes
   d'assurance). Fin de l'impôt temporaire de 5 % (décret-loi 44/2014) : non datée.
 - **JO d'origine de la loi 11/1991** (taxe générale sur les ventes).
-- **Art. 112 de la loi 148/2019** : texte qui a remplacé « بعد ثلاثين عامًا » (2019) par
-  « كل عشرين عامًا », avant la loi 8/2024 (qui met quinze ans).
+- ~~**Art. 112 de la loi 148/2019**~~ : TROUVÉ le 2026-12-27 — loi 172/2023, art. 6 (texte de l'Imprimerie
+  nationale, sans fac-similé : rangé dans la section « lu sur copie »).
 - **Loi de règlement 2022/23** : montants repris de la colonne « exercice précédent » de 2023/24.
 - **Électricité** : numéros et textes des décisions tarifaires de janvier et d'août 2024, d'avril et
-  d'août 2026 (absentes d'EgyptERA et des *Waqa'i* 2024 du dépôt SIS) ; 217/2024 repérée au
+  d'août 2026 (absentes d'EgyptERA et de tout le dépôt SIS, JO et *Waqa'i* de mai 2024 à mai 2026, fouillé en plein texte le 2026-12-27) ; 217/2024 repérée au
   sommaire seulement ; 160/2022 et 8/2023 connues par la presse.
 - **Carburants** : décisions du ministre du Pétrole 505/2019, 139, 339, 581/2022, 140 et
   1269/2023, 166 et 2047/2025 (numéros lus dans les visas) — dépôt DSpace MELES réservé aux abonnés.
