@@ -1714,6 +1714,13 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       règlement 522/2026 (hors période : les deux « 522/2026 » du dépôt sont des décisions des ministres de l'Intérieur et
       du Logement), montants Takāful-Karāma, carburants (aucune décision de prix). Index local à verser au socle
       (commande « ppg-dspace » proposée à core) ; /tmp/sis-txt et /tmp/sisn sont volatils.
+- [x] 2026-12-27 : plein texte SIS refait avec `ppg-dspace fulltext` (~/.cache/ppg/sis/txt ; 2024 : 343/346, 3 échecs
+      réseau : handles 70194, 75170, 76130) et grepé (`ppg-dspace grep --regex`) : (1) 183/2024 : la décision
+      présidentielle de hausse des pensions n'est CITÉE NULLE PART dans le dépôt ; le seul « 183 لسنة 2024 » est un
+      homonyme (décision du conseil de la FRA du 28/8/2024, exercice des assurances, Waqa'i 200 تابع du 11/9/2024,
+      modifiée par 273/2024) — ne pas le confondre ; fac-similé à chercher ailleurs (JO n° 21 مكرر du 25/5/2024).
+      (2) Électricité 2024 : seulement des licences de l'EgyptERA (n° 190, 208, 238), aucune décision tarifaire du
+      ministre ; confirme l'entrée ci-dessus. Piste SIS épuisée.
 - [x] Décret PM 4586/2023 : FAIT 2026-12-27 (manshurat, JO n° 47 مكرر (د) du 28/11/2023, capturé, verifie ; publié dans
       social-contributions § UHI ; note pm-4586-2023-2026-12-27.md). Reste : base légale du taux de 5 % du salaire minimum
       (loi 2/2018, règlement 909/2018) ; barème annuel « 30 % les plus pauvres » du ministère ; décret 1948/2019 (abrogé).
