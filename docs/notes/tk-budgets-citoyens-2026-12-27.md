@@ -12,7 +12,7 @@
 | 2021/22 | 2022/23 (45 p., 20240430105150) | non vu : p.19 = mesure sociale (3 Md pour 450 000 familles nouvelles ; 5,4 Md pour 1 M de familles), prévu | 19 | indécidable |
 | 2022/23 | 2023/24 | **version arabe introuvable** (CDX `budget.gov.eg/wp-content/uploads/2023/*` : seule l'édition anglaise `Citizen-budget-2023-24-FINAL-x6-1.pdf`, 20240430105246, aucune occurrence Takaful/Karama dans le texte) | n/a | indécidable (édition arabe manquante) |
 | **2023/24** | 2024/25 (60 p.) | **oui : 32 499,0 M** ; 1 574,9 (ضمان) ; mensuel ; bénéficiaires juil. 2023 4 375 660 … juin 2024 4 423 792 | **31** | `verifie` (image lue le 27/12 ; voir `tk-budget-programme-2026-12-27.md`). Somme des 12 mois **non refaite** ici |
-| 2024/25 | 2025/26 | **introuvable** : aucune édition 2025/26 dans le CDX (`uploads/2025/*` : requête lancée, le service Wayback est tombé « Temporarily Offline » avant de répondre ; non rejouée) | n/a | indécidable |
+| 2024/25 | 2025/26 (version courte, 28 p., `assets.mof.gov.eg/files/46cda370-964f-11f0-b76d-8b8147e4b256.pdf`, Wayback 20251223144949, capturée : sources PR #21) | **non** : prévu 2025/26 seulement (p.15 « 54 مليار لبرنامج تكافل وكرامة » ; p.11-12) ; pas de tableau mensuel ; une édition longue n'a pas été trouvée | 11, 12, 15 | indécidable (édition longue non vue) |
 | (2025/26) | 2026/27 détaillé (69 p.) et résumé (25 p.), au corpus | non : T&K aux p.18, 21 (prévu 55,2 Md avec تكافؤ الفرص) et 59 (texte) ; p.13 du résumé | 18, 21 | `verifie` (texte lu) : prévu, pas de réalisé |
 
 URL Wayback exactes (obtenues par CDX, répondent HTTP 200 en `id_`) :
@@ -47,3 +47,11 @@ Objet : réalisé T&K dans les budgets citoyens 2018/19-2025/26. Requêtes lanc�
 ## Reports et lacunes
 - Reports : relecture sur image des p. 3-5 (2019/20), 14-15, 26, 29 (2020/21), 11, 16-17 (2021/22), 19, tableaux des p.13-20 (2022/23) ; nouvel horodatage CDX pour l'édition 2018/19 ; rejouer CDX 2025 et 2023 (Wayback revenu en ligne) ; extraire les liens de `mof.gov.eg/ar/financial-data/citizens-budget` (gunzip) pour l'édition 2025/26 ; chercher « Budget citoyen 2025/26 » (août-sept. 2025) sur `assets.mof.gov.eg` ; refaire la somme des 12 mois du p.31 (2024/25) ; capturer les fichiers.
 - Lacunes : réalisé T&K MF 2017/18-2022/23 et 2024/25 (sources alternatives : budget-programmes, البيان المالي, حساب ختامي, annexes ministère de la Solidarité) ; édition arabe 2023/24 ; édition 2025/26 ; la source du tableau p.31.
+
+## Suite du 2026-12-27 (sous-agent chercheur-sources, ~27 min)
+- Édition 2025/26 courte trouvée par recherche web sur `assets.mof.gov.eg` (TLS KO en direct ; Wayback lent, ~9 min).
+- CDX `budget.gov.eg/wp-content/uploads/2025/*` : vide (les éditions 2025/26 sont sur `assets.mof.gov.eg`). CDX `…/2023/*` :
+  aucune édition ARABE 2023/24 (seule l'anglaise) → indécidable.
+- Reports : page MF `/ar/financial-data/budget-agencies-debt-management/citizen-budget-6aaac5d56440ca00082da26c` (et `?page=2`)
+  pour une édition longue 2025/26 ; p.17 (« المنصرف الفعلي », autre tableau) non lue sur image. Pistes du réalisé 2024/25 :
+  الحساب الختامي 2024/25 (le tableau 7 du البيان المالي ne donne que la ligne fondue ضمان + T&K, 43 440 M, déjà au registre), rapport mensuel de juin 2025, données de la Solidarité.
