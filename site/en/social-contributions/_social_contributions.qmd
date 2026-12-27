@@ -242,23 +242,23 @@ not published for these years.
 ## The benefits of Law No. 148 of 2019 {#sec-sc-benefits}
 
 The contributions of @sec-sc-rates buy rights. Law No. 148 of 2019 grants the insured person a
-pension in old age, on total disability or on early exit from work, and grants the family a
-pension on death; it adds lump-sum payments, the balance of the gratuity account and, for higher
+pension in old age, on total disability or on [early exit](#g-sortie-anticipee) from work, and grants the family a
+pension on death; it adds lump-sum payments, the balance of the [gratuity](#g-gratification-fin-service) account and, for higher
 wages, a supplementary pension. Since [1 January 2020](#r-sc-ben-2020), one formula settles all
 these pensions for every category of insured person: employees, employers and the self-employed,
 Egyptians working abroad and irregular workers (art. 2). The law also provides cash benefits for
 work injury, sickness and maternity and unemployment, financed by the contributions of
 @tbl-sc-rates (art. 45-62, 70-84 and 85-93) [@loi148-2019]. This section sets out who is entitled
 to a pension and when, how the pension is computed between a floor and a ceiling, how it is
-increased each year, how it is shared among survivors, and the other cash benefits paid on
+increased each year, how it is shared among [survivors](#g-pension-survivants), and the other cash benefits paid on
 retirement and death. The articles are read in the *Official Gazette* No. 33 bis (a) of
-19 August 2019; the yearly increases are read in decisions of the President of the Republic, some
+19 August 2019; the [yearly increases](#g-majoration-annuelle) are read in decisions of the President of the Republic, some
 one of them only in a retyped reproduction, as stated under @tbl-sc-increases.
 
 The cash benefits other than pensions, read on the facsimile of the *Gazette*, are as follows.
 *Work injury* (art. 49): during the absence caused by the injury, the compensation equals the full
 contribution wage; a total disability or a death caused by work injury gives a pension of 80 % of
-the settlement wage of art. 22, increased, where the disability or death ended the service, by 1 % a
+the [settlement wage](#g-salaire-liquidation) of art. 22, increased, where the disability or death ended the service, by 1 % a
 year until the insured person reaches the age of 60, in fact or by deeming, each increase counting in
 the pension on which the next is computed (art. 51); a permanent partial disability of 35 % or more gives
 the same share of that pension (art. 52); below 35 %, a single payment of four years of that
@@ -275,8 +275,8 @@ never below the earlier pension (art. 56); the partial disability is rated by ta
 by the loss of earning capacity shown in the medical certificate (art. 55) [@loi148-2019, *Gazette*
 pp. 42-43]. Where the disability ends the employment because the employer has no other work for the insured
 person, the pension is raised as in the last paragraph of art. 51 (art. 52). An insured person who draws no
-wage (the groups of items 1 to 4 of art. 45) receives for death or total disability at least the minimum
-pension of art. 24 and not less than the fixed minimum of art. 163; the rules for partial disability apply
+wage (the groups of items 1 to 4 of art. 45) receives for death or total disability at least the [minimum
+pension](#g-pension-minimale) of art. 24 and not less than the fixed minimum of art. 163; the rules for partial disability apply
 to him in the same way (art. 54). The percentages of table No. 2 are shares of total disability; where the
 table has no entry, the degree is rated by the loss of earning capacity shown in the medical certificate,
 and where the disability bears specially on the person's main trade, the work done must be described so
@@ -360,7 +360,7 @@ l'Autorité (art. 55, dernier alinéa) : à chercher au JO. -->
 The law replaces four laws — Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980
 (@tbl-sc-breaks) — each of which had its own pension rules for its own group of insured persons.
 It does not start the careers of 2020 from zero: periods of contribution before 1 January 2020
-are settled with the same age coefficient as later periods, on the [settlement wage](#g-salaire-liquidation) defined for
+are settled with the same age coefficient as later periods, on settlement wage defined for
 those earlier periods by art. 156, and within the same ceiling of 80 % (art. 24, para. 2)
 [@loi148-2019, *Gazette* p. 26]. Art. 156 settles the basic wage and the variable wage of those
 periods separately, under the former law, and raises the settlement wage by the average rate of
@@ -410,7 +410,7 @@ consecutive, save for exceptions listed by the law (art. 21, points 2 to 4) [@lo
 
 The law also opens an *early exit* before the statutory age (art. 21, point 6). The insured person
 must stop working and meet four conditions together: (a) the rights acquired give a pension of at
-least 50 % of the last settlement wage, and at least the [minimum pension](#g-pension-minimale) of art. 24; (b) the
+least 50 % of the last settlement wage, and at least the minimum pension of art. 24; (b) the
 effective period of contribution is at least 240 months, raised to 300 months after five years;
 (c) the insured person applies for it; (d) the insured person is no longer subject to old-age
 insurance [@loi148-2019, *Gazette* p. 24]. The pension is due from the first day of the month of
@@ -537,8 +537,8 @@ exceed the same proportion of the maximum monthly contribution wage on 30 June. 
 base of later increases; the fund bears it for the part of the pension it owes, the Treasury for
 the rest; after the increase, no pension falls below the minimum of art. 24 on the date of the
 decision, a floor that does not apply to pensions for partial work-injury disability that did not
-end the service [@loi148-2019, art. 35, *Gazette* pp. 34-35]. The same article adds a *disability
-allowance* (إعانة العجز) of 20 % of the pension, increases included, for the holder of a pension for
+end the service [@loi148-2019, art. 35, *Gazette* pp. 34-35]. The same article adds a *[disability
+allowance](#g-allocation-invalidite)* (إعانة العجز) of 20 % of the pension, increases included, for the holder of a pension for
 total permanent disability, or a child unable to earn a living, whom the universal health insurance
 authority finds in need of permanent help; it stops if he takes up work, when the need ends, or at
 death [@loi148-2019, *Gazette* p. 35]. As promulgated, art. 35 entrusted the rate of the increase

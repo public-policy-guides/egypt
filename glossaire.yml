@@ -460,6 +460,108 @@ entries:
         No. 148 of 2019, art. 26).
       synonymes: [single-payment compensation]
 
+  - id: majoration-annuelle
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi25-2020, locator: "art. 2 (art. 35 de la loi 148/2019)"}
+    voir_aussi: [pension-minimale, allocation-invalidite]
+    fr:
+      terme: Majoration annuelle des pensions
+      definition: >
+        Hausse au 1er juillet de chaque année des pensions dues au 30 juin, à un taux « au moins égal
+        au taux d'inflation et d'au plus 15 % » ; le taux est fixé chaque année par décision du
+        Président de la République (loi 148/2019, art. 35, réécrit par la loi 25/2020).
+      synonymes: [revalorisation annuelle]
+    en:
+      terme: Yearly increase of pensions
+      definition: >
+        Increase from 1 July of each year of the pensions due on 30 June, at a rate "not less than
+        the inflation rate and not more than 15 %"; the rate is set each year by a decision of the
+        President of the Republic (Law No. 148 of 2019, art. 35, as rewritten by Law No. 25 of 2020).
+      synonymes: [pension increase, annual increase]
+
+  - id: sortie-anticipee
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 21, point 6"}
+    voir_aussi: [age-vieillesse, pension-minimale, salaire-liquidation]
+    fr:
+      terme: Sortie anticipée
+      definition: >
+        Pension due avant l'âge légal à l'assuré qui cesse de travailler, demande la pension, n'est
+        plus soumis à l'assurance vieillesse, a cotisé au moins 240 mois (300 mois après cinq ans)
+        et obtient au moins 50 % du dernier salaire de liquidation et la pension minimale (loi
+        148/2019, art. 21, point 6).
+      synonymes: [pension anticipée]
+    en:
+      terme: Early exit
+      definition: >
+        Pension due before the statutory age to an insured person who stops working, applies for
+        it, is no longer subject to old-age insurance, has contributed at least 240 months (300
+        after five years) and obtains at least 50 % of the last settlement wage and the minimum
+        pension (Law No. 148 of 2019, art. 21, point 6).
+      synonymes: [early pension]
+
+  - id: allocation-invalidite
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 35"}
+    voir_aussi: [majoration-annuelle]
+    fr:
+      terme: Allocation d'invalidité
+      definition: >
+        Complément (إعانة العجز) de 20 % de la pension, majorations comprises, au titulaire d'une
+        pension d'invalidité totale permanente ou à l'enfant incapable de gagner sa vie (loi
+        148/2019, art. 35).
+      synonymes: [إعانة العجز]
+    en:
+      terme: Disability allowance
+      definition: >
+        Supplement (إعانة العجز) of 20 % of the pension, increases included, for the holder of a
+        pension for total permanent disability, or a child unable to earn a living (Law No. 148
+        of 2019, art. 35).
+      synonymes: [disability supplement]
+
+  - id: gratification-fin-service
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 36-37"}
+    voir_aussi: [indemnite-forfaitaire, pension-complementaire]
+    fr:
+      terme: Gratification de fin de service
+      definition: >
+        Régime (نظام المكافأة) des salariés : les cotisations de 1 % du salarié et 1 % de
+        l'employeur alimentent un compte personnel dont le solde est versé à l'ouverture du droit
+        à pension ou au versement d'une indemnité forfaitaire (loi 148/2019, art. 36-37).
+      synonymes: [نظام المكافأة]
+    en:
+      terme: End-of-service gratuity
+      definition: >
+        Scheme (نظام المكافأة) for employees: contributions of 1 % of the employee and 1 % of the
+        employer go to a personal account, whose balance is paid when a pension falls due or a
+        lump-sum compensation is paid (Law No. 148 of 2019, arts 36-37).
+      synonymes: [gratuity scheme, gratuity account]
+
+  - id: pension-survivants
+    acronyme: null
+    statut: provisoire
+    source_definition: {ref: loi148-2019, locator: "art. 98"}
+    voir_aussi: [pension-minimale, salaire-liquidation]
+    fr:
+      terme: Pension de survivants
+      definition: >
+        Pension qui passe aux survivants au décès d'un assuré ou d'un pensionné, liquidée comme si
+        l'assuré avait atteint l'âge légal et partagée entre les groupes selon le tableau n° 7 (loi
+        148/2019, art. 98).
+      synonymes: [pension de réversion]
+    en:
+      terme: Survivors' pension
+      definition: >
+        Pension passing to the survivors on the death of an insured person or a pensioner, settled
+        as if the insured person had reached the statutory age and shared among the groups of
+        survivors following table No. 7 (Law No. 148 of 2019, art. 98).
+      synonymes: [survivor's pension]
+
   - id: impot-societes
     acronyme: null
     statut: provisoire

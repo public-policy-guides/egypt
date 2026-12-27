@@ -1432,9 +1432,12 @@ aussi depuis la même connexion).
       parution. Pistes MF/NOSI déléguées (note pensionnes-2024-25-2026-12-27.md).
       Résultat : INDÉCIDABLE (nosi.gov.eg derrière une connexion ; MF ne donne que la contribution du Trésor, 142 651 M en
       2024/25). Périmètre CAPMAS (5,26 M ; 212 Md) vs NOSI presse (9,5 M dossiers ; 550 Md en 2025/26) non élucidé.
-- [ ] Prestations 148/2019 — terminologue : glossaire proposé (statutory old age, settlement wage,
+- [x] Prestations 148/2019 — terminologue : glossaire proposé (statutory old age, settlement wage,
       minimum pension, pension increase, early exit, lump-sum compensation, disability allowance,
       end-of-service gratuity, survivors' pension) ; ancres à poser dans la section.
+      FAIT 2026-12-27 : 4 entrées réutilisées, 5 créées (provisoire : majoration-annuelle, sortie-anticipee,
+      allocation-invalidite, gratification-fin-service, pension-survivants), ancres posées. Reste : termes arabes du JO
+      pour sortie anticipée, majoration annuelle, pension de survivants (absents des notes), puis passer en `valide`.
 - [ ] Lacunes documentaires : (décret-loi 96/2015 trouvé et lu le 2026-12-16) ; JO
       d'origine de la loi 11/1991 (celui de 91/2005 trouvé le 2026-12-10) ; fin de l'impôt temporaire de 44/2014.
 - [x] Glossaire : termes des trois chapitres (contribution wage, table tax, classes) — faits le
