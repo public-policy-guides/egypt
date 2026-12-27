@@ -4849,6 +4849,60 @@
   "URL": "https://www.dostor.org/5487903"
  },
  {
+  "id": "pm-decree-4586-2023",
+  "type": "legislation",
+  "title": "Decree of the Prime Minister No. 4586 of 2023 determining the persons unable to pay and the rules for exempting them from the burdens of the comprehensive health insurance system",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     11,
+     27
+    ]
+   ]
+  },
+  "note": "Official Gazette No. 47 bis (d), 28 November 2023, p. 2-6. Repeals decree No. 1948 of 2019; in force the day after publication.",
+  "language": "ar",
+  "URL": "https://www.manshurat.org/content/thdyd-gyr-lqdryn-wdwbt-fyhm-mn-b-nzm-ltmyn-lshy-lshml-myyr-2023"
+ },
+ {
+  "id": "loi18-2023",
+  "type": "legislation",
+  "title": "Law No. 18 of 2023 advancing the date of the periodic increments, granting a special increment and increasing civil and military pensions, and amending some provisions of the Social Insurance and Pensions Law No. 148 of 2019",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     3,
+     29
+    ]
+   ]
+  },
+  "note": "Official Gazette No. 12 bis (a), 29 March 2023, p. 7-15 (pages composed by the National Printing Office). Art. 12: pension increase of 2023 advanced to 1 April 2023; art. 14: art. 111, para. 1, of Law No. 148 of 2019, 5.9 % replaced by 6 %.",
+  "language": "ar",
+  "URL": "https://manshurat.org/content/tjyl-mwd-sthqq-llwt-ldwry-wmnh-lw-khs-lgyr-lmkhtbyn-bqnwn-lkhdm-lmdny-wzyd-lhfz-ldfy-llmlyn"
+ },
+ {
+  "id": "loi9-2024",
+  "type": "legislation",
+  "title": "Law No. 9 of 2024 advancing the date of the periodic increments, granting a special increment and increasing civil and military pensions",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     21
+    ]
+   ]
+  },
+  "note": "Official Gazette No. 7 bis (a), 21 February 2024 (pages composed by the National Printing Office). Art. 7: pension increase of 2024 advanced to 1 March 2024. Amends no article of Law No. 148 of 2019.",
+  "language": "ar",
+  "URL": "https://manshurat.org/content/tjyl-mwd-sthqq-llwt-ldwry-wmnh-lw-khs-lgyr-lmkhtbyn-bqnwn-lkhdm-lmdny-wzyd-lhfz-ldfy-0"
+ },
+ {
   "id": "cairo24-2025-07-10-dawm-naqdi-160",
   "type": "article-newspaper",
   "title": "صندوق الإسكان يرفع الدعم النقدي لوحدات سكن لكل المصريين لـ 160 ألف جنيه لأصحاب الدخل المنخفض",

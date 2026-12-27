@@ -101,7 +101,8 @@ Three of these breaks have a dated legal text:
   The electricity subsidy in the budget is zero from 2019/20 to 2021/22.
 - **Pensions, 2019**: Law No. 148 of 2019 (*Gazette* No. 33 مكرر (أ) of 19 August 2019, art. 111)
   requires the Treasury to pay each year to the National Organization for Social Insurance
-  160.5 billion EGP, increased by 5.7 % a year (compound rate), for fifty years, in exchange for
+  160.5 billion EGP, increased by 5.7 % a year (compound rate; 5.9 % from 2020 and 6 % from 2023
+  [@loi25-2020, art. 3; @loi18-2023, art. 14]), for fifty years, in exchange for
   taking over its debts to the funds and the pensions that were its responsibility
   [@loi148-2019].
 
