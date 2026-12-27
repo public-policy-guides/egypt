@@ -1667,5 +1667,9 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       registre corrigé le 2026-12-10) fait foi.
 - [x] 2026-12-27 : PM 4331/2025 capturé (copie électronique, lu sur image p. 8-9, sources PR #16, clé
       `pm-decree-4331-2025`) et cité (social-contributions § UHI ; cash-transfers, après la loi 12/2025).
-- [ ] Suite SIS : lire 451/2025 et 3401/2021 contre l'art. 55 ; 4824/2025 (marins) pour la liste des catégories ;
+- [x] 2026-12-27 : 451/2025 (Waqa'i 93 du 27/4/2025) lu : composition des commissions de 3401/2021 (représentant de
+      l'employeur remplacé pour les journaliers du BTP, des carrières, du transport et la pêche) — procédure, sans lien
+      avec les taux de l'art. 55. Décisions de NOSI sur la date d'entrée de catégories dans 148/2019 : 1576/2022
+      (syndicats professionnels), 838/2025 (cinéma, Waqa'i 93), 4824/2025 (marins, Waqa'i 209) — détail non repris.
+- [ ] Suite SIS :
       décret PM 4586/2023 (définition des غير القادرين, hors période du dépôt : manshurat ?).
