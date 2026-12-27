@@ -1420,7 +1420,9 @@ aussi depuis la même connexion).
       2026-12-27 (note pensionnes-serie-2026-12-27.md) : coûts annoncés des hausses 2022-2026 publiés (communiqués NOSI
       2022 recapturé, 2024, 2025 capturés, sources PR #19 ; 2023 = rappel du communiqué 2024). Reste : titulaires et masse
       2024/25-2025/26 (bulletin CAPMAS 2025/26) ; rupture 2018/19 → 2019/20 du tableau 16-4 de l'annuaire (unité) ;
-      coûts 2020-2021 (presse seule) ; coût rapporté aux dépenses et au PIB.
+      coûts 2020-2021 (presse seule) ; coût rapporté au PIB : FAIT 2026-12-27 pour 2022-2024 (0,38 / 0,40 / 0,36 %,
+      page social-contributions ; pas rapporté aux dépenses de l'État, la hausse étant à la charge de l'Autorité) ; 2025-2026
+      quand le PIB 2025/26 paraîtra.
       2026-12-27 (après-midi) : INDÉCIDABLE côté CAPMAS pour l'instant — l'API (capmas.py lister 59 / 166) ne montre ni le
       bulletin « إحصاءات الخدمات الاجتماعية » 2025 (dernière édition 2024 = 2023/24) ni l'annuaire 2026 ; à relancer à leur
       parution. Pistes MF/NOSI déléguées (note pensionnes-2024-25-2026-12-27.md).
