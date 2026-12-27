@@ -176,11 +176,9 @@ Art. 111 of Law No. 148 of 2019, in force the day after its publication, obliges
 Treasury to pay the National Organization for Social Insurance 160.5 billion EGP a year, increased
 by 5.7 % a year compounded, for fifty years. Law No. 8 of 2024 amends the rule for reviewing this
 payment (art. 112): the adequacy of the payment is reviewed every fifteen years instead of every
-twenty. In 2019, art. 112 provided for a single review after thirty years; the text that
-introduced the twenty-year review has not been identified. The contributions are unchanged.
-
-<!-- TODO (juriste) : texte qui a remplacé « بعد ثلاثين عاماً » (2019) par « كل عشرين عاماً »
-(art. 112), avant la loi 8/2024. -->
+twenty. In 2019, art. 112 provided for a single review after thirty years; Law No. 172 of 2023,
+which also grants pensioners an exceptional grant of 300 EGP a month, replaced it by a review every
+twenty years (art. 6) [@loi172-2023]. The contributions are unchanged.
 
 The budget does not pay this annuity in a single line. Each year, the
 [financial statement](#g-expose-financier) (البيان المالي) attached to the draft budget states the

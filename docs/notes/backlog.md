@@ -1648,3 +1648,22 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       et la synchronisation (par un sous-agent, p. ex.). À remplacer par une commande du socle (« synchroniser un dépôt de
       sources » : pull puis réajout des lignes locales absentes de main) — proposée à core le 2026-12-27 (intercom).
 
+- [x] 2026-12-27 (soir) : index plein texte du dépôt SIS COMPLET (1 667/1 670 numéros, 5/2024-5/2026 ; textes normalisés
+      /tmp/sisn, recherche /tmp/sisgrep.py). Résultats : (1) décret du PM de l'art. 14 de la loi 12/2025 : ABSENT (seuls
+      deux textes visent 12/2025 : PM 3535/2025, programme d'inclusion financière, Waqa'i 2/10/2025 ; PM 4331/2025,
+      inscription automatique des « غير القادرين » des bases d'aide monétaire dans l'assurance santé universelle, JO 47
+      مكرر (ب) du 26/11/2025 — à citer dans cash-transfers et health, handle 114642) ; (2) décision ministérielle de la
+      formule (522/2026 art. 3) : absente ; (3) électricité : aucune décision tarifaire sur toute la période (seulement PM
+      781/2020 visée, réduction industrielle ; tarif de recharge des véhicules, CM du 9/7/2025, handle 107420) ;
+      (4) assurance santé : aucune décision de démarrage par gouvernorat ; (5) décisions du président de l'Autorité visant
+      148/2019 : 4824/2025 (date d'entrée des marins, handle 109013), 451/2025 (modifie 3401/2021, commissions de
+      constat d'absence d'autre travail pour l'incapacité partielle permanente, handle 96150 — lien avec l'art. 55 à
+      vérifier) ; facteur de rente (art. 40) et décision de l'art. 55 dernier alinéa : absents de la période ;
+      (6) 271/2026 : absente (hors période).
+- [x] 2026-12-27 (soir) : loi 25/2020 lue au fac-similé (JO 19 تابع, sources PR #14), page « yearly increase » corrigée
+      (PR #66) ; loi 172/2023 art. 6 identifiée comme le texte qui a mis « كل عشرين عامًا » à l'art. 112 (reproduction
+      Imprimerie nationale, sources PR #15, clé `loi172-2023`) : TODO de la section Trésor levé. Note du juriste
+      (doc-loi-172-2023-art35) : sens de 8/2024 inversé dans sa note (« quinze → vingt ») — la page (vingt → quinze,
+      registre corrigé le 2026-12-10) fait foi.
+- [ ] Suite SIS : citer PM 4331/2025 (capture --insecure du handle 114642) dans cash-transfers/health ; lire 451/2025 et
+      3401/2021 contre l'art. 55 ; 4824/2025 (marins) pour la liste des catégories.
