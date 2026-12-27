@@ -1396,12 +1396,15 @@ aussi depuis la même connexion).
       sur image) — fondement des décisions présidentielles 2020-2026 à lire dans leurs visas ; art. 39 (taux total
       vieillesse-invalidité-décès) contre règlement 2437/2021 art. 59 et 133 (10 % à la charge de l'assuré) : les deux
       dits dans la page ; « one year, renewable » = règlement art. 60 ; facteur de rente (art. 40) : décision du
-      président de l'Autorité, non trouvée ; décision de l'art. 55 dernier alinéa : non trouvée ; visas de 325/2025 : loi 172/2023
-      « modifie certaines dispositions » de 148/2019 → juriste lancé le 27/12 (note doc-loi-172-2023-art35 attendue) ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
+      président de l'Autorité, non trouvée ; décision de l'art. 55 dernier alinéa : non trouvée ; ~~visas de 325/2025 :
+      loi 172/2023~~ FAIT 2026-12-27 : 172/2023 modifie l'art. 112, non l'art. 35 ; la loi 25/2020 (JO 19 تابع du 7/5/2020,
+      fac-similé manshurat lu sur image, sources PR #14) réécrit l'art. 35 al. 1-2 (décision du Président, hausse ≥ inflation,
+      ≤ 15 %) : page corrigée (note doc-loi-172-2023-art35-2026-12-27.md) ; 8/2024 (et non 9/2024, loi sur les
+      allocations de la fonction publique, citée aux visas de 183/2024) modifie l'art. 112 ; tableau 4 de la loi 79/1975 (art. 157 al. 2) à reconstituer ; art. 163 : différence positive
       seulement ? règlement à lire) ;
       arithmétique du coefficient du tableau 5 (règlement 2437/2021, art. 6-7) ; valeurs manquantes du
-      tableau 5 ; autorité décisionnaire de l'art. 35 ; dispositions de la loi 18/2023 modifiant 148/2019
-      et objet de la loi 9/2024 ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
+      tableau 5 ; ~~autorité décisionnaire de l'art. 35~~ (loi 25/2020) ; dispositions de la loi 18/2023 modifiant 148/2019
+      (art. 14 → art. 111, 6 %, lu sur reproduction) ; règles de pension des lois 79/1975, 108/1976, 50/1978, 112/1980 (antécédent).
 - [ ] Prestations 148/2019 — documentaliste/bibliographe : copie officielle de 271/2026 quand le dépôt du SIS
       l'aura versée (lue sur images de presse le 2026-12-27) ; fac-similé de 183/2024 (JO n° 21 مكرر du 25/5/2024 :
       absent de manshurat et du dépôt du SIS, qui saute du 11/5 au 27/6/2024) ; 187/2023 lue au JO le 2026-12-27

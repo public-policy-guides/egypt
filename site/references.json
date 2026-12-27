@@ -5713,6 +5713,23 @@
   "URL": "https://www.nosi.gov.eg/ar/News/Pages/21-3-2022.aspx"
  },
  {
+  "id": "loi25-2020",
+  "type": "legislation",
+  "title": "Law No. 25 of 2020 increasing the variable-wage pension for the special bonuses granted from 1 July 2006 and amending some provisions of the Social Insurance and Pensions Law No. 148 of 2019",
+  "jurisdiction": "Egypt",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     7
+    ]
+   ]
+  },
+  "note": "Official Gazette No. 19 (supplement), 7 May 2020, p. 6-9 (facsimile). Art. 2 rewrites art. 1 (6) and art. 35, paragraphs 1-2, of Law No. 148 of 2019; in force on 8 May 2020, art. 1 from 1 July 2020.",
+  "URL": "https://manshurat.org/node/66855"
+ },
+ {
   "id": "capmas-hiecs-2023-24-vol4-expenditure",
   "type": "report",
   "title": "بحث الدخل والإنفاق والاستهلاك 2023/2024 — المجلد الرابع : متوسط الإنفاق (HIECS 2023/24, volume IV)",
