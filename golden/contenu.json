@@ -161,16 +161,17 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "ff18947cc69cfa69f5da5aed30aecf441b67c552",
+   "empreinte": "b22047355ae20a810070275e72c580487ab8a4f6",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "9a4a9e931bde70d955a95143fb43889e825a6810",
+   "empreinte_titres": "9d5da61fae3736fafe5020de1e3cdd656cd810cf",
    "figures": 0,
-   "mots_prose": 84,
+   "mots_prose": 282,
    "n_cellules": 0,
    "titres": [
     "Contribute",
     "How to contribute",
-    "Texts looked for"
+    "Texts looked for",
+    "Cash transfers Takāful and Karāma"
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
