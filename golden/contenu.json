@@ -324,12 +324,12 @@
    ]
   },
   "en/other-taxes/_other_taxes.html": {
-   "empreinte": "9daf7becbb815dd2652ad8e6a0a3420fcf19fbeb",
-   "empreinte_cellules": "5034e89af71db425161145493790a31a92d9414d",
+   "empreinte": "3de6d560456b905a173648f83f6bae377f13527f",
+   "empreinte_cellules": "231f98aad16e34bb0172d7d6b97349b6fcc750df",
    "empreinte_titres": "54efd83189b988e48efea3850d660825879d5992",
    "figures": 1,
-   "mots_prose": 6364,
-   "n_cellules": 867,
+   "mots_prose": 6688,
+   "n_cellules": 879,
    "titres": [
     "Table of contents",
     "2 Other taxes",
