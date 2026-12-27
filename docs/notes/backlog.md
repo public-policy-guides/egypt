@@ -1591,7 +1591,10 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       2026-12-27 (suite, note gfs-interets-detenteur-2026-12-27.md) : le البيان المالي donne la ligne « فوائد صكوك صناديق
       المعاشات » (intérêts des titres des caisses de pension) : 16 179 M (budget révisé 2011/12) et 17 600 M (projet 2012/13),
       vérifiés sur image (édition 2012/13, folio 57) ; 2009/10-2010/11 ≈ 16 100 M en couche texte seule (images non rendues) ;
-      AUCUNE ligne NIB. Reste : réalisé (comptes définitifs), 2008/09 (Bayan 2009/10, non capturé), autre copie 2010/11.
+      AUCUNE ligne NIB. 2026-12-27 (soir) : RÉALISÉ lu sur image au compte définitif 2010/11 (p. 48, ligne 21320201
+      « فوائد قروض تمويل الاستثمارات ») : 16 178,9 M (2010/11) et 16 099,8 M (2009/10) — équivalence avec la ligne des
+      caisses déduite des montants ; 2008/09 : 15 823,9 M (متوقع, Bayan 2009/10 capturé, couche texte). Reste : comptes
+      définitifs 2008/09-2009/10, texte de l'équivalence ; publier dans le volume budget (formulation de la note).
 - [x] 4. Citations : chaque volume a ses clés ; 31 paragraphes chiffrés sans clé repérés par heuristique, presque tous
       des constats résumant la figure ou le tableau sourcé qui suit ; un vrai manque corrigé (cash-transfers, octobre
       2023 : ICR p. 84 et Al-Dostor).
@@ -1628,7 +1631,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 
 ## Dépôt numérique du SIS (2026-12-27)
 
-- [ ] `mediadr.sis.gov.eg` (DSpace du Service d'information de l'État, collection 69244 « دوريات وزارة الصناعة ») verse
+- [x] `mediadr.sis.gov.eg` (DSpace du Service d'information de l'État, collection 69244 « دوريات وزارة الصناعة ») verse
       les copies électroniques de l'Imprimerie nationale du JO et des Waqa'i, de mai 2024 à mai 2026 (1 681 numéros, lacune
       du 11/5 au 27/6/2024). Certificat TLS incomplet : `ppg-capture --insecure`. Plein texte non indexé par le serveur ;
       index local en cours (script /tmp/sis_fulltext.py, textes /tmp/sis-txt/<handle>.txt, à verser au socle si utile :
@@ -1671,5 +1674,9 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       l'employeur remplacé pour les journaliers du BTP, des carrières, du transport et la pêche) — procédure, sans lien
       avec les taux de l'art. 55. Décisions de NOSI sur la date d'entrée de catégories dans 148/2019 : 1576/2022
       (syndicats professionnels), 838/2025 (cinéma, Waqa'i 93), 4824/2025 (marins, Waqa'i 209) — détail non repris.
+- [x] 2026-12-27 : index SIS épuisé aussi pour : loi modifiant 12/2025 (aucune ; numérotation 8-9/9-10 non tranchée),
+      règlement 522/2026 (hors période : les deux « 522/2026 » du dépôt sont des décisions des ministres de l'Intérieur et
+      du Logement), montants Takāful-Karāma, carburants (aucune décision de prix). Index local à verser au socle
+      (commande « ppg-dspace » proposée à core) ; /tmp/sis-txt et /tmp/sisn sont volatils.
 - [ ] Suite SIS :
       décret PM 4586/2023 (définition des غير القادرين, hors période du dépôt : manshurat ?).
