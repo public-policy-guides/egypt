@@ -574,9 +574,17 @@ signed on 25 May 2024, refers to Law No. 9 of 2024 [@president-decision-183-2024
 sets the rate. Each advances the date of the yearly increase by derogation from art. 35, to
 1 April 2023 and 1 March 2024, with the same rules and at the cost of the Social Insurance Fund,
 and leaves the rate and the floor to the decision of the President [@loi18-2023, art. 12,
-*Gazette* p. 14; @loi9-2024, art. 7]. According to
-the Authority, the increase of 2026 reaches 11.5 million pensioners and beneficiaries and costs
-about 70 billion EGP a year [@nosi-pension-increase-2026].
+*Gazette* p. 14; @loi9-2024, art. 7].
+
+The Authority announces the yearly cost of each increase, which it bears: 38.4 billion EGP for
+that of 2022, which reaches 10.7 million pensioners and beneficiaries, plus 11.4 billion for paying
+it from April rather than July [@nosi-pension-increase-2022]; 55 billion EGP for that of 2023;
+66 billion EGP for that of 2024, plus about 22 billion for paying it from March
+[@nosi-pension-increase-2024]; 70 billion EGP for that of 2025 [@nosi-pension-increase-2025]; and
+about 70 billion EGP for that of 2026, which reaches 11.5 million pensioners and beneficiaries
+[@nosi-pension-increase-2026]. The same cost is announced for 2025 and 2026, with the same number
+of beneficiaries and a higher maximum increase; the Authority does not explain it. These are
+announcements, not outturns.
 
 <!-- TODO (donnees) : coût de la hausse de 2026 (70 Md EGP) en part des dépenses de l'État et du
 PIB ; coût des hausses antérieures. -->
