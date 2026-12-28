@@ -1831,6 +1831,16 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       primes déduites du salaire principal seul (reliquat non reporté). Non modélisé : sommes versées aux non-résidents
       (art. 11 avant 2013). Guide : chemin autres_employeurs_taux ; arbre (31 feuilles) et instantané recapturés ;
       ppg-agreement valeur 54/60, date 53/57 (point nouveau d'accord).
+- [ ] MOD-31 (9) cotisations de la loi 79/1975 avant 2020 — BLOQUÉ (28/12, textes absents) : le corpus n'a que le JO
+      d'origine (n° 35 تابع du 28/8/1975, fac-similé image, manshurat-loi-ss-79-1975-ar.pdf). Lu sur image le 28/12 :
+      art. 17 (JO p. 812) : vieillesse, invalidité, décès = employeur 15 %, assuré 10 % des salaires mensuels, Trésor 1 %
+      par an ; art. 72 (JO p. 821) : maladie = employeur 3 % (entités de l'art. 2 point 1, qui versent elles-mêmes les
+      indemnités et frais de transport) ou 4 % (autres), assuré 1 %, pensionnés 2 % de la pension ; réduction possible
+      par décret présidentiel (jusqu'à 50 % ou 75 % selon les cas). Non lus : accidents du travail et chômage (texte de
+      1975, autres articles). Manquent pour 2005-2019 : loi 47/1984 (salaire variable et ses taux), autres lois
+      modificatives des art. 17 et 72 (à recenser), lois et décisions fixant chaque année le plafond (et le plancher) du
+      salaire de base et du salaire variable. Sans eux, ni page ni modèle (la valeur de 1975 n'est pas celle de 2005-2019
+      tant que la lignée n'est pas lue). Piste : manshurat (lois modificatives de 79/1975), dépôt SIS.
 - [x] MOD-31 (8) (28/12) : openfisca-egypt#10 fusionnée (b3610af, 0.8.0, non publiée) : revenus non salariaux dans le
       revenu net total (art. 6) : bénéfice commercial et industriel saisi net (art. 17-30 non modélisés) ; professions
       non commerciales (frais réels avec comptabilité régulière, sinon 10 % forfaitaires, art. 35 ; cotisations
