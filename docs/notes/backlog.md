@@ -1774,6 +1774,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       (sources PR #23), en-tête lu sur image, corps sur la couche texte ; registre : entrée JO verifie, entrée presse
       renommée (coquille « 157 ») ; page subsidies : paragraphe réécrit d'après le texte (art. 2-4, 7-9 ; 18 infractions,
       mesures, recours 15 j), cite `egypt-decision-175-2024-pain` au lieu du résumé de presse.
+- [x] TXT-23 CLOS par roadmap (27/12, feuille de route 552b50e) : registre 208 entrées — verifie 113, annonce 63
+      (presse/communiqués pour l'essentiel), reproduction 19, a_verifier 12, bloque 1.
+- [ ] MOD-30 (amorce du modèle OpenFisca : IR 91/2005, cotisations 148/2019, cas types) : EN ATTENTE de la décision de
+      l'auteur sur la création du dépôt (aucun openfisca-egypt n'existe) ; options envoyées à roadmap le 28/12 : (a) org
+      openfisca, (b) org public-policy-guides (reco), (c) benjello privé, (d) local seulement en attendant.
 - [x] TXT-23 lot 4 (27/12) : décret du PM 715/2026 (butane, 275/550/22 000 EGP) lu au JO n° 10 مكرر (ب) du 10/3/2026
       (SIS handle 122921, sources PR #29) : registre verifie, @tbl-butane (note e), référence vers le JO ; ses visas
       établissent que 3752/2025 est un décret du PM (note g). 3001/2024, 1287/2025, 3752/2025 : absents du plein texte
