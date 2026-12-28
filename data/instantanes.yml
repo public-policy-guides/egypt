@@ -95,6 +95,22 @@ _metadonnees:
         title: Decree-law No. 44 of 2014, art. 1 (Official Gazette No. 22 مكرر (ج)
           of 4 June 2014, p. 2); duration cut to one year by Decree-law No. 96 of
           2015, art. 3 (Official Gazette No. 34 تابع of 20 August 2015, p. 6)
+  income-tax.plafond_primes_montant:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 13, last paragraph (Official Gazette No. 23
+          تابع of 9 June 2005)
+      '2014-07-01':
+      - href: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.53-2014.pdf
+        title: Decree-law No. 53 of 2014, art. 1, replacing the last paragraph of
+          art. 13 (Official Gazette No. 26 مكرر (أ) of 30 June 2014, p. 3)
+  income-tax.plafond_primes_taux:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 13, last paragraph (Official Gazette No. 23
+          تابع of 9 June 2005)
   social-contributions.ash_conjointe:
     reference:
       '2018-07-12':
@@ -365,6 +381,11 @@ income-tax.impot_temporaire_seuil:
 income-tax.impot_temporaire_taux:
   '2014-01-01': 0.05
   '2015-01-01': null
+income-tax.plafond_primes_montant:
+  '2005-07-01': 3000
+  '2014-07-01': 10000
+income-tax.plafond_primes_taux:
+  '2005-07-01': 0.15
 social-contributions.ash_conjointe:
   '2018-07-12': 0.03
 social-contributions.ash_employeur:
