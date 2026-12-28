@@ -1813,6 +1813,13 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       instantané après chaque version du modèle, puis sur la version PyPI quand Q240 sera levée.
 - [ ] MOD-31 PyPI : PR #4 (OIDC) en attente du geste de l'auteur (Q240) ; après fusion, vérifier la publication et
       le tag ; puis monter la dépendance là où elle sert (aucune encore).
+- [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
+      décret-loi 44/2014 art. 1 ; variable impot_temporaire hors impot_revenu, assiette du barème de l'art. 8 ; 0.5.0),
+      CI verte, NON fusionnée (choix de lecture à relire). Année 2014 seule : fin non écrite (44/2014 : trois ans « à
+      compter de la période fiscale en cours » ; 96/2015 art. 3 : un an « à compter de l'année fiscale en cours ») ;
+      lectures tierces divergentes (2014 seule ; 2015 seule ; exercice 2015/16, Daily News Egypt 24/8/2015). À revoir
+      sur la doctrine de l'Autorité fiscale. Bénéfices des sociétés non modélisés. Après fusion : chemin du dispositif
+      et recapture de l'arbre (SOC suite).
 - [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, assurance santé universelle (loi 2/2018),
       retenue de 10 % de l'art. 72 bis, plafond des primes d'assurance (art. 13) ; bornes 2021-2026 = communiqués NOSI
       (pas de texte publié) ; loi 7/2024 lue sur copie retapée de l'ETA ; dates d'effet « salaires » vs autres revenus
