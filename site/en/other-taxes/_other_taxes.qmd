@@ -40,7 +40,9 @@ its rates are given **as enacted in 1980**. Law No. 3 of 2022, read in the *Gaze
 resources development duty**: Law No. 147 of 1984, read on the facsimile of the *Gazette* No. 40
 *continued* (A) of 4 October 1984, pp. 10-14 [@eg-loi-147-1984]; its amounts are given **as
 enacted in 1984**, then amended by the laws of 1986 to 2026 listed in
-@tbl-development-amendments. **Tax on built real estate**: Law No. 196 of 2008, read in the *Gazette*
+@tbl-development-amendments.
+
+**Tax on built real estate**: Law No. 196 of 2008, read in the *Gazette*
 No. 25 *bis* (C) of 23 June 2008 [@loi196-2008], and Decree-Law No. 117 of 2014, read in the
 *Gazette* No. 33 *bis* (A) of 17 August 2014 [@dl117-2014], and Law No. 3 of 2026, read in the
 electronic copy of the *Gazette* No. 14 *continued* (A) of 2 April 2026 issued by the National
@@ -201,7 +203,7 @@ Ministry of Planning, preliminary GDP) [@capmas-annuaire-2012; @capmas-annuaire-
 @capmas-annuaire-2024; @mped-pib-2023-24; @mped-pib-2024-25]. **Computed values.** GDP is in base
 2006/07 for 2008/09 and 2009/10, base 2016/17 from 2010/11 to 2021/22 and base 2021/22 from
 2022/23; the segments are not linked, and ratios on either side of a change of base are not
-strictly comparable ([The actual State budget](../budget/_budget.html#sec-budget-taxes)).
+strictly comparable ([The actual State budget](../budget/index.html#sec-budget-taxes)).
 
 ## Stamp duty {#sec-other-taxes-stamp}
 
@@ -369,7 +371,7 @@ art. 64; the rate was 20 % of the price and of the cost of the advertisement sin
 advertising services subject to value added tax at 14 % and repeals art. 60 and 64 of the Stamp
 Duty Law (art. 5); it enters into force the day after its publication of 26 January 2022, that is
 on 27 January 2022 (art. 7) [@loi3-2022, art. 5 and 7, *Gazette* p. 17]. From that date, advertising
-is taxed like other services ([Value added tax](../vat/_vat.html#sec-vat-rates)).
+is taxed like other services ([Value added tax](../vat/index.html#sec-vat-rates)).
 
 ### Other amendments, 2017-2026 {#sec-other-taxes-stamp-amendments}
 
@@ -558,7 +560,9 @@ markets, auction sales, air tickets, entertainment and seaside chalets, replaces
 passports and vehicles, and repeals Law No. 101 of 1985, which had set a duty on air tickets
 [@loi5-1986, art. 1, 2 and 4]. Later laws rewrite single items: the air-ticket item in 1994 and 2004, the
 entertainment item in 2004 and 2020, the free-market item in 2020 and 2023, the departure item in
-2004, 2006, 2023 and 2026. Law No. 90 of 2004 also adds an item 17 on new cars [@loi90-2004, art. 1-3]; Law No. 153 of 2018
+2004, 2006, 2023 and 2026.
+
+Law No. 90 of 2004 also adds an item 17 on new cars [@loi90-2004, art. 1-3]; Law No. 153 of 2018
 raises the fixed fees (passports, residence, nationality, arms, vehicle licences) and adds an item 20 on mobile lines [@loi153-2018, art. 1-2];
 Law No. 114 of 2008 also rewrites the scale of private-car licences (item 8), which Law No. 153 of 2018 then replaces
 [@loi114-2008, art. 7; @loi153-2018, art. 1]. Law No. 83 of 2020 adds eight items (21 to 28) on sports contracts, pet food, fuel, tobacco, iron, mobile

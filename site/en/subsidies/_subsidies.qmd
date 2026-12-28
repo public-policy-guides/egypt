@@ -43,7 +43,7 @@ changes profoundly over the period:
   [the cash transfers volume](../cash-transfers/_cash_transfers.html)) grows from 2.5 to 43.6 billion.
 
 Relative to State expenditure, Chapter 4 weighs between 16 % and 27 % depending on the year
-([The actual State budget](../budget/_budget.html#sec-budget)).
+([The actual State budget](../budget/index.html#sec-budget)).
 
 Bread and ration cards (@sec-sub-bread), bottled gas, natural gas and water
 (@sec-sub-gas-water), export support, passenger transport and fertilisers
@@ -136,7 +136,9 @@ set the price of gasoline 95. (b) Prices announced by the automatic pricing comm
 Petroleum); the statement gives no decision number. The statement of 22/10/2022 keeps these prices unchanged.
 (c) Price kept unchanged by the committee (April 2020: "other prices unchanged"). (d) Gasoline prices
 unchanged, according to the committee statement of 4/5/2023. Diesel: same price for power plants,
-filling stations and other users. Prices include taxes (sales tax in 2014, VAT thereafter),
+filling stations and other users.
+
+Prices include taxes (sales tax in 2014, VAT thereafter),
 except gasoline 80, for which the texts do not say. (e) Increase approved by the Council of
 Ministers (Prime Minister's decision No. 1552 of 2019). (f) Text published by the Government
 Printing Office, without the issue number of the *Waqā'i'*; the ministry statement of the same
@@ -178,14 +180,18 @@ consumer of more than 650 kWh pays this price on all their consumption, from the
 2022, *Waqā'i'* No. 168) postpones for six months, to 31 December 2022, the application of the
 schedule of Decision No. 100 of 2020 that was due on 1 July 2022 [@decelec160-2022]; No. 8 of 2023
 extends the postponement for six more months, to 30 June 2023 [@decelec8-2023]. Both texts are read
-as reproduced by the press from the Gazette supplement; the facsimiles have not been seen. Since 2019/20, a monthly customer service charge (مقابل خدمة العملاء) has
+as reproduced by the press from the Gazette supplement; the facsimiles have not been seen.
+
+Since 2019/20, a monthly customer service charge (مقابل خدمة العملاء) has
 been added, which rises with the bracket [@decelec111-2019].
 (f) The regulator's page applies the new price to consumers of more than 1000 kWh a month; the
 ministry statement of 4 April 2026 announces prices unchanged up to 2000 kWh [@moere-2026-04].
 The regulator's statement of August 2026 confirms the 1000 kWh threshold: its last bracket runs
 "from zero to more than 1000" kWh [@egyptera-tn-2026-08].
 (h) The ministry statement announces a 12 % average increase, the first bracket unchanged, from
-the August 2026 bill (July consumption) [@moere-2026-08]. The regulator's statement gives, for
+the August 2026 bill (July consumption) [@moere-2026-08].
+
+The regulator's statement gives, for
 each bracket, the increase in piastres per kWh (0, 20, 20, 18, 19, 31 and 16) and the monthly
 bill at eleven levels of consumption, from 50 to 2000 kWh [@egyptera-tn-2026-08]. The prices of the
 row are those of April 2026 plus these increases; they give back the bills printed in the
@@ -299,7 +305,9 @@ Internal Trade, issued on 15 October 2024 and published in the *Waqā'i' Miṣri
 2024, then lays down the obligations of *baladi* bakeries (use of the flour delivered for the
 licensed type of bread, weights and specifications, a notice showing the weight and price of the
 loaf, a visit register), the acts prohibited to them (selling subsidised bread without the smart
-ration card, mixing ration flour with other flour) [@egypt-decision-175-2024-pain, art. 2-3]. It
+ration card, mixing ration flour with other flour) [@egypt-decision-175-2024-pain, art. 2-3].
+
+The same decision
 lists eighteen offences and their measures, among them the collection of smart cards without
 justification and the sale of *baladi* bread above the official price: sums equal to twice, then
 four times, the cash value of the cost of subsidising the bread produced, a 25 % cut in the
@@ -317,7 +325,9 @@ project, consumer complexes and cooperatives [@egypt-decision-152-2025-epiciers,
 10 a.m. to 8 p.m. every day except its weekly day off and displays the prices of the goods and the set profit
 margin [@egypt-decision-152-2025-epiciers, art. 3]; it may not collect cards and their secret codes, withhold the
 receipt printed by the machine, or charge more than the prices on that receipt
-[@egypt-decision-152-2025-epiciers, art. 4]. Most penalties are set as multiples of the monthly incentive, the
+[@egypt-decision-152-2025-epiciers, art. 4].
+
+Most penalties are set as multiples of the monthly incentive, the
 service fee the outlet earns on each card served: twice or four times for a first offence, up to eight times
 for a repeated one, with closure for one to six months or the final withdrawal of the outlet's quota; two
 groups of minor offences carry fixed sums of 2,000 and 500 EGP, doubled on a repeat within six months
@@ -503,7 +513,9 @@ domestic cylinder is multiplied by 37.5 in current pounds, from 8 to 300 EGP (@t
 
 – : not given by the source cited. Prices include stamp duty; bulk gas excludes transport.
 (a) Price as reported in the press; the corresponding decision has not been found in the
-*Gazette*. The 2025 chronology of the press lists one price per year and omits the March 2024
+*Gazette*.
+
+The 2025 chronology of the press lists one price per year and omits the March 2024
 price; it gives 5 EGP for 2012 [@masrawy-butane-2025]. (b) The preamble of decision No. 1553 of
 2019 cites Prime Minister's decisions No. 1208 of 2016, No. 1436 of 2017 and No. 1131 of 2018,
 without stating their object [@pm-dec1553-2019]. (c) Text as reproduced by a third-party website; the facsimile of the *Gazette* has not been read; the 2019 prices
@@ -1101,7 +1113,7 @@ Markdown(t.to_markdown(disable_numparse=True))
 
 *Source*: Ministry of Finance, financial statements, editions 2015/16 to 2026/27, table
 "الدعم والمنح والمزايا الاجتماعية" (actual columns; each year from the latest edition that gives
-it). State expenditure: actual, as in [The actual State budget](../budget/_budget.html#sec-budget).
+it). State expenditure: actual, as in [The actual State budget](../budget/index.html#sec-budget).
 GDP: as for @tbl-chapitre4-pib, with the same caveats on its bases (base 2021/22 from 2022/23).
 **Computed values**.
 
@@ -1164,7 +1176,7 @@ Markdown(fp.map(lambda x: s.fmt(x, 2)).to_markdown(disable_numparse=True))
 Ministry of Planning (statistical yearbook 2024, table 17-2; 2011/12: yearbook 2021, table 18-2;
 2023/24 and 2024/25: notes of the Ministry of Planning, preliminary GDP) [@capmas-annuaire-2021;
 @capmas-annuaire-2024; @mped-pib-2023-24; @mped-pib-2024-25]. **Computed values**. The same
-caveats on the GDP series apply as for [the budget as a share of GDP](../budget/_budget.html#tbl-budget-pib) (base 2021/22 from 2022/23, revision of
+caveats on the GDP series apply as for [the budget as a share of GDP](../budget/index.html#tbl-budget-pib) (base 2021/22 from 2022/23, revision of
 2016/17 to 2019/20).
 
 ## What the table does not say
@@ -1177,5 +1189,5 @@ caveats on the GDP series apply as for [the budget as a share of GDP](../budget/
   next (items grouped under "other items", funds moved between development and economic
   activities, 5.5 billion of 2016/17 moved from the social security pension to social aid). The
   totals remain identical. The most recent edition is always retained.
-- **The totals agree** with the final account laws ([The actual State budget](../budget/_budget.html#sec-budget)) for each fiscal year available
+- **The totals agree** with the final account laws ([The actual State budget](../budget/index.html#sec-budget)) for each fiscal year available
   on both sides (2014/15-2024/25), to the nearest million.

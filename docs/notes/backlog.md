@@ -3,6 +3,26 @@
 Ébauche créée le 2026-12-08 (session sources-mena, 18e). Les TODO de chaque page
 (`<!-- TODO … -->`) sont repris ici.
 
+## Lisibilité (GUI-30, 2026-12-28)
+
+Constats `ppg-check-layout` : 103 → 33 (127 au relevé du 26/12, avant le relèvement des seuils D1/D2) ; cliquet
+`lisibilite.lock.yml` amorcé. Fait : `volume_mono_chapitre: entree` et `parties_mono_volume: aplatir` (A1, A2, B1/B2
+présentation-ouverture, C4 « Overview » levés ; les huit `index.qmd` manuscrits supprimés, `index.qmd` engendré) ;
+38 paragraphes D1 coupés aux frontières de phrase (texte inchangé, trois reprises de sujet explicitées) ; sous-sections
+dans « How the tax is computed » (impôt sur le revenu, TVA) et « The law on 29 July 2026 » (TVA) : C5 3 → 0.
+
+- [ ] D2 (13 tronçons de 1 204 à 1 316 mots sans repère visuel) : un tableau, une figure ou un intertitre par tronçon.
+- [ ] B3 (11, dont 6 dans l'impôt sur le revenu) : barèmes repris d'une section à l'autre ; renvoyer au tableau.
+- [ ] C1 (4) : « Appropriations and households covered » (transferts), « Piped natural gas » (subventions),
+      « Texts amending the Stamp Duty Law… » (autres impôts, section de renvoi, accepté) ; « The law of 2008 » et le C4 de
+      « The tax on built real estate » viennent du titre `##` d'un encadré lu comme une section (faux positif du socle).
+- [ ] C4 « The law in force » (impôt sur les sociétés) : un seul enfant (Investment Law of 2017) ; un intertitre
+      d'ouverture lèverait C4 mais ferait naître C3.
+- [ ] C6 (2) : « How the tax is computed » (impôt sur le revenu), « The benefits of Law No. 148 of 2019 » (cotisations).
+- [ ] B1 « Sources and dating » (impôt sur les sociétés) : recoupe l'ouverture du chapitre.
+- [ ] Les huit pages de présentation portaient le TODO « figure “What … weighs” » : à reprendre dans la vue
+      d'ensemble de chaque chapitre quand une série existe.
+
 ## Publication
 
 - [x] (réglé au socle, constaté le 2026-12-22 : sans argument, 14 pages contrôlées) Socle (2026-12-16) : `ppg-check-jargon` sans argument contrôle 0 fichier ; passer `site/*.qmd` en attendant. À signaler au développeur du socle.
