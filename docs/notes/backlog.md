@@ -1780,8 +1780,15 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       (3.11, 3.12), NON fusionnée (relecture) : IR des salaires (exonération art. 13 depuis 2005, barème art. 8 par
       classes depuis 7/2020, classe supérieure 25/27,5 %, arrondi 10 EGP) ; cotisations salariales 148/2019 (bornes
       2020-2026, 9 + 1 + 1 %) ; 11 cas types tirés des tableaux du guide.
-- [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, cotisations
-      patronales (12 %, 1 %, accidents 0,5-1 %, maladie 3-3,25 %, chômage 1 %), assurance santé universelle (loi 2/2018),
+- [x] MOD-31 (1) (28/12) : openfisca-egypt PR #2 (contrôle de version et de CHANGELOG, publication PyPI + tag à la fusion
+      dans main, scripts repris d'openfisca-tunisia ; sans tag, 0.1.0 est publiée), CI verte, NON fusionnée (roadmap).
+      Après fusion : vérifier la publication PyPI 0.1.0 (secret d'organisation PYPI_TOKEN ; nom libre sur PyPI le 28/12).
+- [x] MOD-31 (2) (28/12) : openfisca-egypt PR #3 (cotisations patronales 148/2019 par catégorie de l'art. 2, 0.2.0 ; à
+      fusionner après #2), CI verte. Art. 70 lu au JO p. 47-48 (OCR) : 3,25 % = 3 % soins + 0,25 % indemnités (items
+      3-5) ; 0,25 % gardé sous l'ASU (interprétation à relire). Non modélisé : hausse accidents jusqu'à 1 % selon le
+      risque (pas de barème publié), abattements accordés par l'Autorité, exclusion des occasionnels du chômage (art. 85).
+- [ ] MOD-31 (3) ASU loi 2/2018 (@tbl-sc-uhi) et (4) barèmes IR avant 7/2020 (@tbl-it-2011-2013, @tbl-it-2017).
+- [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, assurance santé universelle (loi 2/2018),
       retenue de 10 % de l'art. 72 bis, plafond des primes d'assurance (art. 13) ; bornes 2021-2026 = communiqués NOSI
       (pas de texte publié) ; loi 7/2024 lue sur copie retapée de l'ETA ; dates d'effet « salaires » vs autres revenus
       (la loi distingue ; le modèle applique la date des salaires) ; période annuelle au 1er janvier (2024 calculé au
