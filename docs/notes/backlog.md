@@ -1813,6 +1813,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       instantané après chaque version du modèle, puis sur la version PyPI quand Q240 sera levée.
 - [ ] MOD-31 PyPI : PR #4 (OIDC) en attente du geste de l'auteur (Q240) ; après fusion, vérifier la publication et
       le tag ; puis monter la dépendance là où elle sert (aucune encore).
+- [x] MOD-31 (5) suite (28/12) : #7 fusionnée (532324b, 0.5.0, non publiée) ; chemins impot_revenu.impot_temporaire.{seuil,
+      taux} posés dans income-tax.yml (valeurs de la page au 5/6/2014, étape dl-2014) ; arbre (28 feuilles, 25 couvertes)
+      et instantané recapturés sur main 532324b. ppg-agreement : valeur 50/56, date 49/53 (avant : 48/50, 49/49). Les 4+4
+      nouveaux écarts sont la lecture du modèle : début au 1/1/2014 (année fiscale) et fin au 1/1/2015, que la page ne
+      date pas (fin non écrite). Se résorbent quand la doctrine de l'Autorité fiscale fixera la fin (page puis modèle).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
       décret-loi 44/2014 art. 1 ; variable impot_temporaire hors impot_revenu, assiette du barème de l'art. 8 ; 0.5.0),
       CI verte, NON fusionnée (choix de lecture à relire). Année 2014 seule : fin non écrite (44/2014 : trois ans « à

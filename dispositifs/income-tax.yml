@@ -312,3 +312,17 @@ parametres:
     datation: paie
     valeurs: {"2023-07-01": 0.275}
     etapes: {"2023-07-01": loi-2023a}
+  # Impôt temporaire de 5 % (DL 44/2014) : le modèle le borne à l'année 2014 (fin non écrite par 44/2014 ni par
+  # 96/2015 art. 3) ; la page ne date que l'entrée en vigueur, d'où une seule valeur ici.
+  - id: impot_temporaire_seuil
+    chemin: impot_revenu.impot_temporaire.seuil
+    libelle: Temporary tax of 2014, threshold of annual income
+    unite: EGP
+    valeurs: {"2014-06-05": 1000000}
+    etapes: {"2014-06-05": dl-2014}
+  - id: impot_temporaire_taux
+    chemin: impot_revenu.impot_temporaire.taux
+    libelle: Temporary tax of 2014, rate on income above the threshold
+    unite: "%"
+    valeurs: {"2014-06-05": 0.05}
+    etapes: {"2014-06-05": dl-2014}
