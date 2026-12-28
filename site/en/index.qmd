@@ -14,15 +14,11 @@ Draft, first version (December 2026). This guide sets out, for each scheme, its 
 
 ::: {.sommaire-parties}
 
-### I. The framework {#partie-1}
-
-[The framework]{.etiquette-compte}
-
-The actual State budget, against which the other volumes are read.
-
 - [The actual State budget](./budget/)
 
   Revenue and expenditure by main chapter, as a share of GDP, and taxes by type, from 2008/09 to 2024/25, according to the final account laws.
+
+  [The framework]{.etiquette-compte}
 
 ### III. Generation and allocation of primary income {#partie-2}
 

@@ -163,6 +163,8 @@ purchases. Let $V$ be the taxable value of its sales over a period, $t$ the rate
 paid on its inputs; the tax it remits is $T = t\,V - D$. The final consumer bears $t\,V$ on the
 price.
 
+### Registration, deduction and refunds {#sec-vat-calc-deduction}
+
 Registration is compulsory for businesses whose sales reach 500,000 EGP over twelve months
 (art. 16); the threshold may be changed by decision of the Minister of Finance. The test counts
 taxable and exempt sales together: a seller that had reached 500,000 EGP in the twelve months
@@ -197,6 +199,8 @@ turnover of at most 20 million EGP. Those that opt into the regime of Law No. 6 
 value added tax return every three months, with payment in the month after the quarter, and their returns
 are examined only after five years (art. 12; [Personal income tax, firms with a turnover up to 20 million EGP](../income-tax/_income_tax.html#sec-it-small-firms)) [@loi6-2025].
 
+### Non-residents, free zones and exempt bodies {#sec-vat-calc-exemptions}
+
 Law No. 3 of 2022 also rewrote the rules for non-resident suppliers, free zones and public bodies
 [@loi3-2022, art. 1-2, p. 7-14]. A non-resident without a permanent establishment in Egypt who
 sells goods or taxable services to unregistered persons in Egypt must register under a
@@ -208,7 +212,9 @@ that does not need it for its activity, or to a government body, a public author
 body, the buyer computes the tax and pays it within thirty days of the sale: this is the *reverse
 charge* (art. 32), for which legal persons that sell nothing taxable must register (art. 17). The
 Minister may ask the public prosecutor to bar or restrict the access to the Egyptian market of a
-registered non-resident who does not meet its obligations (art. 67 bis). Goods and services that
+registered non-resident who does not meet its obligations (art. 67 bis).
+
+Goods and services that
 the projects of free zones, free cities and markets and special economic zones export abroad, and
 those supplied to these projects for their licensed activity, except passenger cars, are taxed at
 0 % (art. 6, which in 2016 did not name special economic zones); the tax is due on what enters these zones for local consumption and on what leaves
@@ -221,7 +227,9 @@ days of its due date, the table tax due on their purchases and 20 % of the value
 them, on account of the seller's tax, which the Authority may not then claim from the seller
 (art. 31). By decision, the Minister may exempt gifts and donations to the State administration,
 local units and public authorities, and imports for scientific, educational or cultural purposes
-by scientific and educational institutes and research institutes (art. 27 of the law). Since
+by scientific and educational institutes and research institutes (art. 27 of the law).
+
+Since
 2016, the law has exempted all goods, equipment, devices and services needed for armament purposes
 for defence and national security, with the raw materials, production inputs and parts used to make
 them [@loi67-2016, art. 28, p. 20]; none of the amending laws of 2017-2026 rewrites this article.
@@ -258,6 +266,8 @@ tax procedures law, No. 206 of 2020 [@loi206-2020,
 art. 4]; Law No. 3 of 2022 restored an article 14, reduced to the assessment without a return,
 and gave article 50 its new content, the fine.
 
+### The implementing regulations {#sec-vat-calc-regulations}
+
 The implementing regulations, issued by decision No. 66 of 2017 of the Minister of Finance
 [@arr66-2017], set the details; decision No. 24 of 2023, in force on [12 January
 2023](#r-vat-2023-reg), rewrites their articles on refunds [@arr24-2023]. A business deducts
@@ -267,7 +277,9 @@ for resale; and the tax paid at customs on its imports. Every deduction requires
 the customs documents. When some of its sales are taxable and others exempt or subject to the
 table tax only, the tax on inputs used for taxable sales is deducted in full, the tax on inputs
 used only for the other sales is not deducted, and the tax on common inputs is deducted in
-proportion to the share of taxable sales in total sales (art. 27). Sales to exempt buyers keep the
+proportion to the share of taxable sales in total sales (art. 27).
+
+Sales to exempt buyers keep the
 right to deduct: embassies and diplomats, within reciprocity, and sales financed by grants that a
 law exempts (art. 28). Tax already counted in the cost is deducted only if the accounts are
 corrected and the correction notified within three years of the purchase (art. 28). At the end of
@@ -288,7 +300,9 @@ balance is refunded when it arises from a difference in rates between inputs and
 tax accumulated on stock, or from sales to exempt buyers who keep the right to deduct; the
 regulations, in the wording that Decision No. 190 of 2025 gave them from [21 May
 2025](#r-vat-2025-reg190), still speak of six consecutive periods, which Law No. 149 of 2026
-brought down to four (art. 37). That 2025 wording adds that a registered business dealing with the
+brought down to four (art. 37).
+
+That 2025 wording adds that a registered business dealing with the
 Tax Authority's integrated centres and zones must file its refund request electronically, and that
 the Authority checks the credit balance or the amounts claimed in every case [@arr190-2025, art. 1]. Decision No. 639 of 2026, in force on [6 November
 2026](#r-vat-2026-reg), brings art. 37 into line: four consecutive periods, or more than three
@@ -342,6 +356,8 @@ providers who export, import or perform a service only once or twice a year to f
 the month of that operation alone, when it comes with a sale or a payment in the same period,
 instead of a monthly return (art. 16).
 
+### Objections and appeals {#sec-vat-calc-appeals}
+
 The 2016 law dealt with objections in a chapter on appeal procedures, which opens at article 55.
 A registrant could object within thirty days to an adjustment or an assessment of its tax, and
 the Authority examined the objection through internal committees, within sixty days, before any
@@ -370,7 +386,9 @@ federation of industries and the other by the syndicate of commerce graduates fr
 registered accountants (art. 61); they decide by majority, by reasoned decision, within sixty
 days, which may be extended once, and the tax becomes payable under their decision even if it is
 challenged in court (art. 61 and 64). Either side may bring the decision before the
-administrative courts within sixty days (art. 65). Until the appeal committee decides, the
+administrative courts within sixty days (art. 65).
+
+Until the appeal committee decides, the
 taxpayer may ask the tax office for a settlement, which suspends the appeal; an agreed settlement
 is recorded in minutes that are enforceable (art. 66). Within five years of a final assessment,
 the Authority may correct it on the taxpayer's request in listed cases, such as tax on an activity
@@ -417,7 +435,9 @@ justified reasons by at most one more year in total. Once exempt, the machinery 
 another use for five years unless the Authority is notified and the tax paid on its value at that
 time; if the period ends without industrial use, the tax and the additional tax are due from the
 date of release or purchase [@loi3-2022, art. 28 bis]. Law No. 149 of 2026 extends the suspension
-to medical devices and allows extensions of up to three years in total [@loi149-2026, art. 1]. For production lines bought disassembled or in several shipments, decision
+to medical devices and allows extensions of up to three years in total [@loi149-2026, art. 1].
+
+For production lines bought disassembled or in several shipments, decision
 No. 417 of 2025 starts the year at the last purchase or the last customs clearance (art. 34 bis of
 the regulations) [@arr417-2025]. Decision No. 639 of 2026 rewrites art. 34 bis for the 2026 law,
 and keeps that rule [@arr639-2026, art. 1-2]. The suspension covers medical devices and complete
@@ -425,7 +445,9 @@ production lines. The producer gives Customs or the Tax Authority a document fro
 technical body showing that the goods are for its licensed industrial production. An importer who
 buys them for resale also gives Customs the producer's registration certificate or tax card, and
 the suspended tax stands in the producer's name. Extensions are granted by the head of the Tax
-Authority, up to three years in total. In every case the producer gives an undertaking,
+Authority, up to three years in total.
+
+In every case the producer gives an undertaking,
 certified by a bank, to pay the suspended tax and the additional tax if they become due; that
 requirement dates from Decision No. 249 of 2023, which rewrote the second paragraph of art. 34 bis
 from 18 May 2023 [@arr249-2023]. The
@@ -542,7 +564,9 @@ kilogram of 16 EGP in 2016, 20 EGP from 2017, 30 EGP from 2020 and 60 EGP from 2
 Law No. 177 of 2023, importers of raw tobacco must tell the Tax Authority, within the first
 fifteen days of the following month, to whom they sold it and how the imported quantities were
 used; the table tax paid on raw tobacco is set off against the table tax due on the local product
-that contains it [@loi177-2023, table item 1/a/2, notes 1-2]. Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
+that contains it [@loi177-2023, table item 1/a/2, notes 1-2].
+
+Law No. 157 of 2025 taxes alcoholic drinks at 2,800, 3,600 or 4,800 EGP per
 hectolitre, according to their alcohol content (up to 8 %, above 8 % to 16 %, above 16 %), and
 raises these amounts by 15 % a year for three years from the year after its entry into force, then
 by 12 % a year. Decision No. 417 of 2025 dates the first rise to 1 January 2026 and the change to
@@ -592,7 +616,11 @@ packet according to the price band set in 2025, the limits of the bands rising b
 hectolitre after the first rise of 15 % on 1 January 2026 (our computation). Of the 57 exempt items of 2016, Law No. 3 of 2022
 repeals item 52 (medical vehicles for people with disabilities) and adds item 58 (Suez Canal
 Authority services to ships in transit); Law No. 157 of 2025 repeals items 18 (crude oil) and 48
-(news agencies). These laws and Law No. 149 of 2026 also rewrite other items. In the wording of
+(news agencies).
+
+### The exempt goods and services {#sec-vat-law-exempt}
+
+These laws and Law No. 149 of 2026 also rewrite other items. In the wording of
 Law No. 149 of 2026, item 19 exempts butane gas; item 20, natural materials, including the
 products of mines and quarries in their natural state, except crude oil and natural gas; item 28,
 the sale and rental of vacant and agricultural land and of residential buildings and units, and
@@ -621,7 +649,9 @@ aircraft, under the Agreement on Trade in Civil Aircraft (presidential decree No
 the tax due on aircraft leasing before 27 January 2022 and not yet collected being waived; item
 41, non-tourist transport of persons by water and air transport of persons; item 55, medicines
 and, on a decision of the Egyptian Drug Authority, the materials used to produce them
-[@loi3-2022, art. 3, p. 15-16]. For item 55, Decision No. 337 of 2019, published on 19 May 2019,
+[@loi3-2022, art. 3, p. 15-16].
+
+For item 55, Decision No. 337 of 2019, published on 19 May 2019,
 had added a rule to art. 78 of the regulations: the Ministry of Health notifies the Tax Authority
 of lists, approved by the minister, of the active ingredients used to produce medicines, and the
 Authority grants the exemption accordingly [@arr337-2019]; Decision No. 639 of 2026, which
@@ -648,12 +678,16 @@ vaccines, blood and its derivatives, and family planning means (item 32); it dro
 exempted, in 2016, medicines and the active materials used to produce them, local or imported;
 since 2022 the materials are exempt only on a decision of the Egyptian Drug Authority. Item 57
 exempted all advertising services in 2016: Law No. 3 of 2022 narrows it to the advertisements it
-lists, and other advertising becomes taxable. Law No. 149 of 2026 adds the inputs used to produce
+lists, and other advertising becomes taxable.
+
+Law No. 149 of 2026 adds the inputs used to produce
 the devices and the dialysis equipment of item 32, the financial
 services of the National Postal Authority to item 35, and the services supervised by the Central
 Bank to the non-bank financial services of item 36. It narrows two items: item 19 exempted natural
 gas as well as butane in 2016, and item 28 exempted every sale and rental of land, buildings and
 units, residential or not, without the exception for premises used as the seat of an activity.
+
+### How the regulations apply the list {#sec-vat-law-regulations}
 
 Decision No. 639 of 2026, in force on 6 November 2026, sets out how the regulations apply the
 2026 wording of item 28 [@arr639-2026, art. 1, art. 78 (II) of the regulations]. The rental of
@@ -665,6 +699,7 @@ of the part of the table that bears the table tax alone. The same decision adds 
 pouches to art. 59 of the regulations: those that contain tobacco and nicotine are counted with
 tobacco extracts and essences [@arr639-2026, art. 3]. Art. 59 (3), item IV, lists the goods on which
 industrial producers and importers must affix tax stamps (banderoles) before they reach the market.
+
 In 2017 the list had two sequences: the tobacco products of item 1 of section I of the table
 (cigarettes, mu'assel, snuff and chewing tobacco, tumbak, cigars, pipe and pressed tobacco) and the alcoholic beverages of
 item 3 (c, d) of section II [@arr66-2017, art. 59, p. 55]. The 2026 decision adds goods to those already listed in the first and

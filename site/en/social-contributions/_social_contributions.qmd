@@ -268,7 +268,9 @@ an accident on the way to or from work, provided the journey is not interrupted 
 [@loi148-2019, *Gazette* p. 7]. The cover reaches the employees of the first category of art. 2 and also private-sector
 workers under 18, apprentices and industrial pupils, students in summer employment, persons doing
 public service and persons employed after retirement age, who are not covered for old age,
-disability and death (art. 45) [@loi148-2019, *Gazette* p. 39]. After an earlier injury, if the
+disability and death (art. 45) [@loi148-2019, *Gazette* p. 39].
+
+After an earlier injury, if the
 disability left by all injuries together stays below 35 %, the new injury alone is compensated; at
 35 % or more, the pension is computed on all injuries together, less any lump sum already paid and
 never below the earlier pension (art. 56); the partial disability is rated by table No. 2 or, failing that,
@@ -277,7 +279,9 @@ pp. 42-43]. Where the disability ends the employment because the employer has no
 person, the pension is raised as in the last paragraph of art. 51 (art. 52). An insured person who draws no
 wage (the groups of items 1 to 4 of art. 45) receives for death or total disability at least the [minimum
 pension](#g-pension-minimale) of art. 24 and not less than the fixed minimum of art. 163; the rules for partial disability apply
-to him in the same way (art. 54). The percentages of table No. 2 are shares of total disability; where the
+to him in the same way (art. 54).
+
+The percentages of table No. 2 are shares of total disability; where the
 table has no entry, the degree is rated by the loss of earning capacity shown in the medical certificate,
 and where the disability bears specially on the person's main trade, the work done must be described so
 as to raise the degree (art. 55, points 1 to 3). The president of the Authority may, on a proposal of the
@@ -285,14 +289,18 @@ board, raise the percentages or add cases by a decision that fixes its date of e
 paragraph). No compensation is due for a self-inflicted injury, gross and deliberate misconduct, an act done under
 alcohol or drugs, or a plain breach of safety notices posted at the workplace, unless the injury
 causes death or a permanent disability above 25 % of total disability; the facts must be proved by
-the inquiry of art. 61-62 (art. 57). The degree of disability may be reassessed, at the request of
+the inquiry of art. 61-62 (art. 57).
+
+The degree of disability may be reassessed, at the request of
 the insured person, the place of treatment or the Authority, every six months in the first year and
 once a year for the next three years, never after four years, save the cases where the regulations
 allow a longer period on medical grounds (art. 58); the pension is adjusted from the next month, and stopped
 with a single payment under art. 53 if the disability falls below 35 % (art. 59); it is stopped if
 the insured person does not attend a requested examination, unless the Authority accepts his reasons
 (art. 60) [@loi148-2019, *Gazette*
-pp. 44-45]. *Sickness* (art. 73-77): the insured person
+pp. 44-45].
+
+*Sickness* (art. 73-77): the insured person
 must have contributed for three consecutive months, or six months not consecutive of which the last
 two are consecutive, periods of care at the employer's expense counting; this condition does not
 apply to the groups of items 1 and 2 of art. 2 or to pensioners (art. 73); the compensation is 75 % of the daily wage for ninety days, then 85 %, for at most
@@ -300,14 +308,18 @@ apply to the groups of items 1 and 2 of art. 2 or to pensioners (art. 73); the c
 disease it equals the contribution wage until the insured person recovers, is stable enough to resume
 work, or is found totally disabled (art. 76); maternity leave is paid
 at 75 % of the wage, after at least ten months of contribution (art. 77) [@loi148-2019,
-*Gazette* pp. 50-52]. *Unemployment* (art. 85-93): it covers only two of the groups of employees listed in the first clause
+*Gazette* pp. 50-52].
+
+*Unemployment* (art. 85-93): it covers only two of the groups of employees listed in the first clause
 of art. 2: workers of public-sector and public-business-sector units and their affiliated economic units
 (item 2), and private-sector workers under the Labour Law whose employment relationship is regular
 (item 3). Civil servants (item 1), domestic workers (item 4) and the employer's family members
 (item 5) are outside it, as are employers and the self-employed. Workers in casual or temporary work
 are excluded, notably contracting workers, itinerant day-labour gangs (*tarahil*), seasonal workers
 and those in loading and unloading, road transport, farming and fishing; the insured person must not
-be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54]. It is financed by 1 % of
+be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54].
+
+Unemployment insurance is financed by 1 % of
 wages paid by the employer (art. 86); it requires a year of contribution, of which the six months
 before each spell of unemployment are continuous, no resignation, no dismissal following a final
 conviction for a crime or misdemeanour against honour, trust or public morals, or for a false
@@ -319,7 +331,9 @@ contribution wage for each period of four weeks, then 45 % (art. 89), and at 40 
 dismissal is due to one of the faults listed in art. 90 (serious loss caused to the employer and
 reported to the authorities within 24 hours,
 breach of posted safety rules, failure of essential duties, disclosure of work secrets, drunkenness
-or drugs at work, assault on the employer or a superior). The right lapses if the insured person
+or drugs at work, assault on the employer or a superior).
+
+The right lapses if the insured person
 refuses a suitable job (paid at least 75 % of the wage on which the allowance is based, fitting his
 skills and in the same governorate), works on his own account or for others at a wage at least equal to the
 allowance, draws a pension at least equal to it (subject to art. 69, point 2), emigrates or reaches retirement age (art. 91); the
@@ -478,7 +492,9 @@ service that fall after the age at which he became subject to the law, precede h
 contribution and are not covered by social insurance; the cost is set by table No. 3 and is paid
 either in one payment within a year of the request and before the end of service, or by instalments
 under table No. 4, the person being insured only once the first instalment is paid (art. 20)
-[@loi148-2019, *Gazette* p. 22]. Under the notes to table No. 4, the monthly instalment is the total
+[@loi148-2019, *Gazette* p. 22].
+
+Under the notes to table No. 4, the monthly instalment is the total
 of the instalments due divided by the number of whole months between the start of payment and the
 date the insured person reaches *the age of sixty*; a fraction of a year counts as a whole year, and
 the instalment is rounded to the nearest pound [@loi148-2019, *Gazette* p. 151]. The notes make no
@@ -569,7 +585,9 @@ contributions were paid, without the first month unless it is complete and with 
 service ended, raised by the average rate of inflation over the period from the start of insurance to the
 date the right arises, for each full year of effective contribution,
 provided that the average does not exceed the maximum contribution wage after the rise
-[@loi148-2019, art. 22, *Gazette* p. 25]. For each year of contribution from
+[@loi148-2019, art. 22, *Gazette* p. 25].
+
+For each year of contribution from
 1 January 2020, the law settles the pension "at the rate of one part of the coefficient
 corresponding to the age of the insured person" set by table No. 5 annexed to the law, up to 80 %
 of the settlement wage or income (art. 24, para. 1) [@loi148-2019, *Gazette* p. 26]. The
@@ -644,7 +662,9 @@ total permanent disability, or a child unable to earn a living, whom the univers
 authority finds in need of permanent help; it stops if he takes up work, when the need ends, or at
 death [@loi148-2019, *Gazette* p. 35]. As promulgated, art. 35 entrusted the rate of the increase
 to the president of the Authority's board, on the reports of an experts' committee
-[@loi148-2019, *Gazette* p. 35]. Law No. 25 of 2020, in force since 8 May 2020, rewrote its
+[@loi148-2019, *Gazette* p. 35].
+
+Law No. 25 of 2020, in force since 8 May 2020, rewrote its
 first two paragraphs (art. 2). The pensions due on 30 June are increased from 1 July by a rate
 "not less than the inflation rate and not more than 15 %", within the same ceiling in pounds; the
 increase is decided on a report of the experts' committee approved by the board, and the rate is
@@ -720,7 +740,9 @@ contribution wage on 30 June; 2026, decision read in images of the *Gazette* No.
 120 EGP [@president-decision-139-2022], bounds as announced by the Authority on 21 March 2022
 [@nosi-pension-increase-2022];
 2024, decision read in a retyped reproduction of its full text, not in the *Gazette*
-[@president-decision-183-2024]. Maximum increase: 2022 and 2026 as
+[@president-decision-183-2024].
+
+Maximum increase: 2022 and 2026 as
 published by the Authority [@nosi-pension-increase-2026]; 2020, 2021 and 2025
 computed by the rule of the decision (14 % of 7,000 EGP; 13 % of 8,100 EGP; 15 % of 14,500 EGP); 2023 and 2024
 computed as 15 % of the maximum monthly contribution wage on the day before the increase (10,900 and
@@ -782,7 +804,9 @@ rule against cumulation gives way to six exceptions (art. 104): several pensions
 the minimum pension of art. 24, the lower one being topped up in the order of art. 102; a pension and an
 income, up to that minimum; and, without limit, a widow's or widower's pension from the spouse with the
 survivor's own pension as an insured person or with his income, children's pensions from both parents,
-and the pensions due on the same person [@loi148-2019, *Gazette* p. 63]. A survivor's pension stops from
+and the pensions due on the same person [@loi148-2019, *Gazette* p. 63].
+
+A survivor's pension stops from
 the month after his death, the marriage of a widow, widower, daughter or sister, a son's or brother's
 twenty-first birthday (except for disability, studies until the end of the school year in which 26 is
 reached, or a final diploma until 26 or 24 as above, in each case until he starts work or a trade if

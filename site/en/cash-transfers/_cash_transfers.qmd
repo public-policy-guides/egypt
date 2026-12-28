@@ -145,7 +145,9 @@ three-child or two-child schedule. Eligibility is measured by a proxy-means test
 (المعادلة الاختبارية) built with the statistical office (CAPMAS), which scores households on
 the head's and members' characteristics, the dwelling, assets and outside support; a household
 scoring below the national poverty line is eligible. The details of the test and its updates
-are set by decision of the competent minister (art. 3); no such decision has been found. For
+are set by decision of the competent minister (art. 3); no such decision has been found.
+
+For
 amounts, the regulations only organise the review: a committee set up by ministerial decision,
 in coordination with the Minister of Finance, starts work in the year before three years have
 elapsed since the last setting of the amount, and the competent minister, with the Minister of
@@ -223,7 +225,9 @@ at most two months and then stopped (art. 19); after a stop, a new application m
 cause has ceased (art. 20) [@loi12-2025, *Gazette* p. 15]. Beneficiaries may obtain the
 subsidised-goods and bread card (art. 21), and the children of beneficiary households are exempt
 from school expenses and from tuition-group fees, and from fees at public universities (art. 22,
-*Gazette* pp. 15-16). A complaint is lodged with a fee of 1 to 2 % of the monthly amount claimed,
+*Gazette* pp. 15-16).
+
+A complaint is lodged with a fee of 1 to 2 % of the monthly amount claimed,
 at least 5 and at most 20 EGP (art. 32, *Gazette* p. 18). The support is stopped when living
 standards exceed the proxy-means-test limits, on false statements, on a final conviction for
 begging, human trafficking, child endangerment, female genital mutilation, early marriage,
@@ -235,12 +239,15 @@ done by sampling at least 30 % of cases each March, April and May (art. 24), 10 
 the directorate (art. 26) and 0.5 % by a central unit (art. 27) [@loi12-2025,
 *Gazette* pp. 16-17]. Overpayments may be waived only if the recipient is shown to be poor and
 income did not exceed four times the aid; repayment may be spread over at most 24 months, and
-the claim lapses after five years (art. 34, *Gazette* p. 20). Exceptional aid, in one payment or
+the claim lapses after five years (art. 34, *Gazette* p. 20).
+
+Exceptional aid, in one payment or
 instalments, covers funerals, a first marriage, a first birth, emergency treatment for those
 without health insurance, school costs, assistive devices and urgent cases; the minister sets
 its limits by decision (art. 36, *Gazette* pp. 21-22); aid in kind in disasters (art. 37); and the
 recipients able to work receive training, job placement or productive loans, and keep the support
 for six months after taking a job, or up to one year for a project (art. 38, *Gazette* p. 22).
+
 The Takāful and Karāma Fund is created in the ministry to finance the programmes (art. 39); its
 resources are State appropriations, gifts and loans, amounts wrongly paid and recovered, investment
 returns, fines, settlements and fees (art. 40); the account is at the Central Bank within the
@@ -577,7 +584,9 @@ from September to December, for 1,600,216 workers and more than 3.2 billion EGP;
 payments had cost 2.4 billion EGP [@amwalalghad-2020-09-27-irregular-grant; @elwatan-2020-10-08-irregular-grant].
 A decision of the Prime Minister, No. 2183 of 2020, formed a ministerial committee to support the workers
 hit by the pandemic and to prepare a national strategy for irregular workers; its text has not been
-read, and is known from the press [@elwatan-2023-10-05-irregular-grant]. On the total paid, two press
+read, and is known from the press [@elwatan-2023-10-05-irregular-grant].
+
+On the total paid, two press
 figures differ: a Cabinet statement of 14 February 2021 speaks of more than 4.3 billion EGP
 transferred since the start of the pandemic [@youm7-2021-02-14-irregular-grant], and a 2023 article
 of more than 5.3 billion EGP, for a grant of 1,500 EGP in three months until February 2021
@@ -653,7 +662,9 @@ Finance gave the amounts the same day: 400 EGP for each of the 5.2 million Takā
 households in Ramadan and again for the Eid, on top of the usual monthly payment, at a cost of
 4 billion EGP; 400 EGP for 10 million households holding a ration card in March and April 2026, at
 8 billion EGP; and 300 EGP for 45,000 beneficiaries of the child pension and the rural pioneers. The
-whole package costs 40.3 billion EGP [@cabinet-2026-02-15-package-mof]. On 10 March 2026 the Cabinet
+whole package costs 40.3 billion EGP [@cabinet-2026-02-15-package-mof].
+
+On 10 March 2026 the Cabinet
 announced that the decision raising cash support for Takāful and Karāma households and for the
 neediest ration-card holders was extended for two more months, in response to the regional crisis
 and the rise in world energy prices [@cabinet-2026-03-10-extension]; the Prime Minister said the

@@ -178,6 +178,8 @@ Under the schedule of Law No. 175 of 2023, for $R = 100{,}000$ EGP: nothing on t
 30,000 EGP, 10 % on the next 15,000 EGP (1,500), 15 % on the next 15,000 EGP (2,250) and 20 % on
 the remaining 40,000 EGP (8,000), so $T = 1{,}500 + 2{,}250 + 8{,}000 = 11{,}750$ EGP.
 
+### Total net income and wages {#sec-it-calc-wages}
+
 The text of 2005 sets these rules as follows [@loi91-2005, *Gazette* p. 10-13]:
 
 - **Four categories of income** make up total net income (art. 6): wages and the like,
@@ -210,6 +212,8 @@ The text of 2005 sets these rules as follows [@loi91-2005, *Gazette* p. 10-13]:
   becomes 15 % of net income or 10,000 EGP, *whichever is less*, and the same contributions and
   premiums may not be exempted again under another category of income [@dl53-2014, *Gazette*
   p. 3].
+
+### Commercial and industrial activities {#sec-it-calc-commercial}
 
 For **commercial and industrial activities**, the law of 2005 taxed the profits of all
 commercial and industrial operations (art. 17) [@loi91-2005, *Gazette* p. 15]; Decree-law No. 53 of
@@ -276,6 +280,8 @@ a year, for five years from the start of the activity or of production, with reg
 required [@loi11-2013, art. 2, *Gazette* p. 3]. The
 exemption of listed gains returned in 2026 (@sec-it-2026).
 
+### Dividends and capital gains {#sec-it-calc-capital}
+
 In their place, the decree-law of 2014 added two chapters to the law, in force from 1 July 2014
 [@dl53-2014, art. 3 and 7, *Gazette* p. 8-12 and 15]:
 
@@ -340,7 +346,9 @@ while those of non-residents on listed securities and on Treasury bills are no l
 (art. 46 bis 3) [@loi199-2020, art. 2-3, *Gazette* p. 6-9]. The tax on residents' gains on listed
 securities was nonetheless deferred until the end of 2021, except for gains on government bonds,
 and the tax on gains of residents and non-residents on listed securities from 17 May 2020 to the
-entry into force of the law was waived [@loi199-2020, art. 4 and 7, *Gazette* p. 10]. The same law
+entry into force of the law was waived [@loi199-2020, art. 4 and 7, *Gazette* p. 10].
+
+The same law
 narrowed the stamp duty of 2017 to sales of securities, at 1.25 per thousand on each side for
 non-resident sellers and buyers and 0.5 per thousand for residents, purchases and sales made the
 same day being exempt; residents cease to pay it from the day after the deferral ends
@@ -365,7 +373,9 @@ implementing regulations fix the acquisition cost within three rules: a notional
 cost of shares sold in an initial public offering or in a later offering approved by the Financial
 Regulatory Authority; and, for individuals, a deduction equal to the Central Bank's credit and
 discount rate of 1 January over the holding period, capped at the cost of the shares sold times
-that rate and at the gain on each share [@loi30-2023, art. 1, *Gazette* p. 9-10]. For two years,
+that rate and at the gain on each share [@loi30-2023, art. 1, *Gazette* p. 9-10].
+
+For two years,
 the share added to the cost of shares sold in an initial offering was raised to 50 % (art. 7 of
 the law, *Gazette* p. 20). Exchanges of shares between a listed and an unlisted company are not
 taxable disposals, and the gain of a shareholder who sells shares in an offering made to raise
@@ -373,6 +383,8 @@ the capital of the company is taxed only when the new shares are sold (art. 46 b
 paragraph, and 46 bis 7) [@loi30-2023, art. 1-2, *Gazette* p. 9 and 19]. Law No. 151 of 2026
 later exempted gains on listed securities, waived the tax unpaid since 16 June 2023 and repealed
 art. 46 bis 5 and 46 bis 7, together with art. 7 of Law No. 30 of 2023 (@sec-it-2026).
+
+### Non-commercial professions {#sec-it-calc-professions}
 
 For **non-commercial professions**, the tax falls on the net income of liberal and other
 professions practised independently where work is the main element, on income from intellectual
@@ -415,6 +427,8 @@ No. 53 of 2014 added income earned abroad when Egypt is the centre of the profes
   p. 31]. The same article added to art. 50 that deducting an exemption granted by this or any
   other law may not create a loss to carry forward.
 
+### Real estate {#sec-it-calc-real-estate}
+
 For **real estate**, the law of 2005 taxed the income of agricultural land, built property and
 furnished units (art. 37) [@loi91-2005, *Gazette* p. 25-29]:
 
@@ -445,14 +459,18 @@ which the 2008 law set at 1 January of the year after its assessment begins [@lo
 and 9, *Gazette* p. 2-3 and 6]. Decree-law No. 117 of 2014, in force from 18 August 2014, fixed that
 date retroactively at 1 July 2013, the tax then falling due on 1 January of each year, and kept the
 first assessment in use until the end of December 2018 [@dl117-2014, art. 1 and 5, *Gazette* p. 3
-and 7]. Law No. 11 of 2013 rewrote art. 42: the 2.5 % tax applies, with no deduction, to the total value
+and 7].
+
+Law No. 11 of 2013 rewrote art. 42: the 2.5 % tax applies, with no deduction, to the total value
 of the disposal of built property and building land outside villages, whether the property is sold
 as it stands or after building, in whole or in part, and whether or not the contract is registered;
 the seller pays it within thirty days of the disposal, failing which the late charge of art. 110
 runs; when the disposal is registered, the real estate registry offices collect the tax and pay it
 to the Tax Authority within thirty days. An heir's disposal of inherited property as it stands and
 a contribution in kind to the capital of a joint-stock company, provided the shares are kept five
-years, are excluded. A bequest, a gift to anyone other than ascendants, spouses or descendants, the
+years, are excluded.
+
+A bequest, a gift to anyone other than ascendants, spouses or descendants, the
 grant of a usufruct and a lease of more than fifty years are taxed as disposals; forced sales,
 expropriation for public use and gifts to the State, local units, public bodies or public-interest
 projects are not. Where point 7 of art. 19 applies, the tax paid is credited against the taxpayer's
@@ -464,6 +482,8 @@ without proof of payment; and a registration lawsuit is inadmissible without tha
 [@loi158-2018, art. 1-2, *Gazette* p. 3-4]. Law No. 151 of 2026 rewrote art. 42 once more
 (@sec-it-2026).
 
+### Withholding, collection and penalties {#sec-it-calc-collection}
+
 **Withholding and collection on account.** Decree-law No. 101 of 2012 added to the withholding of
 art. 59 an "addition" system (art. 59 bis to 59 bis (3)): the entities listed in art. 59 (1)
 that sell or distribute goods, industrial products or agricultural crops to
@@ -471,7 +491,9 @@ private-sector persons for trade or manufacture, and the entities of art. 59 (1)
 premises for trade, manufacture or services, add a percentage to the amounts they receive, on
 account of the tax due by those persons; a decision of the Minister sets the goods, activities and
 rents concerned and the percentage, at most 5 % of the amounts paid, and the amounts collected are
-paid to the Tax Authority quarterly [@dl101-2012, art. 3, *Gazette* p. 10-11]. Law No. 11 of 2013
+paid to the Tax Authority quarterly [@dl101-2012, art. 3, *Gazette* p. 10-11].
+
+Law No. 11 of 2013
 put the decree-law into force on 19 May 2013 and this system from 1 June 2013 [@loi11-2013, art.
 1, *Gazette* p. 2], and rewrote the duties of the entities that withhold, add or collect (art. 72,
 73 and 86) [@loi11-2013, art. 2, *Gazette* p. 6]. Decree-law No. 53 of 2014 turned the addition
@@ -486,7 +508,9 @@ exemption period or who is not subject to the tax, except for the notification d
 to 59 bis (2) (art. 73). The entities that apply withholding pay the amounts collected by the end
 of April, July, October and January at the latest, and keep, for each tax period, records of all
 the transactions and persons dealt with under the system and of the amounts collected, a copy of
-which they send to the Authority (art. 86) [@dl53-2014, art. 1, *Gazette* p. 5-6]. Law No. 206 of 2020, which moved the
+which they send to the Authority (art. 86) [@dl53-2014, art. 1, *Gazette* p. 5-6].
+
+Law No. 206 of 2020, which moved the
 assessment and collection procedures of the income tax, value added tax and stamp duty into a
 single Unified Tax Procedures Law from 20 October 2020, left these three articles in place; among
 many others, it repealed art. 82 on who must file a return and art. 135 on fines except
@@ -510,7 +534,9 @@ entered in the return is lower than the tax finally assessed, by agreement with 
 after the ordinary appeal procedures are exhausted, the taxpayer pays an additional amount equal
 to 5 % of the tax left out of the return if the shortfall is 10 % to 20 % of the final tax, 15 % if
 it is above 20 % and up to 50 %, and 40 % if it exceeds 50 %; the article did not apply to cases
-outside the sample audit system of art. 94 [@loi11-2013, art. 2, *Gazette* p. 7]. Law No. 26 of
+outside the sample audit system of art. 94 [@loi11-2013, art. 2, *Gazette* p. 7].
+
+Law No. 26 of
 2020 rewrote it from 8 May 2020: the additional amount is 20 % of the difference between the final
 tax and the tax in the return when that difference is less than 50 % of the final tax, 40 % of the
 difference when it is 50 % or more, and 40 % of the final tax when no return was filed. It is due
@@ -533,6 +559,8 @@ ministerial decision, examines the cases, and the taxpayer may not be notified o
 without its approval [@dl53-2014, art. 3, *Gazette* p. 13-14]. Law No. 206 of 2020 did not list
 art. 92 bis among the articles it repealed [@loi206-2020, art. 4, *Gazette* p. 3].
 
+### Objections, appeals and the Higher Council of Taxes {#sec-it-calc-appeals}
+
 **Objections and appeals.** In the text of 2005, chapter 6 of Book 6 (art. 116-126) organised
 appeals. A taxpayer could object to an assessment made by the Authority within thirty days of
 receiving it, failing which the assessment became final (art. 117); an employee could object,
@@ -544,7 +572,9 @@ the Authority, two of its officials and two experts chosen by the federation of 
 commerce together with the federation of industries from among registered accountants (art. 120);
 they also ruled on disputes over stamp duty and the state resource development duty (art. 121).
 They decided by a reasoned majority vote, and the tax became payable on their decision even if it
-was challenged (art. 122). Either side could bring the decision before the court of first instance,
+was challenged (art. 122).
+
+Either side could bring the decision before the court of first instance,
 sitting in commercial matters, within thirty days (art. 123). Within five years of a final
 assessment, the Authority corrected it on request in listed cases, through reconsideration
 committees that included a member of the Council of State (art. 124) [@loi91-2005, *Gazette*
@@ -555,7 +585,7 @@ and 87 bis) and Law No. 199 of 2020, did not touch them [@loi26-2020; @loi199-20
 2020 repealed that chapter, save art. 126 (general rules issued by the
 Minister) [@loi206-2020, art. 4, *Gazette* p. 3]. Since 20 October 2020, objections to the income
 tax follow the unified procedure described in the chapter on value added tax
-([Value added tax, how the tax is computed](../vat/_vat.html#sec-vat-calculation)): thirty days to object, internal committees, appeal committees chaired by a
+([Value added tax, how the tax is computed](../vat/_vat.html#sec-vat-calc-appeals)): thirty days to object, internal committees, appeal committees chaired by a
 member of a judicial body, then the administrative courts within sixty days instead of the court
 of first instance [@loi206-2020, art. 55-67, *Gazette* p. 31-39].
 

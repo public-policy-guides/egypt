@@ -63,6 +63,7 @@ art. 5, point 2, *Gazette* p. 4]. In its original text, article 112
 of the 1981 law set the tax on the profits of companies of capital at 32 % of their annual net
 profits, and at 40.55 % for the profits of companies prospecting for and producing petroleum,
 other than the public bodies and public legal persons of its article 111, point 4 [@loi157-1981-jo, art. 112, *Gazette* p. 64].
+
 Law No. 87 of 1983 replaced article 112: the rate became 40 % of the annual net profits, except
 (a) the profits of industrial companies from their industrial activity and the profits from export
 operations, taxed at 32 %, and (b) the profits of companies prospecting for and producing
@@ -73,6 +74,7 @@ year ending during it if that year ends after the publication of the law [@loi87
 114 points 3 and 10, 118 and 127), not article 112 [@loi187-1993-jo, art. 4, *Gazette* p. 3-4];
 it added an article 111 bis, which taxes certain revenues "at the rate set in point (a) of
 article 112" [@loi187-1993-jo, art. 5, *Gazette* p. 60].
+
 Before 1981, Law No. 14 of 1939 taxed industrial and commercial profits (second book) at the
 rate of its article 7 for the revenues of movable capital [@loi14-1939-jo, art. 37, *Gazette* p. 5].
 That rate was 10 %, applied temporarily at 7 % for 1938 and 1939, 8 % from 1940, 9 % from 1941
@@ -424,7 +426,9 @@ non-resident natural person or to a legal person, resident or not; the rate is 5
 listed on the Egyptian stock exchange. Bonus shares are not taxed [@loi30-2023, art. 56 bis,
 *Gazette* p. 14; @loi151-2026, art. 1, *Gazette* p. 14]. The mention of the special-zone companies
 is already in the text that Decree-law No. 96 of 2015 gave to article 56 bis [@dl96-2015]. For the
-dividends that a resident company receives from another, the two texts differ. Law No. 30 of 2023
+dividends that a resident company receives from another, the two texts differ.
+
+Law No. 30 of 2023
 credits, against the tax due on the dividends that a resident company pays, the tax already paid on the
 dividends that this company received from another resident company, on four conditions: the credit
 stays within the dividends attributable to the income of the paying company; its stake exceeds 25 % of
@@ -482,7 +486,9 @@ day of the deduction. It sets Treasury bonds at 20 % in a paragraph of their own
 payer and paid on the first working day after the day of the withholding. It also rewrites the credit: the tax withheld on the yields of Treasury bills and bonds that are
 included in the tax base and shown in the financial statements of the entity "is deducted from
 the tax due by the entity", up to the total tax due on its taxable profits
-[@dl101-2012, art. 58, *Gazette* p. 8-9]. Law No. 11 of 2013, published on 18 May 2013, moved the
+[@dl101-2012, art. 58, *Gazette* p. 8-9].
+
+Law No. 11 of 2013, published on 18 May 2013, moved the
 entry into force of the decree-law to the day after its own publication, [19 May 2013](#r-ct-2012),
 with exceptions listed in the same article: for wages, for the system of addition of articles 59 bis
 to 59 bis (3) and for the tax withheld under the last paragraph of article 56, from the first day
@@ -704,7 +710,9 @@ to a special system issued by the zone authority with the Minister of Finance's 
 supervising committee (*Gazette* p. 7) [@dec1625-2002]. Since article 38 *bis* switches off
 articles 37 and 38 for entities set up or renewed under the regime, the ten per cent rate no longer
 applies to them; articles 37 and 38 remain in the text, and no provision read replaces them
-[@dl27-2015]. For such companies the tax on profits is therefore that of Law No. 91 of 2005, at the
+[@dl27-2015].
+
+For such companies the tax on profits is therefore that of Law No. 91 of 2005, at the
 general rate of 22.5 % (art. 49, as set by Decree-Law No. 96 of 2015; see
 [August 2015: 22.5 %](#sec-ct-rates-2015)). The investment incentive of article 11 of Law No. 72 of 2017 is not
 excluded for them, since article 9 as restated in 2023 excepts only free-zone projects
