@@ -1787,7 +1787,16 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       fusionner après #2), CI verte. Art. 70 lu au JO p. 47-48 (OCR) : 3,25 % = 3 % soins + 0,25 % indemnités (items
       3-5) ; 0,25 % gardé sous l'ASU (interprétation à relire). Non modélisé : hausse accidents jusqu'à 1 % selon le
       risque (pas de barème publié), abattements accordés par l'Autorité, exclusion des occasionnels du chômage (art. 85).
-- [ ] MOD-31 (3) ASU loi 2/2018 (@tbl-sc-uhi) et (4) barèmes IR avant 7/2020 (@tbl-it-2011-2013, @tbl-it-2017).
+- [x] MOD-31 (1)-(2) fusionnées par roadmap (28/12). Publication PyPI refusée (403 : PYPI_TOKEN d'organisation limité à
+      un autre projet) ; Q240 à l'auteur (reco : éditeur de confiance). PR #4 (deploy en OIDC, environnement pypi ;
+      publiera 0.2.0 ou plus, 0.1.0 jamais publiée), CI verte, À NE FUSIONNER qu'après déclaration du « pending
+      publisher » sur PyPI (owner openfisca, dépôt openfisca-egypt, workflow.yml, environnement pypi).
+- [x] MOD-31 (3) (28/12) : PR #5 (ASU loi 2/2018, tableaux 1-2 lus sur image JO p. 46-47, 49 ; 0.3.0), CI verte, non
+      fusionnée. Lectures à relire : minimum employeur de 50 EGP par salarié (ou par employeur ?) ; hausse de 7 %/an
+      de la note du tableau 4 non appliquée (portée et année de départ non écrites). Non modélisé : indépendants 5 %,
+      retraités 2 %, loi 112/1980 (plafond familial 7 %), années avant 2020 ; cotisations ASU hors des totaux (déduction IR
+      non établie).
+- [ ] MOD-31 (4) barèmes IR avant 7/2020 (@tbl-it-2011-2013, @tbl-it-2017).
 - [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, assurance santé universelle (loi 2/2018),
       retenue de 10 % de l'art. 72 bis, plafond des primes d'assurance (art. 13) ; bornes 2021-2026 = communiqués NOSI
       (pas de texte publié) ; loi 7/2024 lue sur copie retapée de l'ETA ; dates d'effet « salaires » vs autres revenus
