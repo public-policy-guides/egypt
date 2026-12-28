@@ -1,7 +1,8 @@
 # Consignes pour les agents
 
-Repères socio-fiscaux de l'Égypte, sur le socle `socle-socio-fiscal`. Conventions du socle :
-`../core/docs/conventions/` (rédiger-un-chapitre-court, sources-citations-datation).
+Guide socio-fiscal de l'Égypte, sur `core`. Ce que core porte (agents, commandes, conventions) n'est pas répété ici :
+`../core/docs/conventions/core-et-surcharges.md` (générique dans core, particulier au pays, tout surchargeable) ; autres
+conventions dans `../core/docs/conventions/` (rédiger-un-chapitre-court, sources-citations-datation).
 
 - **Toujours `uv run`**. Site **multi-book** (`structure-en.yml`) : chapitres dans `site/en/<slug>/_*.qmd`,
   `_quarto.yml` et accueil engendrés par `uv run ppg-structure --manifest structure-en.yml --root site` (ne pas
@@ -13,7 +14,9 @@ Repères socio-fiscaux de l'Égypte, sur le socle `socle-socio-fiscal`. Conventi
   anciennes adresses du site mono-site redirigées (`redirections:` du manifeste). Commentaires `<!-- TODO -->` en français.
 - **Sources** : registre et corpus dans `${POLICY_GUIDES_SOURCES}/egypt` (`sources/registre.yml`, clé `egypte` ;
   `corpus/<producteur>/`, producteur = auteur du document ; catalogue `corpus/provenance.csv`). Ancien emplacement
-  (`mena`, bloc `egypte`, `corpus/egypte/`) gardé en place jusqu'à son retrait (INF-22) : ne plus y écrire.
+  (`mena`, bloc `egypte`, `corpus/egypte/`) gardé en place jusqu'à son retrait (INF-22) : ne plus y écrire. Journaux officiels dans
+  `corpus/official-gazettes/`, presse dans `corpus/press/` (Q208) ; `corpus/jo/` et `corpus/presse/` gardés jusqu'à leur
+  retrait : ne plus y écrire.
   Une valeur n'entre dans une page que si elle est `verifie` au registre ; un texte lu seulement
   sur reproduction est dit tel ; aucun barème publié sans la *Gazette*.
 - **Séries** : instantanés dans `data/series/`, recopiés de `policy-guides-sources/egypt/sources/series/` ; la
