@@ -5,8 +5,9 @@
 
 ## Journal officiel en MCP (TXT-10 lot 5, 2026-12-28)
 
-- [ ] Registre, textes sans pièce au catalogue : 128/2008 (fascicule n° 25 تابع (أ) de juin 2008 au corpus, 38 p.
-      sans couche texte, loi non localisée : OCR page à page) ; 90/2004 et 15/2023 (transcriptions cc.gov.eg seulement,
+- [x] 128/2008 (2026-12-28) : loi de budget 2008/09, art. 9 (et non art. 2) p. 8 du JO n° 25 تابع (أ) du 19/6/2008 ;
+      ligne du registre rattachée à la pièce (policy-guides-sources-egypt#32). Déjà lue et citée le 24/12 (impôt sur les sociétés).
+- [ ] Registre, textes sans pièce au catalogue : 90/2004 et 15/2023 (transcriptions cc.gov.eg seulement,
       image du JO introuvable : manshurat, cc.gov.eg, dspace.id.com.eg, ETA essayés). 182/2020 complétée
       (policy-guides-sources-egypt#31).
 
