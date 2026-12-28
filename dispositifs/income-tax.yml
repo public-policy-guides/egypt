@@ -328,6 +328,15 @@ parametres:
     unite: EGP
     valeurs: {"2005-07-01": 3000, "2014-07-01": 10000}
     etapes: {"2005-07-01": loi-2005, "2014-07-01": dl-2014b}
+  # Salaires d'autres employeurs : 10 % sans déduction, impôt final (art. 11, réécrit par 11/2013) jusqu'en 2023,
+  # retenue à valoir (art. 72 bis, loi 30/2023) dès le 1/1/2024 ; taux inchangé.
+  - id: autres_employeurs_taux
+    chemin: impot_revenu.autres_employeurs.taux
+    libelle: Rate on wages from employers other than the main employer
+    champ: art. 11 (final tax) until 2023; art. 72 bis (withholding on account) from 2024
+    unite: "%"
+    valeurs: {"2005-07-01": 0.10}
+    etapes: {"2005-07-01": loi-2005}
   # Impôt temporaire de 5 % (DL 44/2014) : le modèle le borne à l'année 2014 (fin non écrite par 44/2014 ni par
   # 96/2015 art. 3) ; la page ne date que l'entrée en vigueur, d'où une seule valeur ici.
   - id: impot_temporaire_seuil

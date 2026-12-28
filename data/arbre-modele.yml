@@ -17,6 +17,7 @@ cotisations_sociales.taux_salarie.fin_de_service: valeur
 cotisations_sociales.taux_salarie.maladie: valeur
 cotisations_sociales.taux_salarie.vieillesse: valeur
 impot_revenu.arrondi: valeur
+impot_revenu.autres_employeurs.taux: valeur
 impot_revenu.bareme: bareme
 impot_revenu.classe_superieure.seuil: valeur
 impot_revenu.classe_superieure.taux_bas: valeur
