@@ -40,3 +40,7 @@ country = "egypte"
 systeme = "openfisca_egypt:CountryTaxBenefitSystem"
 distribution = "openfisca-egypt"
 depot = "../../openfisca-egypt"
+
+[gazette]
+# Catalogue du Journal officiel (TXT-10 lot 5, granularité document) lu par ppg-mcp (gazette_*).
+catalogue = "${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/gazette.sqlite"
