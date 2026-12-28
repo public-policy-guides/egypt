@@ -24,8 +24,12 @@ impot_revenu.classe_superieure.taux_bas: valeur
 impot_revenu.classe_superieure.taux_haut: valeur
 impot_revenu.classes: bareme
 impot_revenu.exoneration_personnelle: valeur
+impot_revenu.foncier.abattement: valeur
 impot_revenu.impot_temporaire.seuil: valeur
 impot_revenu.impot_temporaire.taux: valeur
 impot_revenu.plafond_primes_assurance.montant: valeur
 impot_revenu.plafond_primes_assurance.taux: valeur
+impot_revenu.professions.frais_forfaitaires: valeur
+impot_revenu.professions.plafond_cotisations.montant: valeur
+impot_revenu.professions.plafond_cotisations.taux: valeur
 impot_revenu.reduction: bareme

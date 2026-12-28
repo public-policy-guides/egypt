@@ -337,6 +337,34 @@ parametres:
     unite: "%"
     valeurs: {"2005-07-01": 0.10}
     etapes: {"2005-07-01": loi-2005}
+  # Revenus non salariaux : professions non commerciales (art. 33 et 35) et immeubles bâtis (art. 39 et 41).
+  - id: professions_frais_forfaitaires
+    chemin: impot_revenu.professions.frais_forfaitaires
+    libelle: Non-commercial professions, flat costs without regular books
+    champ: share of gross income (art. 35)
+    unite: "%"
+    valeurs: {"2005-07-01": 0.10}
+    etapes: {"2005-07-01": loi-2005}
+  - id: professions_plafond_montant
+    chemin: impot_revenu.professions.plafond_cotisations.montant
+    libelle: Non-commercial professions, ceiling on association contributions and premiums, amount
+    champ: art. 33; alone until Law No. 30 of 2023, then the lesser with 15 % of net taxable income
+    unite: EGP
+    valeurs: {"2005-07-01": 3000, "2023-06-16": 10000}
+    etapes: {"2005-07-01": loi-2005}
+  - id: professions_plafond_taux
+    chemin: impot_revenu.professions.plafond_cotisations.taux
+    libelle: Non-commercial professions, ceiling on association contributions and premiums, share of net taxable income
+    champ: art. 33, from Law No. 30 of 2023
+    unite: "%"
+    valeurs: {"2023-06-16": 0.15}
+  - id: foncier_abattement
+    chemin: impot_revenu.foncier.abattement
+    libelle: Built real estate, flat deduction for all costs from rents actually received
+    champ: built property let under the Civil Code (art. 39) and furnished units (art. 41)
+    unite: "%"
+    valeurs: {"2005-07-01": 0.5}
+    etapes: {"2005-07-01": loi-2005}
   # Impôt temporaire de 5 % (DL 44/2014) : le modèle le borne à l'année 2014 (fin non écrite par 44/2014 ni par
   # 96/2015 art. 3) ; la page ne date que l'entrée en vigueur, d'où une seule valeur ici.
   - id: impot_temporaire_seuil

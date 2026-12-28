@@ -96,6 +96,16 @@ _metadonnees:
       - href: https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-7-lsn-2024
         title: Law No. 7 of 2024, art. 2 (Official Gazette No. 7 مكرر (أ) of 21 February
           2024; retyped copy of the Egyptian Tax Authority)
+  income-tax.foncier_abattement:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 39 and 41 (Official Gazette No. 23 تابع of
+          9 June 2005, p. 25-29)
+      '2013-07-01':
+      - title: Law No. 196 of 2008, art. 2, rewriting art. 37 and 39 (built property
+          let under the Civil Code and furnished units only), applied from 1 July
+          2013 under Decree-law No. 117 of 2014, art. 1
   income-tax.impot_temporaire_seuil:
     reference:
       '2014-01-01':
@@ -126,6 +136,28 @@ _metadonnees:
       - href: https://www.wipo.int/wipolex/en/legislation/details/19870
         title: Law No. 91 of 2005, art. 13, last paragraph (Official Gazette No. 23
           تابع of 9 June 2005)
+  income-tax.professions_frais_forfaitaires:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 35 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 22-25)
+  income-tax.professions_plafond_montant:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 33 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 23)
+      '2023-06-16':
+      - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+        title: Law No. 30 of 2023, art. 2, replacing para. 4 of art. 33 (Official
+          Gazette No. 24 تابع of 15 June 2023, p. 8); in force the day after publication
+  income-tax.professions_plafond_taux:
+    reference:
+      '2023-06-16':
+      - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+        title: Law No. 30 of 2023, art. 2, replacing para. 4 of art. 33 (Official
+          Gazette No. 24 تابع of 15 June 2023, p. 8); in force the day after publication
   social-contributions.ash_conjointe:
     reference:
       '2018-07-12':
@@ -392,6 +424,8 @@ income-tax.exoneration_personnelle:
   '2020-05-08': 9000
   '2023-07-01': 15000
   '2024-03-01': 20000
+income-tax.foncier_abattement:
+  '2005-07-01': 0.5
 income-tax.impot_temporaire_seuil:
   '2014-01-01': 1000000
   '2015-01-01': null
@@ -403,6 +437,13 @@ income-tax.plafond_primes_montant:
   '2014-07-01': 10000
 income-tax.plafond_primes_taux:
   '2005-07-01': 0.15
+income-tax.professions_frais_forfaitaires:
+  '2005-07-01': 0.1
+income-tax.professions_plafond_montant:
+  '2005-07-01': 3000
+  '2023-06-16': 10000
+income-tax.professions_plafond_taux:
+  '2023-06-16': 0.15
 social-contributions.ash_conjointe:
   '2018-07-12': 0.03
 social-contributions.ash_employeur:
