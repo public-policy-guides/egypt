@@ -1841,6 +1841,12 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       modificatives des art. 17 et 72 (à recenser), lois et décisions fixant chaque année le plafond (et le plancher) du
       salaire de base et du salaire variable. Sans eux, ni page ni modèle (la valeur de 1975 n'est pas celle de 2005-2019
       tant que la lignée n'est pas lue). Piste : manshurat (lois modificatives de 79/1975), dépôt SIS.
+      Lignée relevée le 28/12 (consigne roadmap, 45 min) : `docs/notes/lignee-79-1975.md`. Lus sur fac-similé : 47/1984
+      (salaire variable ; plafond du salaire de base 3 000 EGP/an ; art. 17 point 9, 5 % du salaire de base), 204/1994
+      (plancher 45 EGP/mois ; plafond 3 000 EGP/an plus les primes spéciales intégrées), 86/2000 (art. 72 b, art. 83),
+      130/2009 (pensions). Reste BLOQUÉ : manquent 110/1985 (répartition du 5 %), lois de primes spéciales 1987-2019,
+      acte du plafond du salaire variable, plafonds appliqués 2005-2019. Fac-similés en /tmp seulement : dépôt au
+      corpus (PR policy-guides-sources) à faire. SIS injoignable.
 - [x] MOD-31 (8) (28/12) : openfisca-egypt#10 fusionnée (b3610af, 0.8.0, non publiée) : revenus non salariaux dans le
       revenu net total (art. 6) : bénéfice commercial et industriel saisi net (art. 17-30 non modélisés) ; professions
       non commerciales (frais réels avec comptabilité régulière, sinon 10 % forfaitaires, art. 35 ; cotisations
