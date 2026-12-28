@@ -312,6 +312,22 @@ parametres:
     datation: paie
     valeurs: {"2023-07-01": 0.275}
     etapes: {"2023-07-01": loi-2023a}
+  # Plafond des cotisations et primes d'assurance exonérées (art. 13, dernier alinéa) : « le plus grand » de
+  # 15 % et 3 000 EGP, puis « le plus petit » de 15 % et 10 000 EGP dès le 1/7/2014 (DL 53/2014, JO p. 3).
+  - id: plafond_primes_taux
+    chemin: impot_revenu.plafond_primes_assurance.taux
+    libelle: Ceiling on exempt insurance contributions and premiums, share of net income
+    champ: art. 13, last paragraph
+    unite: "%"
+    valeurs: {"2005-07-01": 0.15}
+    etapes: {"2005-07-01": loi-2005}
+  - id: plafond_primes_montant
+    chemin: impot_revenu.plafond_primes_assurance.montant
+    libelle: Ceiling on exempt insurance contributions and premiums, amount
+    champ: art. 13, last paragraph; greater of the two until June 2014, lesser from July 2014
+    unite: EGP
+    valeurs: {"2005-07-01": 3000, "2014-07-01": 10000}
+    etapes: {"2005-07-01": loi-2005, "2014-07-01": dl-2014b}
   # Impôt temporaire de 5 % (DL 44/2014) : le modèle le borne à l'année 2014 (fin non écrite par 44/2014 ni par
   # 96/2015 art. 3) ; la page ne date que l'entrée en vigueur, d'où une seule valeur ici.
   - id: impot_temporaire_seuil

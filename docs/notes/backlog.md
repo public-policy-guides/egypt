@@ -1818,6 +1818,13 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       et instantané recapturés sur main 532324b. ppg-agreement : valeur 50/56, date 49/53 (avant : 48/50, 49/49). Les 4+4
       nouveaux écarts sont la lecture du modèle : début au 1/1/2014 (année fiscale) et fin au 1/1/2015, que la page ne
       date pas (fin non écrite). Se résorbent quand la doctrine de l'Autorité fiscale fixera la fin (page puis modèle).
+- [x] MOD-31 (6) (28/12) : openfisca-egypt#8 fusionnée (2e7d663, 0.6.0, non publiée) : plafond des cotisations et primes
+      d'assurance exonérées (art. 13 points 3-4 et dernier alinéa ; 15 %/3 000 « le plus grand », puis dès 1/7/2014
+      15 %/10 000 « le plus petit », DL 53/2014 JO p. 3) ; entrée primes_assurance, déduite du revenu net imposable.
+      Lectures : « revenu net » = salaire net des cotisations sociales, avant exonération personnelle (à confirmer sur
+      le règlement d'exécution, non lu) ; loi au 1er janvier (plafond de 7/2014 dès 2015). 26/2020, 30/2023 et 7/2024 ne
+      réécrivent que l'art. 13 point 1. Guide : chemins plafond_primes_{taux,montant} dans income-tax.yml ; arbre
+      (30 feuilles) et instantané recapturés ; ppg-agreement valeur 53/59, date 52/56 (3 points nouveaux, tous d'accord).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
       décret-loi 44/2014 art. 1 ; variable impot_temporaire hors impot_revenu, assiette du barème de l'art. 8 ; 0.5.0),
       CI verte, NON fusionnée (choix de lecture à relire). Année 2014 seule : fin non écrite (44/2014 : trois ans « à
