@@ -1,0 +1,174 @@
+# Dispositif « cotisations sociales des salariés » (Égypte) : loi 148/2019 (assurance sociale) et loi 2/2018
+# (assurance santé universelle). Chapitre site/en/social-contributions/_social_contributions.qmd (anglais).
+# Faits repris de la page seule (tableaux @tbl-sc-rates, @tbl-sc-limits, @tbl-sc-uhi ; registre replié,
+# ancres #r-sc-*). Créé le 28/12 pour le raccord au modèle openfisca-egypt (paramètres à chemin) ; la page
+# n'en tire encore aucun bloc.
+# Bornes 2021-2026 : communiqués de l'Autorité (doctrine administrative), aucun texte publié.
+
+id: social-contributions
+langue_origine: en
+titre: Social contributions of employees
+etapes:
+  - id: loi-2018-ash
+    date_effet: "2018-07-12"
+    nature: >
+      Law No. 2 of 2018 creates a comprehensive health insurance, applied governorate by
+      governorate; for the insured persons it covers, its contributions replace the medical care
+      contributions of the social insurance laws.
+    portee: rupture
+    statut: verifie
+    apres: "Employee 1 %, + 3 % for a wife without income, + 1 % per dependant; employer 4 %, at least 50 EGP a month."
+    textes:
+      - titre: Law No. 2 of 2018
+        article: art. 40 and tables 1-2
+        cle: loi2-2018
+
+  - id: loi-2020
+    date_effet: "2020-01-01"
+    nature: >
+      Law No. 148 of 2019 merges the former social insurance laws and sets the contribution rates
+      by risk, levied on the contribution wage.
+    portee: rupture
+    statut: verifie
+    avant: "Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980."
+    apres: "Old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 %."
+    textes:
+      - titre: Law No. 148 of 2019
+        article: art. 19, 36, 46, 70, 86
+        cle: loi148-2019
+
+  - id: reglement-2021
+    date_effet: "2021-09-28"
+    nature: >
+      The implementing regulations (Decree No. 2437 of 2021) set the contribution wage between
+      1,000 and 7,000 EGP on 1 January 2020, raised by 15 % each 1 January.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: Decree No. 2437 of 2021
+        article: art. 53
+        cle: dec2437-2021
+
+  - id: bornes-2021-2026
+    periode: "2021-2026"
+    free_period: true
+    nature: >
+      The National Organization for Social Insurance publishes the limits of the contribution wage
+      each year (notices, not published decrees).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Notices of the National Organization for Social Insurance
+        cle: nosi-bornes-2022
+      - titre: Notices of the National Organization for Social Insurance
+        cle: nosi-bornes-2024
+      - titre: Notices of the National Organization for Social Insurance
+        cle: nosi-bornes-2026
+
+parametres:
+  - id: plancher
+    chemin: cotisations_sociales.salaire_cotisation.plancher
+    libelle: Floor of the monthly contribution wage
+    unite: EGP
+    valeurs: {"2020-01-01": 1000, "2021-01-01": 1200, "2022-01-01": 1400, "2023-01-01": 1700,
+              "2024-01-01": 2000, "2025-01-01": 2300, "2026-01-01": 2700}
+    # Valeur de 2020 fixée par le règlement de 2021 (étape reglement-2021), rétroactive : pas d'étape à la date.
+  - id: plafond
+    chemin: cotisations_sociales.salaire_cotisation.plafond
+    libelle: Ceiling of the monthly contribution wage
+    unite: EGP
+    valeurs: {"2020-01-01": 7000, "2021-01-01": 8100, "2022-01-01": 9400, "2023-01-01": 10900,
+              "2024-01-01": 12600, "2025-01-01": 14500, "2026-01-01": 16700}
+  - id: salarie_vieillesse
+    chemin: cotisations_sociales.taux_salarie.vieillesse
+    libelle: Old age, disability and death, employee
+    unite: "%"
+    valeurs: {"2020-01-01": 0.09}
+    etapes: {"2020-01-01": loi-2020}
+  - id: salarie_fin_de_service
+    chemin: cotisations_sociales.taux_salarie.fin_de_service
+    libelle: End-of-service gratuity, employee
+    unite: "%"
+    valeurs: {"2020-01-01": 0.01}
+    etapes: {"2020-01-01": loi-2020}
+  - id: salarie_maladie
+    chemin: cotisations_sociales.taux_salarie.maladie
+    libelle: Sickness, medical care, employee (outside the comprehensive health insurance)
+    unite: "%"
+    valeurs: {"2020-01-01": 0.01}
+    etapes: {"2020-01-01": loi-2020}
+  - id: employeur_vieillesse
+    chemin: cotisations_sociales.taux_employeur.vieillesse
+    libelle: Old age, disability and death, employer
+    unite: "%"
+    valeurs: {"2020-01-01": 0.12}
+    etapes: {"2020-01-01": loi-2020}
+  - id: employeur_fin_de_service
+    chemin: cotisations_sociales.taux_employeur.fin_de_service
+    libelle: End-of-service gratuity, employer
+    unite: "%"
+    valeurs: {"2020-01-01": 0.01}
+    etapes: {"2020-01-01": loi-2020}
+  - id: employeur_accident_soins
+    chemin: cotisations_sociales.taux_employeur.accident_travail_soins
+    libelle: Work injury, medical care, employer (outside the comprehensive health insurance)
+    unite: "%"
+    valeurs: {"2020-01-01": 0.01}
+    etapes: {"2020-01-01": loi-2020}
+  - id: employeur_accident_especes
+    chemin: cotisations_sociales.taux_employeur.accident_travail_especes
+    libelle: Work injury, cash benefits, employer (lowest rate)
+    champ: 0.5 % to 1 % according to the risk of the activity
+    unite: "%"
+    valeurs: {"2020-01-01": 0.005}
+    etapes: {"2020-01-01": loi-2020}
+  - id: employeur_accident_abattement
+    chemin: cotisations_sociales.taux_employeur.abattement_accident_travail_secteur_public
+    libelle: Work injury, cash benefits, reduction for the State and the public sector
+    champ: the rate is halved where the employer pays wage compensation and travel costs itself
+    unite: "%"
+    valeurs: {"2020-01-01": 0.5}
+    etapes: {"2020-01-01": loi-2020}
+  - id: employeur_maladie
+    chemin: cotisations_sociales.taux_employeur.maladie_soins
+    libelle: Sickness, employer (outside the comprehensive health insurance)
+    champ: 3 % (3.25 % for private sector employees)
+    unite: "%"
+    valeurs: {"2020-01-01": 0.03}
+    etapes: {"2020-01-01": loi-2020}
+  - id: employeur_chomage
+    chemin: cotisations_sociales.taux_employeur.chomage
+    libelle: Unemployment, employer
+    unite: "%"
+    valeurs: {"2020-01-01": 0.01}
+    etapes: {"2020-01-01": loi-2020}
+  - id: ash_salarie
+    chemin: assurance_sante_universelle.taux_salarie
+    libelle: Comprehensive health insurance, employee
+    unite: "%"
+    valeurs: {"2018-07-12": 0.01}
+    etapes: {"2018-07-12": loi-2018-ash}
+  - id: ash_conjointe
+    chemin: assurance_sante_universelle.taux_conjointe
+    libelle: Comprehensive health insurance, for a spouse without income
+    unite: "%"
+    valeurs: {"2018-07-12": 0.03}
+    etapes: {"2018-07-12": loi-2018-ash}
+  - id: ash_personne_a_charge
+    chemin: assurance_sante_universelle.taux_personne_a_charge
+    libelle: Comprehensive health insurance, for each child or other dependant
+    unite: "%"
+    valeurs: {"2018-07-12": 0.01}
+    etapes: {"2018-07-12": loi-2018-ash}
+  - id: ash_employeur
+    chemin: assurance_sante_universelle.taux_employeur
+    libelle: Comprehensive health insurance, employer
+    unite: "%"
+    valeurs: {"2018-07-12": 0.04}
+    etapes: {"2018-07-12": loi-2018-ash}
+  - id: ash_minimum_employeur
+    chemin: assurance_sante_universelle.minimum_employeur
+    libelle: Comprehensive health insurance, employer minimum per month
+    unite: EGP
+    valeurs: {"2018-07-12": 50}
+    etapes: {"2018-07-12": loi-2018-ash}

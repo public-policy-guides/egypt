@@ -1,0 +1,393 @@
+_metadonnees:
+  income-tax.arrondi:
+    reference:
+      '2005-07-01':
+      - title: Law No. 91 of 2005, art. 8; repeated by each replacement of art. 8
+          (Decree-law No. 51 of 2011, Law No. 11 of 2013, Decree-law No. 96 of 2015,
+          Law No. 82 of 2017 and later)
+  income-tax.bareme_art8:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 7-8 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 11); wages from 1 July 2005
+      '2011-07-01':
+      - title: Decree-law No. 51 of 2011, art. 12 (Official Gazette No. 25 مكرر (ب)
+          of 28 June 2011, p. 29); from 1 July 2011
+      '2013-06-01':
+      - title: Law No. 11 of 2013, art. 1-2 (Official Gazette No. 20 مكرر of 18 May
+          2013, p. 2-3); wages from 1 June 2013
+      '2015-08-21':
+      - href: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.96-2015.pdf
+        title: Decree-law No. 96 of 2015, art. 1 (Official Gazette No. 34 تابع of
+          20 August 2015, p. 3-4)
+      '2017-07-01':
+      - title: Law No. 82 of 2017, art. 1 (Official Gazette No. 24 مكرر (ج) of 21
+          June 2017, p. 12); wages from 1 July 2017
+      '2018-07-01':
+      - title: Law No. 97 of 2018 (Official Gazette No. 25 مكرر of 23 June 2018, p.
+          5-6); wages from 1 July 2018
+      '2020-07-01':
+      - href: https://manshurat.org/node/66856
+        title: Law No. 26 of 2020, art. 8 as replaced (Official Gazette No. 19 تابع
+          of 7 May 2020, p. 10-12); wages from 1 July 2020
+      '2023-07-01':
+      - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+        title: Law No. 30 of 2023, art. 8 as replaced (Official Gazette No. 24 تابع
+          of 15 June 2023, p. 6-7); wages from July 2023
+      '2023-10-31':
+      - href: https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-175-lsn-2023
+        title: Law No. 175 of 2023, art. 1 (Official Gazette No. 43 مكرر (ج) of 30
+          October 2023, p. 2-3); 2.5 % bracket removed
+      '2024-03-01':
+      - href: https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-7-lsn-2024
+        title: Law No. 7 of 2024, art. 1-2 (Official Gazette No. 7 مكرر (أ) of 21
+          February 2024, p. 3-4; read in the retyped copy of the Egyptian Tax Authority);
+          wages from 1 March 2024
+  income-tax.classe_superieure_seuil:
+    reference:
+      '2023-07-01':
+      - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+        title: Law No. 30 of 2023, art. 8 as replaced (Official Gazette No. 24 تابع
+          of 15 June 2023, p. 6-7); kept by Law No. 175 of 2023 and Law No. 7 of 2024
+  income-tax.classe_superieure_taux_bas:
+    reference:
+      '2023-07-01':
+      - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+        title: Law No. 30 of 2023, art. 8 as replaced (Official Gazette No. 24 تابع
+          of 15 June 2023, p. 6-7); kept by Law No. 175 of 2023 and Law No. 7 of 2024
+  income-tax.classe_superieure_taux_haut:
+    reference:
+      '2023-07-01':
+      - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+        title: Law No. 30 of 2023, art. 8 as replaced (Official Gazette No. 24 تابع
+          of 15 June 2023, p. 6-7); kept by Law No. 175 of 2023 and Law No. 7 of 2024
+  income-tax.exoneration_personnelle:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 13 (Official Gazette No. 23 تابع of 9 June
+          2005)
+      '2013-09-01':
+      - title: Law No. 11 of 2013, art. 1-2
+      '2020-05-08':
+      - href: https://manshurat.org/node/66856
+        title: Law No. 26 of 2020 (Official Gazette No. 19 تابع of 7 May 2020)
+      '2023-07-01':
+      - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+        title: Law No. 30 of 2023, art. 13 as replaced (Official Gazette No. 24 تابع
+          of 15 June 2023)
+      '2024-03-01':
+      - href: https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-7-lsn-2024
+        title: Law No. 7 of 2024, art. 2 (Official Gazette No. 7 مكرر (أ) of 21 February
+          2024; retyped copy of the Egyptian Tax Authority)
+  social-contributions.ash_conjointe:
+    reference:
+      '2018-07-12':
+      - href: https://manshurat.org/node/22914
+        title: Law No. 2 of 2018 (Official Gazette No. 2 تابع (ب) of 11 January 2018),
+          art. 40 and tables 1-2, pp. 46-47
+  social-contributions.ash_employeur:
+    reference:
+      '2018-07-12':
+      - href: https://manshurat.org/node/22914
+        title: Law No. 2 of 2018 (Official Gazette No. 2 تابع (ب) of 11 January 2018),
+          art. 40 and tables 1-2, pp. 46-47
+  social-contributions.ash_minimum_employeur:
+    reference:
+      '2018-07-12':
+      - href: https://manshurat.org/node/22914
+        title: Law No. 2 of 2018 (Official Gazette No. 2 تابع (ب) of 11 January 2018),
+          art. 40 and tables 1-2, pp. 46-47
+  social-contributions.ash_personne_a_charge:
+    reference:
+      '2018-07-12':
+      - href: https://manshurat.org/node/22914
+        title: Law No. 2 of 2018 (Official Gazette No. 2 تابع (ب) of 11 January 2018),
+          art. 40 and tables 1-2, pp. 46-47
+  social-contributions.ash_salarie:
+    reference:
+      '2018-07-12':
+      - href: https://manshurat.org/node/22914
+        title: Law No. 2 of 2018 (Official Gazette No. 2 تابع (ب) of 11 January 2018),
+          art. 40 and tables 1-2, pp. 46-47
+  social-contributions.employeur_accident_abattement:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019), art. 19, 36, 46, 70 and 86; implementing regulations, art. 57-60
+  social-contributions.employeur_accident_especes:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019), art. 19, 36, 46, 70 and 86; implementing regulations, art. 57-60
+  social-contributions.employeur_accident_soins:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019), art. 19, 36, 46, 70 and 86; implementing regulations, art. 57-60
+  social-contributions.employeur_chomage:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019), art. 19, 36, 46, 70 and 86; implementing regulations, art. 57-60
+  social-contributions.employeur_fin_de_service:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019), art. 19, 36, 46, 70 and 86; implementing regulations, art. 57-60
+  social-contributions.employeur_maladie:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019), art. 19, 36, 46, 70 and 86; implementing regulations, art. 57-60
+  social-contributions.employeur_vieillesse:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019), art. 19, 36, 46, 70 and 86; implementing regulations, art. 57-60
+  social-contributions.plafond:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/74436
+        title: Prime Minister's decree No. 2437 of 2021, implementing regulations
+          of Law No. 148 of 2019, art. 53 (Official Gazette No. 38 مكرر (ب) of 28
+          September 2021)
+      '2021-01-01':
+      - href: https://www.nosi.gov.eg/ar/News/Pages/4-1-2022.aspx
+        title: National Organization for Social Insurance, notice of 4 January 2022
+          (administrative notice, not a published decree)
+      '2023-01-01':
+      - href: https://www.nosi.gov.eg/ar/News/Pages/2023-12-17.aspx
+        title: National Organization for Social Insurance, notice of 17 December 2023
+          (administrative notice)
+      '2025-01-01':
+      - href: https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx
+        title: National Organization for Social Insurance, notice of 30 November 2025
+          (administrative notice)
+  social-contributions.plancher:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/74436
+        title: Prime Minister's decree No. 2437 of 2021, implementing regulations
+          of Law No. 148 of 2019, art. 53 (Official Gazette No. 38 مكرر (ب) of 28
+          September 2021)
+      '2021-01-01':
+      - href: https://www.nosi.gov.eg/ar/News/Pages/4-1-2022.aspx
+        title: National Organization for Social Insurance, notice of 4 January 2022
+          (administrative notice, not a published decree)
+      '2023-01-01':
+      - href: https://www.nosi.gov.eg/ar/News/Pages/2023-12-17.aspx
+        title: National Organization for Social Insurance, notice of 17 December 2023
+          (administrative notice)
+      '2025-01-01':
+      - href: https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx
+        title: National Organization for Social Insurance, notice of 30 November 2025
+          (administrative notice)
+  social-contributions.salarie_fin_de_service:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019); implementing regulations, art. 57-60
+  social-contributions.salarie_maladie:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019); implementing regulations, art. 57-60
+  social-contributions.salarie_vieillesse:
+    reference:
+      '2020-01-01':
+      - href: https://manshurat.org/node/61247
+        title: Law No. 148 of 2019 (Official Gazette No. 33 مكرر (أ) of 19 August
+          2019); implementing regulations, art. 57-60
+income-tax.arrondi:
+  '2005-07-01': 10
+income-tax.bareme_art8:
+  '2005-07-01':
+  - - 0
+    - 0
+  - - 5000
+    - 0.1
+  - - 20000
+    - 0.15
+  - - 40000
+    - 0.2
+  '2011-07-01':
+  - - 0
+    - 0
+  - - 5000
+    - 0.1
+  - - 20000
+    - 0.15
+  - - 40000
+    - 0.2
+  - - 10000000
+    - 0.25
+  '2013-06-01':
+  - - 0
+    - 0
+  - - 5000
+    - 0.1
+  - - 30000
+    - 0.15
+  - - 45000
+    - 0.2
+  - - 250000
+    - 0.25
+  '2015-08-21':
+  - - 0
+    - 0
+  - - 6500
+    - 0.1
+  - - 30000
+    - 0.15
+  - - 45000
+    - 0.2
+  - - 200000
+    - 0.225
+  '2017-07-01':
+  - - 0
+    - 0
+  - - 7200
+    - 0.1
+  - - 30000
+    - 0.15
+  - - 45000
+    - 0.2
+  - - 200000
+    - 0.225
+  '2018-07-01':
+  - - 0
+    - 0
+  - - 8000
+    - 0.1
+  - - 30000
+    - 0.15
+  - - 45000
+    - 0.2
+  - - 200000
+    - 0.225
+  '2020-07-01':
+  - - 0
+    - 0
+  - - 15000
+    - 0.025
+  - - 30000
+    - 0.1
+  - - 45000
+    - 0.15
+  - - 60000
+    - 0.2
+  - - 200000
+    - 0.225
+  - - 400000
+    - 0.25
+  '2023-07-01':
+  - - 0
+    - 0
+  - - 21000
+    - 0.025
+  - - 30000
+    - 0.1
+  - - 45000
+    - 0.15
+  - - 60000
+    - 0.2
+  - - 200000
+    - 0.225
+  - - 400000
+    - 0.25
+  '2023-10-31':
+  - - 0
+    - 0
+  - - 30000
+    - 0.1
+  - - 45000
+    - 0.15
+  - - 60000
+    - 0.2
+  - - 200000
+    - 0.225
+  - - 400000
+    - 0.25
+  '2024-03-01':
+  - - 0
+    - 0
+  - - 40000
+    - 0.1
+  - - 55000
+    - 0.15
+  - - 70000
+    - 0.2
+  - - 200000
+    - 0.225
+  - - 400000
+    - 0.25
+income-tax.classe_superieure_seuil:
+  '2020-07-01': null
+  '2023-07-01': 1200000
+income-tax.classe_superieure_taux_bas:
+  '2023-07-01': 0.25
+income-tax.classe_superieure_taux_haut:
+  '2023-07-01': 0.275
+income-tax.exoneration_personnelle:
+  '2005-07-01': 4000
+  '2013-09-01': 7000
+  '2020-05-08': 9000
+  '2023-07-01': 15000
+  '2024-03-01': 20000
+social-contributions.ash_conjointe:
+  '2018-07-12': 0.03
+social-contributions.ash_employeur:
+  '2018-07-12': 0.04
+social-contributions.ash_minimum_employeur:
+  '2018-07-12': 50
+social-contributions.ash_personne_a_charge:
+  '2018-07-12': 0.01
+social-contributions.ash_salarie:
+  '2018-07-12': 0.01
+social-contributions.employeur_accident_abattement:
+  '2020-01-01': 0.5
+social-contributions.employeur_accident_especes:
+  '2020-01-01': 0.005
+social-contributions.employeur_accident_soins:
+  '2020-01-01': 0.01
+social-contributions.employeur_chomage:
+  '2020-01-01': 0.01
+social-contributions.employeur_fin_de_service:
+  '2020-01-01': 0.01
+social-contributions.employeur_maladie:
+  '2020-01-01': 0.03
+social-contributions.employeur_vieillesse:
+  '2020-01-01': 0.12
+social-contributions.plafond:
+  '2020-01-01': 7000
+  '2021-01-01': 8100
+  '2022-01-01': 9400
+  '2023-01-01': 10900
+  '2024-01-01': 12600
+  '2025-01-01': 14500
+  '2026-01-01': 16700
+social-contributions.plancher:
+  '2020-01-01': 1000
+  '2021-01-01': 1200
+  '2022-01-01': 1400
+  '2023-01-01': 1700
+  '2024-01-01': 2000
+  '2025-01-01': 2300
+  '2026-01-01': 2700
+social-contributions.salarie_fin_de_service:
+  '2020-01-01': 0.01
+social-contributions.salarie_maladie:
+  '2020-01-01': 0.01
+social-contributions.salarie_vieillesse:
+  '2020-01-01': 0.09

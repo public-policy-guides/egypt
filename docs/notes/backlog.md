@@ -1802,6 +1802,15 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       CI verte, non fusionnée. Année = loi au 1er janvier (2020 au barème 2018, 2005 nulle). Non modélisé : impôt
       temporaire de 5 % (décret-loi 44/2014, fin non écrite), cotisations de la loi 79/1975 avant 2020, méthode de
       calcul du règlement d'exécution pour la réduction (non lu).
+- [x] SOC (raccord guide ↔ modèle, 28/12) : data/arbre-modele.yml (26 feuilles, capturé sur openfisca-egypt main 7c85f76,
+      environnement jetable : pas encore de version PyPI) et data/instantanes.yml ; chemins posés dans income-tax.yml
+      (exonération, barème art. 8 2005-2024, arrondi, classe supérieure) et nouveau dispositif social-contributions.yml
+      (bornes 2020-2026, taux 148/2019, ASU 2/2018) ; [modele] au socle.toml. Raccord : 23/26 feuilles couvertes,
+      23 paramètres comparés, 0 écart. Non couverts : impot_revenu.classes, impot_revenu.reduction (barèmes à montant,
+      type non saisi), taux_employeur.maladie_indemnites (0,25 % : la page dit « 3 % ou 3,25 % »). Sans chemin :
+      tranche_taux_zero, taux_marginal_superieur (lus dans le barème, pas de feuille propre).
+- [ ] SOC suite : bascule [parametres] source = "modele" (possible selon ppg-contribute) ; recapturer arbre et
+      instantané après chaque version du modèle, puis sur la version PyPI quand Q240 sera levée.
 - [ ] MOD-31 PyPI : PR #4 (OIDC) en attente du geste de l'auteur (Q240) ; après fusion, vérifier la publication et
       le tag ; puis monter la dépendance là où elle sert (aucune encore).
 - [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, assurance santé universelle (loi 2/2018),

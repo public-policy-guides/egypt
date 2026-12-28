@@ -4,7 +4,7 @@ socles = ["../core"]
 ecartes = []
 
 [session]
-voisins = ["../core", "${POLICY_GUIDES_SOURCES}/egypt"]
+voisins = ["../core", "../../openfisca-egypt", "${POLICY_GUIDES_SOURCES}/egypt"]
 relais = "docs/notes/backlog*.md"
 nb_relais = 2
 nb_fichiers = 10
@@ -29,3 +29,14 @@ working_notes_blocking = true
 # Pays au manifeste de ~/data (ppg-sanity, contrôle data) : clé « egypte ».
 [sanity]
 country = "egypte"
+
+# Modèle OpenFisca du pays (raccord guide ↔ modèle : data/arbre-modele.yml, data/instantanes.yml).
+# openfisca-egypt n'est pas encore sur PyPI (Q240) : capture sur un clone de main, environnement jetable :
+#   uv run --with <clone openfisca-egypt main> ppg-coverage --module openfisca_egypt:CountryTaxBenefitSystem \
+#       --write-tree data/arbre-modele.yml
+#   uv run --with <clone> ppg-snapshots --module openfisca_egypt:CountryTaxBenefitSystem \
+#       --from-measures dispositifs --output data/instantanes.yml
+[modele]
+systeme = "openfisca_egypt:CountryTaxBenefitSystem"
+distribution = "openfisca-egypt"
+depot = "../../openfisca-egypt"
