@@ -14,11 +14,11 @@ Draft, first version (December 2026). This guide sets out, for each scheme, its 
 
 ::: {.sommaire-parties}
 
-- [The actual State budget](./budget/)
+### I. [The actual State budget](./budget/) {#partie-1}
 
-  Revenue and expenditure by main chapter, as a share of GDP, and taxes by type, from 2008/09 to 2024/25, according to the final account laws.
+[The framework]{.etiquette-compte}
 
-  [The framework]{.etiquette-compte}
+Revenue and expenditure by main chapter, as a share of GDP, and taxes by type, from 2008/09 to 2024/25, according to the final account laws.
 
 ### III. Generation and allocation of primary income {#partie-2}
 
@@ -50,7 +50,7 @@ Current taxes on income and social contributions: what households pay, and the c
 
 - [Corporate income tax](./corporate-tax/)
 
-  The tax on the profits of legal persons under Law No. 91 of 2005: the general rate (20 %, then 22.5 % since 2015), the rates of the Suez Canal, the petroleum authority, the Central Bank and oil companies, and the tax withheld on Treasury bills and bonds.
+  What companies pay on their profits, from the law of 1939 to that of 2026, what the tax yields, and how banks are taxed on the yields of State debt.
 
 - [Social contributions](./social-contributions/)
 

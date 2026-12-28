@@ -19,7 +19,9 @@ dans « How the tax is computed » (impôt sur le revenu, TVA) et « The law on 
 - [ ] C4 « The law in force » (impôt sur les sociétés) : un seul enfant (Investment Law of 2017) ; un intertitre
       d'ouverture lèverait C4 mais ferait naître C3.
 - [ ] C6 (2) : « How the tax is computed » (impôt sur le revenu), « The benefits of Law No. 148 of 2019 » (cotisations).
-- [ ] B1 « Sources and dating » (impôt sur les sociétés) : recoupe l'ouverture du chapitre.
+- [ ] B1 (impôt sur les sociétés) : après core#383 (28/12), l'ouverture du chapitre et « Overview » se recoupent
+      (0,42 pour un seuil de 0,40) ; résumé du volume réécrit le 28/12 (les deux autres B1 levés). C1 et C4 de
+      « The tax on built real estate » levés par core#383.
 - [ ] Les huit pages de présentation portaient le TODO « figure “What … weighs” » : à reprendre dans la vue
       d'ensemble de chaque chapitre quand une série existe.
 
