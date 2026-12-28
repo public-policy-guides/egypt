@@ -1,9 +1,9 @@
 # Art. 163, tableau 5 et art. 40/55 — loi 148/2019 et règlement 2437/2021 (27/12/2026)
 
-**Sources lues** (corpus local `~/data/policy-guides-sources/egypt/corpus/jo/`) :
+**Sources lues** (corpus local `~/data/policy-guides-sources/egypt/corpus/official-gazettes/`) :
 - loi : `manshurat-loi-ss-148-2019-ar.pdf`, JO n° 33 مكرر (أ) du 19/8/2019. **Convention vérifiée** : page du JO = page PDF + 1.
 - règlement : `manshurat-reglement-ss-148-2019-ar.pdf` (286 p.), décision du Premier ministre 2437/2021, JO n° 38 مكرر (ب) du 28/9/2021. **Convention vérifiée** : l'en-tête est en haut de la page, page du JO = page du PDF (p. 76 : en-tête « ٧٦ »).
-- Lecture sur images (`pdftoppm`), la couche texte du règlement (normalisée NFKC) n'ayant servi qu'à situer les passages. Le fichier ne s'appelait plus `corpus/egypte/…` : chemin actuel `corpus/jo/`.
+- Lecture sur images (`pdftoppm`), la couche texte du règlement (normalisée NFKC) n'ayant servi qu'à situer les passages. Le fichier ne s'appelait plus `corpus/egypte/…` : chemin actuel `corpus/official-gazettes/`.
 
 ## Q1 — Art. 163 : la « différence » est-elle versée seulement si elle est positive ?
 
