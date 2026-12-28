@@ -133,9 +133,8 @@ parties:
     - {topic: "Value added tax", volume: vat}
   - slug: corporate-tax
     titre: Corporate income tax
-    resume: 'The tax on the profits of legal persons under Law No. 91 of 2005: the general rate
-      (20 %, then 22.5 % since 2015), the rates of the Suez Canal, the petroleum authority, the
-      Central Bank and oil companies, and the tax withheld on Treasury bills and bonds.'
+    resume: 'What companies pay on their profits, from the law of 1939 to that of 2026, what the
+      tax yields, and how banks are taxed on the yields of State debt.'
     chapitres:
     - index.qmd
     - _corporate_tax.qmd
