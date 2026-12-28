@@ -1776,9 +1776,16 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       mesures, recours 15 j), cite `egypt-decision-175-2024-pain` au lieu du résumé de presse.
 - [x] TXT-23 CLOS par roadmap (27/12, feuille de route 552b50e) : registre 208 entrées — verifie 113, annonce 63
       (presse/communiqués pour l'essentiel), reproduction 19, a_verifier 12, bloque 1.
-- [ ] MOD-30 (amorce du modèle OpenFisca : IR 91/2005, cotisations 148/2019, cas types) : EN ATTENTE de la décision de
-      l'auteur sur la création du dépôt (aucun openfisca-egypt n'existe) ; options envoyées à roadmap le 28/12 : (a) org
-      openfisca, (b) org public-policy-guides (reco), (c) benjello privé, (d) local seulement en attendant.
+- [x] MOD-30 lot 1 (28/12) : dépôt openfisca/openfisca-egypt créé (Q237 a, accord de l'auteur), PR #1 ouverte, CI verte
+      (3.11, 3.12), NON fusionnée (relecture) : IR des salaires (exonération art. 13 depuis 2005, barème art. 8 par
+      classes depuis 7/2020, classe supérieure 25/27,5 %, arrondi 10 EGP) ; cotisations salariales 148/2019 (bornes
+      2020-2026, 9 + 1 + 1 %) ; 11 cas types tirés des tableaux du guide.
+- [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, cotisations
+      patronales (12 %, 1 %, accidents 0,5-1 %, maladie 3-3,25 %, chômage 1 %), assurance santé universelle (loi 2/2018),
+      retenue de 10 % de l'art. 72 bis, plafond des primes d'assurance (art. 13) ; bornes 2021-2026 = communiqués NOSI
+      (pas de texte publié) ; loi 7/2024 lue sur copie retapée de l'ETA ; dates d'effet « salaires » vs autres revenus
+      (la loi distingue ; le modèle applique la date des salaires) ; période annuelle au 1er janvier (2024 calculé au
+      barème 175/2023, la loi 7/2024 s'appliquant aux salaires dès mars 2024).
 - [x] TXT-23 lot 4 (27/12) : décret du PM 715/2026 (butane, 275/550/22 000 EGP) lu au JO n° 10 مكرر (ب) du 10/3/2026
       (SIS handle 122921, sources PR #29) : registre verifie, @tbl-butane (note e), référence vers le JO ; ses visas
       établissent que 3752/2025 est un décret du PM (note g). 3001/2024, 1287/2025, 3752/2025 : absents du plein texte
