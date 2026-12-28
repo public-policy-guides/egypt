@@ -4576,7 +4576,7 @@
  {
   "id": "pm-dec715-2026",
   "type": "legislation",
-  "title": "قرار رئيس مجلس الوزراء رقم 715 لسنة 2026 بشأن تحديد سعر بيع الغاز السائل (البوتاجاز) ...",
+  "title": "قرار رئيس مجلس الوزراء رقم 715 لسنة 2026",
   "issued": {
    "date-parts": [
     [
@@ -4586,8 +4586,9 @@
     ]
    ]
   },
-  "note": "الجريدة الرسمية 10/3/2026 ; texte reproduit par Dostor ; 275/550 EGP",
-  "URL": "https://www.dostor.org/5451939"
+  "note": "الجريدة الرسمية، العدد 10 مكرر (ب)، 10 مارس 2026، ص 2-3 ; copie électronique de l'Imprimerie nationale (dépôt du Service d'information de l'État)",
+  "URL": "https://mediadr.sis.gov.eg/xmlui/bitstream/handle/123456789/122921/OG10_20260310_5099.pdf?sequence=2&isAllowed=y",
+  "jurisdiction": "Egypt"
  },
  {
   "id": "pm-dec1012-2018",
