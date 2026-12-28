@@ -1796,7 +1796,14 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       de la note du tableau 4 non appliquée (portée et année de départ non écrites). Non modélisé : indépendants 5 %,
       retraités 2 %, loi 112/1980 (plafond familial 7 %), années avant 2020 ; cotisations ASU hors des totaux (déduction IR
       non établie).
-- [ ] MOD-31 (4) barèmes IR avant 7/2020 (@tbl-it-2011-2013, @tbl-it-2017).
+- [x] MOD-31 (3) PR #5 fusionnée par roadmap (0.3.0) ; lectures ASU gardées (reco).
+- [x] MOD-31 (4) (28/12) : openfisca-egypt PR #6 (barèmes art. 8 de 2005, 2011, 2013, 2015 ; réduction 2017-2018 selon
+      la tranche la plus haute, limite haute incluse ; arrondi à 10 EGP dès 2005, relu aux JO 2011 et 2013 ; 0.4.0),
+      CI verte, non fusionnée. Année = loi au 1er janvier (2020 au barème 2018, 2005 nulle). Non modélisé : impôt
+      temporaire de 5 % (décret-loi 44/2014, fin non écrite), cotisations de la loi 79/1975 avant 2020, méthode de
+      calcul du règlement d'exécution pour la réduction (non lu).
+- [ ] MOD-31 PyPI : PR #4 (OIDC) en attente du geste de l'auteur (Q240) ; après fusion, vérifier la publication et
+      le tag ; puis monter la dépendance là où elle sert (aucune encore).
 - [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, assurance santé universelle (loi 2/2018),
       retenue de 10 % de l'art. 72 bis, plafond des primes d'assurance (art. 13) ; bornes 2021-2026 = communiqués NOSI
       (pas de texte publié) ; loi 7/2024 lue sur copie retapée de l'ETA ; dates d'effet « salaires » vs autres revenus
