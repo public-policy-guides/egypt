@@ -3,7 +3,7 @@
 Suite de `docs/notes/doc-prestations-relecture-jo-2026-12-27.md` (1ʳᵉ passe : 21 fin, 22, 24-26, 31, 32-33, 44, 99, 104-107, 156, 157, 163).
 
 **Source lue** : loi 148/2019, JO n° 33 مكرر (أ) du 19/8/2019, fac-similé
-`corpus/jo/manshurat-loi-ss-148-2019-ar.pdf`, lu sur images (`pdftoppm -r 110`, PDF 33 à 62).
+`corpus/official-gazettes/manshurat-loi-ss-148-2019-ar.pdf`, lu sur images (`pdftoppm -r 110`, PDF 33 à 62).
 **Pagination (vérifiée)** : page du JO = page du PDF + 1 (PDF 33 porte l'en-tête « 34 », PDF 61 porte « 62 »).
 Les « p. » ci-dessous sont celles du JO.
 **Cible collationnée** : `site/en/social-contributions/_social_contributions.qmd` (lignes d'après l'état du

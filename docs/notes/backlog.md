@@ -1612,6 +1612,12 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [x] 2026-12-26 (Q81 tranchée par l'auteur, étape 1) : PR mena #6 fusionnée (afd9127) : bloc `egypte` du registre
       remplacé par `egypte: []` et un renvoi commenté ; AGENTS.md de mena ; rien supprimé. Contrôle : 180 entrées
       identiques dans le dépôt egypt aux chemins repathés près.
+- [x] 2026-12-27 (Q208 a) : `corpus/jo/` → `corpus/official-gazettes/`, `corpus/presse/` → `corpus/press/` par
+      `ppg-move --apply` (liens physiques, 171 + 58 fichiers) ; chemins réécrits (`ppg-repath`) dans le dépôt de sources
+      (sources PR #28 : registre, provenance.csv à octets près, AGENTS, notes) et dans le guide (notes, commentaires) ;
+      table `docs/correspondance/2026-12-27-q208-noms-anglais.csv` du dépôt de sources. Le `pilier: jo` du registre est
+      une valeur, pas un chemin : inchangé (piège : `ppg-repath --repo` le réécrivait, corrigé à la main).
+- [ ] EN ATTENTE passe A de restic + accord de l'auteur : supprimer `corpus/jo/` et `corpus/presse/` (anciens chemins).
 - [ ] EN ATTENTE du feu de roadmap (passe de sauvegarde A qui inclut egypt ; accord de l'auteur DONNÉ le 2026-12-26) : suppression de `mena/corpus/egypte`
       (liens physiques ; data-guard demande l'accord de l'auteur), des scripts et tests `egypte_*` et de `capmas.py`
       dans mena (les tests se sautent déjà sans corpus), par PR mena.
@@ -1620,8 +1626,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       CAPMAS « versements du ministère de la Solidarité » ; annuité art. 111 → entrée « Assurance sociale — loi 148/2019 ».
 - [x] 2026-12-26 : producteurs lus (sources-egypt PR #3) : règlement 2437/2021 → JO n° 38 مكرر (ب) (jo/ juste) ;
       2047/2025 et 207/2023 = décisions ministérielles (« قرار وزارى ») → Waqa'i.
-- [x] 2026-12-26 (accord de l'auteur ; sources-egypt PR #4) : déplacé `corpus/jo/alamiria-decision-2047-2025-carburants-ar.html`
-      et `corpus/jo/alamiria-decision-207-2023-electricite-ar.html` vers `corpus/waqai/` (et leur ligne de provenance).
+- [x] 2026-12-26 (accord de l'auteur ; sources-egypt PR #4) : déplacé `corpus/official-gazettes/alamiria-decision-2047-2025-carburants-ar.html`
+      et `corpus/official-gazettes/alamiria-decision-207-2023-electricite-ar.html` vers `corpus/waqai/` (et leur ligne de provenance).
 
 ## Contrôles du 2026-12-26 (9 contrôles de cote-divoire/docs/notes/consignes-controles.md)
 
@@ -1768,6 +1774,9 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       (sources PR #23), en-tête lu sur image, corps sur la couche texte ; registre : entrée JO verifie, entrée presse
       renommée (coquille « 157 ») ; page subsidies : paragraphe réécrit d'après le texte (art. 2-4, 7-9 ; 18 infractions,
       mesures, recours 15 j), cite `egypt-decision-175-2024-pain` au lieu du résumé de presse.
+- [x] TXT-23, SIS plein texte complété (janv.-août 2025, 27/12) : aucun acte de la hausse Takāful d'avril 2025, aucun
+      décret PM de l'art. 14 de la loi 12/2025, aucune décision de la formule (grep 540/2015, 2703/2023, « 12 لسنه 2025 »,
+      « تكافل وكرامه », « الدعم النقدي ») : indécidable sur le dépôt SIS (5/2024-5/2026) ; ne rouvrir qu'avec une nouvelle source.
 - [ ] TXT-23, lot suivant : décision du 30/5/2024 (prix du pain 20 piastres, lacune SIS 11/5-27/6/2024 : chercher ses
       citations par `ppg-dspace grep` ; 175/2024 ne la vise pas). Grep du 27/12 (2024, 2026 complets, 2025 partiel) :
       aucune citation (couche texte coupée par les tatweel, motifs de phrase peu fiables).

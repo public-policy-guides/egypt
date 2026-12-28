@@ -1,7 +1,7 @@
 # Relecture sur l'image du JO — prestations de la loi 148/2019 (27/12/2026)
 
 **Source lue** : loi 148/2019, JO n° 33 مكرر (أ) du 19/8/2019, fac-similé
-`corpus/jo/manshurat-loi-ss-148-2019-ar.pdf` (153 p.), lu sur images (`pdftoppm -r 110`).
+`corpus/official-gazettes/manshurat-loi-ss-148-2019-ar.pdf` (153 p.), lu sur images (`pdftoppm -r 110`).
 **Convention de pagination (vérifiée)** : page du JO = page du PDF + 1 (la page PDF 25 porte
 l'en-tête « 26 », la page PDF 62 porte « 63 »). Les « p. » ci-dessous sont celles du JO.
 **Cible collationnée** : `site/en/social-contributions/_social_contributions.qmd` (lignes citées
