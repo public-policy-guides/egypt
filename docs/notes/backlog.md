@@ -1831,6 +1831,15 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       primes déduites du salaire principal seul (reliquat non reporté). Non modélisé : sommes versées aux non-résidents
       (art. 11 avant 2013). Guide : chemin autres_employeurs_taux ; arbre (31 feuilles) et instantané recapturés ;
       ppg-agreement valeur 54/60, date 53/57 (point nouveau d'accord).
+- [x] MOD-31 (8) (28/12) : openfisca-egypt#10 fusionnée (b3610af, 0.8.0, non publiée) : revenus non salariaux dans le
+      revenu net total (art. 6) : bénéfice commercial et industriel saisi net (art. 17-30 non modélisés) ; professions
+      non commerciales (frais réels avec comptabilité régulière, sinon 10 % forfaitaires, art. 35 ; cotisations
+      d'association et primes plafonnées à 3 000 EGP, puis dès 30/2023 (16/6/2023) 15 % ou 10 000 EGP le plus petit,
+      art. 33) ; loyers d'immeubles bâtis moins 50 % (art. 39, 41). Lectures : catégories prises à zéro au moins (pas de
+      compensation des pertes) ; « revenu net imposable » de l'art. 33 = revenu de la profession avant cette déduction.
+      Non modélisés : déduction de l'impôt foncier bâti (art. 45), terres agricoles et valeurs locatives avant 196/2008,
+      exonérations de l'art. 36, dons (art. 34). Guide : 4 chemins (professions, foncier) ; arbre (35 feuilles) et
+      instantané recapturés ; ppg-agreement valeur 59/65, date 58/62 (5 points nouveaux d'accord).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
       décret-loi 44/2014 art. 1 ; variable impot_temporaire hors impot_revenu, assiette du barème de l'art. 8 ; 0.5.0),
       CI verte, NON fusionnée (choix de lecture à relire). Année 2014 seule : fin non écrite (44/2014 : trois ans « à
@@ -1839,7 +1848,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       sur la doctrine de l'Autorité fiscale. Bénéfices des sociétés non modélisés. Après fusion : chemin du dispositif
       et recapture de l'arbre (SOC suite).
 - [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, assurance santé universelle (loi 2/2018),
-      retenue de 10 % de l'art. 72 bis et plafond des primes (art. 13) FAITS le 28/12 (0.6.0, 0.7.0) ; bornes 2021-2026 = communiqués NOSI
+      retenue de 10 % de l'art. 72 bis, plafond des primes (art. 13) et revenus non salariaux FAITS le 28/12 (0.6.0-0.8.0) ; bornes 2021-2026 = communiqués NOSI
       (pas de texte publié) ; loi 7/2024 lue sur copie retapée de l'ETA ; dates d'effet « salaires » vs autres revenus
       (la loi distingue ; le modèle applique la date des salaires) ; période annuelle au 1er janvier (2024 calculé au
       barème 175/2023, la loi 7/2024 s'appliquant aux salaires dès mars 2024).
