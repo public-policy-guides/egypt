@@ -50,7 +50,7 @@ current Egyptian pounds (EGP). Revenue: tables of taxes of the
 This chapter covers the [corporate income tax](#g-impot-societes) that Egypt levies on the profits of companies and other legal
 persons, and the [tax withheld at source](#g-retenue-source-bons-tresor) on the yields of [Treasury bills and bonds](#g-bons-obligations-tresor), which falls
 mainly on banks. Both are set by the Income Tax Law No. 91 of 2005, the same law that taxes
-the income of natural persons ([Personal income tax](../income-tax/_income_tax.html#sec-income-tax)).
+the income of natural persons ([Personal income tax](../income-tax/index.html#sec-income-tax)).
 Article 47 levies an annual tax on the total net profits of legal persons, "whatever their
 object"; article 48 lists who is a legal person for this purpose: companies of capital and of
 persons, de facto companies, cooperatives, public bodies for their taxable activity, banks,
@@ -137,7 +137,7 @@ The chapter sets out the revenue of both taxes by component (@sec-ct-revenue), t
 tax on profits (@sec-ct-rates), the tax on Treasury bills and bonds (@sec-ct-bills), then the
 law in force (@sec-ct-state-of-law). The optional turnover regime of firms with a turnover up to
 20 million EGP, which covers legal persons too, is set out in the volume on the personal income
-tax ([Firms with a turnover up to 20 million EGP](../income-tax/_income_tax.html#sec-it-small-firms)).
+tax ([Firms with a turnover up to 20 million EGP](../income-tax/index.html#sec-it-small-firms)).
 
 ## Revenue {#sec-ct-revenue}
 
@@ -219,7 +219,7 @@ Markdown(t.map(lambda x: "–" if pd.isna(x) else s.fmt(x, 1)).to_markdown(disab
 *Source*: as for @fig-ct-revenue. (a) "–": line not printed in the edition that gives the year.
 (b) The four components add up to the corporate profits tax, up to rounding (±1 million EGP).
 (c) Total taxes: as in the volume on the actual State budget
-([The actual State budget](../budget/_budget.html#sec-budget)).
+([The actual State budget](../budget/index.html#sec-budget)).
 
 ```{python}
 #| label: tbl-ct-shares
@@ -237,12 +237,12 @@ Markdown(u.map(lambda x: s.fmt(x, 1)).to_markdown(disable_numparse=True))
 ```
 
 *Source*: revenue as for @fig-ct-revenue; State revenue: actual revenue of the central
-government ([The actual State budget](../budget/_budget.html#sec-budget)); GDP at market prices
+government ([The actual State budget](../budget/index.html#sec-budget)); GDP at market prices
 (CAPMAS statistical yearbooks; Ministry of Planning for 2023/24 and 2024/25, preliminary). Values
 computed. (a) Numerator and denominator are both actual amounts. (b) GDP is on a 2006/07 base for
 2008/09 and 2009/10, on a 2016/17 base from 2010/11 to 2021/22 and on a 2021/22 base from 2022/23;
 the segments are not rebased, and a share of GDP is compared across segments with caution
-([The actual State budget](../budget/_budget.html#sec-budget)).
+([The actual State budget](../budget/index.html#sec-budget)).
 
 ## The rates {#sec-ct-rates}
 
@@ -250,7 +250,7 @@ The tax on legal persons is proportional: a single rate applies to the whole of 
 profit, rounded down to the nearest ten pounds. Title III also contains rules proper to legal
 persons, among them the ceiling on deductible interest (art. 52), set out with its amendments of
 2023 and 2026 in the volume on the personal income tax
-([Provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)).
+([Provisions outside the schedule amended in 2026](../income-tax/index.html#sec-it-2026)).
 
 The rules that set the profit itself are in @sec-ct-base.
 
@@ -595,9 +595,9 @@ in a base separate from the other taxable revenues (@tbl-ct-bills).
 
 Firms with an annual turnover up to 20 million EGP, legal persons included, may opt for a tax on
 turnover instead of the tax on profits since March 2025
-([Firms with a turnover up to 20 million EGP](../income-tax/_income_tax.html#sec-it-small-firms)).
+([Firms with a turnover up to 20 million EGP](../income-tax/index.html#sec-it-small-firms)).
 Law No. 151 of 2026 also amends the ceiling on deductible interest of legal persons (art. 52) and
-the tax on dividends ([Provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)).
+the tax on dividends ([Provisions outside the schedule amended in 2026](../income-tax/index.html#sec-it-2026)).
 
 ### Investment Law of 2017, free zones and special economic zones {#sec-ct-investment}
 

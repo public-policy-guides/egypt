@@ -64,7 +64,7 @@ beyond. Three texts have changed the structure of the schedule since 2005 (@tbl-
   through the [tax reduction](#g-reduction-impot), then, from 2020, through the classes of total income.
 
 All taxes together brought in 2,202 billion EGP in 2024/25, 83 % of State revenue
-([The actual State budget](../budget/_budget.html#sec-budget)). The personal income tax yields 375 billion of this, 17 % of all taxes and 2.1 % of
+([The actual State budget](../budget/index.html#sec-budget)). The personal income tax yields 375 billion of this, 17 % of all taxes and 2.1 % of
 GDP, against 19 billion, 9.4 % and 1.2 % in 2011/12, and 13 billion, 8.2 % and 1.3 % in
 2008/09 (@sec-it-revenue).
 
@@ -138,10 +138,10 @@ from movable capital: 35 million EGP in 2009/10), stamp duty, social solidarity 
 tax and other. Sections add up
 to the published totals, up to rounding (±2 million; in 2008/09, 2 million EGP of the line "general income tax" (الضريبة العامة على
 الدخل), counted in the total of natural persons, fall into none of the three sections); total taxes equal those of the final
-account laws from 2015/16 ([The actual State budget](../budget/_budget.html#sec-budget)), and before that those of the table of the evolution of
+account laws from 2015/16 ([The actual State budget](../budget/index.html#sec-budget)), and before that those of the table of the evolution of
 tax revenue of the 2017/18 edition for 2011/12 to 2014/15, and those of the table "المصروفات
 والإيرادات" of the same edition as the detail for 2008/09 and 2010/11. Shares of GDP: GDP at market prices of
-[The actual State budget](../budget/_budget.html#sec-budget) (CAPMAS statistical yearbooks; 2008/09 on a 2006/07 base, from the 2012 yearbook).
+[The actual State budget](../budget/index.html#sec-budget) (CAPMAS statistical yearbooks; 2008/09 on a 2006/07 base, from the 2012 yearbook).
 In 2009/10, the Ministry's Financial Monthly Report of February 2012 (table 12-a) gives the
 same amounts, to the million, except the corporate profits tax (60,215 million EGP against
 60,200) [@mof-rapport-mensuel-2012-02]. The report's line "Taxes on Corporate Profits, of which"
@@ -585,7 +585,7 @@ and 87 bis) and Law No. 199 of 2020, did not touch them [@loi26-2020; @loi199-20
 2020 repealed that chapter, save art. 126 (general rules issued by the
 Minister) [@loi206-2020, art. 4, *Gazette* p. 3]. Since 20 October 2020, objections to the income
 tax follow the unified procedure described in the chapter on value added tax
-([Value added tax, how the tax is computed](../vat/_vat.html#sec-vat-calc-appeals)): thirty days to object, internal committees, appeal committees chaired by a
+([Value added tax, how the tax is computed](../vat/index.html#sec-vat-calc-appeals)): thirty days to object, internal committees, appeal committees chaired by a
 member of a judicial body, then the administrative courts within sixty days instead of the court
 of first instance [@loi206-2020, art. 55-67, *Gazette* p. 31-39].
 
@@ -911,7 +911,7 @@ corrigendum of 8 August 2026:
   their total investments; the benefit ends when the term of the loans for carrying out the main
   works of the project expires [@loi151-2026, art. 1, *Gazette* p. 13-14].
 - **Deduction of the solidarity contribution** to universal health insurance from taxable income
-  (art. 23, item 10, and art. 33, item 5; [Social contributions, comprehensive health insurance](../social-contributions/_social_contributions.html#sec-sc-uhi)).
+  (art. 23, item 10, and art. 33, item 5; [Social contributions, comprehensive health insurance](../social-contributions/index.html#sec-sc-uhi)).
 - **Listings**: a company that lists its shares on the Egyptian Exchange, with a market value of
   at least 50 billion EGP and a float of at least 20 % or 10 billion EGP, deducts 15 % from its
   tax for three years (art. 3 of the law).

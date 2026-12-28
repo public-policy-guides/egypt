@@ -262,7 +262,7 @@ case ends on repayment with compensation of half the amount (art. 43, *Gazette* 
 A decree of the Prime Minister of 26 November 2025 links the cash support programmes to the
 comprehensive health insurance: the persons unable to pay who appear in the ministry's databases of
 these programmes are registered in it automatically, the Treasury paying their contributions
-([Social contributions](../social-contributions/_social_contributions.html#sec-sc-uhi))
+([Social contributions](../social-contributions/index.html#sec-sc-uhi))
 [@pm-decree-4331-2025, art. 1-3].
 
 ## Appropriations and households covered
@@ -324,7 +324,7 @@ not published.
 The two records agree to within a few per cent in recent years (2022/23: 23.9 billion paid
 according to CAPMAS; 21.5 billion from Ministry of Finance funds plus 129.8 million dollars). In
 the budget, the programme's own share remains merged in the line "social security pension,
-Takāful and Karāma" of Chapter 4 ([Subsidies, grants and social benefits](../subsidies/_subsidies.html#sec-subventions)).
+Takāful and Karāma" of Chapter 4 ([Subsidies, grants and social benefits](../subsidies/index.html#sec-subventions)).
 The citizen budget of the Ministry of Finance gives the split for 2023/24, month by month: 32,499.0
 million EGP actually paid under Takāful and Karāma, to between 4.35 and 4.58 million beneficiaries
 a month, and 1,574.9 million under the social security pension, 34,073.9 million in all
@@ -456,7 +456,7 @@ The other advantages of the law are of four kinds; all were read on the *Gazette
   regulations set the conditions [@egypte-loi-10-2018-droits-handicapes, art. 25, para. 2,
   *Gazette* p. 19].
 - **Income tax.** Without prejudice to the exemptions of other laws, the
-  [personal exemption](../income-tax/_income_tax.html#sec-it-calculation) of art. 13, item 1 of
+  [personal exemption](../income-tax/index.html#sec-it-calculation) of art. 13, item 1 of
   the Income Tax Law (Law No. 91 of 2005) is increased by **50 % of its amount** for each person
   with a disability, or for whoever effectively cares for a person with a disability. An employer
   who employs persons with disabilities beyond the quota of 5 % is entitled to raise the same
@@ -511,7 +511,7 @@ regime. Art. 4 applies from the day after the publication, while the rest of the
 Because the increase is a share of the personal exemption in force, its amount follows each
 change of that exemption of wage earners: 7,000 EGP a year when Law No. 10 of 2018 comes into force,
 9,000 EGP from 8 May 2020, 15,000 EGP from 1 July 2023 and 20,000 EGP from 1 March 2024
-([Personal income tax](../income-tax/_income_tax.html#sec-it-state-of-law)) [@loi11-2013;
+([Personal income tax](../income-tax/index.html#sec-it-state-of-law)) [@loi11-2013;
 @loi26-2020; @loi30-2023; @loi7-2024]. No text states the increased amounts. In an opinion of 7 September 2021 (file 58/1/653), read
 on a reproduction, the general assembly of the Legislation and Opinion sections of the Council of
 State held that a member of the Council, who cares for a son with severe autism and holds an
@@ -550,7 +550,7 @@ those admitted when applicants exceed that share [@egypte-loi-10-2018-droits-han
 *Gazette* p. 13].
 
 Social housing itself, built and financed under Law No. 93 of 2018, is described in the volume on
-subsidies ([Social housing: Law No. 93 of 2018](../subsidies/_subsidies.html#sec-sub-housing)).
+subsidies ([Social housing: Law No. 93 of 2018](../subsidies/index.html#sec-sub-housing)).
 
 <!-- TODO (documentaliste) : nombre de cartes délivrées, coût de la majoration d'exonération d'IR,
 des exonérations de véhicules et du cumul de pensions à la charge du Trésor (série dans le temps). -->
@@ -631,7 +631,7 @@ releases of the Cabinet [@cabinet-2026-02-15-package-mof; @cabinet-2026-02-15-pa
 June 2026: release of the National Organization for Social Insurance
 [@nosi-pension-increase-2026]. "–": no cost given in the sources cited. Pension increases concern
 the contributory pensions of the social insurance system; the zero-rate band is set out in
-[Personal income tax](../income-tax/_income_tax.html#sec-it-reforms).
+[Personal income tax](../income-tax/index.html#sec-it-reforms).
 
 The packages combine three kinds of measures: increases in the permanent transfers (Takāful and
 Karāma, pensions), one-off payments tied to the calendar (Ramadan, Eid) and measures that raise
@@ -685,7 +685,7 @@ increase concerns about 13 million people, at 74 billion EGP [@cnn-arabic-2024-0
 press also gives the income tax exemption limit as raised from 45,000 to 60,000 EGP, at 5 billion EGP
 a year [@almasdar-2024-02-07-package; @aljarida-2024-02-07-package]; in the law these are two separate amounts, the zero-rate band
 (40,000 EGP) and the personal exemption (20,000 EGP), see the income tax chapter
-([The law in force](../income-tax/_income_tax.html#sec-it-state-of-law)). These values come from the
+([The law in force](../income-tax/index.html#sec-it-state-of-law)). These values come from the
 press; none is read in a legal act.
 
 <!-- TODO (juriste) : rapprochement « حد الإعفاء الضريبي » (45 000 → 60 000) fait au chapitre IR (somme écrite
@@ -781,8 +781,8 @@ ranges from 96 % of households in the poorest decile to 74 % in the richest
 way: the World Bank counts over three times more households with at least one pensioner of the
 National Organization for Social Insurance in the top income quintiles than in the bottom one
 [@worldbank-egypt-per-human-development-2022, para. 182]. The rules of these benefits are set out
-in [Bread and ration cards](../subsidies/_subsidies.html#sec-sub-bread) and in
-[Pensions paid and the accounts of the Authority](../social-contributions/_social_contributions.html#sec-sc-nosi-accounts).
+in [Bread and ration cards](../subsidies/index.html#sec-sub-bread) and in
+[Pensions paid and the accounts of the Authority](../social-contributions/index.html#sec-sc-nosi-accounts).
 
 On the 2017/18 survey, the World Bank and the Ministry of Finance estimate that the main social
 assistance programmes lower the poverty rate by 6.5 percentage points, and that fiscal policy as a

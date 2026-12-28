@@ -65,7 +65,7 @@ exemptions (@tbl-vat-stages).
   on top of 50 % of the retail price.
 
 All taxes together brought in 2,202 billion EGP in 2024/25, 83 % of State revenue
-([The actual State budget](../budget/_budget.html#sec-budget)). VAT, table tax included, yields 794 billion of this, 36 % of all taxes and 4.4 % of
+([The actual State budget](../budget/index.html#sec-budget)). VAT, table tax included, yields 794 billion of this, 36 % of all taxes and 4.4 % of
 GDP (@sec-vat-revenue).
 
 The chapter sets out the revenue of the tax (@sec-vat-revenue), how it is computed
@@ -197,7 +197,7 @@ No. 3 of 2022 moves that machinery to the suspension of art. 28 bis. Law No. 149
 the credit-balance period to four tax periods, and to three months for businesses with an annual
 turnover of at most 20 million EGP. Those that opt into the regime of Law No. 6 of 2025 file their
 value added tax return every three months, with payment in the month after the quarter, and their returns
-are examined only after five years (art. 12; [Personal income tax, firms with a turnover up to 20 million EGP](../income-tax/_income_tax.html#sec-it-small-firms)) [@loi6-2025].
+are examined only after five years (art. 12; [Personal income tax, firms with a turnover up to 20 million EGP](../income-tax/index.html#sec-it-small-firms)) [@loi6-2025].
 
 ### Non-residents, free zones and exempt bodies {#sec-vat-calc-exemptions}
 

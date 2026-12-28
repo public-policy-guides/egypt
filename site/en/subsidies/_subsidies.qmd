@@ -43,7 +43,7 @@ changes profoundly over the period:
   [the cash transfers volume](../cash-transfers/_cash_transfers.html)) grows from 2.5 to 43.6 billion.
 
 Relative to State expenditure, Chapter 4 weighs between 16 % and 27 % depending on the year
-([The actual State budget](../budget/_budget.html#sec-budget)).
+([The actual State budget](../budget/index.html#sec-budget)).
 
 Bread and ration cards (@sec-sub-bread), bottled gas, natural gas and water
 (@sec-sub-gas-water), export support, passenger transport and fertilisers
@@ -1113,7 +1113,7 @@ Markdown(t.to_markdown(disable_numparse=True))
 
 *Source*: Ministry of Finance, financial statements, editions 2015/16 to 2026/27, table
 "الدعم والمنح والمزايا الاجتماعية" (actual columns; each year from the latest edition that gives
-it). State expenditure: actual, as in [The actual State budget](../budget/_budget.html#sec-budget).
+it). State expenditure: actual, as in [The actual State budget](../budget/index.html#sec-budget).
 GDP: as for @tbl-chapitre4-pib, with the same caveats on its bases (base 2021/22 from 2022/23).
 **Computed values**.
 
@@ -1176,7 +1176,7 @@ Markdown(fp.map(lambda x: s.fmt(x, 2)).to_markdown(disable_numparse=True))
 Ministry of Planning (statistical yearbook 2024, table 17-2; 2011/12: yearbook 2021, table 18-2;
 2023/24 and 2024/25: notes of the Ministry of Planning, preliminary GDP) [@capmas-annuaire-2021;
 @capmas-annuaire-2024; @mped-pib-2023-24; @mped-pib-2024-25]. **Computed values**. The same
-caveats on the GDP series apply as for [the budget as a share of GDP](../budget/_budget.html#tbl-budget-pib) (base 2021/22 from 2022/23, revision of
+caveats on the GDP series apply as for [the budget as a share of GDP](../budget/index.html#tbl-budget-pib) (base 2021/22 from 2022/23, revision of
 2016/17 to 2019/20).
 
 ## What the table does not say
@@ -1189,5 +1189,5 @@ caveats on the GDP series apply as for [the budget as a share of GDP](../budget/
   next (items grouped under "other items", funds moved between development and economic
   activities, 5.5 billion of 2016/17 moved from the social security pension to social aid). The
   totals remain identical. The most recent edition is always retained.
-- **The totals agree** with the final account laws ([The actual State budget](../budget/_budget.html#sec-budget)) for each fiscal year available
+- **The totals agree** with the final account laws ([The actual State budget](../budget/index.html#sec-budget)) for each fiscal year available
   on both sides (2014/15-2024/25), to the nearest million.

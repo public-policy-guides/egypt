@@ -233,7 +233,7 @@ in cash — values as reported by a World Bank study citing the Authority's annu
 
 These are budget estimates. In the actual accounts, the Chapter 4 line amounts to 55 billion EGP in
 2019/20, 99 billion in 2020/21, 120 billion in 2021/22, 127 billion in 2022/23, 135 billion in
-2023/24 and 143 billion in 2024/25 ([Subsidies, grants and social benefits](../subsidies/_subsidies.html#sec-subventions)); the part of the annuity paid in bonds is
+2023/24 and 143 billion in 2024/25 ([Subsidies, grants and social benefits](../subsidies/index.html#sec-subventions)); the part of the annuity paid in bonds is
 not published for these years.
 
 <!-- TODO (donnees) : part de l'annuité de l'art. 111 réglée en obligations, par exercice
@@ -1177,7 +1177,7 @@ as enacted in 2018 [@loi2-2018, art. 40, *Gazette* p. 35-36]:
   regulations exempt.
 
 The solidarity contribution of firms was not deductible from income tax. In 2026, Law No. 151
-makes it deductible ([Personal income tax, provisions outside the schedule amended in 2026](../income-tax/_income_tax.html#sec-it-2026)) and Law No. 155 deletes from art. 40 the sentence that excluded
+makes it deductible ([Personal income tax, provisions outside the schedule amended in 2026](../income-tax/index.html#sec-it-2026)) and Law No. 155 deletes from art. 40 the sentence that excluded
 it, together with the reference to collection rules set by the regulations [@loi155-2026, art. 2,
 *Gazette* p. 2]. The 2018 *Gazette* prints the rate of that contribution as "0.0025 %", next to
 the words "two and a half per thousand", which give the 0.25 % used here [@loi2-2018, art. 40,
@@ -1251,7 +1251,7 @@ foreign, collected under rules set by the Minister of Finance in agreement with 
 Health (art. 3, c-f) [@loi99-1992, *Gazette* p. 4-5]. Those rules are in Minister of Finance
 decision No. 290 of 1992; a decision of 23 February 2015 (No. 120) amending them was withdrawn the
 next day [@arr125-2015, p. 2]. A share of the value added tax on cigarettes has been earmarked for the Health
-Insurance Organization since 2017 ([Value added tax, the table: tobacco and other goods](../vat/_vat.html#sec-vat-table)).
+Insurance Organization since 2017 ([Value added tax, the table: tobacco and other goods](../vat/index.html#sec-vat-table)).
 
 The contributions of both schemes go to the resources of the fund for sickness and work injury
 created by the Social Insurance Law (Law No. 79 of 1975), in a special account of the Health

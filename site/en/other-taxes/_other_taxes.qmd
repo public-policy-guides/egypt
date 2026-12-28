@@ -203,7 +203,7 @@ Ministry of Planning, preliminary GDP) [@capmas-annuaire-2012; @capmas-annuaire-
 @capmas-annuaire-2024; @mped-pib-2023-24; @mped-pib-2024-25]. **Computed values.** GDP is in base
 2006/07 for 2008/09 and 2009/10, base 2016/17 from 2010/11 to 2021/22 and base 2021/22 from
 2022/23; the segments are not linked, and ratios on either side of a change of base are not
-strictly comparable ([The actual State budget](../budget/_budget.html#sec-budget-taxes)).
+strictly comparable ([The actual State budget](../budget/index.html#sec-budget-taxes)).
 
 ## Stamp duty {#sec-other-taxes-stamp}
 
@@ -371,7 +371,7 @@ art. 64; the rate was 20 % of the price and of the cost of the advertisement sin
 advertising services subject to value added tax at 14 % and repeals art. 60 and 64 of the Stamp
 Duty Law (art. 5); it enters into force the day after its publication of 26 January 2022, that is
 on 27 January 2022 (art. 7) [@loi3-2022, art. 5 and 7, *Gazette* p. 17]. From that date, advertising
-is taxed like other services ([Value added tax](../vat/_vat.html#sec-vat-rates)).
+is taxed like other services ([Value added tax](../vat/index.html#sec-vat-rates)).
 
 ### Other amendments, 2017-2026 {#sec-other-taxes-stamp-amendments}
 
