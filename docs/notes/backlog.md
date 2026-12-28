@@ -1825,6 +1825,12 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       le règlement d'exécution, non lu) ; loi au 1er janvier (plafond de 7/2014 dès 2015). 26/2020, 30/2023 et 7/2024 ne
       réécrivent que l'art. 13 point 1. Guide : chemins plafond_primes_{taux,montant} dans income-tax.yml ; arbre
       (30 feuilles) et instantané recapturés ; ppg-agreement valeur 53/59, date 52/56 (3 points nouveaux, tous d'accord).
+- [x] MOD-31 (7) (28/12) : openfisca-egypt#9 fusionnée (cfc9558, 0.7.0, non publiée) : salaires d'autres employeurs, impôt
+      final de 10 % sans déduction (art. 11, réécrit par 11/2013) jusqu'en 2023, puis dès le 1/1/2024 intégration au
+      barème de l'art. 8 et retenue de 10 % à valoir (art. 72 bis, loi 30/2023). Lecture : exonération personnelle et
+      primes déduites du salaire principal seul (reliquat non reporté). Non modélisé : sommes versées aux non-résidents
+      (art. 11 avant 2013). Guide : chemin autres_employeurs_taux ; arbre (31 feuilles) et instantané recapturés ;
+      ppg-agreement valeur 54/60, date 53/57 (point nouveau d'accord).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
       décret-loi 44/2014 art. 1 ; variable impot_temporaire hors impot_revenu, assiette du barème de l'art. 8 ; 0.5.0),
       CI verte, NON fusionnée (choix de lecture à relire). Année 2014 seule : fin non écrite (44/2014 : trois ans « à
@@ -1833,7 +1839,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       sur la doctrine de l'Autorité fiscale. Bénéfices des sociétés non modélisés. Après fusion : chemin du dispositif
       et recapture de l'arbre (SOC suite).
 - [ ] MOD-30 suites (lot 2+) : barèmes avant 7/2020 (2005-2015, réduction 2017-2018), revenus non salariaux, assurance santé universelle (loi 2/2018),
-      retenue de 10 % de l'art. 72 bis, plafond des primes d'assurance (art. 13) ; bornes 2021-2026 = communiqués NOSI
+      retenue de 10 % de l'art. 72 bis et plafond des primes (art. 13) FAITS le 28/12 (0.6.0, 0.7.0) ; bornes 2021-2026 = communiqués NOSI
       (pas de texte publié) ; loi 7/2024 lue sur copie retapée de l'ETA ; dates d'effet « salaires » vs autres revenus
       (la loi distingue ; le modèle applique la date des salaires) ; période annuelle au 1er janvier (2024 calculé au
       barème 175/2023, la loi 7/2024 s'appliquant aux salaires dès mars 2024).
