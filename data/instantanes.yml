@@ -81,6 +81,20 @@ _metadonnees:
       - href: https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-7-lsn-2024
         title: Law No. 7 of 2024, art. 2 (Official Gazette No. 7 مكرر (أ) of 21 February
           2024; retyped copy of the Egyptian Tax Authority)
+  income-tax.impot_temporaire_seuil:
+    reference:
+      '2014-01-01':
+      - href: https://manshurat.org/node/10316
+        title: Decree-law No. 44 of 2014, art. 1 (Official Gazette No. 22 مكرر (ج)
+          of 4 June 2014, p. 2); duration cut to one year by Decree-law No. 96 of
+          2015, art. 3 (Official Gazette No. 34 تابع of 20 August 2015, p. 6)
+  income-tax.impot_temporaire_taux:
+    reference:
+      '2014-01-01':
+      - href: https://manshurat.org/node/10316
+        title: Decree-law No. 44 of 2014, art. 1 (Official Gazette No. 22 مكرر (ج)
+          of 4 June 2014, p. 2); duration cut to one year by Decree-law No. 96 of
+          2015, art. 3 (Official Gazette No. 34 تابع of 20 August 2015, p. 6)
   social-contributions.ash_conjointe:
     reference:
       '2018-07-12':
@@ -345,6 +359,12 @@ income-tax.exoneration_personnelle:
   '2020-05-08': 9000
   '2023-07-01': 15000
   '2024-03-01': 20000
+income-tax.impot_temporaire_seuil:
+  '2014-01-01': 1000000
+  '2015-01-01': null
+income-tax.impot_temporaire_taux:
+  '2014-01-01': 0.05
+  '2015-01-01': null
 social-contributions.ash_conjointe:
   '2018-07-12': 0.03
 social-contributions.ash_employeur:
