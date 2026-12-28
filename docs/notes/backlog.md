@@ -3,6 +3,13 @@
 Ébauche créée le 2026-12-08 (session sources-mena, 18e). Les TODO de chaque page
 (`<!-- TODO … -->`) sont repris ici.
 
+## Journal officiel en MCP (TXT-10 lot 5, 2026-12-28)
+
+- [ ] Registre, textes sans pièce au catalogue : 128/2008 (fascicule n° 25 تابع (أ) de juin 2008 au corpus, 38 p.
+      sans couche texte, loi non localisée : OCR page à page) ; 90/2004 et 15/2023 (transcriptions cc.gov.eg seulement,
+      image du JO introuvable : manshurat, cc.gov.eg, dspace.id.com.eg, ETA essayés). 182/2020 complétée
+      (policy-guides-sources-egypt#31).
+
 ## Lisibilité (GUI-30, 2026-12-28)
 
 Constats `ppg-check-layout` : 103 → 33 (127 au relevé du 26/12, avant le relèvement des seuils D1/D2) ; cliquet
