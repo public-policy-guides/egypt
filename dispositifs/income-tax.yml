@@ -251,6 +251,7 @@ parametres:
     champ: wage earners (art. 13, para. 1)
     unite: EGP
     datation: paie
+    chemin: impot_revenu.exoneration_personnelle
     etapes: {"2013-09-01": loi-2013}
     valeurs: {"2005-07-01": 4000, "2013-09-01": 7000, "2020-05-08": 9000, "2023-07-01": 15000,
               "2024-03-01": 20000}
@@ -261,3 +262,53 @@ parametres:
     datation: paie
     valeurs: {"2005-07-01": 0.20, "2011-07-01": 0.25, "2015-08-21": 0.225, "2020-07-01": 0.25,
               "2023-07-01": 0.275}
+  # Raccord au modèle openfisca-egypt (SOC, 28/12) : barème de l'art. 8 (jusqu'à 600 000 EGP depuis 2020 ;
+  # classes de revenu total à part), réduction de 2017-2018 et arrondi, valeurs des tableaux de la page.
+  - id: bareme_art8
+    chemin: impot_revenu.bareme
+    type: bareme
+    libelle: Schedule of art. 8 (net income, marginal rate)
+    champ: total annual net income; up to 600,000 EGP from July 2020
+    unite: "%"
+    datation: paie
+    valeurs:
+      "2005-07-01": [[0, 0], [5000, 0.10], [20000, 0.15], [40000, 0.20]]
+      "2011-07-01": [[0, 0], [5000, 0.10], [20000, 0.15], [40000, 0.20], [10000000, 0.25]]
+      "2013-06-01": [[0, 0], [5000, 0.10], [30000, 0.15], [45000, 0.20], [250000, 0.25]]
+      "2015-08-21": [[0, 0], [6500, 0.10], [30000, 0.15], [45000, 0.20], [200000, 0.225]]
+      "2017-07-01": [[0, 0], [7200, 0.10], [30000, 0.15], [45000, 0.20], [200000, 0.225]]
+      "2018-07-01": [[0, 0], [8000, 0.10], [30000, 0.15], [45000, 0.20], [200000, 0.225]]
+      "2020-07-01": [[0, 0], [15000, 0.025], [30000, 0.10], [45000, 0.15], [60000, 0.20], [200000, 0.225], [400000, 0.25]]
+      "2023-07-01": [[0, 0], [21000, 0.025], [30000, 0.10], [45000, 0.15], [60000, 0.20], [200000, 0.225], [400000, 0.25]]
+      "2023-10-31": [[0, 0], [30000, 0.10], [45000, 0.15], [60000, 0.20], [200000, 0.225], [400000, 0.25]]
+      "2024-03-01": [[0, 0], [40000, 0.10], [55000, 0.15], [70000, 0.20], [200000, 0.225], [400000, 0.25]]
+    etapes: {"2005-07-01": loi-2005, "2011-07-01": dl-2011, "2013-06-01": loi-2013, "2015-08-21": dl-2015,
+             "2017-07-01": loi-2017, "2018-07-01": loi-2018, "2020-07-01": loi-2020, "2023-07-01": loi-2023a,
+             "2023-10-31": loi-2023, "2024-03-01": loi-2024}
+  - id: arrondi
+    chemin: impot_revenu.arrondi
+    libelle: Rounding of total net income (down to the nearest)
+    unite: EGP
+    valeurs: {"2015-08-21": 10}
+    etapes: {"2015-08-21": dl-2015}
+  - id: classe_superieure_seuil
+    chemin: impot_revenu.classe_superieure.seuil
+    libelle: Top class of total income, threshold
+    unite: EGP
+    datation: paie
+    valeurs: {"2023-07-01": 1200000}
+    etapes: {"2023-07-01": loi-2023a}
+  - id: classe_superieure_taux_bas
+    chemin: impot_revenu.classe_superieure.taux_bas
+    libelle: Top class of total income, rate up to the threshold
+    unite: "%"
+    datation: paie
+    valeurs: {"2023-07-01": 0.25}
+    etapes: {"2023-07-01": loi-2023a}
+  - id: classe_superieure_taux_haut
+    chemin: impot_revenu.classe_superieure.taux_haut
+    libelle: Top class of total income, rate above the threshold
+    unite: "%"
+    datation: paie
+    valeurs: {"2023-07-01": 0.275}
+    etapes: {"2023-07-01": loi-2023a}
