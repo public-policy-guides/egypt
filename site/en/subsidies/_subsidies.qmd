@@ -497,8 +497,8 @@ domestic cylinder is multiplied by 37.5 in current pounds, from 8 to 300 EGP (@t
 | No. 917 of 2024 (*Gazette* No. 12 تابع of 21/3/2024) (e) [@pm-dec917-2024] | 22/3/2024 | 100 | 200 | 8,000 |
 | No. 3001 of 2024 (a, h) [@pm-dec3001-2024] | 18/9/2024 | 150 | 300 | 12,000 |
 | committee statement of 11/4/2025 (f) [@mop-comite-2025-04] | 11/4/2025 | 200 | 400 | 16,000 |
-| No. 3752 of 2025 (a, g) [@masrawy-butane-2025] | 17/10/2025 | 225 | 450 | – |
-| No. 715 of 2026 (*Gazette* of 10/3/2026) (c) [@pm-dec715-2026] | 10/3/2026 | 275 | 550 | 22,000 |
+| No. 3752 of 2025 (a, g) [@masrawy-butane-2025; @pm-dec715-2026] | 17/10/2025 | 225 | 450 | – |
+| No. 715 of 2026 (*Gazette* No. 10 مكرر (ب) of 10/3/2026) (e) [@pm-dec715-2026] | 10/3/2026 | 275 | 550 | 22,000 |
 | No. 3945 of 2026 (*Gazette* No. 49 مكرر (د) of 9/12/2026) (a) [@elaosboa-gaz-menages-2026; @pm-dec3945-2026] | Dec. 2026 | 300 | 600 | 24,000 |
 
 – : not given by the source cited. Prices include stamp duty; bulk gas excludes transport.
@@ -506,20 +506,19 @@ domestic cylinder is multiplied by 37.5 in current pounds, from 8 to 300 EGP (@t
 *Gazette*. The 2025 chronology of the press lists one price per year and omits the March 2024
 price; it gives 5 EGP for 2012 [@masrawy-butane-2025]. (b) The preamble of decision No. 1553 of
 2019 cites Prime Minister's decisions No. 1208 of 2016, No. 1436 of 2017 and No. 1131 of 2018,
-without stating their object [@pm-dec1553-2019]. (c) Text as reproduced by a third-party website
-(2019) or in the press (2026); the facsimile of the *Gazette* has not been read; the 2019 prices
+without stating their object [@pm-dec1553-2019]. (c) Text as reproduced by a third-party website; the facsimile of the *Gazette* has not been read; the 2019 prices
 are confirmed by the statement of the Ministry of Petroleum of 5/7/2019. (d) Decision "setting
 the selling prices of butane" cited in the preamble of No. 917 of 2024 [@pm-dec917-2024]; its text
 is known from the press, which reproduces the *Gazette* [@pm-dec1056-2022]; the facsimile has not
 been read. (e) Read from the facsimile of the *Gazette*. (f) Statement of the Ministry of
 Petroleum; the corresponding decision has not been found. (g) The press describes it as a
-decision of the Minister of Petroleum; the preamble of No. 715 of 2026, as reproduced in the press,
-cites it as a decision of the Prime Minister. (h) Number and prices as quoted from the text by the
+decision of the Minister of Petroleum; the preamble of No. 715 of 2026, read in the *Gazette*, cites
+it as a decision of the Prime Minister "setting the selling prices of butane"; its own text has not
+been found. (h) Number and prices as quoted from the text by the
 press; part of the press prints the number as 300 and the 25 kg price as 200 EGP, figures
 corrected by a later press notice [@pm-dec3001-2024].
 
-<!-- TODO (juriste) : butane — fac-similés de 1553/2019 (laweg seulement), 1056/2022, 3752/2025,
-715/2026 (Dostor seulement) ; décisions de nov. 2016 (série 2807-2809/2016 ? ou 1208/2016 visée par
+<!-- TODO (juriste) : butane — fac-similés de 1553/2019 (laweg seulement), 1056/2022, 3752/2025 (décret du PM d'après les visas de 715/2026, lu au JO le 27/12 ; absent du dépôt SIS) ; décisions de nov. 2016 (série 2807-2809/2016 ? ou 1208/2016 visée par
 1553/2019 : objet non établi), 1436/2017, 1131/2018, déc. 2021 (70/140 EGP, presse Al-Watan et
 Masrawy 4/12/2021 sans clé), 3001/2024 (et non 300 ; 150/300/12 000 d'après le texte cité par la
 presse, 2026-12-22), 1287/2025 (avril 2025, numéro d'après un communiqué de gouvernorat), 3945/2026
