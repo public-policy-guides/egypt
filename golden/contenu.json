@@ -127,11 +127,11 @@
    ]
   },
   "en/cash-transfers/index.html": {
-   "empreinte": "904584e1d015219d5e6852221ca98288dd438a26",
-   "empreinte_cellules": "1404dbc737937850237e1b547cc0d41405f5ce21",
+   "empreinte": "7d8e7248ed021f846c27bfcab2834ef6e15da0cc",
+   "empreinte_cellules": "bfff6b4b58d035a3d96fa78ee3fac435e6f4db97",
    "empreinte_titres": "294247662f1cdd853c2a9a75552bb42f76fcc7ac",
    "figures": 0,
-   "mots_prose": 8951,
+   "mots_prose": 8947,
    "n_cellules": 371,
    "titres": [
     "Table of contents",
@@ -328,8 +328,8 @@
    "titres": []
   },
   "en/other-taxes/index.html": {
-   "empreinte": "9e93710e7666cf8b08e25ca2dbfe61e4fa32c167",
-   "empreinte_cellules": "c3ec80008b643d59a38832f3244a6e57b061242e",
+   "empreinte": "47b01b5650db8a2c283da07e3aa954eaca48884c",
+   "empreinte_cellules": "1d2ea4c9f8999dfc67211209b4c0e1e9478bd9a2",
    "empreinte_titres": "fd2632396338ff7125053aac86c712732b857f3a",
    "figures": 1,
    "mots_prose": 6691,
@@ -396,11 +396,11 @@
    "titres": []
   },
   "en/social-contributions/index.html": {
-   "empreinte": "96d46e321cd3524c684ee39ef7a03c562675ea7c",
-   "empreinte_cellules": "d19fb2fb6f7d02a1ba9b4d1a4ab788cb68ca1f84",
+   "empreinte": "c35a28126dfb01d049374488571299fe3a4a9f79",
+   "empreinte_cellules": "474327c8b7257e88e5284d14900f910192bcbd7f",
    "empreinte_titres": "81502894c28d19cb745aedcea7e94062f0910dc4",
    "figures": 0,
-   "mots_prose": 14247,
+   "mots_prose": 14243,
    "n_cellules": 826,
    "titres": [
     "Table of contents",
@@ -463,11 +463,11 @@
    "titres": []
   },
   "en/subsidies/index.html": {
-   "empreinte": "8f00d90f84804050a20c4588f0c196fb55b891ce",
+   "empreinte": "1b8026612747244a8aabd4d3fcd95c05cfc1f6c3",
    "empreinte_cellules": "bf58d06d869fb59e9bb5c06eac50667c98fe1811",
-   "empreinte_titres": "2b6b46f55bda55013542707079b13c50f115d9e5",
+   "empreinte_titres": "0fcc1300db5ad3814a062a9111b4f30eb2261452",
    "figures": 1,
-   "mots_prose": 11733,
+   "mots_prose": 11723,
    "n_cellules": 1055,
    "titres": [
     "Table of contents",
@@ -483,8 +483,7 @@
     "1.2.6 What the budget line covers",
     "1.3 Bottled gas, natural gas and water",
     "1.3.1 Bottled gas (butane), 2013-2026",
-    "1.3.2 Piped natural gas",
-    "1.3.3 Drinking water and sewerage, 2016-2018",
+    "1.3.2 Drinking water and sewerage, 2016-2018",
     "1.4 Export support, passenger transport and fertilisers",
     "1.4.1 Export support: the Export Development Fund, Law No. 155 of 2002",
     "1.4.2 Export support programmes and the payment of arrears, 2019-2026",
