@@ -1895,6 +1895,19 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       Non modélisés : déduction de l'impôt foncier bâti (art. 45), terres agricoles et valeurs locatives avant 196/2008,
       exonérations de l'art. 36, dons (art. 34). Guide : 4 chemins (professions, foncier) ; arbre (35 feuilles) et
       instantané recapturés ; ppg-agreement valeur 59/65, date 58/62 (5 points nouveaux d'accord).
+- [x] MOD-31 (10) (29/12) : openfisca-egypt#13 fusionnée (ae51a88, 0.9.0, non publiée) : dons déduits du revenu net
+      des professions non commerciales (art. 34 de 91/2005, lu sur l'image du JO n° 23 تابع du 9/6/2005, p. 24 ; inchangé
+      au texte consolidé manshurat) : organismes publics jusqu'au revenu net annuel, associations, écoles, hôpitaux et
+      recherche jusqu'à 10 %. Lecture : « revenu net annuel » = revenu de la profession après la déduction de l'art. 33.
+      Avant : openfisca-egypt#11 (units.yaml, 0.8.1, OUT-11) et #12 (références de 3 paramètres, titre
+      autres_employeurs, 0.8.2).
+- [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés : déduction de l'impôt foncier de l'impôt
+      dû (art. 45 : part de l'impôt afférente aux revenus fonciers, lecture à arrêter), terres agricoles et valeurs
+      locatives avant 196/2008, exonérations de l'art. 36 (établissements d'enseignement, droits d'auteur…), règles du
+      bénéfice commercial (art. 17-30). Guide : chemin des dons (art. 34) au dispositif impôt sur le revenu, puis
+      recapture de l'arbre et de l'instantané sur 0.9.0 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
+      (cotisations 79/1975 avant 2020, BLOQUÉ). Audit de l'explorateur : dates 2022, 2024, 2026 du plafond et du
+      plancher du salaire de cotisation sans texte (communiqués NOSI ; présence au corpus non vérifiée).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
       décret-loi 44/2014 art. 1 ; variable impot_temporaire hors impot_revenu, assiette du barème de l'art. 8 ; 0.5.0),
       CI verte, NON fusionnée (choix de lecture à relire). Année 2014 seule : fin non écrite (44/2014 : trois ans « à
