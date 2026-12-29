@@ -1906,11 +1906,16 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       (tranches de bareme, classes, reduction en `{value: x}`) et unité `rank` dans units.yaml ; `ppg-explorer audit`
       (json-model 5.2.0, tools construits depuis l'amont 960376a) : l'explorateur se construit, 13/13 titres,
       0 référence non datée, 6 manques C (plafond/plancher 2022-2026). egypt#131 : ppg-core 2c0a2f2 (core#434).
-- [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés : déduction de l'impôt foncier de l'impôt
-      dû (art. 45 : part de l'impôt afférente aux revenus fonciers, lecture à arrêter), terres agricoles et valeurs
+- [x] MOD-31 art. 45 (29/12) : openfisca-egypt#15 fusionnée (ee01eab, 0.10.0, non publiée). Lignée lue sur les JO :
+      texte de 2005 (JO n° 23 تابع du 9/6/2005, p. 29) et 196/2008 art. 3 (JO n° 25 مكرر (ج) du 23/6/2008, p. 3) :
+      impôts fonciers imputés sur l'impôt du titre V, dans la limite de cet impôt ; loi 73/2010, art. 16 (JO n° 21 تابع
+      du 27/5/2010, en vigueur 1/7/2010) : « من الضريبة » → « من وعاء الضريبة », déduction de la base. Lectures
+      (CHANGELOG) : impôt du titre V = quote-part au prorata du revenu foncier net ; après 2010, déduction plafonnée
+      au revenu foncier net. Tests 2008, 2010, 2011, 2026. Guide : chemin à ajouter avec celui des dons.
+- [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés : terres agricoles et valeurs
       locatives avant 196/2008, exonérations de l'art. 36 (établissements d'enseignement, droits d'auteur…), règles du
-      bénéfice commercial (art. 17-30). Guide : chemin des dons (art. 34) au dispositif impôt sur le revenu, puis
-      recapture de l'arbre et de l'instantané sur 0.9.1 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
+      bénéfice commercial (art. 17-30). Guide : chemins des dons (art. 34) et des impôts fonciers (art. 45) au dispositif impôt sur le revenu, puis
+      recapture de l'arbre et de l'instantané sur 0.10.0 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
       (cotisations 79/1975 avant 2020, BLOQUÉ). Audit de l'explorateur : dates 2022, 2024, 2026 du plafond et du
       plancher du salaire de cotisation sans texte (communiqués NOSI ; présence au corpus non vérifiée).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
