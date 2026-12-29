@@ -464,7 +464,9 @@ which the 2008 law set at 1 January of the year after its assessment begins [@lo
 and 9, *Gazette* p. 2-3 and 6]. Decree-law No. 117 of 2014, in force from 18 August 2014, fixed that
 date retroactively at 1 July 2013, the tax then falling due on 1 January of each year, and kept the
 first assessment in use until the end of December 2018 [@dl117-2014, art. 1 and 5, *Gazette* p. 3
-and 7].
+and 7]. Meanwhile, from 1 July 2010, Law No. 73 of 2010 rewrote art. 45 so that the real estate
+taxes paid are deducted from the base of the tax due rather than from the tax itself
+[@loi73-2010, art. 16 and 19, *Gazette* p. 30].
 
 Law No. 11 of 2013 rewrote art. 42: the 2.5 % tax applies, with no deduction, to the total value
 of the disposal of built property and building land outside villages, whether the property is sold

@@ -32,4 +32,6 @@ impot_revenu.plafond_primes_assurance.taux: valeur
 impot_revenu.professions.frais_forfaitaires: valeur
 impot_revenu.professions.plafond_cotisations.montant: valeur
 impot_revenu.professions.plafond_cotisations.taux: valeur
+impot_revenu.professions.plafond_dons_associations: valeur
+impot_revenu.professions.plafond_exoneration_debut_activite: valeur
 impot_revenu.reduction: bareme
