@@ -404,9 +404,14 @@ legal person changes its form (merger, split, transformation, acquisition of at 
 shares or of the assets against shares), the gains and losses on revaluation do not enter the profit
 if assets and liabilities pass at their book value [@loi91-2005, art. 53, *Gazette* p. 33]. Law
 No. 76 of 2017, art. 2, rewrites the article: the revaluation gains are carried over on option,
-with assets and liabilities at book value, for the merger of resident companies, the split of a
-resident company and the transformation of a partnership into a capital company, of a capital
-company into another or of a legal person into a capital company. The carry-over depends on the
+with assets and liabilities at book value, for:
+
+- the merger of resident companies;
+- the split of a resident company;
+- the transformation of a partnership into a capital company, of a capital company into another or
+  of a legal person into a capital company.
+
+The carry-over depends on the
 shares or interests received not being sold for three years; the deferred tax falls due on a
 new change of form or on dissolution. The law is in force from 20 June 2017
 [@loi76-2017, art. 2 and 5, *Gazette* p. 2-3].
@@ -437,10 +442,15 @@ dividends that a resident company receives from another, the two texts differ.
 
 Law No. 30 of 2023
 credits, against the tax due on the dividends that a resident company pays, the tax already paid on the
-dividends that this company received from another resident company, on four conditions: the credit
-stays within the dividends attributable to the income of the paying company; its stake exceeds 25 % of
-the capital or of the voting rights; it has held the shares for at least two years; the credit does
-not exceed the tax withheld [@loi30-2023, *Gazette* p. 15]. Law No. 151 of 2026 excludes instead the
+dividends that this company received from another resident company, on four conditions
+[@loi30-2023, *Gazette* p. 15]:
+
+- the credit stays within the dividends attributable to the income of the paying company;
+- its stake exceeds 25 % of the capital or of the voting rights;
+- it has held the shares for at least two years;
+- the credit does not exceed the tax withheld.
+
+Law No. 151 of 2026 excludes instead the
 dividends that a resident company receives from another resident company from the base of the tax on
 dividends, and, for legal persons, from the profit subject to tax together with their related costs
 [@loi151-2026, *Gazette* p. 15]. The same law rewrites two items of article 50 (exemptions), items 7 and 10; the
@@ -486,11 +496,15 @@ art. 12, *Gazette* p. 8].
 ### 2012-2013: a capped credit against the tax on profits {#sec-ct-bills-2012}
 
 **Between 2008 and 2012**, the bonds of the Ministry of Finance issued in favour of banks remain
-at 32 %, and Treasury bills and bonds at 20 %. Decree-law No. 101 of 2012 rewrites article 58. It
-keeps the rate of 32 % on bonds issued in favour of banks, paid to the tax office at the latest on
-the first following working day, and the rate of 20 % on Treasury bills, paid on the day after the
-day of the deduction. It sets Treasury bonds at 20 % in a paragraph of their own, withheld by the
-payer and paid on the first working day after the day of the withholding. It also rewrites the credit: the tax withheld on the yields of Treasury bills and bonds that are
+at 32 %, and Treasury bills and bonds at 20 %. Decree-law No. 101 of 2012 rewrites article 58:
+
+- it keeps the rate of 32 % on bonds issued in favour of banks, paid to the tax office at the latest
+  on the first following working day;
+- it keeps the rate of 20 % on Treasury bills, paid on the day after the day of the deduction;
+- it sets Treasury bonds at 20 % in a paragraph of their own, withheld by the payer and paid on the
+  first working day after the day of the withholding.
+
+It also rewrites the credit: the tax withheld on the yields of Treasury bills and bonds that are
 included in the tax base and shown in the financial statements of the entity "is deducted from
 the tax due by the entity", up to the total tax due on its taxable profits
 [@dl101-2012, art. 58, *Gazette* p. 8-9].

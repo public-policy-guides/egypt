@@ -191,8 +191,12 @@ grants that a law exempts [@loi67-2016, art. 22]; since 2026, also sales of the 
 equipment and medical devices whose tax is suspended under art. 28 bis [@loi149-2026, art. 3].
 
 Art. 30 lists the cases in which the tax is refunded, within 45 days of a documented request:
-tax on exports, tax collected by mistake, and a credit balance carried over for more than six
-consecutive tax periods. In 2016 the tax paid on production machinery was also refunded; Law
+
+- tax on exports;
+- tax collected by mistake;
+- a credit balance carried over for more than six consecutive tax periods.
+
+In 2016 the tax paid on production machinery was also refunded; Law
 No. 3 of 2022 moves that machinery to the suspension of art. 28 bis. Law No. 149 of 2026 shortens
 the credit-balance period to four tax periods, and to three months for businesses with an annual
 turnover of at most 20 million EGP. Those that opt into the regime of Law No. 6 of 2025 file their
@@ -271,9 +275,13 @@ and gave article 50 its new content, the fine.
 The implementing regulations, issued by decision No. 66 of 2017 of the Minister of Finance
 [@arr66-2017], set the details; decision No. 24 of 2023, in force on [12 January
 2023](#r-vat-2023-reg), rewrites their articles on refunds [@arr24-2023]. A business deducts
-three kinds of tax (art. 26): the tax it had charged on goods that are returned to it, against a
-credit note sent to the buyer; the tax paid on its inputs, direct or indirect, and on goods bought
-for resale; and the tax paid at customs on its imports. Every deduction requires a tax invoice or
+three kinds of tax (art. 26):
+
+- the tax it had charged on goods that are returned to it, against a credit note sent to the buyer;
+- the tax paid on its inputs, direct or indirect, and on goods bought for resale;
+- the tax paid at customs on its imports.
+
+Every deduction requires a tax invoice or
 the customs documents. When some of its sales are taxable and others exempt or subject to the
 table tax only, the tax on inputs used for taxable sales is deducted in full, the tax on inputs
 used only for the other sales is not deducted, and the tax on common inputs is deducted in
@@ -296,9 +304,13 @@ settlements the regulations list (barter, settlements between a parent company a
 subsidiaries, foreign currency deposits where bank transfers are impossible), and only up to the
 credit balance (art. 35). Similar conditions apply to services performed on exported goods and to
 exported services, whose value must not be lower than the value of their inputs. A credit
-balance is refunded when it arises from a difference in rates between inputs and outputs, from
-tax accumulated on stock, or from sales to exempt buyers who keep the right to deduct; the
-regulations, in the wording that Decision No. 190 of 2025 gave them from [21 May
+balance is refunded when it arises:
+
+- from a difference in rates between inputs and outputs;
+- from tax accumulated on stock;
+- from sales to exempt buyers who keep the right to deduct.
+
+The regulations, in the wording that Decision No. 190 of 2025 gave them from [21 May
 2025](#r-vat-2025-reg190), still speak of six consecutive periods, which Law No. 149 of 2026
 brought down to four (art. 37).
 
@@ -320,10 +332,14 @@ paragraph [@arr24-2023, p. 13].
 
 From [28 November 2019](#r-vat-2019-reg) to 12 January 2023 the regulations also offered an early
 refund against a bank guarantee (art. 38 bis, added by Decision No. 780 of 2019). A business that
-wanted its refund before its file was complete or examined applied with an irrevocable, renewable
-bank guarantee for 65 % of the amount claimed, the documents proving payment of the tax (purchase
-invoices, customs clearance forms and payment receipts) and an accountant's certificate; it had to
-keep regular books and not have been finally convicted of tax evasion. The scheme covered only
+wanted its refund before its file was complete or examined applied with:
+
+- an irrevocable, renewable bank guarantee for 65 % of the amount claimed;
+- the documents proving payment of the tax (purchase invoices, customs clearance forms and payment
+  receipts);
+- an accountant's certificate.
+
+It had to keep regular books and not have been finally convicted of tax evasion. The scheme covered only
 the first two cases of refund under art. 31 of the general sales tax law and the first three
 under art. 30 of the VAT law. The Authority refunded 65 % of the amount within fifteen days of the
 request, and on filing from 8 April 2020 (Decision No. 197 of 2020); the remaining documents were
@@ -634,22 +650,28 @@ services of the postal savings fund and the financial services of the National P
 item 36, non-bank financial services supervised by the Financial Regulatory Authority or the
 Central Bank [@loi149-2026, art. 2].
 
-The items rewritten by Law No. 3 of 2022 and not touched since read as follows: item 5, milling
-products, except imported fine flour and imported leavened flour; item 12, agricultural products
-sold in their natural state, including seeds, seed stock and seedlings; item 14, locally processed
-vegetables and fruit, except juices and their concentrates; item 15, pulses, grains, table salt
-and processed spices, and the freight services on their imports; item 17, sewerage services and
-the purification, desalination or distribution of water, except bottled water; item 24, prepared
-feed for animals, poultry and fish (premixes, feed additives and concentrates), except food for
-cats, dogs and ornamental fish; item 25, bagasse, paper pulp, newsprint and printing and writing
-paper; item 29, banknotes and coins in circulation, commemorative coins and blanks for minting;
-item 31, civil aircraft, their engines, parts, components and spare parts and the equipment needed
-to use them, services supplied to these aircraft inside the customs zone, and the leasing of these
-aircraft, under the Agreement on Trade in Civil Aircraft (presidential decree No. 414 of 1983),
-the tax due on aircraft leasing before 27 January 2022 and not yet collected being waived; item
-41, non-tourist transport of persons by water and air transport of persons; item 55, medicines
-and, on a decision of the Egyptian Drug Authority, the materials used to produce them
-[@loi3-2022, art. 3, p. 15-16].
+The items rewritten by Law No. 3 of 2022 and not touched since read as follows
+[@loi3-2022, art. 3, p. 15-16]:
+
+- item 5, milling products, except imported fine flour and imported leavened flour;
+- item 12, agricultural products sold in their natural state, including seeds, seed stock and
+  seedlings;
+- item 14, locally processed vegetables and fruit, except juices and their concentrates;
+- item 15, pulses, grains, table salt and processed spices, and the freight services on their
+  imports;
+- item 17, sewerage services and the purification, desalination or distribution of water, except
+  bottled water;
+- item 24, prepared feed for animals, poultry and fish (premixes, feed additives and concentrates),
+  except food for cats, dogs and ornamental fish;
+- item 25, bagasse, paper pulp, newsprint and printing and writing paper;
+- item 29, banknotes and coins in circulation, commemorative coins and blanks for minting;
+- item 31, civil aircraft, their engines, parts, components and spare parts and the equipment needed
+  to use them, services supplied to these aircraft inside the customs zone, and the leasing of these
+  aircraft, under the Agreement on Trade in Civil Aircraft (presidential decree No. 414 of 1983),
+  the tax due on aircraft leasing before 27 January 2022 and not yet collected being waived;
+- item 41, non-tourist transport of persons by water and air transport of persons;
+- item 55, medicines and, on a decision of the Egyptian Drug Authority, the materials used to
+  produce them.
 
 For item 55, Decision No. 337 of 2019, published on 19 May 2019,
 had added a rule to art. 78 of the regulations: the Ministry of Health notifies the Tax Authority

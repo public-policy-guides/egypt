@@ -255,9 +255,14 @@ a [ration card](#g-carte-rationnement), and the monthly ration allocation (بط�
 the holder spends on a choice of goods at partner grocers and State outlets [@usda-gain-eg2024-0013].
 Both are financed by the line "ration goods and bread" (السلع التموينية) of [Chapter
 4](#g-chapitre-4), which grows from 30.3 billion EGP in 2011/12 to 165.4 billion in 2024/25
-(@tbl-chapitre4). Four dated rules are presented here: the price and quota of the loaf, the
-[bread-saving points](#g-points-pain), the ration allocation, and the review of entitlements in 2026; the
-announced move to cash support closes the section.
+(@tbl-chapitre4). Four dated rules are presented here:
+
+- the price and quota of the loaf;
+- the [bread-saving points](#g-points-pain);
+- the ration allocation;
+- the review of entitlements in 2026.
+
+The announced move to cash support closes the section.
 
 ### The legal basis and the price of the loaf
 
@@ -309,10 +314,15 @@ ration card, mixing ration flour with other flour) [@egypt-decision-175-2024-pai
 
 The same decision
 lists eighteen offences and their measures, among them the collection of smart cards without
-justification and the sale of *baladi* bread above the official price: sums equal to twice, then
-four times, the cash value of the cost of subsidising the bread produced, a 25 % cut in the
-bakery's flour quota for three months, closure, withdrawal of the quota and referral to the public
-prosecutor [@egypt-decision-175-2024-pain, art. 4]. The sums are collected for the General Authority for Supply Commodities
+justification and the sale of *baladi* bread above the official price
+[@egypt-decision-175-2024-pain, art. 4]:
+
+- sums equal to twice, then four times, the cash value of the cost of subsidising the bread
+  produced;
+- a 25 % cut in the bakery's flour quota for three months;
+- closure, withdrawal of the quota and referral to the public prosecutor.
+
+The sums are collected for the General Authority for Supply Commodities
 [@egypt-decision-175-2024-pain, art. 8]; a grievance committee in each supply directorate hears appeals lodged within fifteen
 days and rules within fifteen days, silence counting as rejection [@egypt-decision-175-2024-pain, art. 7]. The decision takes
 effect on the day after its publication [@egypt-decision-175-2024-pain, art. 9] and does not change the price.
@@ -599,12 +609,18 @@ docs/notes/doc-gaz-eau.md, § 4) -->
 ## Export support, passenger transport and fertilisers {#sec-sub-export-transport}
 
 Three smaller lines of [Chapter 4](#g-chapitre-4) support producers and users rather than household
-consumption. The **[export promotion subsidy](#g-soutien-promotion-exportations)** (دعم تنشيط الصادرات) is a transfer to the fund that
-refunds part of the costs borne by exporters; the **[passenger transport subsidy](#g-soutien-transport-voyageurs)** (دعم نقل الركاب)
-covers part of the deficit of the public transport authorities of Cairo and Alexandria, the
-reduced fares of students and other groups on the railways and the Cairo metro, and the loss-making
-railway lines of the governorates; the **farmers' subsidy** (دعم المزارعين) is mainly an interest
-subsidy on agricultural production loans. They sit in different groups of the published table:
+consumption.
+
+- The **[export promotion subsidy](#g-soutien-promotion-exportations)** (دعم تنشيط الصادرات) is a
+  transfer to the fund that refunds part of the costs borne by exporters.
+- The **[passenger transport subsidy](#g-soutien-transport-voyageurs)** (دعم نقل الركاب) covers part
+  of the deficit of the public transport authorities of Cairo and Alexandria, the reduced fares of
+  students and other groups on the railways and the Cairo metro, and the loss-making railway lines
+  of the governorates.
+- The **farmers' subsidy** (دعم المزارعين) is mainly an interest subsidy on agricultural production
+  loans.
+
+They sit in different groups of the published table:
 export support among "economic activities", passenger transport among "social services", the
 farmers' line among the subsidies on goods (@tbl-export-transport-serie). Export support is the
 only one of the three that rests on a law; it is also the one whose budget grows fastest, from
@@ -897,16 +913,19 @@ punished by imprisonment and a fine of 50,000 to 100,000 EGP, or by one of these
 the court orders the dwelling or plot and the support to be returned to the Fund in one payment
 (annexed law, arts 17 and 19, *Gazette* pp. 51-52).
 
-Article 15 of the annexed law lists the resources of the Fund. They include 1 % of the proceeds of
-sales of land owned by the State and public authorities, other than local units and the New Urban
-Communities Authority; 25 % of the proceeds of sales of land owned by local units and 10 % of the
-proceeds of sales of units and land of the New Urban Communities Authority not allocated to the
-social housing programme, "with a minimum of 3.67 billion EGP a year", any amount above being
-agreed between the ministers of Finance and Housing; the proceeds of sale, rental and use of the
-Fund's own land and buildings; a subscription of mortgage lenders and investors, of at most
-2 % of the instalment or rent, to guarantee the instalments of defaulting borrowers;
-and the allocations of the State to the Fund [@egypte-loi-93-2018-logement-social, annexed law,
-art. 15 (a)-(e), *Gazette* pp. 49-50].
+Article 15 of the annexed law lists the resources of the Fund [@egypte-loi-93-2018-logement-social,
+annexed law, art. 15 (a)-(e), *Gazette* pp. 49-50]. They include:
+
+- 1 % of the proceeds of sales of land owned by the State and public authorities, other than local
+  units and the New Urban Communities Authority;
+- 25 % of the proceeds of sales of land owned by local units and 10 % of the proceeds of sales of
+  units and land of the New Urban Communities Authority not allocated to the social housing
+  programme, "with a minimum of 3.67 billion EGP a year", any amount above being agreed between the
+  ministers of Finance and Housing;
+- the proceeds of sale, rental and use of the Fund's own land and buildings;
+- a subscription of mortgage lenders and investors, of at most 2 % of the instalment or rent, to
+  guarantee the instalments of defaulting borrowers;
+- the allocations of the State to the Fund.
 
 ### What the law leaves to the Fund's board: income ceilings and cash support
 
