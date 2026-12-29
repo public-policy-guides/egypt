@@ -248,186 +248,13 @@ wages, a supplementary pension. Since [1 January 2020](#r-sc-ben-2020), one form
 these pensions for every category of insured person: employees, employers and the self-employed,
 Egyptians working abroad and irregular workers (art. 2). The law also provides cash benefits for
 work injury, sickness and maternity and unemployment, financed by the contributions of
-@tbl-sc-rates (art. 45-62, 70-84 and 85-93) [@loi148-2019]. This section sets out who is entitled
+@tbl-sc-rates (art. 45-62, 70-84 and 85-93) [@loi148-2019]; they are set out after the
+pensions (@sec-sc-cash-benefits). This section sets out who is entitled
 to a pension and when, how the pension is computed between a floor and a ceiling, how it is
 increased each year, how it is shared among [survivors](#g-pension-survivants), and the other cash benefits paid on
 retirement and death. The articles are read in the *Official Gazette* No. 33 bis (a) of
 19 August 2019; the [yearly increases](#g-majoration-annuelle) are read in decisions of the President of the Republic, some
 one of them only in a retyped reproduction, as stated under @tbl-sc-increases.
-
-The cash benefits other than pensions, read on the facsimile of the *Gazette*, are as follows.
-*Work injury* (art. 49): during the absence caused by the injury, the compensation equals the full
-contribution wage; a total disability or a death caused by work injury gives a pension of 80 % of
-the [settlement wage](#g-salaire-liquidation) of art. 22, increased, where the disability or death ended the service, by 1 % a
-year until the insured person reaches the age of 60, in fact or by deeming, each increase counting in
-the pension on which the next is computed (art. 51); a permanent partial disability of 35 % or more gives
-the same share of that pension (art. 52); below 35 %, a single payment of four years of that
-share (art. 53) [@loi148-2019, *Gazette* pp. 41-42]. A *work injury* (art. 2, item 15) is an
-occupational disease listed in table No. 1, an accident that occurs during or because of the work, or
-an accident on the way to or from work, provided the journey is not interrupted or diverted
-[@loi148-2019, *Gazette* p. 7]. The cover reaches the employees of the first category of art. 2 and also private-sector
-workers under 18, apprentices and industrial pupils, students in summer employment, persons doing
-public service and persons employed after retirement age, who are not covered for old age,
-disability and death (art. 45) [@loi148-2019, *Gazette* p. 39].
-
-After an earlier injury, if the
-disability left by all injuries together stays below 35 %, the new injury alone is compensated; at
-35 % or more, the pension is computed on all injuries together, less any lump sum already paid and
-never below the earlier pension (art. 56); the partial disability is rated by table No. 2 or, failing that,
-by the loss of earning capacity shown in the medical certificate (art. 55) [@loi148-2019, *Gazette*
-pp. 42-43]. Where the disability ends the employment because the employer has no other work for the insured
-person, the pension is raised as in the last paragraph of art. 51 (art. 52). An insured person who draws no
-wage (the groups of items 1 to 4 of art. 45) receives for death or total disability at least the [minimum
-pension](#g-pension-minimale) of art. 24 and not less than the fixed minimum of art. 163; the rules for partial disability apply
-to him in the same way (art. 54).
-
-The percentages of table No. 2 are shares of total disability; where the
-table has no entry, the degree is rated by the loss of earning capacity shown in the medical certificate,
-and where the disability bears specially on the person's main trade, the work done must be described so
-as to raise the degree (art. 55, points 1 to 3). The president of the Authority may, on a proposal of the
-board, raise the percentages or add cases by a decision that fixes its date of effect (art. 55, last
-paragraph). No compensation is due for a self-inflicted injury, gross and deliberate misconduct, an act done under
-alcohol or drugs, or a plain breach of safety notices posted at the workplace, unless the injury
-causes death or a permanent disability above 25 % of total disability; the facts must be proved by
-the inquiry of art. 61-62 (art. 57).
-
-The degree of disability may be reassessed, at the request of
-the insured person, the place of treatment or the Authority, every six months in the first year and
-once a year for the next three years, never after four years, save the cases where the regulations
-allow a longer period on medical grounds (art. 58); the pension is adjusted from the next month, and stopped
-with a single payment under art. 53 if the disability falls below 35 % (art. 59); it is stopped if
-the insured person does not attend a requested examination, unless the Authority accepts his reasons
-(art. 60) [@loi148-2019, *Gazette*
-pp. 44-45].
-
-*Sickness* (art. 73-77): the insured person
-must have contributed for three consecutive months, or six months not consecutive of which the last
-two are consecutive, periods of care at the employer's expense counting; this condition does not
-apply to the groups of items 1 and 2 of art. 2 or to pensioners (art. 73); the compensation is 75 % of the daily wage for ninety days, then 85 %, for at most
-180 days in a calendar year, and never below the legal minimum wage; in the case of a chronic
-disease it equals the contribution wage until the insured person recovers, is stable enough to resume
-work, or is found totally disabled (art. 76); maternity leave is paid
-at 75 % of the wage, after at least ten months of contribution (art. 77) [@loi148-2019,
-*Gazette* pp. 50-52].
-
-*Unemployment* (art. 85-93): it covers only two of the groups of employees listed in the first clause
-of art. 2: workers of public-sector and public-business-sector units and their affiliated economic units
-(item 2), and private-sector workers under the Labour Law whose employment relationship is regular
-(item 3). Civil servants (item 1), domestic workers (item 4) and the employer's family members
-(item 5) are outside it, as are employers and the self-employed. Workers in casual or temporary work
-are excluded, notably contracting workers, itinerant day-labour gangs (*tarahil*), seasonal workers
-and those in loading and unloading, road transport, farming and fishing; the insured person must not
-be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54].
-
-Unemployment insurance is financed by 1 % of
-wages paid by the employer (art. 86); it requires a year of contribution, of which the six months
-before each spell of unemployment are continuous, no resignation, no dismissal following a final
-conviction for a crime or misdemeanour against honour, trust or public morals, or for a false
-identity or forged papers, and registration at the employment office with reporting on the dates
-the Minister sets (art. 87); it is paid from the eighth day for twelve weeks, or twenty-eight
-weeks for a first spell after more than 36 months of contribution, and also during vocational
-training ordered by the office (art. 88), at 75 %, 65 % and 55 % of the last
-contribution wage for each period of four weeks, then 45 % (art. 89), and at 40 % when the
-dismissal is due to one of the faults listed in art. 90 (serious loss caused to the employer and
-reported to the authorities within 24 hours,
-breach of posted safety rules, failure of essential duties, disclosure of work secrets, drunkenness
-or drugs at work, assault on the employer or a superior).
-
-The right lapses if the insured person
-refuses a suitable job (paid at least 75 % of the wage on which the allowance is based, fitting his
-skills and in the same governorate), works on his own account or for others at a wage at least equal to the
-allowance, draws a pension at least equal to it (subject to art. 69, point 2), emigrates or reaches retirement age (art. 91); the
-payment stops, and resumes when the cause ceases, if he fails to report to the employment office or
-refuses the training it orders; it is also suspended during military service, and where he earns a
-wage or draws a pension below the allowance only the difference is paid (art. 92). When the cause of the end of service is disputed, 40 % of
-the last wage is paid for four weeks while the labour office gives its opinion, and sums wrongly paid
-are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58].
-
-Two tables annexed to the law support these benefits. Table No. 1, "occupational diseases", lists
-each disease by a code, its causative agent and the kinds of work that expose to it. It has 65 entries in
-two parts: diseases caused by agents arising from the work (chemical, physical and biological agents), then
-diseases by function and organ of the body (respiratory system, skin and mucous membranes, musculoskeletal
-disorders, mental and behavioural disorders, others); it has no separate part for occupational cancers
-(@tbl-sc-occupational-diseases) [@loi148-2019, table No. 1, *Gazette* pp. 94-119].
-
-| Part | Group | Entries | Examples |
-|:--|:--|--:|:--|
-| 1. Agents arising from the work | Chemical agents | 34 | Poisoning by lead, mercury, arsenic, petroleum and its derivatives, carbon monoxide; pesticides; pharmaceutical substances |
-| | Physical agents | 6 | Occupational deafness; vibration of the upper limbs; extreme heat or cold; ionising and non-ionising radiation; changes of atmospheric pressure |
-| | Biological agents | 8 | Anthrax, glanders, tuberculosis, brucellosis, hepatitis B or C, HIV, tetanus, other infectious agents scientifically linked to the work |
-| 2. By function and organ of the body | Respiratory system | 4 | Pneumoconioses (silica, asbestos); diseases due to cotton, flax, talc, hemp, sisal and sugar-cane dusts; occupational asthma; allergic alveolitis |
-| | Skin and mucous membranes | 3 | Contact dermatitis and urticaria; occupational vitiligo; fungal infections of the skin and nails |
-| | Musculoskeletal disorders | 5 | Diseases of the shoulder, elbow, hand or forearm (carpal tunnel syndrome), knee; chronic low-back disorders |
-| | Mental and behavioural disorders | 1 | Post-traumatic stress disorder |
-| | Other | 4 | Nystagmus; chronic eye inflammation and ulcers; varicose veins of the legs; direct inguinal hernia |
-
-: Occupational diseases by group, Law No. 148 of 2019, table No. 1 {#tbl-sc-occupational-diseases .tableau-prose}
-
-Source: Law No. 148 of 2019, table No. 1 (أمراض المهنة) [@loi148-2019, *Gazette* pp. 94-119]; count of the coded
-entries and summary of their titles. The third column of the table, the kinds of work exposed, is not summarised.
-
-<!-- Tableau 1 transcrit (codes et intitulés, sans la colonne des métiers) par deux lectures, écarts tranchés sur
-l'image le 27/12/2026 : série egypte-loi-148-2019-tableau1.csv du dépôt de sources. Codes imprimés 0101 + 0 + n°
-(« 0101010 » pour le 10e) ; coquilles du JO gardées (« whie finger », « السليليوم », « سليلكوزس » ; 020203 mêle
-« الالتهابات الفطرية » et « Occupational photodermatoses »). -->
-
-Table No. 2, "assessment of
-the degree of disability", has three parts: organic losses (about 340 lines, from amputations of the limbs,
-fingers and toes to injuries of the head, the senses, the trunk and the internal organs, some with a separate
-rate for the right and the left side, some with a range), loss of sight, and loss of hearing; it is read with
-notes on how to rate the cases it does not name [@loi148-2019, table No. 2, *Gazette* pp. 120-142]. A few
-values of table No. 2:
-
-| Loss | Degree of disability |
-|---|---|
-| Right arm, amputated to the shoulder / above the elbow / below the elbow | 80 % / 75 % / 65 % |
-| Left arm, same three levels | 70 % / 65 % / 55 % |
-| Leg, amputated above / below the knee | 65 % / 55 % |
-| Total deafness | 55 % |
-| One eye | 35 % |
-| Thumb (right / left) | 30 % / 25 % |
-
-: Degree of disability for some organic losses, Law No. 148 of 2019, table No. 2 {#tbl-sc-disability .tableau-prose}
-
-Source: Law No. 148 of 2019, table No. 2 [@loi148-2019, *Gazette* p. 120]. These are
-selected lines, not the whole table.
-
-The notes to the first part set the general rules: the rates assume a healed stump without complications,
-and are raised for those that remain; for a left-handed person, injuries of the left upper limb are rated as
-those of the right; an organ that has wholly and permanently lost its function counts as lost, and a partial loss
-of function is rated in proportion; and, except in the cases of art. 52, point 3, the loss of part of an organ
-listed in the table is rated within the rate for the loss of that organ and may never exceed it [@loi148-2019,
-*Gazette* p. 139]. Loss of sight is rated eye by eye from the visual acuity (@tbl-sc-sight).
-
-| Visual acuity | 6/6 | 6/9 | 6/12 | 6/18 | 6/24 | 6/36 | 6/60 | 5/60 | 4/60 | 3/60 | 2/60 | 1/60 |
-|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| Vision (%) | 100 | 91 | 84 | 70 | 58 | 40 | 20 | 14 | 8 | 2 | 0 | 0 |
-| Loss of vision (%) | – | 9 | 16 | 30 | 42 | 60 | 80 | 86 | 92 | 98 | 100 | 100 |
-| Degree of disability (%) | – | 3 | 6 | 11 | 15 | 24 | 28 | 31 | 33 | 35 | 35 | 35 |
-
-: Degree of disability for loss of sight in one eye, Law No. 148 of 2019, table No. 2, second part {#tbl-sc-sight}
-
-Source: Law No. 148 of 2019, table No. 2, second part (فقد الإبصار) [@loi148-2019, *Gazette* p. 140].
-The disability is the difference between the rates for the sight before and after the injury where a record of
-the earlier sight exists, the eye being presumed sound (6/6) otherwise; the loss of sight of a single remaining
-eye counts as total disability [@loi148-2019, *Gazette* pp. 140-141].
-
-For hearing, an ear is sound up to a loss of 15 decibels; each decibel lost beyond 15 counts for 1.5 % of loss
-of hearing in that ear; an average loss of 85 decibels in both ears is a total loss, rated at 55 % disability;
-when the two ears are unequally hit, the loss for both is the loss of the better ear times five plus the loss of
-the worse ear, divided by six; without a record of earlier hearing, half a decibel is added for each year of age
-above 45. In every case the disability must have become stable, and the rate is rounded to the nearest whole
-percentage point [@loi148-2019, table No. 2, third part, *Gazette* pp. 141-142].
-
-<!-- Tableau 2 transcrit le 27/12/2026 (deux lectures identiques valeur à valeur, 336 lignes chiffrées + 12 lignes
-vue) : séries egypte-loi-148-2019-tableau2.csv et -tableau2-vue.csv du dépôt de sources. Partie 3 (ouïe) lue une
-fois sur image ; fréquences imprimées « de 125 à 100 » cycles (coquille probable) : non publiées. -->
-
-<!-- TODO (juriste) : art. 46 (cotisations accident du travail) relu : le taux de 0,5 % à 1 % selon le
-risque renvoie au règlement (voir le TODO sur les classes de risque). Tableaux 1 et 2 relus au
-fac-similé (2026-12-24) ; tableau 1 transcrit le 27/12 (65 codes, résumé par groupe ci-dessus) ; articles qui
-renvoient à ces tableaux : art. 52-55 relus (24/12) et cités dans le texte ; décision éventuelle du président de
-l'Autorité (art. 55, dernier alinéa) : à chercher au JO. -->
 
 The law replaces four laws — Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980
 (@tbl-sc-breaks) — each of which had its own pension rules for its own group of insured persons.
@@ -925,6 +752,192 @@ Waqa'i n° 218 du 2/10/2023 selon la presse (fascicule non lu). -->
 : Benefits of Law No. 148 of 2019, texts date by date, 2020-2040 {#tbl-sc-benefits-registre}
 
 :::
+
+## Work injury, sickness, maternity and unemployment benefits {#sec-sc-cash-benefits}
+
+Besides pensions, Law No. 148 of 2019 pays cash benefits for work injury, sickness and maternity, and
+unemployment. Their articles are read on an image of the *Gazette*.
+
+### Work injury {#sec-sc-work-injury}
+
+*Work injury* (art. 49): during the absence caused by the injury, the compensation equals the full
+contribution wage; a total disability or a death caused by work injury gives a pension of 80 % of
+the [settlement wage](#g-salaire-liquidation) of art. 22, increased, where the disability or death ended the service, by 1 % a
+year until the insured person reaches the age of 60, in fact or by deeming, each increase counting in
+the pension on which the next is computed (art. 51); a permanent partial disability of 35 % or more gives
+the same share of that pension (art. 52); below 35 %, a single payment of four years of that
+share (art. 53) [@loi148-2019, *Gazette* pp. 41-42]. A *work injury* (art. 2, item 15) is an
+occupational disease listed in table No. 1, an accident that occurs during or because of the work, or
+an accident on the way to or from work, provided the journey is not interrupted or diverted
+[@loi148-2019, *Gazette* p. 7]. The cover reaches the employees of the first category of art. 2 and also private-sector
+workers under 18, apprentices and industrial pupils, students in summer employment, persons doing
+public service and persons employed after retirement age, who are not covered for old age,
+disability and death (art. 45) [@loi148-2019, *Gazette* p. 39].
+
+After an earlier injury, if the
+disability left by all injuries together stays below 35 %, the new injury alone is compensated; at
+35 % or more, the pension is computed on all injuries together, less any lump sum already paid and
+never below the earlier pension (art. 56); the partial disability is rated by table No. 2 or, failing that,
+by the loss of earning capacity shown in the medical certificate (art. 55) [@loi148-2019, *Gazette*
+pp. 42-43]. Where the disability ends the employment because the employer has no other work for the insured
+person, the pension is raised as in the last paragraph of art. 51 (art. 52). An insured person who draws no
+wage (the groups of items 1 to 4 of art. 45) receives for death or total disability at least the [minimum
+pension](#g-pension-minimale) of art. 24 and not less than the fixed minimum of art. 163; the rules for partial disability apply
+to him in the same way (art. 54).
+
+The percentages of table No. 2 are shares of total disability; where the
+table has no entry, the degree is rated by the loss of earning capacity shown in the medical certificate,
+and where the disability bears specially on the person's main trade, the work done must be described so
+as to raise the degree (art. 55, points 1 to 3). The president of the Authority may, on a proposal of the
+board, raise the percentages or add cases by a decision that fixes its date of effect (art. 55, last
+paragraph). No compensation is due for a self-inflicted injury, gross and deliberate misconduct, an act done under
+alcohol or drugs, or a plain breach of safety notices posted at the workplace, unless the injury
+causes death or a permanent disability above 25 % of total disability; the facts must be proved by
+the inquiry of art. 61-62 (art. 57).
+
+The degree of disability may be reassessed, at the request of
+the insured person, the place of treatment or the Authority, every six months in the first year and
+once a year for the next three years, never after four years, save the cases where the regulations
+allow a longer period on medical grounds (art. 58); the pension is adjusted from the next month, and stopped
+with a single payment under art. 53 if the disability falls below 35 % (art. 59); it is stopped if
+the insured person does not attend a requested examination, unless the Authority accepts his reasons
+(art. 60) [@loi148-2019, *Gazette*
+pp. 44-45].
+
+### Occupational diseases and degrees of disability {#sec-sc-disability-tables}
+
+Two tables annexed to the law support these benefits. Table No. 1, "occupational diseases", lists
+each disease by a code, its causative agent and the kinds of work that expose to it. It has 65 entries in
+two parts: diseases caused by agents arising from the work (chemical, physical and biological agents), then
+diseases by function and organ of the body (respiratory system, skin and mucous membranes, musculoskeletal
+disorders, mental and behavioural disorders, others); it has no separate part for occupational cancers
+(@tbl-sc-occupational-diseases) [@loi148-2019, table No. 1, *Gazette* pp. 94-119].
+
+| Part | Group | Entries | Examples |
+|:--|:--|--:|:--|
+| 1. Agents arising from the work | Chemical agents | 34 | Poisoning by lead, mercury, arsenic, petroleum and its derivatives, carbon monoxide; pesticides; pharmaceutical substances |
+| | Physical agents | 6 | Occupational deafness; vibration of the upper limbs; extreme heat or cold; ionising and non-ionising radiation; changes of atmospheric pressure |
+| | Biological agents | 8 | Anthrax, glanders, tuberculosis, brucellosis, hepatitis B or C, HIV, tetanus, other infectious agents scientifically linked to the work |
+| 2. By function and organ of the body | Respiratory system | 4 | Pneumoconioses (silica, asbestos); diseases due to cotton, flax, talc, hemp, sisal and sugar-cane dusts; occupational asthma; allergic alveolitis |
+| | Skin and mucous membranes | 3 | Contact dermatitis and urticaria; occupational vitiligo; fungal infections of the skin and nails |
+| | Musculoskeletal disorders | 5 | Diseases of the shoulder, elbow, hand or forearm (carpal tunnel syndrome), knee; chronic low-back disorders |
+| | Mental and behavioural disorders | 1 | Post-traumatic stress disorder |
+| | Other | 4 | Nystagmus; chronic eye inflammation and ulcers; varicose veins of the legs; direct inguinal hernia |
+
+: Occupational diseases by group, Law No. 148 of 2019, table No. 1 {#tbl-sc-occupational-diseases .tableau-prose}
+
+Source: Law No. 148 of 2019, table No. 1 (أمراض المهنة) [@loi148-2019, *Gazette* pp. 94-119]; count of the coded
+entries and summary of their titles. The third column of the table, the kinds of work exposed, is not summarised.
+
+<!-- Tableau 1 transcrit (codes et intitulés, sans la colonne des métiers) par deux lectures, écarts tranchés sur
+l'image le 27/12/2026 : série egypte-loi-148-2019-tableau1.csv du dépôt de sources. Codes imprimés 0101 + 0 + n°
+(« 0101010 » pour le 10e) ; coquilles du JO gardées (« whie finger », « السليليوم », « سليلكوزس » ; 020203 mêle
+« الالتهابات الفطرية » et « Occupational photodermatoses »). -->
+
+Table No. 2, "assessment of
+the degree of disability", has three parts: organic losses (about 340 lines, from amputations of the limbs,
+fingers and toes to injuries of the head, the senses, the trunk and the internal organs, some with a separate
+rate for the right and the left side, some with a range), loss of sight, and loss of hearing; it is read with
+notes on how to rate the cases it does not name [@loi148-2019, table No. 2, *Gazette* pp. 120-142]. A few
+values of table No. 2:
+
+| Loss | Degree of disability |
+|---|---|
+| Right arm, amputated to the shoulder / above the elbow / below the elbow | 80 % / 75 % / 65 % |
+| Left arm, same three levels | 70 % / 65 % / 55 % |
+| Leg, amputated above / below the knee | 65 % / 55 % |
+| Total deafness | 55 % |
+| One eye | 35 % |
+| Thumb (right / left) | 30 % / 25 % |
+
+: Degree of disability for some organic losses, Law No. 148 of 2019, table No. 2 {#tbl-sc-disability .tableau-prose}
+
+Source: Law No. 148 of 2019, table No. 2 [@loi148-2019, *Gazette* p. 120]. These are
+selected lines, not the whole table.
+
+The notes to the first part set the general rules: the rates assume a healed stump without complications,
+and are raised for those that remain; for a left-handed person, injuries of the left upper limb are rated as
+those of the right; an organ that has wholly and permanently lost its function counts as lost, and a partial loss
+of function is rated in proportion; and, except in the cases of art. 52, point 3, the loss of part of an organ
+listed in the table is rated within the rate for the loss of that organ and may never exceed it [@loi148-2019,
+*Gazette* p. 139]. Loss of sight is rated eye by eye from the visual acuity (@tbl-sc-sight).
+
+| Visual acuity | 6/6 | 6/9 | 6/12 | 6/18 | 6/24 | 6/36 | 6/60 | 5/60 | 4/60 | 3/60 | 2/60 | 1/60 |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| Vision (%) | 100 | 91 | 84 | 70 | 58 | 40 | 20 | 14 | 8 | 2 | 0 | 0 |
+| Loss of vision (%) | – | 9 | 16 | 30 | 42 | 60 | 80 | 86 | 92 | 98 | 100 | 100 |
+| Degree of disability (%) | – | 3 | 6 | 11 | 15 | 24 | 28 | 31 | 33 | 35 | 35 | 35 |
+
+: Degree of disability for loss of sight in one eye, Law No. 148 of 2019, table No. 2, second part {#tbl-sc-sight}
+
+Source: Law No. 148 of 2019, table No. 2, second part (فقد الإبصار) [@loi148-2019, *Gazette* p. 140].
+The disability is the difference between the rates for the sight before and after the injury where a record of
+the earlier sight exists, the eye being presumed sound (6/6) otherwise; the loss of sight of a single remaining
+eye counts as total disability [@loi148-2019, *Gazette* pp. 140-141].
+
+For hearing, an ear is sound up to a loss of 15 decibels; each decibel lost beyond 15 counts for 1.5 % of loss
+of hearing in that ear; an average loss of 85 decibels in both ears is a total loss, rated at 55 % disability;
+when the two ears are unequally hit, the loss for both is the loss of the better ear times five plus the loss of
+the worse ear, divided by six; without a record of earlier hearing, half a decibel is added for each year of age
+above 45. In every case the disability must have become stable, and the rate is rounded to the nearest whole
+percentage point [@loi148-2019, table No. 2, third part, *Gazette* pp. 141-142].
+
+<!-- Tableau 2 transcrit le 27/12/2026 (deux lectures identiques valeur à valeur, 336 lignes chiffrées + 12 lignes
+vue) : séries egypte-loi-148-2019-tableau2.csv et -tableau2-vue.csv du dépôt de sources. Partie 3 (ouïe) lue une
+fois sur image ; fréquences imprimées « de 125 à 100 » cycles (coquille probable) : non publiées. -->
+
+<!-- TODO (juriste) : art. 46 (cotisations accident du travail) relu : le taux de 0,5 % à 1 % selon le
+risque renvoie au règlement (voir le TODO sur les classes de risque). Tableaux 1 et 2 relus au
+fac-similé (2026-12-24) ; tableau 1 transcrit le 27/12 (65 codes, résumé par groupe ci-dessus) ; articles qui
+renvoient à ces tableaux : art. 52-55 relus (24/12) et cités dans le texte ; décision éventuelle du président de
+l'Autorité (art. 55, dernier alinéa) : à chercher au JO. -->
+
+### Sickness and maternity {#sec-sc-sickness}
+
+*Sickness* (art. 73-77): the insured person
+must have contributed for three consecutive months, or six months not consecutive of which the last
+two are consecutive, periods of care at the employer's expense counting; this condition does not
+apply to the groups of items 1 and 2 of art. 2 or to pensioners (art. 73); the compensation is 75 % of the daily wage for ninety days, then 85 %, for at most
+180 days in a calendar year, and never below the legal minimum wage; in the case of a chronic
+disease it equals the contribution wage until the insured person recovers, is stable enough to resume
+work, or is found totally disabled (art. 76); maternity leave is paid
+at 75 % of the wage, after at least ten months of contribution (art. 77) [@loi148-2019,
+*Gazette* pp. 50-52].
+
+### Unemployment {#sec-sc-unemployment}
+
+*Unemployment* (art. 85-93): it covers only two of the groups of employees listed in the first clause
+of art. 2: workers of public-sector and public-business-sector units and their affiliated economic units
+(item 2), and private-sector workers under the Labour Law whose employment relationship is regular
+(item 3). Civil servants (item 1), domestic workers (item 4) and the employer's family members
+(item 5) are outside it, as are employers and the self-employed. Workers in casual or temporary work
+are excluded, notably contracting workers, itinerant day-labour gangs (*tarahil*), seasonal workers
+and those in loading and unloading, road transport, farming and fishing; the insured person must not
+be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54].
+
+Unemployment insurance is financed by 1 % of
+wages paid by the employer (art. 86); it requires a year of contribution, of which the six months
+before each spell of unemployment are continuous, no resignation, no dismissal following a final
+conviction for a crime or misdemeanour against honour, trust or public morals, or for a false
+identity or forged papers, and registration at the employment office with reporting on the dates
+the Minister sets (art. 87); it is paid from the eighth day for twelve weeks, or twenty-eight
+weeks for a first spell after more than 36 months of contribution, and also during vocational
+training ordered by the office (art. 88), at 75 %, 65 % and 55 % of the last
+contribution wage for each period of four weeks, then 45 % (art. 89), and at 40 % when the
+dismissal is due to one of the faults listed in art. 90 (serious loss caused to the employer and
+reported to the authorities within 24 hours,
+breach of posted safety rules, failure of essential duties, disclosure of work secrets, drunkenness
+or drugs at work, assault on the employer or a superior).
+
+The right lapses if the insured person
+refuses a suitable job (paid at least 75 % of the wage on which the allowance is based, fitting his
+skills and in the same governorate), works on his own account or for others at a wage at least equal to the
+allowance, draws a pension at least equal to it (subject to art. 69, point 2), emigrates or reaches retirement age (art. 91); the
+payment stops, and resumes when the cause ceases, if he fails to report to the employment office or
+refuses the training it orders; it is also suspended during military service, and where he earns a
+wage or draws a pension below the allowance only the difference is paid (art. 92). When the cause of the end of service is disputed, 40 % of
+the last wage is paid for four weeks while the labour office gives its opinion, and sums wrongly paid
+are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58].
 
 ## Pensions paid and the accounts of the Authority {#sec-sc-nosi-accounts}
 

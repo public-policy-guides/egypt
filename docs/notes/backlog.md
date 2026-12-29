@@ -20,16 +20,20 @@ présentation-ouverture, C4 « Overview » levés ; les huit `index.qmd` manuscr
 dans « How the tax is computed » (impôt sur le revenu, TVA) et « The law on 29 July 2026 » (TVA) : C5 3 → 0.
 
 - [ ] D2 (13 tronçons de 1 204 à 1 316 mots sans repère visuel) : un tableau, une figure ou un intertitre par tronçon.
-- [ ] B3 (11, dont 6 dans l'impôt sur le revenu) : barèmes repris d'une section à l'autre ; renvoyer au tableau.
+- [ ] B3 (6 ; 11 → 6 le 29/12) : barèmes repris d'une section à l'autre ; renvoyer au tableau. Fait (impôt sur le
+      revenu, 6 → 1) : barèmes 2020, juillet 2023, octobre 2023 et mars 2024 fondus en deux tableaux (tranches,
+      classes) dans « The law in force », tableau de 2017 réduit aux réductions, chronologie renvoyant aux tableaux.
+      Restent : impôt sur le revenu (tranches 2020-2024 contre barème 2005-2015 : seuils réellement communs, accepté),
+      transferts, autres impôts, cotisations (capitaux décès), subventions, TVA (un chacun).
 - [ ] C1 (4) : « Appropriations and households covered » (transferts), « Piped natural gas » (subventions),
       « Texts amending the Stamp Duty Law… » (autres impôts, section de renvoi, accepté) ; « The law of 2008 » et le C4 de
       « The tax on built real estate » viennent du titre `##` d'un encadré lu comme une section (faux positif du socle).
 - [ ] C4 « The law in force » (impôt sur les sociétés) : un seul enfant (Investment Law of 2017) ; un intertitre
       d'ouverture lèverait C4 mais ferait naître C3.
-- [ ] C6 (2) : « How the tax is computed » (impôt sur le revenu), « The benefits of Law No. 148 of 2019 » (cotisations).
-- [ ] B1 (impôt sur les sociétés) : après core#383 (28/12), l'ouverture du chapitre et « Overview » se recoupent
-      (0,42 pour un seuil de 0,40) ; résumé du volume réécrit le 28/12 (les deux autres B1 levés). C1 et C4 de
-      « The tax on built real estate » levés par core#383.
+- [x] C6 (2) et B1 (impôt sur les sociétés), 29/12 : « Collection and disputes » sorti de « How the tax is
+      computed » ; prestations d'accident du travail, de maladie et de chômage sorties de « The benefits of Law
+      No. 148 of 2019 » en section propre, à quatre intertitres ; historique 1939-1993 de l'impôt sur les sociétés
+      passé de l'ouverture du chapitre à « Before 2005 » (rates) : recoupement 0,42 → 0,38. Cliquet 29 → 21.
 - [ ] Les huit pages de présentation portaient le TODO « figure “What … weighs” » : à reprendre dans la vue
       d'ensemble de chaque chapitre quand une série existe.
 
