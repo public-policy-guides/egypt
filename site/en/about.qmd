@@ -35,3 +35,9 @@ the break being stated.
 
 The [fiscal year](budget/_glossaire.html#g-exercice-budgetaire) runs from 1 July to 30 June. "2024/25" denotes the fiscal year from 1 July 2024 to
 30 June 2025. All amounts are in current Egyptian pounds (EGP).
+
+## How the guide is written
+
+This guide is written and programmed with the help of artificial intelligence agents, under the
+direction of its author. Figures and legal references point to kept sources. Texts not yet reviewed
+by a person are marked as first drafts.
