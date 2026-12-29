@@ -69,7 +69,7 @@ GDP, against 19 billion, 9.4 % and 1.2 % in 2011/12, and 13 billion, 8.2 % and 1
 2008/09 (@sec-it-revenue).
 
 The chapter sets out the revenue of the tax (@sec-it-revenue), how it is computed
-(@sec-it-calculation), then the reforms of the schedule (@sec-it-reforms), the law in force
+(@sec-it-calculation) and collected (@sec-it-collection-disputes), then the reforms of the schedule (@sec-it-reforms), the law in force
 (@sec-it-state-of-law), the turnover regime of small firms (@sec-it-small-firms) and the provisions
 outside the schedule amended in 2026 (@sec-it-2026).
 
@@ -482,6 +482,12 @@ without proof of payment; and a registration lawsuit is inadmissible without tha
 [@loi158-2018, art. 1-2, *Gazette* p. 3-4]. Law No. 151 of 2026 rewrote art. 42 once more
 (@sec-it-2026).
 
+## Collection and disputes {#sec-it-collection-disputes}
+
+Once computed, the tax is collected largely at source, by withholding and additions on account,
+under penalties and an anti-avoidance rule; an assessment can be disputed by objection and before
+the appeal committees.
+
 ### Withholding, collection and penalties {#sec-it-calc-collection}
 
 **Withholding and collection on account.** Decree-law No. 101 of 2012 added to the withholding of
@@ -627,7 +633,8 @@ From [1 July 2011](#r-ir-2011), Decree-law No. 51 of 2011, adopted with the budg
 of 25 % above 10 million EGP to the three rates of 10 %, 15 % and 20 % (art. 12). Law No. 11 of
 2013 brings the threshold of the 25 % rate down to 250,000 EGP from [June 2013](#r-ir-2013), and
 raises the personal exemption of wage earners to 7,000 EGP. Between the two, Decree-law No. 101
-of 2012 had set a schedule with a top bracket at 1 million EGP; Law No. 11 of 2013 postponed its
+of 2012 had set a schedule exempt to 5,000 EGP, then 10 % to 30,000 EGP, 15 % to 45,000 EGP,
+20 % to 1 million EGP and 25 % above; Law No. 11 of 2013 postponed its
 application and replaced art. 8 at once, so that this schedule was never applied.
 
 From [5 June 2014](#r-ir-2014), Decree-law No. 44 of 2014 adds, for three years from the current
@@ -671,15 +678,15 @@ Law No. 97 of 2018 raises the zero-rate band to 8,000 EGP and the reductions to 
 7.5 % from [1 July 2018](#r-ir-2018). The Cabinet approved the 2017 bill on 29 May 2017 and put its
 cost to the Treasury at about 7 billion EGP [@cabinet-paquet-social-2017-05].
 
-| Bracket of net income (EGP) | Rate | Reduction, 2017 | Reduction, 2018 |
-|:-----------------------------|----:|----:|----:|
-| up to 7,200 (2017) / 8,000 (2018) | 0 % | – | – |
-| to 30,000 | 10 % | 80 % | 85 % |
-| 30,000 to 45,000 | 15 % | 40 % | 45 % |
-| 45,000 to 200,000 | 20 % | 5 % | 7.5 % |
-| above 200,000 | 22.5 % | none | none |
+| Highest bracket reached | Reduction, 2017 | Reduction, 2018 |
+|:------------------------|----:|----:|
+| zero-rate band (to 7,200 EGP in 2017, 8,000 EGP in 2018) | – | – |
+| 10 % | 80 % | 85 % |
+| 15 % | 40 % | 45 % |
+| 20 % | 5 % | 7.5 % |
+| top bracket (22.5 %) | none | none |
 
-: Schedule of art. 8 and tax reduction according to the highest bracket reached, 2017 and 2018 {#tbl-it-2017}
+: Tax reduction according to the highest bracket reached, 2017 and 2018; brackets and rates of 2015 (@tbl-it-2011-2013) {#tbl-it-2017}
 
 Source: Law No. 82 of 2017 [@loi82-2017]; Law No. 97 of 2018 [@loi97-2018].
 
@@ -689,21 +696,8 @@ Law No. 26 of 2020 replaces the reduction with a schedule by classes of total in
 to wages from [1 July 2020](#r-ir-2020); the personal exemption rises to 9,000 EGP from
 8 May 2020. Up to 600,000 EGP of income, the schedule has a zero-rate band of 15,000 EGP and six
 rates, from 2.5 % to 25 %. Above, each class of 100,000 EGP loses one more bracket: the income
-is taxed from the first pound at the rate of the first bracket kept (@tbl-it-2020).
-
-| Total annual net income (EGP) | Zero-rate band (to 15,000) | 2.5 %<br>(to 30,000) | 10 %<br>(to 45,000) | 15 %<br>(to 60,000) | 20 %<br>(to 200,000) | 22.5 %<br>(to 400,000) | 25 %<br>(above 400,000) |
-|:------------------------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| up to 600,000 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 600,000 to 700,000 | – | from 0 | ✓ | ✓ | ✓ | ✓ | ✓ |
-| 700,000 to 800,000 | – | – | from 0 | ✓ | ✓ | ✓ | ✓ |
-| 800,000 to 900,000 | – | – | – | from 0 | ✓ | ✓ | ✓ |
-| 900,000 to 1,000,000 | – | – | – | – | from 0 | ✓ | ✓ |
-| above 1,000,000 | – | – | – | – | – | from 0 | ✓ |
-
-: Schedule of art. 8 by class of total income, from July 2020 {#tbl-it-2020}
-
-Reading: a taxpayer with 750,000 EGP of income pays 10 % on the first 45,000 EGP, then 15 %, 20 %,
-22.5 % and 25 % on the following brackets. Source: Law No. 26 of 2020 [@loi26-2020].
+is taxed from the first pound at the rate of the first bracket kept (@tbl-it-brackets and
+@tbl-it-classes, 2020 column).
 
 ### 2023-2024: a 27.5 % rate and higher thresholds {#sec-it-reform-2023}
 
@@ -713,43 +707,30 @@ the class beginning at 900,000 EGP now ends there and starts at 20 %. Above 1,20
 income, a new class is taxed at 25 % from the first pound up to 1,200,000 EGP and 27.5 % beyond.
 The personal exemption of wage earners rises to 15,000 EGP. Law No. 175 of 2023, in force on
 [31 October 2023](#r-ir-2023), keeps this top class, removes the 2.5 % bracket and raises the
-zero-rate band to 30,000 EGP (@tbl-it-2023). Law No. 7 of 2024 raises the thresholds again for
+zero-rate band to 30,000 EGP (@tbl-it-brackets and @tbl-it-classes). Law No. 7 of 2024 raises the thresholds again for
 wages from March 2024 (@sec-it-state-of-law).
-
-| Total annual net income (EGP) | Taxed from the first pound at | then |
-|:------------------------------|:------------------------------|:-----|
-| up to 600,000 | 0 % to 21,000 | 2.5 % to 30,000; 10 % to 45,000; 15 % to 60,000; 20 % to 200,000; 22.5 % to 400,000; 25 % above |
-| 600,000 to 700,000 | 2.5 % to 30,000 | the same brackets from 30,000 |
-| 700,000 to 800,000 | 10 % to 45,000 | the same brackets from 45,000 |
-| 800,000 to 900,000 | 15 % to 60,000 | the same brackets from 60,000 |
-| 900,000 to 1,200,000 | 20 % to 200,000 | 22.5 % to 400,000; 25 % above |
-| above 1,200,000 | 25 % to 1,200,000 | 27.5 % above |
-
-: Schedule of art. 8 by class of total income, from July 2023 {#tbl-it-2023-juin}
-
-Source: Law No. 30 of 2023, art. 8 and 13 as replaced (*Gazette* p. 6-7) [@loi30-2023].
 
 ::: {.chronologie-repliable titre="Schedule of the income tax (art. 8 and 13), text by text, 2005-2024"}
 
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
-| 1 July 2005 (wages) []{#r-ir-2005} | break | Law No. 91 of 2005, art. 7, 8 and 13 [@loi91-2005] | Exempt up to 5,000 EGP; 10 % to 20,000; 15 % to 40,000; 20 % above; personal exemption 4,000 EGP |
+| 1 July 2005 (wages) []{#r-ir-2005} | break | Law No. 91 of 2005, art. 7, 8 and 13 [@loi91-2005] | Three rates, 10 %, 15 % and 20 % (@tbl-it-2011-2013); personal exemption 4,000 EGP |
 | 5 May 2008 []{#r-ir-2008} | adjustment | Law No. 114 of 2008, art. 12 [@loi114-2008] | Exemptions of educational establishments under State supervision repealed (art. 36, point 1, and art. 50, point 2) |
-| 1 July 2011 []{#r-ir-2011} | step | Decree-law No. 51 of 2011, art. 12 [@dl51-2011] | 10 %, 15 %, 20 % → adds 25 % above 10,000,000 EGP |
-| (never applied) []{#r-ir-2012} | – | Decree-law No. 101 of 2012, art. 2 [@dl101-2012] | 0 to 5,000; 10 % to 30,000; 15 % to 45,000; 20 % to 1,000,000; 25 % above; postponed by Law No. 11 of 2013 |
-| 1 June 2013 (wages) []{#r-ir-2013} | step | Law No. 11 of 2013, art. 1-2 [@loi11-2013] | 25 % above 250,000 EGP; personal exemption 7,000 EGP from 1 September 2013 |
+| 1 July 2011 []{#r-ir-2011} | step | Decree-law No. 51 of 2011, art. 12 [@dl51-2011] | Adds a 25 % top bracket (@tbl-it-2011-2013) |
+| (never applied) []{#r-ir-2012} | – | Decree-law No. 101 of 2012, art. 2 [@dl101-2012] | Schedule with a 25 % bracket above 1 million EGP (see text); postponed by Law No. 11 of 2013 |
+| 1 June 2013 (wages) []{#r-ir-2013} | step | Law No. 11 of 2013, art. 1-2 [@loi11-2013] | 25 % top bracket starts much lower (@tbl-it-2011-2013); personal exemption 7,000 EGP from 1 September 2013 |
 | 5 June 2014 []{#r-ir-2014} | adjustment | Decree-law No. 44 of 2014 [@dl44-2014] | Temporary tax of 5 % on income above 1,000,000 EGP, for three years |
 | 1 July 2014 []{#r-ir-2014b} | adjustment | Decree-law No. 53 of 2014, art. 1 [@dl53-2014] | Ceiling on exempt insurance contributions and premiums (art. 13): 15 % of net income or 3,000 EGP, whichever is greater → 15 % or 10,000 EGP, whichever is less |
-| 21 August 2015 []{#r-ir-2015} | adjustment | Decree-law No. 96 of 2015, art. 1 and 3 [@dl96-2015] | Zero-rate band 6,500 EGP; 10 % to 30,000; 15 % to 45,000; 20 % to 200,000; 22.5 % above (25 % removed); temporary tax of 2014 limited to one year |
+| 21 August 2015 []{#r-ir-2015} | adjustment | Decree-law No. 96 of 2015, art. 1 and 3 [@dl96-2015] | New brackets, lower top rate, 25 % removed (@tbl-it-2011-2013); temporary tax of 2014 limited to one year |
 | 20 June 2017 []{#r-ir-2017cg} | adjustment | Law No. 76 of 2017, art. 1 [@loi76-2017] | Tax on capital gains from listed securities, suspended since 17 May 2015, not collected before 17 May 2020 |
-| 1 July 2017 (wages) []{#r-ir-2017} | break | Law No. 82 of 2017 [@loi82-2017] | Zero-rate band 7,200 EGP; rates of 2015 unchanged; tax reduction 80 / 40 / 5 % |
-| 1 July 2018 (wages) []{#r-ir-2018} | adjustment | Law No. 97 of 2018 [@loi97-2018] | Zero-rate band 8,000 EGP; reductions 85 / 45 / 7.5 % |
-| 1 July 2020 (wages) []{#r-ir-2020} | break | Law No. 26 of 2020 [@loi26-2020] | Classes of total income; six rates 2.5 % to 25 %; zero-rate band 15,000 EGP; personal exemption 9,000 EGP from 8 May 2020 |
+| 1 July 2017 (wages) []{#r-ir-2017} | break | Law No. 82 of 2017 [@loi82-2017] | Zero-rate band raised; rates of 2015 unchanged; tax reduction by highest bracket (@tbl-it-2017) |
+| 1 July 2018 (wages) []{#r-ir-2018} | adjustment | Law No. 97 of 2018 [@loi97-2018] | Zero-rate band and reductions raised (@tbl-it-2017) |
+| 1 July 2020 (wages) []{#r-ir-2020} | break | Law No. 26 of 2020 [@loi26-2020] | Classes of total income; six rates 2.5 % to 25 % (@tbl-it-brackets, @tbl-it-classes); personal exemption 9,000 EGP from 8 May 2020 |
 | 1 October 2020 []{#r-ir-2020cg} | adjustment | Law No. 199 of 2020, art. 2-4 [@loi199-2020] | Dividends 10 %, 5 % on listed securities; capital gains of residents on listed securities 10 %, deferred to the end of 2021; non-residents' gains on listed securities exempt |
 | 16 June 2023 []{#r-ir-2023cg} | adjustment | Law No. 30 of 2023, art. 1, 4 [@loi30-2023] | Capital gains of residents on listed securities taxed at 10 % with rules for the acquisition cost; tax unpaid since January 2022 waived |
-| 1 July 2023 (wages) []{#r-ir-2023a} | adjustment | Law No. 30 of 2023 [@loi30-2023] | Zero-rate band 21,000 EGP; classes up to 1,200,000 EGP; 27.5 % above 1,200,000 EGP; personal exemption 15,000 EGP |
-| 31 October 2023 []{#r-ir-2023} | adjustment | Law No. 175 of 2023 [@loi175-2023] | 2.5 % bracket removed; zero-rate band 30,000 EGP |
-| 1 March 2024 (wages) []{#r-ir-2024} | adjustment | Law No. 7 of 2024 [@loi7-2024] | Zero-rate band 40,000 EGP; 10 % to 55,000; 15 % to 70,000; personal exemption 20,000 EGP |
+| 1 July 2023 (wages) []{#r-ir-2023a} | adjustment | Law No. 30 of 2023 [@loi30-2023] | Zero-rate band raised; classes stretched; 27.5 % top rate (@tbl-it-brackets, @tbl-it-classes); personal exemption 15,000 EGP |
+| 31 October 2023 []{#r-ir-2023} | adjustment | Law No. 175 of 2023 [@loi175-2023] | 2.5 % bracket removed; zero-rate band raised (@tbl-it-brackets, @tbl-it-classes) |
+| 1 March 2024 (wages) []{#r-ir-2024} | adjustment | Law No. 7 of 2024 [@loi7-2024] | Zero-rate band, 10 % and 15 % brackets raised (@tbl-it-brackets); personal exemption 20,000 EGP |
 
 : Texts amending the schedule of the income tax, 2005-2024 {#tbl-it-registre}
 
@@ -761,67 +742,59 @@ publication. Texts that amended Law No. 91 of 2005 without touching art. 8 are n
 ## The law in force {#sec-it-state-of-law}
 
 From 31 October 2023, the tax follows the schedule of art. 8 of Law No. 91 of 2005 as replaced
-by Law No. 175 of 2023, the last schedule read on an image of the *Gazette* (@tbl-it-2023). Law
-No. 7 of 2024 replaces it for wages from 1 March 2024 (@tbl-it-2024).
+by Law No. 175 of 2023, the last schedule read on an image of the *Gazette*. Law No. 7 of 2024
+replaces it for wages from 1 March 2024 (@tbl-it-brackets and @tbl-it-classes, last two columns).
 
-| Bracket of net income (EGP) | Rate |
-|:----------------------------|----:|
-| up to 30,000 | 0 % |
-| 30,000 to 45,000 | 10 % |
-| 45,000 to 60,000 | 15 % |
-| 60,000 to 200,000 | 20 % |
-| 200,000 to 400,000 | 22.5 % |
-| above 400,000 | 25 % |
+| Bracket | July 2020<br>(Law 26/2020) | July 2023<br>(Law 30/2023) | 31 October 2023<br>(Law 175/2023) | Wages from 1 March 2024<br>(Law 7/2024) |
+|:--------|:------|:------|:------|:------|
+| 0 % | to 15,000 | to 21,000 | to 30,000 | to 40,000 |
+| 2.5 % | to 30,000 | to 30,000 | removed | – |
+| 10 % | to 45,000 | to 45,000 | to 45,000 | to 55,000 |
+| 15 % | to 60,000 | to 60,000 | to 60,000 | to 70,000 |
+| 20 % | to 200,000 | to 200,000 | to 200,000 | to 200,000 |
+| 22.5 % | to 400,000 | to 400,000 | to 400,000 | to 400,000 |
+| 25 % | above 400,000 | above 400,000 | above 400,000 | above 400,000 |
 
-: Schedule of art. 8 for total income up to 600,000 EGP, from 31 October 2023 {#tbl-it-2023}
+: Brackets of art. 8 (annual net income, EGP), applied in full to total income up to 600,000 EGP, 2020-2024 {#tbl-it-brackets}
 
-Source: Law No. 175 of 2023 [@loi175-2023].
+Above 600,000 EGP, each class of total income loses one more bracket, and the zero-rate band
+with it: the income is taxed from the first pound at the rate of the first bracket kept, then
+by the following brackets (@tbl-it-classes). Since Law No. 175 of 2023 removed the 2.5 % bracket,
+the first class above 600,000 EGP is taxed at 10 % from the first pound.
 
-Above 600,000 EGP, each class of total income loses one more bracket, as in 2020. Since the
-2.5 % bracket is gone, the first class above 600,000 EGP is taxed at 10 % from the first pound,
-and the zero-rate band is withdrawn with it (@tbl-it-2023-classes).
+| Total annual net income (EGP) | July 2020 | July 2023 | 31 October 2023 | Wages from 1 March 2024 |
+|:------------------------------|:--|:--|:--|:--|
+| up to 600,000 | all brackets | all brackets | all brackets | all brackets |
+| 600,000 to 700,000 | from 2.5 % | from 2.5 % | from 10 % | from 10 % |
+| 700,000 to 800,000 | from 10 % | from 10 % | from 15 % | from 15 % |
+| 800,000 to 900,000 | from 15 % | from 15 % | from 20 % | from 20 % |
+| 900,000 to 1,000,000 | from 20 % | from 20 % | from 22.5 % | from 22.5 % |
+| 1,000,000 to 1,200,000 | from 22.5 % | from 20 % | from 22.5 % | from 22.5 % |
+| above 1,200,000 | from 22.5 % | 25 % to 1,200,000, 27.5 % above | 25 % to 1,200,000, 27.5 % above | 25 % to 1,200,000, 27.5 % above |
 
-| Total annual net income (EGP) | Taxed from the first pound at | then |
-|:------------------------------|:------------------------------|:-----|
-| up to 600,000 | 0 % to 30,000 | 10 % to 45,000; 15 % to 60,000; 20 % to 200,000; 22.5 % to 400,000; 25 % above |
-| 600,000 to 700,000 | 10 % to 45,000 | the same brackets from 45,000 |
-| 700,000 to 800,000 | 15 % to 60,000 | the same brackets from 60,000 |
-| 800,000 to 900,000 | 20 % to 200,000 | the same brackets from 200,000 |
-| 900,000 to 1,200,000 | 22.5 % to 400,000 | 25 % above |
-| above 1,200,000 | 25 % to 1,200,000 | 27.5 % above |
+: First bracket kept, by class of total income, 2020-2024 {#tbl-it-classes}
 
-: Schedule of art. 8 by class of total income, from 31 October 2023 {#tbl-it-2023-classes}
+Reading: in 2020, a taxpayer with 750,000 EGP of income pays 10 % on the first 45,000 EGP, then
+15 %, 20 %, 22.5 % and 25 % on the following brackets; from 31 October 2023, the same income is
+taxed at 15 % on the first 60,000 EGP. Total annual net income is rounded down to the nearest ten
+pounds. Sources: Law No. 26 of 2020 [@loi26-2020]; Law No. 30 of 2023, art. 8 and 13 as replaced
+(*Gazette* p. 6-7) [@loi30-2023]; Law No. 175 of 2023, art. 1 (*Gazette* No. 43 bis (ج) of
+30 October 2023, p. 2-3) [@loi175-2023]; Law No. 7 of 2024, art. 1-2 (*Gazette* No. 7 bis (أ) of
+21 February 2024, p. 3-4) [@loi7-2024].
 
-Source: Law No. 175 of 2023, art. 1 (*Gazette* No. 43 bis (ج) of 30 October 2023, p. 2-3)
-[@loi175-2023]. The heading of the fifth class is printed "above 900,000 and not exceeding
-1,000,000 EGP", whereas the last class starts above 1,200,000 EGP: the table leaves incomes
-between 1,000,000 and 1,200,000 EGP without a column. We read it, like the 2023 schedule it
-replaces and Law No. 7 of 2024, as a class ending at 1,200,000 EGP. Total annual net income is
-rounded down to the nearest ten pounds.
+Two readings stand behind this table. In Law No. 175 of 2023, the heading of the fifth class is
+printed "above 900,000 and not exceeding 1,000,000 EGP", whereas the last class starts above
+1,200,000 EGP: the table leaves incomes between 1,000,000 and 1,200,000 EGP without a column. We
+read it, like the 2023 schedule it replaces and Law No. 7 of 2024, as a class ending at
+1,200,000 EGP. Law No. 7 of 2024 is read in the copy published by the Egyptian Tax Authority, a
+retyped text with the pagination of the *Gazette*; no image of the *Gazette* was found. Its
+heading of the fifth class reads "not exceeding 1,200,000 EGP".
 
 Law No. 7 of 2024 (*Gazette* No. 7 bis (أ) of 21 February 2024) replaces art. 8 and art. 13,
 para. 1 for wages from 1 March 2024, the first day of the month after its publication, and for
 other income from the tax period ending after its publication. It raises the zero-rate band to
 40,000 EGP and moves the 10 % and 15 % brackets up by 10,000 EGP; the classes of total income and
-the rates are unchanged (@tbl-it-2024). The personal exemption of wage earners rises to
-20,000 EGP.
-
-| Total annual net income (EGP) | Taxed from the first pound at | then |
-|:------------------------------|:------------------------------|:-----|
-| up to 600,000 | 0 % to 40,000 | 10 % to 55,000; 15 % to 70,000; 20 % to 200,000; 22.5 % to 400,000; 25 % above |
-| 600,000 to 700,000 | 10 % to 55,000 | the same brackets from 55,000 |
-| 700,000 to 800,000 | 15 % to 70,000 | the same brackets from 70,000 |
-| 800,000 to 900,000 | 20 % to 200,000 | the same brackets from 200,000 |
-| 900,000 to 1,200,000 | 22.5 % to 400,000 | 25 % above |
-| above 1,200,000 | 25 % to 1,200,000 | 27.5 % above |
-
-: Schedule of art. 8 by class of total income, wages from 1 March 2024 {#tbl-it-2024}
-
-Source: Law No. 7 of 2024, art. 1-2 (*Gazette* No. 7 bis (أ) of 21 February 2024, p. 3-4)
-[@loi7-2024], read in the copy published by the Egyptian Tax Authority, a retyped text with the
-pagination of the *Gazette*; no image of the *Gazette* was found. The heading of the fifth class
-reads "not exceeding 1,200,000 EGP". Total annual net income is rounded down to the nearest ten
-pounds.
+the rates are unchanged. The personal exemption of wage earners rises to 20,000 EGP.
 
 The press announcing the February 2024 package speaks of an "exemption limit" raised from 45,000 to
 60,000 EGP, at 5 billion EGP a year [@almasdar-2024-02-07-package; @cnn-arabic-2024-02-07-package].
