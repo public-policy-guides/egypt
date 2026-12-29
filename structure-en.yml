@@ -34,8 +34,7 @@ site:
   pages_generales:
   - index
   - {id: contribute, menu: true}
-  - id: about
-    titre: How this guide is compiled
+  - {id: a-propos, menu: true}
   # Anciennes adresses du site mono-site (avant la migration du 20/12/2026).
   redirections:
     budget.html: en/budget/_budget.html
@@ -44,7 +43,8 @@ site:
     impot-revenu.html: en/income-tax/_income_tax.html
     tva.html: en/vat/_vat.html
     cotisations.html: en/social-contributions/_social_contributions.html
-    comment-constitue.html: en/about.html
+    comment-constitue.html: en/a-propos.html
+    en/about.html: en/a-propos.html
     _glossaire.html: en/budget/_glossaire.html
   number_depth: 4
   toc_depth: 4

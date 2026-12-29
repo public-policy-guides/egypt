@@ -24,8 +24,8 @@ opencode.json
 /site/en/*/_glossaire.infobulles.html
 site/*/index.html
 site/*/index_files/
-site/*/about.html
-site/*/about_files/
+site/*/a-propos.html
+site/*/a-propos_files/
 site/*/contribute.html
 site/*/contribute_files/
 **/.render-times.json
