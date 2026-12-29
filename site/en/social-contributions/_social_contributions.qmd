@@ -747,14 +747,14 @@ Waqa'i n° 218 du 2/10/2023 selon la presse (fascicule non lu). -->
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
 | 1 January 2020 []{#r-sc-ben-2020} | break | Law No. 148 of 2019, art. 21-41 and 98-103, tables 5 and 7 [@loi148-2019] | Pension rules of Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980 → one formula: age coefficient for each year, ceiling 80 %, minimum 65 % of the minimum contribution wage; 120 months for an old-age pension |
-| 1 July 2020 []{#r-sc-inc-2020} | adjustment | Decision of the President No. 371 of 2020, art. 1 [@president-decision-371-2020] | Pensions +14 %, increase at most 980 EGP |
-| 1 July 2021 []{#r-sc-inc-2021} | adjustment | Decision of the President No. 260 of 2021, art. 1 [@president-decision-260-2021] | Pensions +13 %, increase at most 1,053 EGP |
-| 1 April 2022 []{#r-sc-inc-2022} | adjustment | Decision of the President No. 139 of 2022, art. 1 [@president-decision-139-2022] | Pensions +13 %, increase between 120 and 1,222 EGP |
-| 1 April 2023 []{#r-sc-inc-2023} | adjustment | Decision of the President No. 187 of 2023, art. 1 [@president-decision-187-2023] | Pensions +15 %, increase at least 170 EGP |
-| 1 March 2024 []{#r-sc-inc-2024} | adjustment | Decision of the President No. 183 of 2024, art. 1 [@president-decision-183-2024] | Pensions +15 %, increase at least 195 EGP |
+| 1 July 2020 []{#r-sc-inc-2020} | adjustment | Decision of the President No. 371 of 2020, art. 1 [@president-decision-371-2020] | Pensions +14 %, within the bounds of @tbl-sc-increases |
+| 1 July 2021 []{#r-sc-inc-2021} | adjustment | Decision of the President No. 260 of 2021, art. 1 [@president-decision-260-2021] | Pensions +13 %, within the bounds of @tbl-sc-increases |
+| 1 April 2022 []{#r-sc-inc-2022} | adjustment | Decision of the President No. 139 of 2022, art. 1 [@president-decision-139-2022] | Pensions +13 %, within the bounds of @tbl-sc-increases |
+| 1 April 2023 []{#r-sc-inc-2023} | adjustment | Decision of the President No. 187 of 2023, art. 1 [@president-decision-187-2023] | Pensions +15 %, within the bounds of @tbl-sc-increases |
+| 1 March 2024 []{#r-sc-inc-2024} | adjustment | Decision of the President No. 183 of 2024, art. 1 [@president-decision-183-2024] | Pensions +15 %, within the bounds of @tbl-sc-increases |
 | 1 January 2025 []{#r-sc-ben-2025} | step | Law No. 148 of 2019, art. 21, points 1, 5 and 6 [@loi148-2019] | Old-age pension: 120 → 180 months of contribution; early exit: 240 → 300 months |
-| 1 July 2025 []{#r-sc-inc-2025} | adjustment | Decision of the President No. 325 of 2025, art. 1 [@president-decision-325-2025] | Pensions +15 %, increase at most 2,175 EGP |
-| 1 July 2026 []{#r-sc-inc-2026} | adjustment | Decision of the President No. 271 of 2026, art. 1 [@president-decision-271-2026; @nosi-pension-increase-2026] | Pensions +15 %, increase at most 2,505 EGP |
+| 1 July 2025 []{#r-sc-inc-2025} | adjustment | Decision of the President No. 325 of 2025, art. 1 [@president-decision-325-2025] | Pensions +15 %, within the bounds of @tbl-sc-increases |
+| 1 July 2026 []{#r-sc-inc-2026} | adjustment | Decision of the President No. 271 of 2026, art. 1 [@president-decision-271-2026; @nosi-pension-increase-2026] | Pensions +15 %, within the bounds of @tbl-sc-increases |
 | 1 July 2040 []{#r-sc-ben-2040} | step | Law No. 148 of 2019, art. 41 [@loi148-2019] | Statutory age of 60 → unified at 65, gradually, by decision of the Prime Minister |
 
 : Benefits of Law No. 148 of 2019, texts date by date, 2020-2040 {#tbl-sc-benefits-registre}

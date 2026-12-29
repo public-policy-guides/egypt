@@ -474,8 +474,18 @@ weights); decisions of the Council of Ministers on the prices of subsidised brea
 
 Three household services carry prices set or announced by the State: liquefied petroleum gas
 (butane, البوتاجاز) sold in cylinders, piped natural gas, and drinking water with its sewerage
-charge. Butane and water prices rest on dated decisions of the Prime Minister; household
-natural gas tariffs have no published text.
+charge. Butane and water prices rest on dated decisions of the Prime Minister.
+
+Households connected to the network pay for natural gas by monthly consumption bracket. No
+published decision setting these tariffs has been identified; the prices by bracket are known only
+from announcements reported in the press [@elmuashir-gaz-menages-2025; @elaosboa-gaz-menages-2026],
+and are not given here.
+<!-- TODO (juriste) : gaz naturel des ménages — tarifs par tranche (0-30, 31-60, > 60 m³/mois) de
+presse seule : 2,35 / 3,10 / 4,50 EGP en juillet 2019 (Masrawy 5/7/2019), 4 / 5 / 7 en juin 2025
+(El-Mu'ashir), 6 / 8 / 12 au 10/12/2026 (Al-Osboa) ; au moins une révision non datée entre juin
+2025 et 2026 ; aucune décision ni communiqué officiel (EGAS, Conseil des ministres). -->
+<!-- RECHERCHE recherche-eg-gaz-menages-tarifs : tarifs officiels du gaz naturel ménager (voir
+docs/notes/doc-gaz-eau.md, § 4) -->
 
 ### Bottled gas (butane), 2013-2026
 
@@ -549,18 +559,6 @@ presse, 2026-12-22), 1287/2025 (avril 2025, numéro d'après un communiqué de g
 <!-- RECHERCHE recherche-eg-butane-decisions-pm : décisions de prix du butane (voir
 docs/notes/doc-gaz-eau.md, § 4) -->
 
-### Piped natural gas
-
-Households connected to the network pay for natural gas by monthly consumption bracket. No
-published decision setting these tariffs has been identified; the prices by bracket are known only
-from announcements reported in the press [@elmuashir-gaz-menages-2025; @elaosboa-gaz-menages-2026],
-and are not given here.
-<!-- TODO (juriste) : gaz naturel des ménages — tarifs par tranche (0-30, 31-60, > 60 m³/mois) de
-presse seule : 2,35 / 3,10 / 4,50 EGP en juillet 2019 (Masrawy 5/7/2019), 4 / 5 / 7 en juin 2025
-(El-Mu'ashir), 6 / 8 / 12 au 10/12/2026 (Al-Osboa) ; au moins une révision non datée entre juin
-2025 et 2026 ; aucune décision ni communiqué officiel (EGAS, Conseil des ministres). -->
-<!-- RECHERCHE recherche-eg-gaz-menages-tarifs : tarifs officiels du gaz naturel ménager (voir
-docs/notes/doc-gaz-eau.md, § 4) -->
 <!-- TODO (juriste) : engrais — prix administré du sac d'urée de 50 kg (carte du fellah) : 290 EGP
 (banker.news 2026) ou 269 EGP (Al-Watan 8375084) ; aucun texte officiel ; ne pas publier. -->
 
