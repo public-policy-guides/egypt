@@ -195,11 +195,11 @@
    ]
   },
   "en/corporate-tax/index.html": {
-   "empreinte": "99e0d4687caa685cd80f6b8bacc12d5889254800",
+   "empreinte": "8825bcc5d0ff7db917dad45c407d435a34deee2f",
    "empreinte_cellules": "013bf40bfa45495606175b4bb56b1f75ea4f17e2",
-   "empreinte_titres": "99ad898bf450135fe8b43c71929a860dc7f83945",
+   "empreinte_titres": "74512acb1e98e74fb6088f5a975d2d7f5911c817",
    "figures": 1,
-   "mots_prose": 9034,
+   "mots_prose": 9044,
    "n_cellules": 486,
    "titres": [
     "Table of contents",
@@ -208,9 +208,10 @@
     "1.1 Overview",
     "1.2 Revenue",
     "1.3 The rates",
-    "1.3.1 2005: 20 %, and 40 % or 40.55 % for public entities and oil companies",
-    "1.3.2 2014-2015: a temporary additional tax of 5 %",
-    "1.3.3 August 2015: 22.5 %",
+    "1.3.1 Before 2005: the laws of 1939 and 1981",
+    "1.3.2 2005: 20 %, and 40 % or 40.55 % for public entities and oil companies",
+    "1.3.3 2014-2015: a temporary additional tax of 5 %",
+    "1.3.4 August 2015: 22.5 %",
     "1.4 How taxable profit is set",
     "1.5 The tax on Treasury bills and bonds",
     "1.5.1 2005: 32 % on bonds issued to banks",
@@ -250,12 +251,12 @@
    "titres": []
   },
   "en/income-tax/index.html": {
-   "empreinte": "a2fe194c61a59131e9ca3e552c4375b6c1e9c047",
-   "empreinte_cellules": "0f4dd53fc9f5c3cc25ee05f2d01099ae1ac464d6",
-   "empreinte_titres": "9678df8069b40fd0ea6aa90b75f0ffebdd1cb5ad",
+   "empreinte": "f9d16f675d68d5638200c5197d1d7a0198b87d4a",
+   "empreinte_cellules": "7068165cf88af06a3f1a2dd0a09d14fbb03c5d55",
+   "empreinte_titres": "4b34a360b329a2937462bcbef8e21ae040878d8b",
    "figures": 1,
-   "mots_prose": 11383,
-   "n_cellules": 477,
+   "mots_prose": 11469,
+   "n_cellules": 418,
    "titres": [
     "Table of contents",
     "Personal income tax",
@@ -268,17 +269,18 @@
     "1.3.3 Dividends and capital gains",
     "1.3.4 Non-commercial professions",
     "1.3.5 Real estate",
-    "1.3.6 Withholding, collection and penalties",
-    "1.3.7 Objections, appeals and the Higher Council of Taxes",
-    "1.4 The reforms of the schedule",
-    "1.4.1 2005-2016: three rates, then a fourth for high incomes",
-    "1.4.2 July 2017: a tax reduction that falls with income",
-    "1.4.3 July 2020: classes of total income",
-    "1.4.4 2023-2024: a 27.5 % rate and higher thresholds",
-    "1.5 The law in force",
-    "1.6 Firms with a turnover up to 20 million EGP",
-    "1.7 Provisions outside the schedule amended in 2026",
-    "1.8 Related topics"
+    "1.4 Collection and disputes",
+    "1.4.1 Withholding, collection and penalties",
+    "1.4.2 Objections, appeals and the Higher Council of Taxes",
+    "1.5 The reforms of the schedule",
+    "1.5.1 2005-2016: three rates, then a fourth for high incomes",
+    "1.5.2 July 2017: a tax reduction that falls with income",
+    "1.5.3 July 2020: classes of total income",
+    "1.5.4 2023-2024: a 27.5 % rate and higher thresholds",
+    "1.6 The law in force",
+    "1.7 Firms with a turnover up to 20 million EGP",
+    "1.8 Provisions outside the schedule amended in 2026",
+    "1.9 Related topics"
    ]
   },
   "en/index.html": {
@@ -393,11 +395,11 @@
    "titres": []
   },
   "en/social-contributions/index.html": {
-   "empreinte": "7991005ed74e2ddab9f526af0b92995f9ff2ca0c",
-   "empreinte_cellules": "43f96478272bf53595a58e59034a04aa4b06b3e6",
-   "empreinte_titres": "8c3735c2eec2b5f675a323fdc0344e82cf82c688",
+   "empreinte": "96d46e321cd3524c684ee39ef7a03c562675ea7c",
+   "empreinte_cellules": "d19fb2fb6f7d02a1ba9b4d1a4ab788cb68ca1f84",
+   "empreinte_titres": "81502894c28d19cb745aedcea7e94062f0910dc4",
    "figures": 0,
-   "mots_prose": 14224,
+   "mots_prose": 14247,
    "n_cellules": 826,
    "titres": [
     "Table of contents",
@@ -413,12 +415,17 @@
     "1.5.3 The yearly increase of pensions",
     "1.5.4 Survivors' pensions",
     "1.5.5 Lump-sum benefits on death, the gratuity and the supplementary pension",
-    "1.6 Pensions paid and the accounts of the Authority",
-    "1.6.1 Pensions paid, 2019/20-2023/24 (CAPMAS)",
-    "1.6.2 Accounts of the Authority, 2019/20-2020/21 (World Bank study)",
-    "1.7 Comprehensive health insurance",
-    "1.8 Health insurance of students and young children",
-    "1.9 Related topics"
+    "1.6 Work injury, sickness, maternity and unemployment benefits",
+    "1.6.1 Work injury",
+    "1.6.2 Occupational diseases and degrees of disability",
+    "1.6.3 Sickness and maternity",
+    "1.6.4 Unemployment",
+    "1.7 Pensions paid and the accounts of the Authority",
+    "1.7.1 Pensions paid, 2019/20-2023/24 (CAPMAS)",
+    "1.7.2 Accounts of the Authority, 2019/20-2020/21 (World Bank study)",
+    "1.8 Comprehensive health insurance",
+    "1.9 Health insurance of students and young children",
+    "1.10 Related topics"
    ]
   },
   "en/subsidies/_glossaire.html": {
