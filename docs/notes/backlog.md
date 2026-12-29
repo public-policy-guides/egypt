@@ -20,16 +20,16 @@ présentation-ouverture, C4 « Overview » levés ; les huit `index.qmd` manuscr
 dans « How the tax is computed » (impôt sur le revenu, TVA) et « The law on 29 July 2026 » (TVA) : C5 3 → 0.
 
 - [x] D2 (13 → 0, 29/12) : 23 énumérations déjà écrites mises en listes (texte inchangé, à la ponctuation près),
-      deux à trois par tronçon ; aucun tableau ajouté. Cliquet 21 → 8. Les intertitres ne coupent pas un tronçon
-      au sens du socle, et les commentaires `<!-- TODO … -->` y comptent comme du texte (signalé à core).
-- [ ] B3 (6 ; 11 → 6 le 29/12) : barèmes repris d'une section à l'autre ; renvoyer au tableau. Fait (impôt sur le
-      revenu, 6 → 1) : barèmes 2020, juillet 2023, octobre 2023 et mars 2024 fondus en deux tableaux (tranches,
-      classes) dans « The law in force », tableau de 2017 réduit aux réductions, chronologie renvoyant aux tableaux.
-      Restent : impôt sur le revenu (tranches 2020-2024 contre barème 2005-2015 : seuils réellement communs, accepté),
-      transferts, autres impôts, cotisations (capitaux décès), subventions, TVA (un chacun).
-- [ ] C1 (4) : « Appropriations and households covered » (transferts), « Piped natural gas » (subventions),
-      « Texts amending the Stamp Duty Law… » (autres impôts, section de renvoi, accepté) ; « The law of 2008 » et le C4 de
-      « The tax on built real estate » viennent du titre `##` d'un encadré lu comme une section (faux positif du socle).
+      deux à trois par tronçon ; aucun tableau ajouté. Cliquet 21 → 8. Depuis core#413, un intertitre coupe aussi
+      un tronçon ; les commentaires `<!-- … -->` étaient déjà ignorés (constat inverse de ma part, corrigé par core).
+- [ ] B3 (4 ; 11 → 6 → 4 le 29/12). Faits : impôt sur le revenu 6 → 1 (barèmes 2020-2024 fondus en deux tableaux) ;
+      transferts (montants de mars 2023 renvoyés à la chronologie) ; autres impôts (seuils de 2014 renvoyés au
+      tableau de l'impôt foncier). Chronologie des cotisations allégée des bornes de hausse (renvoi au tableau). Restent,
+      acceptés avec raison : impôt sur le revenu (tranches 2020-2024 contre 2005-2015, seuils réellement communs) ;
+      subventions (ligne 2021 de la série des plafonds = base de comparaison voulue) ; cotisations et TVA (numéros
+      d'actes « No. 371 of 2020 », « Law No. 208 of 2017 » lus comme chiffres : faux positif signalé à core).
+- [x] C1 (4 → 0, 29/12) : « Piped natural gas » fondu dans l'ouverture de « Bottled gas, natural gas and water » ;
+      les trois autres levés par le socle (core#383 et suivants).
 - [ ] C4 « The law in force » (impôt sur les sociétés) : un seul enfant (Investment Law of 2017) ; un intertitre
       d'ouverture lèverait C4 mais ferait naître C3.
 - [x] C6 (2) et B1 (impôt sur les sociétés), 29/12 : « Collection and disputes » sorti de « How the tax is
