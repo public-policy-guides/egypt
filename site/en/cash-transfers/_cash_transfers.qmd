@@ -382,9 +382,11 @@ contradicting it [@egypte-loi-10-2018-droits-handicapes, promulgation law, art. 
 p. 2].
 
 The regulations grade the disability in three levels, set from the medical and the functional
-assessment: in the first, the person has difficulty with basic activities but can perform them
-without help; in the second, only with help; in the third, not even with help
-[@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 2 and 3, *Gazette* p. 7].
+assessment [@egypte-decision-pm-2733-2018-reglement-handicapes, regulation, art. 2 and 3, *Gazette* p. 7]:
+
+- in the first, the person has difficulty with basic activities but can perform them without help;
+- in the second, only with help;
+- in the third, not even with help.
 
 The decision itself says it is applied "after three months have elapsed from the date of its
 publication"; counted from 23 December 2018, the regulations thus apply from 24 March 2019 (a
@@ -509,10 +511,16 @@ regime. Art. 4 applies from the day after the publication, while the rest of the
 1 July 2018 [@egypte-loi-99-2018-pensions-handicapes, art. 1, 4 and 5, *Gazette* pp. 8 and 10].
 
 Because the increase is a share of the personal exemption in force, its amount follows each
-change of that exemption of wage earners: 7,000 EGP a year when Law No. 10 of 2018 comes into force,
-9,000 EGP from 8 May 2020, 15,000 EGP from 1 July 2023 and 20,000 EGP from 1 March 2024
+change of that exemption of wage earners
 ([Personal income tax](../income-tax/index.html#sec-it-state-of-law)) [@loi11-2013;
-@loi26-2020; @loi30-2023; @loi7-2024]. No text states the increased amounts. In an opinion of 7 September 2021 (file 58/1/653), read
+@loi26-2020; @loi30-2023; @loi7-2024]:
+
+- 7,000 EGP a year when Law No. 10 of 2018 comes into force;
+- 9,000 EGP from 8 May 2020;
+- 15,000 EGP from 1 July 2023;
+- 20,000 EGP from 1 March 2024.
+
+No text states the increased amounts. In an opinion of 7 September 2021 (file 58/1/653), read
 on a reproduction, the general assembly of the Legislation and Opinion sections of the Council of
 State held that a member of the Council, who cares for a son with severe autism and holds an
 integrated services card, is entitled to the 50 % increase, which his employer applies under art. 63
@@ -633,9 +641,13 @@ June 2026: release of the National Organization for Social Insurance
 the contributory pensions of the social insurance system; the zero-rate band is set out in
 [Personal income tax](../income-tax/index.html#sec-it-reforms).
 
-The packages combine three kinds of measures: increases in the permanent transfers (Takāful and
-Karāma, pensions), one-off payments tied to the calendar (Ramadan, Eid) and measures that raise
-wages or lower income tax. Of the four Takāful and Karāma increases, only that of March 2023
+The packages combine three kinds of measures:
+
+- increases in the permanent transfers (Takāful and Karāma, pensions);
+- one-off payments tied to the calendar (Ramadan, Eid);
+- measures that raise wages or lower income tax.
+
+Of the four Takāful and Karāma increases, only that of March 2023
 took the form of a published decision, Prime Minister's decision No. 2703 of 2023 (@sec-takaful);
 those of October 2023, March 2024 and April 2025 rest on directives, and for March 2024 on an approval by the Council of Ministers, known only from releases (@tbl-ct-packages). The Minister of Finance presents the package of 27 February 2025 in two parts:
 measures applied from the start of Ramadan to the end of the fiscal year in June, then wage and
@@ -658,11 +670,14 @@ The Cabinet's own releases describe the package of February 2026. The Prime Mini
 before Ramadan: a direct cash payment in two instalments, one for Ramadan and one for Eid al-Fitr,
 to about 15 million households, 5 million of them already in Takāful and Karāma and 10 million
 among the neediest and lowest-income households [@cabinet-2026-02-15-package-pm]. The Minister of
-Finance gave the amounts the same day: 400 EGP for each of the 5.2 million Takāful and Karāma
-households in Ramadan and again for the Eid, on top of the usual monthly payment, at a cost of
-4 billion EGP; 400 EGP for 10 million households holding a ration card in March and April 2026, at
-8 billion EGP; and 300 EGP for 45,000 beneficiaries of the child pension and the rural pioneers. The
-whole package costs 40.3 billion EGP [@cabinet-2026-02-15-package-mof].
+Finance gave the amounts the same day:
+
+- 400 EGP for each of the 5.2 million Takāful and Karāma households in Ramadan and again for the
+  Eid, on top of the usual monthly payment, at a cost of 4 billion EGP;
+- 400 EGP for 10 million households holding a ration card in March and April 2026, at 8 billion EGP;
+- 300 EGP for 45,000 beneficiaries of the child pension and the rural pioneers.
+
+The whole package costs 40.3 billion EGP [@cabinet-2026-02-15-package-mof].
 
 On 10 March 2026 the Cabinet
 announced that the decision raising cash support for Takāful and Karāma households and for the
@@ -722,9 +737,13 @@ Besides the monetary poverty line, a policy brief of the UN Economic and Social 
 Western Asia (ESCWA), prepared with CAPMAS and the ministries of Planning and of Social Solidarity,
 proposes a national [multidimensional poverty index](#g-pauvrete-multidimensionnelle) for Egypt: 19
 indicators grouped in seven dimensions, a person counting as poor when deprived in at least two of
-them. For 2022, it finds 21.2 % of the population multidimensionally poor, with an average intensity
-of deprivation of 36.5 % and an index of 0.077; the share is 28.0 % in rural areas against 11.9 % in
-urban areas [@escwa-egypt-mpi-policy-brief-2022, pp. 4-5]. The brief does not relate these results
+them. For 2022, it finds [@escwa-egypt-mpi-policy-brief-2022, pp. 4-5]:
+
+- 21.2 % of the population multidimensionally poor;
+- an average intensity of deprivation of 36.5 % and an index of 0.077;
+- a share of 28.0 % in rural areas against 11.9 % in urban areas.
+
+The brief does not relate these results
 to Takāful and Karāma or to the ration card, and the index is not comparable with the monetary
 poverty rate. The full report behind the brief, published in 2024, gives the same figures and
 builds the index on the HIECS, which it dates 2020/21 in its methodological annex and both 2021/22

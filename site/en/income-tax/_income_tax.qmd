@@ -336,14 +336,19 @@ requires that the shares or stakes resulting from the change are not disposed of
 the deferred tax falls due if the legal form changes again or the legal person is wound up for
 any reason [@loi76-2017, art. 2, *Gazette* p. 2-3].
 
-Law No. 199 of 2020 recast these rules from [1 October 2020](#r-ir-2020cg). Dividends are taxed at
-10 % with no deduction of costs, or 5 % on securities listed on the Egyptian Exchange, both for
-resident individuals (art. 46 bis 2) and, under art. 56 bis, for non-resident individuals and for
-resident or non-resident legal persons; the 25 % holding condition disappears. Capital gains of
-resident individuals and legal persons on listed securities are taxed at 10 % with no deduction of
-costs, on the net gain of the portfolio at the end of the tax year (art. 46 bis 5 and 56 bis),
-while those of non-residents on listed securities and on Treasury bills are no longer taxed
-(art. 46 bis 3) [@loi199-2020, art. 2-3, *Gazette* p. 6-9]. The tax on residents' gains on listed
+Law No. 199 of 2020 recast these rules from [1 October 2020](#r-ir-2020cg).
+
+- Dividends are taxed at
+  10 % with no deduction of costs, or 5 % on securities listed on the Egyptian Exchange, both for
+  resident individuals (art. 46 bis 2) and, under art. 56 bis, for non-resident individuals and for
+  resident or non-resident legal persons; the 25 % holding condition disappears.
+- Capital gains of
+  resident individuals and legal persons on listed securities are taxed at 10 % with no deduction of
+  costs, on the net gain of the portfolio at the end of the tax year (art. 46 bis 5 and 56 bis),
+  while those of non-residents on listed securities and on Treasury bills are no longer taxed
+  (art. 46 bis 3) [@loi199-2020, art. 2-3, *Gazette* p. 6-9].
+
+The tax on residents' gains on listed
 securities was nonetheless deferred until the end of 2021, except for gains on government bonds,
 and the tax on gains of residents and non-residents on listed securities from 17 May 2020 to the
 entry into force of the law was waived [@loi199-2020, art. 4 and 7, *Gazette* p. 10].
@@ -475,11 +480,14 @@ grant of a usufruct and a lease of more than fifty years are taxed as disposals;
 expropriation for public use and gifts to the State, local units, public bodies or public-interest
 projects are not. Where point 7 of art. 19 applies, the tax paid is credited against the taxpayer's
 total tax due [@loi11-2013, art. 2, *Gazette* p. 4-5]. Law No. 158 of 2018, in force from 26 July
-2018, replaced art. 42 again, with three changes: the exclusion for an heir's disposal of inherited
-property disappears; instead of collecting the tax, the real estate registry, the electricity and
-water companies and the local administration units may not register or connect the property
-without proof of payment; and a registration lawsuit is inadmissible without that proof
-[@loi158-2018, art. 1-2, *Gazette* p. 3-4]. Law No. 151 of 2026 rewrote art. 42 once more
+2018, replaced art. 42 again, with three changes [@loi158-2018, art. 1-2, *Gazette* p. 3-4]:
+
+- the exclusion for an heir's disposal of inherited property disappears;
+- instead of collecting the tax, the real estate registry, the electricity and water companies and
+  the local administration units may not register or connect the property without proof of payment;
+- a registration lawsuit is inadmissible without that proof.
+
+Law No. 151 of 2026 rewrote art. 42 once more
 (@sec-it-2026).
 
 ## Collection and disputes {#sec-it-collection-disputes}
@@ -538,8 +546,13 @@ day the decree-law came into force. In the text of Law No. 11 of 2013, art. 87 b
 provides that when the tax
 entered in the return is lower than the tax finally assessed, by agreement with the taxpayer or
 after the ordinary appeal procedures are exhausted, the taxpayer pays an additional amount equal
-to 5 % of the tax left out of the return if the shortfall is 10 % to 20 % of the final tax, 15 % if
-it is above 20 % and up to 50 %, and 40 % if it exceeds 50 %; the article did not apply to cases
+to a share of the tax left out of the return:
+
+- 5 % if the shortfall is 10 % to 20 % of the final tax;
+- 15 % if it is above 20 % and up to 50 %;
+- 40 % if it exceeds 50 %.
+
+The article did not apply to cases
 outside the sample audit system of art. 94 [@loi11-2013, art. 2, *Gazette* p. 7].
 
 Law No. 26 of
@@ -597,9 +610,13 @@ of first instance [@loi206-2020, art. 55-67, *Gazette* p. 31-39].
 
 
 **Higher Council of Taxes.** The final provisions of the 2005 law (Book 8) set up a Higher Council
-of Taxes, attached to the Prime Minister and seated in Cairo, to protect the rights of taxpayers of
-all taxes, to see that the tax administrations apply the law and that assessment and collection
-rest on cooperation and good faith (art. 139-140); art. 141 listed its functions, among them a
+of Taxes, attached to the Prime Minister and seated in Cairo (art. 139-140):
+
+- to protect the rights of taxpayers of all taxes;
+- to see that the tax administrations apply the law;
+- to see that assessment and collection rest on cooperation and good faith.
+
+Art. 141 listed its functions, among them a
 charter of taxpayers' rights and the review of draft tax laws, of administrative instructions and
 of audit manuals [@loi91-2005, *Gazette* p. 68-69]. Law No. 30 of 2023 rewrote art. 139: the
 Council is now chaired by the Prime Minister and its functions are listed in the article itself,

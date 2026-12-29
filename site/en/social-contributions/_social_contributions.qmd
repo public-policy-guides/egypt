@@ -271,10 +271,13 @@ durée, taux d'annuité, minimum) à documenter pour l'antécédent (art. 156 re
 
 ### Entitlement to an old-age pension
 
-The law defines the [*statutory old age*](#g-age-vieillesse) (سن الشيخوخة) by category of insured person: 60 for
-employees (first category of art. 2) and for Egyptians working abroad (third category), 65 for
-employers, the self-employed and members of the liberal professions (second category) and for
-irregular workers (fourth category) (art. 1) [@loi148-2019, *Gazette* p. 6]. These ages are not
+The law defines the [*statutory old age*](#g-age-vieillesse) (سن الشيخوخة) by category of insured person (art. 1) [@loi148-2019, *Gazette* p. 6]:
+
+- 60 for employees (first category of art. 2) and for Egyptians working abroad (third category);
+- 65 for employers, the self-employed and members of the liberal professions (second category) and
+  for irregular workers (fourth category).
+
+These ages are not
 meant to last. Art. 41 provides that the Prime Minister, on the proposal of the
 minister in charge of social insurance, shall issue a decision unifying the statutory age
 "gradually" so that it is 65 as from [1 July 2040](#r-sc-ben-2040) [@loi148-2019, art. 41,
@@ -308,11 +311,16 @@ consecutive, save for exceptions listed by the law (art. 21, points 2 to 4) [@lo
 *Gazette* p. 24].
 
 The law also opens an *early exit* before the statutory age (art. 21, point 6). The insured person
-must stop working and meet four conditions together: (a) the rights acquired give a pension of at
-least 50 % of the last settlement wage, and at least the minimum pension of art. 24; (b) the
-effective period of contribution is at least 240 months, raised to 300 months after five years;
-(c) the insured person applies for it; (d) the insured person is no longer subject to old-age
-insurance [@loi148-2019, *Gazette* p. 24]. The pension is due from the first day of the month of
+must stop working and meet four conditions together [@loi148-2019, *Gazette* p. 24]:
+
+a. the rights acquired give a pension of at least 50 % of the last settlement wage, and at least
+   the minimum pension of art. 24;
+b. the effective period of contribution is at least 240 months, raised to 300 months after five
+   years;
+c. the insured person applies for it;
+d. the insured person is no longer subject to old-age insurance.
+
+The pension is due from the first day of the month of
 the event that opens the right; on early exit, from the month of the application (art. 25)
 [@loi148-2019, *Gazette* p. 27]. An insured person may also ask to *purchase* whole years of earlier
 service that fall after the age at which he became subject to the law, precede his last period of
