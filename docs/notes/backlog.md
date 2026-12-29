@@ -1918,10 +1918,15 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       50 000 EGP/an dès l'exercice 2013 (art. 1, 3°). Entrée exoneration_debut_activite (éligibilité). Non modélisés :
       1° (établissements d'enseignement, abrogé par 114/2008), 2°-4° (revenus exonérés non saisis). Guide : chemin à
       ajouter avec ceux des dons et des impôts fonciers.
+- [x] MOD-31 chemins (29/12) : dispositif impôt sur le revenu, chemins professions.plafond_dons_associations
+      (art. 34, 10 %) et professions.plafond_exoneration_debut_activite (art. 36 (5), 50 000 EGP dès 2013) ; art. 45
+      sans paramètre au modèle (formules seules) : pas de chemin, commentaire au dispositif. Page : loi 73/2010
+      art. 16 (déduction de l'assiette dès le 1/7/2010, JO p. 30 lu à l'image ; registre : sources-egypt#33).
+      Arbre (37 feuilles, 34 couvertes) et instantané recapturés sur 0.11.0 ; ppg-agreement valeur 61/67, date 60/64
+      (écarts inchangés : impôt temporaire, arrondi/classe supérieure).
 - [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés : terres agricoles et valeurs
       locatives avant 196/2008, règles du
-      bénéfice commercial (art. 17-30). Guide : chemins des dons (art. 34), des impôts fonciers (art. 45) et de l'exonération des débuts d'activité (art. 36) au dispositif impôt sur le revenu, puis
-      recapture de l'arbre et de l'instantané sur 0.11.0 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
+      bénéfice commercial (art. 17-30). Ensuite MOD-31 (9)
       (cotisations 79/1975 avant 2020, BLOQUÉ). Audit de l'explorateur : dates 2022, 2024, 2026 du plafond et du
       plancher du salaire de cotisation sans texte (communiqués NOSI ; présence au corpus non vérifiée).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,

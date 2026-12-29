@@ -365,6 +365,22 @@ parametres:
     unite: "%"
     valeurs: {"2005-07-01": 0.5}
     etapes: {"2005-07-01": loi-2005}
+  # Dons (art. 34) et exonération des débuts d'activité (art. 36, point 5) des professions non commerciales.
+  # Les impôts fonciers de l'art. 45 (crédit sur l'impôt jusqu'en juin 2010, déduction de l'assiette depuis la
+  # loi 73/2010, art. 16) n'ont pas de paramètre au modèle : aucun chemin possible.
+  - id: professions_plafond_dons
+    chemin: impot_revenu.professions.plafond_dons_associations
+    libelle: Non-commercial professions, ceiling on donations to registered associations, schools, hospitals and research bodies
+    champ: share of net annual income (art. 34)
+    unite: "%"
+    valeurs: {"2005-07-01": 0.10}
+    etapes: {"2005-07-01": loi-2005}
+  - id: professions_plafond_debut_activite
+    chemin: impot_revenu.professions.plafond_exoneration_debut_activite
+    libelle: Non-commercial professions, annual ceiling on the exempt net income of new professionals
+    champ: art. 36, point 5; no ceiling before the tax period 2013
+    unite: EGP
+    valeurs: {"2013-01-01": 50000}
   # Impôt temporaire de 5 % (DL 44/2014) : le modèle le borne à l'année 2014 (fin non écrite par 44/2014 ni par
   # 96/2015 art. 3) ; la page ne date que l'entrée en vigueur, d'où une seule valeur ici.
   - id: impot_temporaire_seuil

@@ -61,10 +61,14 @@ _metadonnees:
           wages from 1 March 2024
   income-tax.classe_superieure_seuil:
     reference:
+      '2020-07-01':
+      - href: https://manshurat.org/node/66856
+        title: Law No. 26 of 2020, art. 8 as replaced (Official Gazette No. 19 تابع
+          of 7 May 2020, p. 10-12) — schedule by classes without a top class
       '2023-07-01':
       - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
         title: Law No. 30 of 2023, art. 8 as replaced (Official Gazette No. 24 تابع
-          of 15 June 2023, p. 6-7); kept by Law No. 175 of 2023 and Law No. 7 of 2024
+          of 15 June 2023, p. 6-7) — top class above 1,200,000 EGP
   income-tax.classe_superieure_taux_bas:
     reference:
       '2023-07-01':
@@ -111,15 +115,23 @@ _metadonnees:
       '2014-01-01':
       - href: https://manshurat.org/node/10316
         title: Decree-law No. 44 of 2014, art. 1 (Official Gazette No. 22 مكرر (ج)
-          of 4 June 2014, p. 2); duration cut to one year by Decree-law No. 96 of
-          2015, art. 3 (Official Gazette No. 34 تابع of 20 August 2015, p. 6)
+          of 4 June 2014, p. 2)
+      '2015-01-01':
+      - href: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.96-2015.pdf
+        title: Decree-law No. 96 of 2015, art. 3 (Official Gazette No. 34 تابع of
+          20 August 2015, p. 6) — duration cut to one year; end at tax year 2014 is
+          a reading (see the node description)
   income-tax.impot_temporaire_taux:
     reference:
       '2014-01-01':
       - href: https://manshurat.org/node/10316
         title: Decree-law No. 44 of 2014, art. 1 (Official Gazette No. 22 مكرر (ج)
-          of 4 June 2014, p. 2); duration cut to one year by Decree-law No. 96 of
-          2015, art. 3 (Official Gazette No. 34 تابع of 20 August 2015, p. 6)
+          of 4 June 2014, p. 2)
+      '2015-01-01':
+      - href: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.96-2015.pdf
+        title: Decree-law No. 96 of 2015, art. 3 (Official Gazette No. 34 تابع of
+          20 August 2015, p. 6) — duration cut to one year; end at tax year 2014 is
+          a reading (see the node description)
   income-tax.plafond_primes_montant:
     reference:
       '2005-07-01':
@@ -142,6 +154,19 @@ _metadonnees:
       - href: https://www.wipo.int/wipolex/en/legislation/details/19870
         title: Law No. 91 of 2005, art. 35 (Official Gazette No. 23 تابع of 9 June
           2005, p. 22-25)
+  income-tax.professions_plafond_debut_activite:
+    reference:
+      '2013-01-01':
+      - href: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.11-2013.pdf
+        title: Law No. 11 of 2013, art. 2, replacing art. 36, item 5 (Official Gazette
+          No. 20 مكرر of 18 May 2013, p. 4); provisions on non-commercial professions
+          applied from the tax period 2013 (art. 1, item 3)
+  income-tax.professions_plafond_dons:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 34 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 24); unchanged in the consolidated text (manshurat, 2026)
   income-tax.professions_plafond_montant:
     reference:
       '2005-07-01':
@@ -438,6 +463,10 @@ income-tax.plafond_primes_montant:
 income-tax.plafond_primes_taux:
   '2005-07-01': 0.15
 income-tax.professions_frais_forfaitaires:
+  '2005-07-01': 0.1
+income-tax.professions_plafond_debut_activite:
+  '2013-01-01': 50000
+income-tax.professions_plafond_dons:
   '2005-07-01': 0.1
 income-tax.professions_plafond_montant:
   '2005-07-01': 3000
