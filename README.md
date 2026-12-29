@@ -41,7 +41,7 @@ les sources sont inventoriées et capturées dans le dépôt `sources-mena` (reg
 
 | Élément | Rôle |
 |---|---|
-| `site/` | `en/<slug>/` : un volume Quarto par dispositif (`index.qmd` + chapitre `_*.qmd`, `_quarto.yml` engendré) ; `en/about.qmd` ; `references.json` et `series_eg.py` (lecture des séries) communs |
+| `site/` | `en/<slug>/` : un volume Quarto par dispositif (`index.qmd` + chapitre `_*.qmd`, `_quarto.yml` engendré) ; `en/a-propos.qmd` (gabarit « à propos » du socle) ; `references.json` et `series_eg.py` (lecture des séries) communs |
 | `data/series/` | instantanés versionnés des séries (le rendu ne lit jamais la source vive) |
 | `scripts/budget_realise.py` | grandes masses réalisées, sommes contrôlées → `data/series/budget-realise.csv` |
 | `scripts/references.py` | écrit `site/references.json` |

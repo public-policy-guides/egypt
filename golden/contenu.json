@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 36,
+ "n_pages": 37,
  "pages": {
   "_glossaire.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
@@ -38,21 +38,34 @@
    "n_cellules": 0,
    "titres": []
   },
-  "en/about.html": {
-   "empreinte": "8572f7d633476fad3b2d26dfd0b36caefc2d301a",
+  "en/a-propos.html": {
+   "empreinte": "cb22e4029920ea46d530926408fd17dcc5d87281",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "33e10bd06b29631ac845aea31a12d12a5175163e",
+   "empreinte_titres": "65688040f04819a174b0ccf0c29e0c1e068222cf",
    "figures": 0,
-   "mots_prose": 314,
+   "mots_prose": 661,
    "n_cellules": 0,
    "titres": [
+    "About this guide",
+    "What this guide is",
     "How this guide is compiled",
     "The sources",
     "Reading the documents",
     "The statistical series",
     "The fiscal year",
-    "How the guide is written"
+    "How to contribute",
+    "Writing and artificial intelligence",
+    "Licence and citation"
    ]
+  },
+  "en/about.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
   },
   "en/budget/_budget.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
@@ -256,7 +269,7 @@
    "empreinte_cellules": "7068165cf88af06a3f1a2dd0a09d14fbb03c5d55",
    "empreinte_titres": "4b34a360b329a2937462bcbef8e21ae040878d8b",
    "figures": 1,
-   "mots_prose": 11469,
+   "mots_prose": 11470,
    "n_cellules": 418,
    "titres": [
     "Table of contents",
@@ -289,7 +302,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "7e95a71be8985c041c57d8ab520e92dbbf239c1b",
    "figures": 0,
-   "mots_prose": 379,
+   "mots_prose": 377,
    "n_cellules": 0,
    "titres": [
     "Public Policy Guide — Egypt",
@@ -531,7 +544,7 @@
    "empreinte_cellules": "baf9674178fffed45cdcf58212c589ec9b94fb77",
    "empreinte_titres": "7615667c502d94276fbf7437b7da464a4e4806f2",
    "figures": 1,
-   "mots_prose": 9792,
+   "mots_prose": 9788,
    "n_cellules": 343,
    "titres": [
     "Table of contents",
