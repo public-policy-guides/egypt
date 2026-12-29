@@ -41,6 +41,9 @@ dans « How the tax is computed » (impôt sur le revenu, TVA) et « The law on 
 
 ## Publication
 
+- [ ] 2026-12-29 : gabarit « À propos » du socle (core#411, `ppg-structure --page a-propos --lang en`)
+      non adopté : `site/en/about.qmd` reste rédigé à la main (phrase IA de Q308 a ajoutée par egypt#121).
+      Adopter le gabarit est un choix de fond, laissé à roadmap ; à reprendre sur sa consigne.
 - [x] (réglé au socle, constaté le 2026-12-22 : sans argument, 14 pages contrôlées) Socle (2026-12-16) : `ppg-check-jargon` sans argument contrôle 0 fichier ; passer `site/*.qmd` en attendant. À signaler au développeur du socle.
 - [x] 2026-12-08 : dépôt GitHub public `benjello/reperes-socio-fiscaux-egypte`, commit 1b37b0c,
       Pages « workflow », clé « CI repère Égypte (lecture) » (id 172491428) sur `socle-socio-fiscal`,
