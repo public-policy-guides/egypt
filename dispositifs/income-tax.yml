@@ -365,6 +365,42 @@ parametres:
     unite: "%"
     valeurs: {"2005-07-01": 0.5}
     etapes: {"2005-07-01": loi-2005}
+  # Revenus fonciers de la loi de 2005 avant la loi 196/2008 (abrogation des art. 38, 40, 43, 44 et réécriture de
+  # l'art. 39, applicables au 1/7/2013 selon le DL 117/2014) : terres agricoles, cultures fruitières, valeur
+  # locative des immeubles bâtis.
+  - id: terres_agricoles_abattement
+    chemin: impot_revenu.foncier.terres_agricoles.abattement
+    libelle: Agricultural land, flat deduction for all costs from the rental value of the land tax
+    champ: art. 38, item 1, until the repeal by Law No. 196 of 2008
+    unite: "%"
+    valeurs: {"2005-07-01": 0.30, "2013-07-01": null}
+    etapes: {"2005-07-01": loi-2005}
+  - id: vergers_abattement
+    chemin: impot_revenu.foncier.vergers_plantes.abattement
+    libelle: Orchards, ornamental, medicinal and aromatic plants and nurseries, flat deduction for all costs
+    champ: art. 38, item 2, until the repeal by Law No. 196 of 2008
+    unite: "%"
+    valeurs: {"2005-07-01": 0.20, "2013-07-01": null}
+    etapes: {"2005-07-01": loi-2005}
+  - id: vergers_multiple_proprietaire
+    chemin: impot_revenu.foncier.vergers_plantes.multiple_proprietaire
+    libelle: Orchards and plants, multiple of the rental value when the grower owns the land
+    champ: art. 38, item 2
+    valeurs: {"2005-07-01": 2, "2013-07-01": null}
+    etapes: {"2005-07-01": loi-2005}
+  - id: vergers_multiple_locataire
+    chemin: impot_revenu.foncier.vergers_plantes.multiple_locataire
+    libelle: Orchards and plants, multiple of the rental value when the grower rents the land
+    champ: art. 38, item 2
+    valeurs: {"2005-07-01": 1, "2013-07-01": null}
+    etapes: {"2005-07-01": loi-2005}
+  - id: valeur_locative_batis_abattement
+    chemin: impot_revenu.foncier.valeur_locative_batis.abattement
+    libelle: Built property, flat deduction from the rental value of the built property tax
+    champ: art. 39 as of 2005 (Law No. 56 of 1954), the taxpayer's own home excluded
+    unite: "%"
+    valeurs: {"2005-07-01": 0.40, "2013-07-01": null}
+    etapes: {"2005-07-01": loi-2005}
   # Dons (art. 34) et exonération des débuts d'activité (art. 36, point 5) des professions non commerciales.
   # Les impôts fonciers de l'art. 45 (crédit sur l'impôt jusqu'en juin 2010, déduction de l'assiette depuis la
   # loi 73/2010, art. 16) n'ont pas de paramètre au modèle : aucun chemin possible.

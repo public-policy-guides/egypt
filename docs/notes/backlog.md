@@ -1924,8 +1924,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       art. 16 (déduction de l'assiette dès le 1/7/2010, JO p. 30 lu à l'image ; registre : sources-egypt#33).
       Arbre (37 feuilles, 34 couvertes) et instantané recapturés sur 0.11.0 ; ppg-agreement valeur 61/67, date 60/64
       (écarts inchangés : impôt temporaire, arrondi/classe supérieure).
-- [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés : terres agricoles et valeurs
-      locatives avant 196/2008, règles du
+- [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés (terres agricoles et valeurs
+      locatives avant 196/2008 faites en 0.12.0, voir plus bas) : règles du
       bénéfice commercial (art. 17-30). Ensuite MOD-31 (9)
       (cotisations 79/1975 avant 2020, BLOQUÉ). Audit de l'explorateur : dates 2022, 2024, 2026 du plafond et du
       plancher du salaire de cotisation sans texte (communiqués NOSI ; présence au corpus non vérifiée).
@@ -1984,3 +1984,11 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [ ] Fiche données Égypte (roadmap, message du 27/12, Q134) : à la prochaine PR de fiche, remplacer `a_verifier` par le
       vocabulaire commun (verifie | non verifie | indecidable) ; choisir entre `lignee` et `editions[].lignee` (forme pilote :
       cote-divoire) ; relever la loi statistique. Contrôle : `uv run python donnees.py --verifier` (roadmap). PR roadmap par worktree.
+
+## openfisca-egypt 0.12.0 (PR #17) — revenus fonciers avant la loi 196/2008
+
+- Non modélisés : option art. 40 (revenu réel, comptabilité régulière), exonération art. 43(2) (terres désertiques, 10 ans, décision ministérielle sur la date de mise en production), déclaration art. 44.
+- [x] Guide (29/12, egypt#136) : art. 38(2) corrigé (1× locataire, 2× propriétaire, pépinières ; JO p. 26 relu à l'OCR) ; 5 chemins foncier.{terres_agricoles,vergers_plantes,valeur_locative_batis}.* au dispositif ; arbre (42 feuilles, 39 couvertes) et instantané recapturés sur 0.12.0 ; ppg-agreement valeur 71/77, date 70/74 (écarts anciens).
+- Valeurs locatives des lois 113/1939 et 56/1954 (et 154/2002 jusqu'en 2010) : non reconstituées, saisies en entrée.
+- Date d'effet des paramètres 2005-07-01 : convention du modèle (JO + délai), non vérifiée pour ce dépôt.
+- Art. 3 vs art. 2 de la loi 196/2008 pour la réécriture des art. 37/39 : à vérifier (le paramètre abattement.yaml cite art. 2).
