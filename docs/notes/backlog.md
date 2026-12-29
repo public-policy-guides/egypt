@@ -1902,11 +1902,15 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       recherche jusqu'à 10 %. Lecture : « revenu net annuel » = revenu de la profession après la déduction de l'art. 33.
       Avant : openfisca-egypt#11 (units.yaml, 0.8.1, OUT-11) et #12 (références de 3 paramètres, titre
       autres_employeurs, 0.8.2).
+- [x] OUT-11 (29/12) : openfisca-egypt#14 fusionnée (62efcc4, 0.9.1, non publiée) : `ppg-explorer fix --tier A`
+      (tranches de bareme, classes, reduction en `{value: x}`) et unité `rank` dans units.yaml ; `ppg-explorer audit`
+      (json-model 5.2.0, tools construits depuis l'amont 960376a) : l'explorateur se construit, 13/13 titres,
+      0 référence non datée, 6 manques C (plafond/plancher 2022-2026). egypt#131 : ppg-core 2c0a2f2 (core#434).
 - [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés : déduction de l'impôt foncier de l'impôt
       dû (art. 45 : part de l'impôt afférente aux revenus fonciers, lecture à arrêter), terres agricoles et valeurs
       locatives avant 196/2008, exonérations de l'art. 36 (établissements d'enseignement, droits d'auteur…), règles du
       bénéfice commercial (art. 17-30). Guide : chemin des dons (art. 34) au dispositif impôt sur le revenu, puis
-      recapture de l'arbre et de l'instantané sur 0.9.0 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
+      recapture de l'arbre et de l'instantané sur 0.9.1 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
       (cotisations 79/1975 avant 2020, BLOQUÉ). Audit de l'explorateur : dates 2022, 2024, 2026 du plafond et du
       plancher du salaire de cotisation sans texte (communiqués NOSI ; présence au corpus non vérifiée).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
