@@ -8,7 +8,7 @@ conventions dans `../core/docs/conventions/` (rédiger-un-chapitre-court, source
   `_quarto.yml` et accueil engendrés par `uv run ppg-structure --manifest structure-en.yml --root site` (ne pas
   les éditer) ; rendu `uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize`.
   Renvoi vers un autre volume : lien `[titre](../<slug>/_<fichier>.html#sec-…)`, pas `@sec-…`.
-- **Site en anglais** (« Egypt Tax-Benefit Guide », comme `jordan-tax-benefit-guide`) : pages
+- **Site en anglais** (« Public Policy Guide — Egypt », titre de l'accueil, même forme que les autres guides) : pages
   rédigées en anglais, nombres à l'anglaise (1,234.5), glossaire lu dans les blocs `en:` de
   `glossaire.yml`, style de citation du socle (`socle:guide`, défaut anglais). Ancres `#g-…` inchangées ;
   anciennes adresses du site mono-site redirigées (`redirections:` du manifeste). Commentaires `<!-- TODO -->` en français.
