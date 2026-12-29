@@ -14,9 +14,9 @@ conventions dans `../core/docs/conventions/` (rédiger-un-chapitre-court, source
   anciennes adresses du site mono-site redirigées (`redirections:` du manifeste). Commentaires `<!-- TODO -->` en français.
 - **Sources** : registre et corpus dans `${POLICY_GUIDES_SOURCES}/egypt` (`sources/registre.yml`, clé `egypte` ;
   `corpus/<producteur>/`, producteur = auteur du document ; catalogue `corpus/provenance.csv`). Ancien emplacement
-  (`mena`, bloc `egypte`, `corpus/egypte/`) gardé en place jusqu'à son retrait (INF-22) : ne plus y écrire. Journaux officiels dans
-  `corpus/official-gazettes/`, presse dans `corpus/press/` (Q208) ; `corpus/jo/` et `corpus/presse/` gardés jusqu'à leur
-  retrait : ne plus y écrire.
+  (`mena`, bloc `egypte`) : registre gardé pour l'historique, `corpus/egypte/` supprimé le 29/12 (Q336 a). Journaux
+  officiels dans `corpus/official-gazettes/`, presse dans `corpus/press/` (Q208) ; `corpus/jo/` supprimé le 29/12
+  (Q336 a) ; `corpus/presse/` gardé jusqu'à son retrait : ne plus y écrire.
   Une valeur n'entre dans une page que si elle est `verifie` au registre ; un texte lu seulement
   sur reproduction est dit tel ; aucun barème publié sans la *Gazette*.
 - **Séries** : instantanés dans `data/series/`, recopiés de `policy-guides-sources/egypt/sources/series/` ; la

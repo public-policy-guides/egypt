@@ -1656,9 +1656,10 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       (sources PR #28 : registre, provenance.csv à octets près, AGENTS, notes) et dans le guide (notes, commentaires) ;
       table `docs/correspondance/2026-12-27-q208-noms-anglais.csv` du dépôt de sources. Le `pilier: jo` du registre est
       une valeur, pas un chemin : inchangé (piège : `ppg-repath --repo` le réécrivait, corrigé à la main).
-- [ ] EN ATTENTE passe A de restic + accord de l'auteur : supprimer `corpus/jo/` et `corpus/presse/` (anciens chemins).
-- [ ] EN ATTENTE du feu de roadmap (passe de sauvegarde A qui inclut egypt ; accord de l'auteur DONNÉ le 2026-12-26) : suppression de `mena/corpus/egypte`
-      (liens physiques ; data-guard demande l'accord de l'auteur), des scripts et tests `egypte_*` et de `capmas.py`
+- [x] 2026-12-29 (Q336 a, instantané restic A 038ffb38) : `corpus/jo/` supprimé (171 fichiers, tous liés à un inode hors
+      du dossier). - [ ] `corpus/presse/` : EN ATTENTE (hors Q336 a).
+- [x] 2026-12-29 (Q336 a) : `mena/corpus/egypte` supprimé (490 fichiers, tous liés à un inode hors du dossier ; MANIFEST
+      à jour ; mena#30 : capturer.sh le refuse, agent recâblé). - [ ] Reste : scripts et tests `egypte_*` et de `capmas.py`
       dans mena (les tests se sautent déjà sans corpus), par PR mena.
 - [x] 2026-12-26 : séries sans entrée au registre rattachées (sources-egypt PR #3, 08ffab7) : transport → entrée
       « détail réalisé du chapitre 4 » (page 127 = page imprimée, 131 du PDF, contrôlée) ; pensions NOSI → entrée
