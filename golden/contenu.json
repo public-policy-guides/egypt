@@ -39,18 +39,19 @@
    "titres": []
   },
   "en/about.html": {
-   "empreinte": "d31c999cb0fcb13d140c571441548d8544a614fb",
+   "empreinte": "8572f7d633476fad3b2d26dfd0b36caefc2d301a",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "77520200352199f4f6ac7da69ef0430738e5896a",
+   "empreinte_titres": "33e10bd06b29631ac845aea31a12d12a5175163e",
    "figures": 0,
-   "mots_prose": 275,
+   "mots_prose": 314,
    "n_cellules": 0,
    "titres": [
     "How this guide is compiled",
     "The sources",
     "Reading the documents",
     "The statistical series",
-    "The fiscal year"
+    "The fiscal year",
+    "How the guide is written"
    ]
   },
   "en/budget/_budget.html": {
