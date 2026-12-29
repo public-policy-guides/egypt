@@ -438,8 +438,10 @@ For **real estate**, the law of 2005 taxed the income of agricultural land, buil
 furnished units (art. 37) [@loi91-2005, *Gazette* p. 25-29]:
 
 - **Agricultural land** (art. 38): the rental value used for the land tax of Law No. 113 of 1939,
-  less 30 % for all costs; orchards above three feddans and ornamental, medicinal and aromatic
-  plants above one feddan, less 20 %.
+  less 30 % for all costs. Orchards above three feddans, ornamental, medicinal and aromatic
+  plants above one feddan, and nurseries of any size unless kept for the owner's own use, are
+  taxed instead on once that rental value when the grower rents the land and twice when he owns
+  it, less 20 % for all costs [@loi91-2005, *Gazette* p. 26].
 - **Built property** (art. 39): the rental value used for the tax of Law No. 56 of 1954, less
   40 %, the taxpayer's own home excluded; rents actually received under the Civil Code, less 50 %.
   Furnished units: actual rent less 50 % (art. 41). The taxpayer could opt for actual income if he

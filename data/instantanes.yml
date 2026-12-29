@@ -183,6 +183,56 @@ _metadonnees:
       - href: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
         title: Law No. 30 of 2023, art. 2, replacing para. 4 of art. 33 (Official
           Gazette No. 24 تابع of 15 June 2023, p. 8); in force the day after publication
+  income-tax.terres_agricoles_abattement:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 38 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 26)
+      '2013-07-01':
+      - title: Law No. 196 of 2008, art. 2 (repeal of art. 38, 40, 43 and 44 of Law
+          No. 91 of 2005, Official Gazette No. 25 مكرر (ج) of 23 June 2008, p. 2),
+          applied from 1 July 2013 under Decree-law No. 117 of 2014, art. 1
+  income-tax.valeur_locative_batis_abattement:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 39 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 27)
+      '2013-07-01':
+      - title: Law No. 196 of 2008, art. 2 (repeal of art. 38, 40, 43 and 44 of Law
+          No. 91 of 2005, Official Gazette No. 25 مكرر (ج) of 23 June 2008, p. 2),
+          applied from 1 July 2013 under Decree-law No. 117 of 2014, art. 1
+  income-tax.vergers_abattement:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 38 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 26)
+      '2013-07-01':
+      - title: Law No. 196 of 2008, art. 2 (repeal of art. 38, 40, 43 and 44 of Law
+          No. 91 of 2005, Official Gazette No. 25 مكرر (ج) of 23 June 2008, p. 2),
+          applied from 1 July 2013 under Decree-law No. 117 of 2014, art. 1
+  income-tax.vergers_multiple_locataire:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 38 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 26)
+      '2013-07-01':
+      - title: Law No. 196 of 2008, art. 2 (repeal of art. 38, 40, 43 and 44 of Law
+          No. 91 of 2005, Official Gazette No. 25 مكرر (ج) of 23 June 2008, p. 2),
+          applied from 1 July 2013 under Decree-law No. 117 of 2014, art. 1
+  income-tax.vergers_multiple_proprietaire:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 38 (Official Gazette No. 23 تابع of 9 June
+          2005, p. 26)
+      '2013-07-01':
+      - title: Law No. 196 of 2008, art. 2 (repeal of art. 38, 40, 43 and 44 of Law
+          No. 91 of 2005, Official Gazette No. 25 مكرر (ج) of 23 June 2008, p. 2),
+          applied from 1 July 2013 under Decree-law No. 117 of 2014, art. 1
   social-contributions.ash_conjointe:
     reference:
       '2018-07-12':
@@ -473,6 +523,21 @@ income-tax.professions_plafond_montant:
   '2023-06-16': 10000
 income-tax.professions_plafond_taux:
   '2023-06-16': 0.15
+income-tax.terres_agricoles_abattement:
+  '2005-07-01': 0.3
+  '2013-07-01': null
+income-tax.valeur_locative_batis_abattement:
+  '2005-07-01': 0.4
+  '2013-07-01': null
+income-tax.vergers_abattement:
+  '2005-07-01': 0.2
+  '2013-07-01': null
+income-tax.vergers_multiple_locataire:
+  '2005-07-01': 1
+  '2013-07-01': null
+income-tax.vergers_multiple_proprietaire:
+  '2005-07-01': 2
+  '2013-07-01': null
 social-contributions.ash_conjointe:
   '2018-07-12': 0.03
 social-contributions.ash_employeur:
