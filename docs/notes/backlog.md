@@ -1912,10 +1912,16 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       du 27/5/2010, en vigueur 1/7/2010) : « من الضريبة » → « من وعاء الضريبة », déduction de la base. Lectures
       (CHANGELOG) : impôt du titre V = quote-part au prorata du revenu foncier net ; après 2010, déduction plafonnée
       au revenu foncier net. Tests 2008, 2010, 2011, 2026. Guide : chemin à ajouter avec celui des dons.
+- [x] MOD-31 art. 36 (29/12) : openfisca-egypt#16 fusionnée (c6cf073, 0.11.0, non publiée). Art. 36 (5), débuts
+      d'activité des professions libérales : 2005 (JO n° 23 تابع du 9/6/2005, p. 25) revenu exonéré sans plafond
+      (exercice seul) ; loi 11/2013 art. 2 (JO n° 20 مكرر du 18/5/2013), revenu net exonéré dans la limite de
+      50 000 EGP/an dès l'exercice 2013 (art. 1, 3°). Entrée exoneration_debut_activite (éligibilité). Non modélisés :
+      1° (établissements d'enseignement, abrogé par 114/2008), 2°-4° (revenus exonérés non saisis). Guide : chemin à
+      ajouter avec ceux des dons et des impôts fonciers.
 - [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés : terres agricoles et valeurs
-      locatives avant 196/2008, exonérations de l'art. 36 (établissements d'enseignement, droits d'auteur…), règles du
-      bénéfice commercial (art. 17-30). Guide : chemins des dons (art. 34) et des impôts fonciers (art. 45) au dispositif impôt sur le revenu, puis
-      recapture de l'arbre et de l'instantané sur 0.10.0 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
+      locatives avant 196/2008, règles du
+      bénéfice commercial (art. 17-30). Guide : chemins des dons (art. 34), des impôts fonciers (art. 45) et de l'exonération des débuts d'activité (art. 36) au dispositif impôt sur le revenu, puis
+      recapture de l'arbre et de l'instantané sur 0.11.0 (ppg-coverage, ppg-snapshots, ppg-agreement). Ensuite MOD-31 (9)
       (cotisations 79/1975 avant 2020, BLOQUÉ). Audit de l'explorateur : dates 2022, 2024, 2026 du plafond et du
       plancher du salaire de cotisation sans texte (communiqués NOSI ; présence au corpus non vérifiée).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
