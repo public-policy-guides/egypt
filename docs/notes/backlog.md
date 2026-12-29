@@ -19,7 +19,7 @@ présentation-ouverture, C4 « Overview » levés ; les huit `index.qmd` manuscr
 38 paragraphes D1 coupés aux frontières de phrase (texte inchangé, trois reprises de sujet explicitées) ; sous-sections
 dans « How the tax is computed » (impôt sur le revenu, TVA) et « The law on 29 July 2026 » (TVA) : C5 3 → 0.
 
-- [x] D2 (13 → 0, 29/12) : 25 énumérations déjà écrites mises en listes (texte inchangé, à la ponctuation près),
+- [x] D2 (13 → 0, 29/12) : 23 énumérations déjà écrites mises en listes (texte inchangé, à la ponctuation près),
       deux à trois par tronçon ; aucun tableau ajouté. Cliquet 21 → 8. Les intertitres ne coupent pas un tronçon
       au sens du socle, et les commentaires `<!-- TODO … -->` y comptent comme du texte (signalé à core).
 - [ ] B3 (6 ; 11 → 6 le 29/12) : barèmes repris d'une section à l'autre ; renvoyer au tableau. Fait (impôt sur le
