@@ -78,7 +78,7 @@ looking for are listed on the [Contribute](contribute.html) page.
 
 This guide is written and programmed with the help of artificial intelligence agents, under the direction of its
 author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first
-drafts. See the [AI use policy](https://github.com/public-policy-guides/core/blob/main/docs/conventions/politique-ia.md).
+drafts. See the [AI use policy](https://public-policy-guides.github.io/ai-policy.html).
 
 ## Licence and citation
 
