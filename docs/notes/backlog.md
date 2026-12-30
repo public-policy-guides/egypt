@@ -1926,7 +1926,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       (écarts inchangés : impôt temporaire, arrondi/classe supérieure).
 - [ ] MOD-31 reports (29/12) : revenus non salariaux, restes non modélisés (terres agricoles et valeurs
       locatives avant 196/2008 faites en 0.12.0, voir plus bas) : règles du
-      bénéfice commercial (art. 17-30). Ensuite MOD-31 (9)
+      bénéfice commercial (art. 17-30) : sourcés (JO 2005, 11/2013, DL 53/2014, 17/2015 au corpus) mais choix de fond
+      (règles comptables d'entreprise dans un modèle ménages) : EN ATTENTE de Q364 (reco b, statu quo). Ensuite MOD-31 (9)
       (cotisations 79/1975 avant 2020, BLOQUÉ). Audit de l'explorateur : dates 2022, 2024, 2026 du plafond et du
       plancher du salaire de cotisation sans texte (communiqués NOSI ; présence au corpus non vérifiée).
 - [ ] MOD-31 (5) (28/12) : openfisca-egypt PR #7 (impôt additionnel temporaire de 5 % au-delà de 1 000 000 EGP,
