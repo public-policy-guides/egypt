@@ -7,9 +7,15 @@
 
 - [x] 128/2008 (2026-12-28) : loi de budget 2008/09, art. 9 (et non art. 2) p. 8 du JO n° 25 تابع (أ) du 19/6/2008 ;
       ligne du registre rattachée à la pièce (policy-guides-sources-egypt#32). Déjà lue et citée le 24/12 (impôt sur les sociétés).
-- [ ] Registre, textes sans pièce au catalogue : 90/2004 et 15/2023 (transcriptions cc.gov.eg seulement,
-      image du JO introuvable : manshurat, cc.gov.eg, dspace.id.com.eg, ETA essayés). 182/2020 complétée
-      (policy-guides-sources-egypt#31).
+- [x] Registre, 15/2023 (2026-12-30, consigne roadmap) : fac-similé du JO n° 10 تابع du 9/3/2023, p. 6, trouvé sur
+      manshurat.org (notice par titre), lu à l'image, `verifie` (policy-guides-sources-egypt#35) ; page Other taxes
+      et référence `loi15-2023` mises à jour. 182/2020 complétée (policy-guides-sources-egypt#31).
+- [ ] Registre, 90/2004 : `a_verifier` motivé (2026-12-30) ; transcription cc.gov.eg seulement ; aucune image du JO
+      n° 21 مكرر du 22/5/2004 ni copie ministérielle (manshurat, cc.gov.eg, IDSC, ETA, ministère des Finances
+      essayés). Piste : Library of Congress (journaux officiels égyptiens numérisés, 403 hors navigateur), Dar al-Kutub.
+- [ ] Règle Q389 b et pièces manshurat : 118 fac-similés du JO relayés par manshurat.org sont `verifie` au registre
+      (pratique établie) ; si Q389 b vaut aussi pour un fac-similé du JO hébergé par un tiers, ils redescendent
+      (question posée à roadmap le 2026-12-30).
 
 ## Lisibilité (GUI-30, 2026-12-28)
 
