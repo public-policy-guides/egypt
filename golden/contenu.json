@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 37,
+ "n_pages": 38,
  "pages": {
   "_glossaire.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
@@ -97,7 +97,7 @@
    "empreinte_cellules": "c04ed7548f2daaec2d616a906c57e44b5c7dd429",
    "empreinte_titres": "3e6123d56d8109daeb47a6a0d04ecbaf30eed470",
    "figures": 0,
-   "mots_prose": 3255,
+   "mots_prose": 3279,
    "n_cellules": 999,
    "titres": [
     "Table of contents",
@@ -144,7 +144,7 @@
    "empreinte_cellules": "bfff6b4b58d035a3d96fa78ee3fac435e6f4db97",
    "empreinte_titres": "294247662f1cdd853c2a9a75552bb42f76fcc7ac",
    "figures": 0,
-   "mots_prose": 8947,
+   "mots_prose": 8971,
    "n_cellules": 371,
    "titres": [
     "Table of contents",
@@ -213,7 +213,7 @@
    "empreinte_cellules": "013bf40bfa45495606175b4bb56b1f75ea4f17e2",
    "empreinte_titres": "74512acb1e98e74fb6088f5a975d2d7f5911c817",
    "figures": 1,
-   "mots_prose": 9044,
+   "mots_prose": 9068,
    "n_cellules": 486,
    "titres": [
     "Table of contents",
@@ -269,7 +269,7 @@
    "empreinte_cellules": "7068165cf88af06a3f1a2dd0a09d14fbb03c5d55",
    "empreinte_titres": "4b34a360b329a2937462bcbef8e21ae040878d8b",
    "figures": 1,
-   "mots_prose": 11470,
+   "mots_prose": 11600,
    "n_cellules": 418,
    "titres": [
     "Table of contents",
@@ -302,7 +302,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "7e95a71be8985c041c57d8ab520e92dbbf239c1b",
    "figures": 0,
-   "mots_prose": 377,
+   "mots_prose": 382,
    "n_cellules": 0,
    "titres": [
     "Public Policy Guide — Egypt",
@@ -345,7 +345,7 @@
    "empreinte_cellules": "1d2ea4c9f8999dfc67211209b4c0e1e9478bd9a2",
    "empreinte_titres": "fd2632396338ff7125053aac86c712732b857f3a",
    "figures": 1,
-   "mots_prose": 6691,
+   "mots_prose": 6715,
    "n_cellules": 885,
    "titres": [
     "Table of contents",
@@ -413,7 +413,7 @@
    "empreinte_cellules": "474327c8b7257e88e5284d14900f910192bcbd7f",
    "empreinte_titres": "81502894c28d19cb745aedcea7e94062f0910dc4",
    "figures": 0,
-   "mots_prose": 14243,
+   "mots_prose": 14267,
    "n_cellules": 826,
    "titres": [
     "Table of contents",
@@ -480,7 +480,7 @@
    "empreinte_cellules": "bf58d06d869fb59e9bb5c06eac50667c98fe1811",
    "empreinte_titres": "0fcc1300db5ad3814a062a9111b4f30eb2261452",
    "figures": 1,
-   "mots_prose": 11723,
+   "mots_prose": 11747,
    "n_cellules": 1055,
    "titres": [
     "Table of contents",
@@ -544,7 +544,7 @@
    "empreinte_cellules": "baf9674178fffed45cdcf58212c589ec9b94fb77",
    "empreinte_titres": "7615667c502d94276fbf7437b7da464a4e4806f2",
    "figures": 1,
-   "mots_prose": 9788,
+   "mots_prose": 9812,
    "n_cellules": 343,
    "titres": [
     "Table of contents",
@@ -563,6 +563,17 @@
     "1.6.1 The exempt goods and services",
     "1.6.2 How the regulations apply the list",
     "1.7 Related topics"
+   ]
+  },
+  "en/verification.html": {
+   "empreinte": "82f623384844e194a19dce419ddec2bea432cb92",
+   "empreinte_cellules": "aab5424a992265dbd05a816131db6397c96593d1",
+   "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 27,
+   "titres": [
+    "How this guide is verified"
    ]
   },
   "impot-revenu.html": {

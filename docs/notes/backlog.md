@@ -1988,6 +1988,18 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       vocabulaire commun (verifie | non verifie | indecidable) ; choisir entre `lignee` et `editions[].lignee` (forme pilote :
       cote-divoire) ; relever la loi statistique. Contrôle : `uv run python donnees.py --verifier` (roadmap). PR roadmap par worktree.
 
+## Bandeau de vérification et validateur (30/12)
+
+- [x] Q385 a : bandeau de vérification (ppg-core 7186f56, core#472 pour les volumes mono-chapitre en entrée) :
+      verification.yml vide (aucune relecture consignée), `verification: true` et page au menu ; 8 chapitres en
+      « first draft » (aucune disposition datée détectée : les étapes des dispositifs n'ont pas de `date_effet`) ;
+      golden recapturé (page verification).
+- [ ] Niveau 2 (« compared with the texts ») : donner `date_effet` aux étapes et relier leurs textes au registre des
+      citations (`ppg-verification --provisions-csv`), si l'auteur le veut.
+- [ ] Q387 a : openfisca-egypt#19 (validate_yaml @v2.2.0) OUVERTE, à ne pas fusionner avant confirmation de roadmap :
+      « Invalid body » = dépôt à déclarer au control center (question à l'hébergeur, réponse après le 02/01) ; puis
+      `gh run rerun` sans modification.
+
 ## openfisca-egypt 0.12.0 (PR #17) — revenus fonciers avant la loi 196/2008
 
 - [x] Art. 40, 43(2), 44 (30/12, openfisca-egypt#18, 0.13.0, c4e06b2 ; JO p. 27-28 relues à l'OCR ; les trois abrogés par 196/2008 art. 2) : option art. 40 modélisée (`option_revenu_reel_foncier`, `revenu_reel_foncier`) ; exonération art. 43(2) modélisée (`valeur_locative_terres_desertiques`, `date_mise_en_production_terres_desertiques`, 10 ans au prorata des jours) ; art. 44 non modélisable (obligation déclarative sans effet sur l'impôt).
