@@ -1657,7 +1657,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       table `docs/correspondance/2026-12-27-q208-noms-anglais.csv` du dépôt de sources. Le `pilier: jo` du registre est
       une valeur, pas un chemin : inchangé (piège : `ppg-repath --repo` le réécrivait, corrigé à la main).
 - [x] 2026-12-29 (Q336 a, instantané restic A 038ffb38) : `corpus/jo/` supprimé (171 fichiers, tous liés à un inode hors
-      du dossier). - [ ] `corpus/presse/` : EN ATTENTE (hors Q336 a).
+      du dossier). - [x] `corpus/presse/` : supprimé le 30/12 (Q359 a ; 58 fichiers, tous liés dans `corpus/press/`, aucun index à refaire).
 - [x] 2026-12-29 (Q336 a) : `mena/corpus/egypte` supprimé (490 fichiers, tous liés à un inode hors du dossier ; MANIFEST
       à jour ; mena#30 : capturer.sh le refuse, agent recâblé). - [ ] Reste : scripts et tests `egypte_*` et de `capmas.py`
       dans mena (les tests se sautent déjà sans corpus), par PR mena.
@@ -1987,7 +1987,8 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 
 ## openfisca-egypt 0.12.0 (PR #17) — revenus fonciers avant la loi 196/2008
 
-- Non modélisés : option art. 40 (revenu réel, comptabilité régulière), exonération art. 43(2) (terres désertiques, 10 ans, décision ministérielle sur la date de mise en production), déclaration art. 44.
+- [x] Art. 40, 43(2), 44 (30/12, openfisca-egypt#18, 0.13.0, c4e06b2 ; JO p. 27-28 relues à l'OCR ; les trois abrogés par 196/2008 art. 2) : option art. 40 modélisée (`option_revenu_reel_foncier`, `revenu_reel_foncier`) ; exonération art. 43(2) modélisée (`valeur_locative_terres_desertiques`, `date_mise_en_production_terres_desertiques`, 10 ans au prorata des jours) ; art. 44 non modélisable (obligation déclarative sans effet sur l'impôt).
+- [ ] Guide : chemins des nouvelles entrées (art. 40, 43(2)) au dispositif foncier, recapture arbre et instantané sur 0.13.0, ppg-agreement.
 - [x] Guide (29/12, egypt#136) : art. 38(2) corrigé (1× locataire, 2× propriétaire, pépinières ; JO p. 26 relu à l'OCR) ; 5 chemins foncier.{terres_agricoles,vergers_plantes,valeur_locative_batis}.* au dispositif ; arbre (42 feuilles, 39 couvertes) et instantané recapturés sur 0.12.0 ; ppg-agreement valeur 71/77, date 70/74 (écarts anciens).
 - Valeurs locatives des lois 113/1939 et 56/1954 (et 154/2002 jusqu'en 2010) : non reconstituées, saisies en entrée.
 - Date d'effet des paramètres 2005-07-01 : convention du modèle (JO + délai), non vérifiée pour ce dépôt.
