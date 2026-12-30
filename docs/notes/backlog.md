@@ -14,9 +14,21 @@
 - [ ] Registre, 90/2004 : `a_verifier` motivé (2026-12-30) ; transcription cc.gov.eg seulement ; aucune image du JO
       n° 21 مكرر du 22/5/2004 ni copie ministérielle (manshurat, cc.gov.eg, IDSC, ETA, ministère des Finances
       essayés). Piste : Library of Congress (journaux officiels égyptiens numérisés, 403 hors navigateur), Dar al-Kutub.
-- [ ] Règle Q389 b et pièces manshurat : 118 fac-similés du JO relayés par manshurat.org sont `verifie` au registre
-      (pratique établie) ; si Q389 b vaut aussi pour un fac-similé du JO hébergé par un tiers, ils redescendent
-      (question posée à roadmap le 2026-12-30).
+- [x] Q404 c appliquée (2026-12-30, policy-guides-sources-egypt#37) : sur 101 entrées `verifie` adossées à un
+      fac-similé manshurat, 17 gardées (source officielle concordante : éditions ETA, dont 4 fichiers identiques ;
+      ministère des Finances ; transcription de la Cour de cassation) et 84 passées en `reproduction` (liste :
+      `docs/notes/q404c-reproductions-2026-12-30.txt` du dépôt de sources) ; 15/2023 `verifie` (concordance cc.gov.eg).
+      Registre : 202/14/63/21/1 → 119/14/63/104/1 (verifie/a_verifier/annonce/reproduction/bloque).
+- [ ] Q404 c, suite : rendre `verifie` les 84 reproductions par une source officielle concordante. Pistes : transcriptions
+      de la Cour de cassation (cc.gov.eg, via Wayback ; identifiants à trouver texte par texte), SIS (JO depuis mai 2024,
+      Waqa'i), ETA (pages « lois » IR et TVA déjà dépouillées). L'ETA ne publie que des versions consolidées de 79/1975
+      (tableau 4 aux valeurs modifiées depuis 1975, à dater) et de 8/1997 (art. 16-19 abrogés) : non concordantes.
+- [ ] Pages : la consigne « une valeur n'entre dans une page que si elle est `verifie` » vise désormais 84 entrées
+      `reproduction` dont les valeurs sont publiées (impôt sur le revenu 1939-2000, timbre, développement, assurances
+      sociales, pensions, investissement) ; choix à faire : mention « lu sur reproduction » (déjà faite pour une
+      partie) ou retrait. Signalé à roadmap le 2026-12-30.
+- [ ] Autres hébergeurs tiers (Q389 b) : pièces `verifie` venues d'elwatannews, almasdar, michaelnabil, lai, dostor
+      (ex. comptes définitifs 2020/21, 2023/24, 2024/25 ; décret-loi 117/2014) à revoir selon la même règle.
 
 ## Lisibilité (GUI-30, 2026-12-28)
 
