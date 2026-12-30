@@ -1659,8 +1659,10 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 - [x] 2026-12-29 (Q336 a, instantané restic A 038ffb38) : `corpus/jo/` supprimé (171 fichiers, tous liés à un inode hors
       du dossier). - [x] `corpus/presse/` : supprimé le 30/12 (Q359 a ; 58 fichiers, tous liés dans `corpus/press/`, aucun index à refaire).
 - [x] 2026-12-29 (Q336 a) : `mena/corpus/egypte` supprimé (490 fichiers, tous liés à un inode hors du dossier ; MANIFEST
-      à jour ; mena#30 : capturer.sh le refuse, agent recâblé). - [ ] Reste : scripts et tests `egypte_*` et de `capmas.py`
-      dans mena (les tests se sautent déjà sans corpus), par PR mena.
+      à jour ; mena#30 : capturer.sh le refuse, agent recâblé). - [x] Scripts et tests `egypte_*`, `capmas.py`, séries,
+      notes de chantier et agent `sources-egypte` : retirés de mena le 30/12 (Q361 a ; mena#32), agent versé et scripts
+      rejoués à l'identique dans le dépôt de sources (sources-egypt#34 ; 5 scripts de séries sans écart, tests 20/20 ;
+      egypte_idsc et capmas.py capturent sur le réseau, non rejoués).
 - [x] 2026-12-26 : séries sans entrée au registre rattachées (sources-egypt PR #3, 08ffab7) : transport → entrée
       « détail réalisé du chapitre 4 » (page 127 = page imprimée, 131 du PDF, contrôlée) ; pensions NOSI → entrée
       CAPMAS « versements du ministère de la Solidarité » ; annuité art. 111 → entrée « Assurance sociale — loi 148/2019 ».
