@@ -341,11 +341,11 @@
    "titres": []
   },
   "en/other-taxes/index.html": {
-   "empreinte": "47b01b5650db8a2c283da07e3aa954eaca48884c",
-   "empreinte_cellules": "1d2ea4c9f8999dfc67211209b4c0e1e9478bd9a2",
+   "empreinte": "6ae29b9c7b4cc342b05e9badadf4f30b85f0b238",
+   "empreinte_cellules": "ab311c6050b48c67e90ab56d01c62fe4e4e11bb5",
    "empreinte_titres": "fd2632396338ff7125053aac86c712732b857f3a",
    "figures": 1,
-   "mots_prose": 6715,
+   "mots_prose": 6705,
    "n_cellules": 885,
    "titres": [
     "Table of contents",
