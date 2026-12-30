@@ -8,8 +8,9 @@
 - [x] 128/2008 (2026-12-28) : loi de budget 2008/09, art. 9 (et non art. 2) p. 8 du JO n° 25 تابع (أ) du 19/6/2008 ;
       ligne du registre rattachée à la pièce (policy-guides-sources-egypt#32). Déjà lue et citée le 24/12 (impôt sur les sociétés).
 - [x] Registre, 15/2023 (2026-12-30, consigne roadmap) : fac-similé du JO n° 10 تابع du 9/3/2023, p. 6, trouvé sur
-      manshurat.org (notice par titre), lu à l'image, `verifie` (policy-guides-sources-egypt#35) ; page Other taxes
-      et référence `loi15-2023` mises à jour. 182/2020 complétée (policy-guides-sources-egypt#31).
+      manshurat.org (notice par titre), lu à l'image (policy-guides-sources-egypt#35) ; page Other taxes et
+      référence `loi15-2023` mises à jour (« reproduction »). Statut `reproduction` et non `verifie` (Q389 b, consigne
+      roadmap 30/12, policy-guides-sources-egypt#36) jusqu'à la réponse à Q404. 182/2020 complétée (policy-guides-sources-egypt#31).
 - [ ] Registre, 90/2004 : `a_verifier` motivé (2026-12-30) ; transcription cc.gov.eg seulement ; aucune image du JO
       n° 21 مكرر du 22/5/2004 ni copie ministérielle (manshurat, cc.gov.eg, IDSC, ETA, ministère des Finances
       essayés). Piste : Library of Congress (journaux officiels égyptiens numérisés, 403 hors navigateur), Dar al-Kutub.
