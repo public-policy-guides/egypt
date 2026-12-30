@@ -193,6 +193,16 @@ _metadonnees:
       - title: Law No. 196 of 2008, art. 2 (repeal of art. 38, 40, 43 and 44 of Law
           No. 91 of 2005, Official Gazette No. 25 مكرر (ج) of 23 June 2008, p. 2),
           applied from 1 July 2013 under Decree-law No. 117 of 2014, art. 1
+  income-tax.terres_desertiques_duree_exoneration:
+    reference:
+      '2005-07-01':
+      - href: https://www.wipo.int/wipolex/en/legislation/details/19870
+        title: Law No. 91 of 2005, art. 43, item 2 (Official Gazette No. 23 تابع of
+          9 June 2005, p. 28)
+      '2013-07-01':
+      - title: Law No. 196 of 2008, art. 2 (repeal of art. 38, 40, 43 and 44 of Law
+          No. 91 of 2005, Official Gazette No. 25 مكرر (ج) of 23 June 2008, p. 2),
+          applied from 1 July 2013 under Decree-law No. 117 of 2014, art. 1
   income-tax.valeur_locative_batis_abattement:
     reference:
       '2005-07-01':
@@ -525,6 +535,9 @@ income-tax.professions_plafond_taux:
   '2023-06-16': 0.15
 income-tax.terres_agricoles_abattement:
   '2005-07-01': 0.3
+  '2013-07-01': null
+income-tax.terres_desertiques_duree_exoneration:
+  '2005-07-01': 10
   '2013-07-01': null
 income-tax.valeur_locative_batis_abattement:
   '2005-07-01': 0.4

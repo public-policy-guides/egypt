@@ -1988,7 +1988,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
 ## openfisca-egypt 0.12.0 (PR #17) — revenus fonciers avant la loi 196/2008
 
 - [x] Art. 40, 43(2), 44 (30/12, openfisca-egypt#18, 0.13.0, c4e06b2 ; JO p. 27-28 relues à l'OCR ; les trois abrogés par 196/2008 art. 2) : option art. 40 modélisée (`option_revenu_reel_foncier`, `revenu_reel_foncier`) ; exonération art. 43(2) modélisée (`valeur_locative_terres_desertiques`, `date_mise_en_production_terres_desertiques`, 10 ans au prorata des jours) ; art. 44 non modélisable (obligation déclarative sans effet sur l'impôt).
-- [ ] Guide : chemins des nouvelles entrées (art. 40, 43(2)) au dispositif foncier, recapture arbre et instantané sur 0.13.0, ppg-agreement.
+- [x] Guide (30/12) : chemin art. 43(2) (`impot_revenu.foncier.terres_desertiques.duree_exoneration`) au dispositif ; art. 40 sans paramètre, pas de chemin ; arbre (43 feuilles, 40 couvertes) et instantané recapturés sur 0.13.0 ; ppg-agreement valeur 73/79, date 72/76 (écarts anciens).
 - [x] Guide (29/12, egypt#136) : art. 38(2) corrigé (1× locataire, 2× propriétaire, pépinières ; JO p. 26 relu à l'OCR) ; 5 chemins foncier.{terres_agricoles,vergers_plantes,valeur_locative_batis}.* au dispositif ; arbre (42 feuilles, 39 couvertes) et instantané recapturés sur 0.12.0 ; ppg-agreement valeur 71/77, date 70/74 (écarts anciens).
 - Valeurs locatives des lois 113/1939 et 56/1954 (et 154/2002 jusqu'en 2010) : non reconstituées, saisies en entrée.
 - Date d'effet des paramètres 2005-07-01 : convention du modèle (JO + délai), non vérifiée pour ce dépôt.

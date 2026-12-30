@@ -26,6 +26,7 @@ impot_revenu.classes: bareme
 impot_revenu.exoneration_personnelle: valeur
 impot_revenu.foncier.abattement: valeur
 impot_revenu.foncier.terres_agricoles.abattement: valeur
+impot_revenu.foncier.terres_desertiques.duree_exoneration: valeur
 impot_revenu.foncier.valeur_locative_batis.abattement: valeur
 impot_revenu.foncier.vergers_plantes.abattement: valeur
 impot_revenu.foncier.vergers_plantes.multiple_locataire: valeur

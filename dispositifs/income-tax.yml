@@ -401,6 +401,14 @@ parametres:
     unite: "%"
     valeurs: {"2005-07-01": 0.40, "2013-07-01": null}
     etapes: {"2005-07-01": loi-2005}
+  # Option de l'art. 40 (revenu réel) : pas de paramètre au modèle, aucun chemin possible.
+  - id: terres_desertiques_duree_exoneration
+    chemin: impot_revenu.foncier.terres_desertiques.duree_exoneration
+    libelle: Land cultivated in desert land, duration of the exemption from the date the land is considered productive
+    champ: art. 43, item 2, until the repeal by Law No. 196 of 2008
+    unite: years
+    valeurs: {"2005-07-01": 10, "2013-07-01": null}
+    etapes: {"2005-07-01": loi-2005}
   # Dons (art. 34) et exonération des débuts d'activité (art. 36, point 5) des professions non commerciales.
   # Les impôts fonciers de l'art. 45 (crédit sur l'impôt jusqu'en juin 2010, déduction de l'assiette depuis la
   # loi 73/2010, art. 16) n'ont pas de paramètre au modèle : aucun chemin possible.
