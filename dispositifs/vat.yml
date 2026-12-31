@@ -1,0 +1,116 @@
+# Dispositif « taxe sur la valeur ajoutée » (Égypte), loi n° 67 de 2016. Chapitre site/en/vat/_vat.qmd (anglais).
+# Faits repris de la page seule (tableau @tbl-vat-stages et registre replié des textes, ancres #r-vat-*),
+# chaque loi lue au Journal officiel (67/2016 sur la composition du JO publiée par l'ETA). Consigne core du
+# 31/12/2026 (GUI-69) : dispositions datées du chapitre pour ppg-verification. La taxe générale sur les ventes
+# (loi 11/1991, lue seulement dans un recueil) est hors dispositif. Les arrêtés d'application ne sont pas repris.
+
+id: vat
+langue_origine: en
+titre: Value added tax
+etapes:
+  - id: loi-2016
+    date_effet: "2016-09-08"
+    nature: >
+      Law No. 67 of 2016 replaces the general sales tax by a value added tax: general rate of 13 %
+      in 2016/17 and 14 % from 2017/18 (art. 3), 5 % on production machinery and equipment, zero
+      rate on exports, registration above 500,000 EGP of sales (art. 16), a table of goods taxed at
+      their own rates and a list of exempt goods and services.
+    portee: rupture
+    statut: verifie
+    avant: "General sales tax of Law No. 11 of 1991, not covered here."
+    apres: "13 % in 2016/17, 14 % from 2017/18; 5 % production machinery; 0 % exports; cigarettes 50 % + 2.75 / 4.25 / 5.25 EGP."
+    textes:
+      - titre: Law No. 67 of 2016
+        article: art. 3, 16, table and exemptions
+        jo: Official Gazette No. 35 bis (c) of 7 September 2016
+        cle: loi67-2016
+
+  - id: loi-2017
+    date_effet: "2017-11-24"
+    nature: >
+      Law No. 208 of 2017 raises the specific amounts on cigarettes on new price bands and the
+      rate on imported water-pipe tobacco (table items 1/a/2, 1/b/3 and 1/b/4).
+    portee: etape
+    statut: verifie
+    avant: "Cigarettes 50 % + 2.75 / 4.25 / 5.25 EGP (limits 13 and 23 EGP); water-pipe tobacco 150 %; raw tobacco minimum 16 EGP/kg."
+    apres: "Cigarettes 50 % + 3.50 / 5.50 / 6.50 EGP (limits 18 and 30 EGP); water-pipe tobacco 175 % imported, 150 % local; raw tobacco minimum 20 EGP/kg."
+    textes:
+      - titre: Law No. 208 of 2017
+        article: table items 1/a/2, 1/b/3, 1/b/4
+        jo: Official Gazette No. 47 (continued) of 23 November 2017
+        cle: loi208-2017
+
+  - id: loi-2020
+    date_effet: "2020-02-25"
+    nature: >
+      Law No. 13 of 2020 raises the amounts on cigarettes and water-pipe tobacco and adds heated
+      tobacco and liquids for electronic cigarettes to the table.
+    portee: etape
+    statut: verifie
+    avant: "Cigarettes 50 % + 3.50 / 5.50 / 6.50 EGP; water-pipe tobacco 175 % / 150 %; raw tobacco minimum 20 EGP/kg."
+    apres: "Cigarettes 50 % + 4.00 / 6.50 / 7.00 EGP (limits 24 and 35 EGP); water-pipe tobacco 200 % / 165 %; raw tobacco minimum 30 EGP/kg; heated tobacco 1,400 EGP/kg; liquids 2 EGP/ml."
+    textes:
+      - titre: Law No. 13 of 2020
+        article: table items 1/a/2, 1/b/3, 1/b/4, 1/b/7 and 14
+        jo: Official Gazette No. 8 bis (b) of 24 February 2020
+        cle: loi13-2020
+
+  - id: loi-2022
+    date_effet: "2022-01-27"
+    nature: >
+      Law No. 3 of 2022 suspends the tax on industrial machinery for one year, after which the
+      machinery is exempt (art. 28 bis), taxes advertising at 14 %, introduces simplified
+      registration of non-residents and the reverse charge, and rewrites several exempt items.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: Law No. 3 of 2022
+        article: art. 6-7, 14, 17, 22, 27, 28 bis, 30-32, 50, 67 bis
+        jo: Official Gazette No. 3 bis (e) of 26 January 2022
+        cle: loi3-2022
+
+  - id: loi-2023
+    date_effet: "2023-11-05"
+    nature: >
+      Law No. 177 of 2023 raises the amounts on cigarettes and the rates on water-pipe tobacco,
+      heated tobacco and liquids.
+    portee: etape
+    statut: verifie
+    avant: "Cigarettes 50 % + 4.00 / 6.50 / 7.00 EGP; raw tobacco minimum 30 EGP/kg; water-pipe tobacco 200 % / 165 %; heated tobacco 1,400 EGP/kg; liquids 2 EGP/ml."
+    apres: "Cigarettes 50 % + 4.50 (local only) / 7.00 / 7.50 EGP; raw tobacco minimum 60 EGP/kg; water-pipe tobacco 225 % / 190 %; heated tobacco 1,800 EGP/kg; liquids 4 EGP/ml."
+    textes:
+      - titre: Law No. 177 of 2023
+        article: table items 1/a/2, 1/b/3, 1/b/4, 1/b/7 and 14
+        jo: Official Gazette No. 44 bis (a) of 4 November 2023
+        cle: loi177-2023
+
+  - id: loi-2025
+    date_effet: "2025-07-18"
+    nature: >
+      Law No. 157 of 2025 raises the amounts on cigarettes and alcoholic beverages, adds crude oil
+      to the table at 10 % and removes construction from the 5 % rate.
+    portee: etape
+    statut: verifie
+    avant: "Cigarettes 50 % + 4.50 / 7.00 / 7.50 EGP; construction at 5 % (item 9)."
+    apres: "Cigarettes 50 % + 5.00 / 7.50 / 8.00 EGP; alcohol 2,800 / 3,600 / 4,800 EGP/hl; crude oil 10 %; construction removed; exempt items 18 and 48 repealed."
+    textes:
+      - titre: Law No. 157 of 2025
+        article: table and exemptions
+        jo: Official Gazette No. 29 (continued) of 17 July 2025
+        cle: loi157-2025
+
+  - id: loi-2026
+    date_effet: "2026-07-29"
+    nature: >
+      Law No. 149 of 2026 rewrites art. 3: the general rate is unchanged and the 5 % rate is
+      extended to medical devices; natural gas enters the table; a credit balance is refunded after
+      four tax periods instead of six.
+    portee: ajustement
+    statut: verifie
+    avant: "5 %: production machinery and equipment."
+    apres: "5 %: production machinery and equipment, medical devices; natural gas 20 EGP per 1,000 cubic feet."
+    textes:
+      - titre: Law No. 149 of 2026
+        article: art. 3, 22, 30
+        jo: Official Gazette No. 30 bis (a) of 28 July 2026
+        cle: loi149-2026

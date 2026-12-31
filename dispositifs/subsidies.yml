@@ -1,0 +1,105 @@
+# Dispositif « subventions indirectes : prix administrés » (Égypte). Chapitre site/en/subsidies/_subsidies.qmd
+# (anglais). Faits repris de la page seule (§ « The legal basis and the price of the loaf » et tableau @tbl-butane).
+# Consigne core du 31/12/2026 (GUI-69, Q437 a : subventions indirectes dans le noyau) : dispositions datées du
+# chapitre pour ppg-verification. Une étape n'est « verifie » que si sa décision a été lue au Journal officiel ;
+# les prix connus par la presse ou par une reproduction restent « annonce ». Prix du butane avant 2019 (presse
+# seule, décisions non trouvées) et carburants hors dispositif.
+
+id: subsidies
+langue_origine: en
+titre: Administered prices of subsidised goods
+etapes:
+  - id: butane-2019
+    date_effet: "2019-07-05"
+    nature: >
+      Prime Minister's decision No. 1553 of 2019 sets the selling price of butane cylinders,
+      delivered at the distribution depot, stamp duty included.
+    portee: etape
+    statut: annonce
+    apres: "Domestic cylinder (12.5 kg) 65 EGP; commercial (25 kg) 130 EGP; bulk 5,200 EGP per tonne."
+    textes:
+      - titre: Prime Minister's decision No. 1553 of 2019 (text read on a reproduction)
+        article: art. 1
+        jo: Official Gazette No. 27 (continued) of 4 July 2019
+        cle: pm-dec1553-2019
+
+  - id: butane-2022
+    date_effet: "2022-03-18"
+    nature: >
+      Prime Minister's decision No. 1056 of 2022 raises the selling price of butane cylinders.
+    portee: etape
+    statut: annonce
+    avant: "Domestic 65 EGP (70 EGP in 2021 according to the press); commercial 130 EGP; bulk 5,200 EGP per tonne."
+    apres: "Domestic 75 EGP; commercial 150 EGP; bulk 6,000 EGP per tonne."
+    textes:
+      - titre: Prime Minister's decision No. 1056 of 2022 (text known from the press)
+        jo: Official Gazette No. 11 (continued) of 17 March 2022
+        cle: pm-dec1056-2022
+
+  - id: butane-2024-03
+    date_effet: "2024-03-22"
+    nature: >
+      Prime Minister's decision No. 917 of 2024 raises the selling price of butane cylinders.
+    portee: etape
+    statut: annonce
+    avant: "Domestic 75 EGP; commercial 150 EGP; bulk 6,000 EGP per tonne."
+    apres: "Domestic 100 EGP; commercial 200 EGP; bulk 8,000 EGP per tonne."
+    textes:
+      - titre: Prime Minister's decision No. 917 of 2024 (facsimile read on a reproduction)
+        article: art. 1 and 3
+        jo: Official Gazette No. 12 (continued) of 21 March 2024
+        cle: pm-dec917-2024
+
+  - id: pain-2024
+    date_effet: "2024-06-01"
+    nature: >
+      Decision of the Minister of Supply and Internal Trade of 30 May 2024 raises the price of the
+      90-gram subsidised loaf; the quota stays at five loaves per registered person per day.
+    portee: rupture
+    statut: annonce
+    avant: "5 piastres per loaf."
+    apres: "20 piastres per loaf; 10-kg bag of depot flour 20 EGP."
+    textes:
+      - titre: Decision of the Minister of Supply and Internal Trade of 30 May 2024 (press reproduction; number and publication not found)
+        article: art. 1
+        cle: dostor-2024-05-30-decision-pain
+
+  - id: butane-2024-09
+    date_effet: "2024-09-18"
+    nature: >
+      Prime Minister's decision No. 3001 of 2024 raises the selling price of butane cylinders.
+    portee: etape
+    statut: annonce
+    avant: "Domestic 100 EGP; commercial 200 EGP; bulk 8,000 EGP per tonne."
+    apres: "Domestic 150 EGP; commercial 300 EGP; bulk 12,000 EGP per tonne."
+    textes:
+      - titre: Prime Minister's decision No. 3001 of 2024 (text quoted by the press)
+        cle: pm-dec3001-2024
+
+  - id: butane-2026-03
+    date_effet: "2026-03-10"
+    nature: >
+      Prime Minister's decision No. 715 of 2026 raises the selling price of butane cylinders.
+    portee: etape
+    statut: verifie
+    avant: "Domestic 225 EGP; commercial 450 EGP (October 2025)."
+    apres: "Domestic 275 EGP; commercial 550 EGP; bulk 22,000 EGP per tonne."
+    textes:
+      - titre: Prime Minister's decision No. 715 of 2026
+        jo: Official Gazette No. 10 bis (b) of 10 March 2026
+        cle: pm-dec715-2026
+
+  - id: butane-2026-12
+    periode: December 2026
+    date_effet: "2026-12-09"
+    nature: >
+      Prime Minister's decision No. 3945 of 2026 raises the selling price of butane cylinders;
+      dated here by its publication (9 December 2026), the day of entry into force not read.
+    portee: etape
+    statut: annonce
+    avant: "Domestic 275 EGP; commercial 550 EGP; bulk 22,000 EGP per tonne."
+    apres: "Domestic 300 EGP; commercial 600 EGP; bulk 24,000 EGP per tonne."
+    textes:
+      - titre: Prime Minister's decision No. 3945 of 2026 (text known from the press)
+        jo: Official Gazette No. 49 bis (d) of 9 December 2026
+        cle: pm-dec3945-2026
