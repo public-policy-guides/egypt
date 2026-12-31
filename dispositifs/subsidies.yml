@@ -3,13 +3,15 @@
 # Consigne core du 31/12/2026 (GUI-69, Q437 a : subventions indirectes dans le noyau) : dispositions datées du
 # chapitre pour ppg-verification. Une étape n'est « verifie » que si sa décision a été lue au Journal officiel ;
 # les prix connus par la presse ou par une reproduction restent « annonce ». Prix du butane avant 2019 (presse
-# seule, décisions non trouvées) et carburants hors dispositif.
+# seule, décisions non trouvées) et carburants hors dispositif. Q438 a : la série s'ouvre à la première étape prouvée
+# (715/2026, JO lu) ; les étapes antérieures portent before_series.
 
 id: subsidies
 langue_origine: en
 titre: Administered prices of subsidised goods
 etapes:
   - id: butane-2019
+    before_series: true
     date_effet: "2019-07-05"
     nature: >
       Prime Minister's decision No. 1553 of 2019 sets the selling price of butane cylinders,
@@ -24,6 +26,7 @@ etapes:
         cle: pm-dec1553-2019
 
   - id: butane-2022
+    before_series: true
     date_effet: "2022-03-18"
     nature: >
       Prime Minister's decision No. 1056 of 2022 raises the selling price of butane cylinders.
@@ -37,6 +40,7 @@ etapes:
         cle: pm-dec1056-2022
 
   - id: butane-2024-03
+    before_series: true
     date_effet: "2024-03-22"
     nature: >
       Prime Minister's decision No. 917 of 2024 raises the selling price of butane cylinders.
@@ -51,6 +55,7 @@ etapes:
         cle: pm-dec917-2024
 
   - id: pain-2024
+    before_series: true
     date_effet: "2024-06-01"
     nature: >
       Decision of the Minister of Supply and Internal Trade of 30 May 2024 raises the price of the
@@ -65,6 +70,7 @@ etapes:
         cle: dostor-2024-05-30-decision-pain
 
   - id: butane-2024-09
+    before_series: true
     date_effet: "2024-09-18"
     nature: >
       Prime Minister's decision No. 3001 of 2024 raises the selling price of butane cylinders.

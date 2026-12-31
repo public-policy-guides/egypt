@@ -1,2 +1,62 @@
+# Registre de vérification (ppg-verification). source_checks : chiffres concordants avec une source officielle
+# indépendante (Q435 b, consigne roadmap 31/12/2026, GUI-69), en attendant un relecteur.
 version: 1
-chapters: {}
+chapters:
+  income-tax/_income_tax.qmd:
+    source_checks:
+    - id: ir-seuil-2017
+      claim: zero-rate band of 7,200 EGP from July 2017 (6,500 EGP since August 2015)
+      value: LE 7,200 from July 2017 (LE 6,500 before)
+      source: World Bank, Policy Research Working Paper 8824, The Impact of Fiscal Policy on Inequality and Poverty
+        in Egypt (2019), p. 15 (PDF p. 18)
+      issuer: World Bank
+      copy: ${POLICY_GUIDES_SOURCES}/egypt/corpus/worldbank/worldbank-pwp8824-fiscal-policy-inequality-egypt-2019-en.pdf
+      sha256: fd17e21373f2bb7981dcd374556eec18abd8001a9718f1aca8947ef15513f499
+      date: '2026-12-31'
+      anchor: sec-it-overview
+  social-contributions/_social_contributions.qmd:
+    source_checks:
+    - id: cs-taux-vieillesse-2020
+      claim: 'old age, disability and death: 12 % employer, 9 % employee'
+      value: 21 percent, 9 percent by employees and 12 percent by employers
+      source: World Bank, Program Information Document P507129, Reform of the National Pension System of Egypt (2025),
+        PDF p. 22
+      issuer: World Bank
+      copy: ${POLICY_GUIDES_SOURCES}/egypt/corpus/worldbank/worldbank-p507129-reform-national-pension-system-egypt-2025-en.pdf
+      sha256: 8b7bae8f7c306a2ec13a054f6010e2f7706051950c18d2fb881fe0581fade3e7
+      date: '2026-12-31'
+      anchor: tbl-sc-rates
+  cash-transfers/_cash_transfers.qmd:
+    source_checks:
+    - id: tk-base-2015
+      claim: Takāful basic amount 325 EGP per household per month (decision 540 of 2015)
+      value: base amount of EGP 325 per household per month
+      source: World Bank, Implementation Completion and Results Report, Strengthening Social Safety Net Project
+        (P145699), 2024, PDF p. 88
+      issuer: World Bank
+      copy: ${POLICY_GUIDES_SOURCES}/egypt/corpus/worldbank/bm-sssnp-icr-2024-en.pdf
+      sha256: 2a09beec9b6638e42a979c5bdce2fccaa0d06a248823f0b86c974e18df7030c3
+      date: '2026-12-31'
+      anchor: tbl-montants
+  vat/_vat.qmd:
+    source_checks:
+    - id: tva-taux-2017
+      claim: general rate 13 % in 2016/17, 14 % from 2017/18
+      value: rate increased from 13 to 14 percent in July 2017
+      source: World Bank, Policy Research Working Paper 8824 (2019), p. 14 (PDF p. 17)
+      issuer: World Bank
+      copy: ${POLICY_GUIDES_SOURCES}/egypt/corpus/worldbank/worldbank-pwp8824-fiscal-policy-inequality-egypt-2019-en.pdf
+      sha256: fd17e21373f2bb7981dcd374556eec18abd8001a9718f1aca8947ef15513f499
+      date: '2026-12-31'
+      anchor: sec-vat-rates
+  subsidies/_subsidies.qmd:
+    source_checks:
+    - id: butane-2026-03
+      claim: butane cylinder 275 EGP (12.5 kg) and 550 EGP (25 kg) from 10 March 2026, after 225 and 450 EGP
+      value: '12.5 kg: 225 → 275 EGP; 25 kg: 450 → 550 EGP'
+      source: IMF, Country Report No. 26/224, Arab Republic of Egypt (2026), fuel price table, PDF p. 25
+      issuer: IMF
+      copy: ${POLICY_GUIDES_SOURCES}/egypt/corpus/imf/imf-cr-26-224-egypte.pdf
+      sha256: 57ebcbe0c0eb19ffe6142a37bc9d9710966a75e0de4f103b45f72c593d89b421
+      date: '2026-12-31'
+      anchor: tbl-butane
