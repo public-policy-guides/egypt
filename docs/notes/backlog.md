@@ -2033,9 +2033,7 @@ Texte complet de l'entrée d'origine (socle, retirée car périmée pour le rest
       golden recapturé (page verification).
 - [ ] Niveau 2 (« compared with the texts ») : donner `date_effet` aux étapes et relier leurs textes au registre des
       citations (`ppg-verification --provisions-csv`), si l'auteur le veut.
-- [ ] Q387 a : openfisca-egypt#19 (validate_yaml @v2.2.0) OUVERTE, à ne pas fusionner avant confirmation de roadmap :
-      « Invalid body » = dépôt à déclarer au control center (question à l'hébergeur, réponse après le 02/01) ; puis
-      `gh run rerun` sans modification.
+- [x] Q387 a : openfisca-egypt#19 (validate_yaml @v2.2.0) fusionnée le 31/12 (CI verte) ; worktree retiré.
 
 ## openfisca-egypt 0.12.0 (PR #17) — revenus fonciers avant la loi 196/2008
 
