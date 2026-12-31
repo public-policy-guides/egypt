@@ -29,6 +29,10 @@
       `docs/notes/q412c-cles-reproduction.txt`. Quand une entrée passe `verifie`, retirer la mention de ses citations.
 - [ ] Rattrapage Q412 c / Q404 c : passer en `verifie` les reproductions par une transcription de la Cour de cassation
       (cc.gov.eg) ou une autre source officielle concordante, nommée dans la note ; puis retirer les mentions.
+      Constat du 2026-12-31 : anciennes adresses cc.gov.eg (legislation_single?id=N) en 404 ; nouveau site
+      (cc.gov.eg/legislation/<id>/<titre>, plan sitemap-legislations-N.xml) : numéro, date et JO en clair, texte
+      derrière abonnement ; Wayback en 429 ce matin-là. Voie à choisir : Q417 (reco a : Wayback au fil de l'eau +
+      sites des ministères).
 - [x] Autres hébergeurs tiers (Q389 b / Q404 c, 2026-12-31, consigne roadmap, policy-guides-sources-egypt#38 ; note
       `docs/notes/q389b-autres-hebergeurs-2026-12-31.md` du dépôt de sources) : 8 entrées `verifie` sur copie de tiers
       revues ; gardées : arrêtés MF 125/2021 et 190/2025 (copies du ministère des Finances ajoutées au corpus), décret-loi
