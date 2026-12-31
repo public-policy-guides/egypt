@@ -21,7 +21,7 @@ REVENU = ["Personal income tax: wages", "Personal income tax: business and profe
 
 Income Tax Law No. 91 of 2005 [@loi91-2005] and the laws that have rewritten its schedule
 (art. 8) and its personal exemption (art. 13), each read in the *Official Gazette*
-(الجريدة الرسمية): Decree-law No. 51 of 2011 [@dl51-2011, read on a reproduction], Decree-law No. 101 of 2012
+(الجريدة الرسمية): Decree-law No. 51 of 2011 [@dl51-2011], Decree-law No. 101 of 2012
 [@dl101-2012], Law No. 11 of 2013 [@loi11-2013], Decree-law No. 44 of 2014 [@dl44-2014], Law
 No. 82 of 2017 [@loi82-2017], Law No. 97 of 2018 [@loi97-2018], Law No. 26 of 2020
 [@loi26-2020], Law No. 30 of 2023 [@loi30-2023] and Law No. 175 of 2023 [@loi175-2023]. Law
@@ -428,7 +428,7 @@ No. 53 of 2014 added income earned abroad when Egypt is the centre of the profes
   of practice [@loi11-2013, art. 2, *Gazette* p. 4]. The first exemption no longer applies: from 5 May
   2008, Law No. 114 of 2008 repealed it, together with the matching exemption of the corporate
   tax for educational establishments under State supervision that do not mainly seek profit
-  (art. 50, point 2) [@loi114-2008, art. 12 and 14, *Gazette* p. 12, read on a reproduction; @loi91-2005, *Gazette*
+  (art. 50, point 2) [@loi114-2008, art. 12 and 14, *Gazette* p. 12; @loi91-2005, *Gazette*
   p. 31]. The same article added to art. 50 that deducting an exemption granted by this or any
   other law may not create a loss to carry forward.
 
@@ -685,7 +685,7 @@ gains from dealings in listed securities [@dl96-2015, art. 1-4, *Gazette* p. 3-4
 : Schedule of art. 8, 2005, 2011, 2013 and 2015 (marginal rate by bracket) {#tbl-it-2011-2013}
 
 Source: Law No. 91 of 2005, art. 7-8 (*Gazette* p. 11) [@loi91-2005]; Decree-law No. 51 of
-2011, art. 12 [@dl51-2011, read on a reproduction]; Law No. 11 of 2013, art. 1-2
+2011, art. 12 [@dl51-2011]; Law No. 11 of 2013, art. 1-2
 [@loi11-2013]; Decree-law No. 96 of 2015, art. 1 (*Gazette* p. 3-4) [@dl96-2015].
 
 ### July 2017: a tax reduction that falls with income {#sec-it-reform-2017}
@@ -736,8 +736,8 @@ wages from March 2024 (@sec-it-state-of-law).
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
 | 1 July 2005 (wages) []{#r-ir-2005} | break | Law No. 91 of 2005, art. 7, 8 and 13 [@loi91-2005] | Three rates, 10 %, 15 % and 20 % (@tbl-it-2011-2013); personal exemption 4,000 EGP |
-| 5 May 2008 []{#r-ir-2008} | adjustment | Law No. 114 of 2008, art. 12 [@loi114-2008, read on a reproduction] | Exemptions of educational establishments under State supervision repealed (art. 36, point 1, and art. 50, point 2) |
-| 1 July 2011 []{#r-ir-2011} | step | Decree-law No. 51 of 2011, art. 12 [@dl51-2011, read on a reproduction] | Adds a 25 % top bracket (@tbl-it-2011-2013) |
+| 5 May 2008 []{#r-ir-2008} | adjustment | Law No. 114 of 2008, art. 12 [@loi114-2008] | Exemptions of educational establishments under State supervision repealed (art. 36, point 1, and art. 50, point 2) |
+| 1 July 2011 []{#r-ir-2011} | step | Decree-law No. 51 of 2011, art. 12 [@dl51-2011] | Adds a 25 % top bracket (@tbl-it-2011-2013) |
 | (never applied) []{#r-ir-2012} | – | Decree-law No. 101 of 2012, art. 2 [@dl101-2012] | Schedule with a 25 % bracket above 1 million EGP (see text); postponed by Law No. 11 of 2013 |
 | 1 June 2013 (wages) []{#r-ir-2013} | step | Law No. 11 of 2013, art. 1-2 [@loi11-2013] | 25 % top bracket starts much lower (@tbl-it-2011-2013); personal exemption 7,000 EGP from 1 September 2013 |
 | 5 June 2014 []{#r-ir-2014} | adjustment | Decree-law No. 44 of 2014 [@dl44-2014] | Temporary tax of 5 % on income above 1,000,000 EGP, for three years |

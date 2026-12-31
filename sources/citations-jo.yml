@@ -343,3 +343,27 @@ citations:
   verifie_le: '2026-12-31'
   note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
     de la rédaction (2026-12).
+- cle: loi114-2008
+  texte_cite: Law No. 114 of 2008 (art. 12 amending the Income Tax Law)
+  jo: الجريدة الرسمية No. 18 bis of 5 May 2008
+  url: https://web.archive.org/web/20220719214423id_/https://www.cc.gov.eg/legislation_single?id=128993
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/cour-cassation/cc-loi-114-2008-ar.html
+  sha256: e8ced1ae6e9baa849f2e41e357fe82713fb93920feb9245c0b515e8ce11b20ae
+  verifie_le: '2026-12-31'
+  note: Transcription de la Cour de cassation (cc.gov.eg, Wayback du 19/7/2022), art. 12 lu ; concorde avec le fac-similé
+    du JO (manshurat), Q404 c / Q417 a. Vaut pour l'art. 12 seulement.
+- cle: dl51-2011
+  texte_cite: Decree-law No. 51 of 2011 (State budget 2011/12), art. 12 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 25 مكرر (ب) of 28 June 2011
+  url: https://media.mof.gov.eg/mof-prd/qanwn_rbt_almwaznt_aleamt_lldwlt_c0ded37bdc.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/mof/mof-decret-loi-51-2011-budget-ir-ar.pdf
+  sha256: 0d1cafe2f9c04b95fd82541d81638d59c77a9b4cc9142613fc70ddd1a7bb4bfb
+  verifie_le: '2026-12-31'
+  note: Édition du ministère des Finances (page budget 2011/12), art. 12 lu sur image p. 6 ; concorde avec le fac-similé
+    du JO (manshurat), Q404 c / Q417 a.
