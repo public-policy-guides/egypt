@@ -14,10 +14,18 @@
       loi2-2018, loi148-2019, dec2703-2023) ; dec2437-2021 sans copie au corpus.
 - [x] Q438 a : `before_series` sur les 5 étapes de subventions antérieures à 715/2026 (seul dispositif concerné).
 - [x] Q435 b : un `source_checks` par chapitre du noyau (Banque mondiale ×4, FMI ×1) → niveau 3 « chiffre concordant ».
+- [x] Q417 a, premier lot (2026-12-31) : 114/2008 (art. 12, Cour de cassation) et 51/2011 (ministère des Finances)
+      verifie (policy-guides-sources-egypt#39, egypt#153) ; IR au niveau 3 (17/17).
+- [x] Q442 b : `gap` sur 8 étapes (Takāful 2017, 2023, 10/2023, 2024, 2025 ; cotisations 2020, 2021 ; butane 12/2026),
+      egypt#154. Noyau au niveau 3 : IR, TVA, transferts, subventions. Cotisations au niveau 1 : première étape
+      (loi 2/2018) sans copie officielle.
+- [ ] Copies officielles restantes : loi 2/2018 (uhia.gov.eg, cc.gov.eg via Wayback, alamiria), 148/2019, et les JO
+      de l'IDSC sous authentification (2437/2021, 2703/2023, 3945/2026 : items notés dans la note q417a du dépôt de
+      sources) ; une copie trouvée retire la lacune (`gap`) et la mention « read on a reproduction ».
 - [ ] Écart à trancher (juriste) : Banque mondiale, ICR SSSNP 2024, PDF p. 88 donne pour 2015 les compléments
       Takāful 60 (0-6 ans) / 80 / 100 / 140 et Karāma 450 ; la page (décision 540, art. 1) donne 60 / 80 / 100 et
       Karāma 350. Relire l'art. 1 de 540/2015 et l'éventuelle révision avant 2023.
-- [ ] Dispositifs : étapes `verifie` dont le seul texte cité est en « reproduction » (IR 2008, 2011 ; cotisations
+- [ ] Dispositifs : étapes `verifie` dont le seul texte cité est en « reproduction » (IR 2008, 2011 : levé ; cotisations
       2018, 2020 ; Takāful 2023) : statut à revoir selon Q412 c.
 
 ## Journal officiel en MCP (TXT-10 lot 5, 2026-12-28)
