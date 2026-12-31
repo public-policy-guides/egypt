@@ -39,10 +39,10 @@ Decree-law No. 44 of 2014 [@dl44-2014], Decree-law No. 53 of 2014 [@dl53-2014], 
 No. 96 of 2015 [@dl96-2015], Law No. 30 of 2023 [@loi30-2023] and Law No. 151 of 2026
 [@loi151-2026]. Law No. 10 of 2019 [@loi10-2019] is read in the copy of the *Gazette* pages
 published by the Egyptian Tax Authority. Law No. 128 of 2008 [@loi128-2008-jo] and Law No. 157 of
-1981 [@loi157-1981-jo] are read on scanned copies of the *Gazette* pages. Amounts in
+1981 [@loi157-1981-jo, read on a reproduction] are read on scanned copies of the *Gazette* pages. Amounts in
 current Egyptian pounds (EGP). Revenue: tables of taxes of the
 [financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2010/11,
-2011/12, 2014/15, 2015/16, 2017/18 and 2018/19 to 2026/27 [@bayan2010; @bayan2011; @bayan2014;
+2011/12, 2014/15, 2015/16, 2017/18 and 2018/19 to 2026/27 [@bayan2010; @bayan2011, read on a reproduction; @bayan2014;
 @bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020; @bayan2021; @bayan2022; @bayan2023;
 @bayan2024; @bayan2025; @bayan2026].
 :::
@@ -225,36 +225,36 @@ The rules that set the profit itself are in @sec-ct-base.
 ### Before 2005: the laws of 1939 and 1981 {#sec-ct-rates-before-2005}
 
 Before 1981, Law No. 14 of 1939 taxed industrial and commercial profits (second book) at the
-rate of its article 7 for the revenues of movable capital [@loi14-1939-jo, art. 37, *Gazette* p. 5].
+rate of its article 7 for the revenues of movable capital [@loi14-1939-jo, art. 37, *Gazette* p. 5, read on a reproduction].
 That rate was 10 %, applied temporarily at 7 % for 1938 and 1939, 8 % from 1940, 9 % from 1941
-and 10 % from 1942 [@loi14-1939-jo, art. 7, *Gazette* p. 2]; the tax on industrial and
-commercial profits is imposed from 1 September 1938 [@loi14-1939-jo, art. 30, *Gazette* p. 4].
+and 10 % from 1942 [@loi14-1939-jo, art. 7, *Gazette* p. 2, read on a reproduction]; the tax on industrial and
+commercial profits is imposed from 1 September 1938 [@loi14-1939-jo, art. 30, *Gazette* p. 4, read on a reproduction].
 Law No. 19 of 1942 raised the rate set by articles 7, 15 and 37 to 12 %, from 1 January 1942
-[@loi19-1942-jo, art. 1, *Gazette* no. 109].
+[@loi19-1942-jo, art. 1, *Gazette* no. 109, read on a reproduction].
 Law No. 174 of 1951 then set the rate fixed by articles 7, 15 and 37 at 16 %, from 1 January 1951
-[@loi174-1951-jo, art. 1, *Gazette* p. 2]. Law No. 155 of 1950 had added to the tax on industrial
+[@loi174-1951-jo, art. 1, *Gazette* p. 2, read on a reproduction]. Law No. 155 of 1950 had added to the tax on industrial
 and commercial profits a yearly surcharge of 10 % of the tax for the municipal and village councils
-[@loi155-1950-jo, art. 1, *Gazette* p. 6], not due from taxpayers whose head office is in
-Alexandria and who pay that city's council levies [@loi155-1950-jo, art. 3].
+[@loi155-1950-jo, art. 1, *Gazette* p. 6, read on a reproduction], not due from taxpayers whose head office is in
+Alexandria and who pay that city's council levies [@loi155-1950-jo, art. 3, read on a reproduction].
 
 The tax on the profits of companies
 of capital of the 1981 law applies from the tax year 1981, or from the financial year ending
 during it if that year ends after the publication of the law [@loi157-1981-jo, promulgating law,
-art. 5, point 2, *Gazette* p. 4]. In its original text, article 112
+art. 5, point 2, *Gazette* p. 4, read on a reproduction]. In its original text, article 112
 of the 1981 law set the tax on the profits of companies of capital at 32 % of their annual net
 profits, and at 40.55 % for the profits of companies prospecting for and producing petroleum,
-other than the public bodies and public legal persons of its article 111, point 4 [@loi157-1981-jo, art. 112, *Gazette* p. 64].
+other than the public bodies and public legal persons of its article 111, point 4 [@loi157-1981-jo, art. 112, *Gazette* p. 64, read on a reproduction].
 
 Law No. 87 of 1983 replaced article 112: the rate became 40 % of the annual net profits, except
 (a) the profits of industrial companies from their industrial activity and the profits from export
 operations, taxed at 32 %, and (b) the profits of companies prospecting for and producing
 petroleum, other than the bodies of article 111, point 4, taxed at 40.55 % [@loi87-1983-jo, art. 1,
-*Gazette* p. 11 and 14]. The new article 112 applies from the tax year 1983, or from the financial
+*Gazette* p. 11 and 14, read on a reproduction]. The new article 112 applies from the tax year 1983, or from the financial
 year ending during it if that year ends after the publication of the law [@loi87-1983-jo, art. 3,
-*Gazette* p. 17]. Law No. 187 of 1993 replaced other articles of the second book (articles 111,
-114 points 3 and 10, 118 and 127), not article 112 [@loi187-1993-jo, art. 4, *Gazette* p. 3-4];
+*Gazette* p. 17, read on a reproduction]. Law No. 187 of 1993 replaced other articles of the second book (articles 111,
+114 points 3 and 10, 118 and 127), not article 112 [@loi187-1993-jo, art. 4, *Gazette* p. 3-4, read on a reproduction];
 it added an article 111 bis, which taxes certain revenues "at the rate set in point (a) of
-article 112" [@loi187-1993-jo, art. 5, *Gazette* p. 60].
+article 112" [@loi187-1993-jo, art. 5, *Gazette* p. 60, read on a reproduction].
 
 The 2005 law replaced Law No. 157 of 1981, which article 2 of its promulgating law repealed
 [@loi91-2005, *Gazette* p. 2-5].
@@ -546,10 +546,10 @@ Law No. 182 of 2020 (*Gazette* No. 36 مكرر of 5 September 2020), whose first
 laws exempting the yields of Treasury bills and bonds, exempted in its second paragraph the yields
 of the Treasury bills and bonds in which the National Organization for Social Insurance invests its
 funds from 65 % of the amount of income tax, a share to be reviewed every three years; the
-exemption therefore covered the Organization and not non-residents [@loi182-2020-jo, art. 1, *Gazette* p. 9]. The third paragraph keeps the exemptions of bills issued before the law came into force, and the law, with two articles, names no article of Law No. 91 of 2005 [@loi182-2020-jo, art. 1 and 2, *Gazette* p. 9]. Law
+exemption therefore covered the Organization and not non-residents [@loi182-2020-jo, art. 1, *Gazette* p. 9, read on a reproduction]. The third paragraph keeps the exemptions of bills issued before the law came into force, and the law, with two articles, names no article of Law No. 91 of 2005 [@loi182-2020-jo, art. 1 and 2, *Gazette* p. 9, read on a reproduction]. Law
 No. 3 of 2021 (*Gazette* No. 8 مكرر (هـ) of 3 March 2021, p. 3) adds a paragraph exempting from
 all taxes and fees the yields and capital gains on bonds issued by the Government and offered on
-international markets with the guarantee of the Treasury [@loi3-2021, art. 1].
+international markets with the guarantee of the Treasury [@loi3-2021, art. 1, read on a reproduction].
 
 
 | Yields | 2005<br>(Law 91/2005) | July 2008<br>(Law 128/2008) | May 2013<br>(Decree-law 101/2012) | February 2019<br>(Law 10/2019) | June 2023<br>(Law 30/2023) |
@@ -650,7 +650,7 @@ named by the Prime Minister, and for new projects financed by the Social Fund fo
 (*Gazette* p. 8). Article 17 gave twenty years to projects outside the old valley, in areas set by
 the Council of Ministers (*Gazette* p. 9). Article 2 of the promulgating law kept the advantages of
 companies already in existence until their own periods ended, and art. 18 extended the periods of
-Social Fund projects in the same way [@loi8-1997].
+Social Fund projects in the same way [@loi8-1997, read on a reproduction].
 
 **Investment incentive (Law No. 72 of 2017).** Law No. 72 of 2017 promulgating the Investment Law was
 issued on 31 May 2017 (*Gazette* No. 21 *makarrar* (ج), 31 May 2017) and has been in force since
@@ -668,14 +668,14 @@ the start of activity, nor run for more than seven years from that date, under t
 *makarrar* (د), 31 July 2019, p. 2-3; in force 1 August 2019) adds to article 12 a paragraph that
 lets expansions of existing projects, meaning an increase in capital used through new assets that raise
 production capacity, enjoy the incentives of articles 11 and 13 under rules set by the Council of
-Ministers [@loi141-2019]. Law No. 160 of 2023 (*Gazette* No. 29 *makarrar*, 25 July 2023, p. 5-10; in
+Ministers [@loi141-2019, read on a reproduction]. Law No. 160 of 2023 (*Gazette* No. 29 *makarrar*, 25 July 2023, p. 5-10; in
 force 26 July 2023) restates article 11 (item 1: the 50 % deduction for sector A is kept), article 9
 and article 13, and changes article 12 (item 2): the incentive goes to companies and establishments
 set up within three years of the date of the executive regulation, which the Prime Minister's
 Decision No. 2310 of 2017 issued on 28 October 2017 (in force 29 October 2017) [@dec2310-2017,
 *Gazette* p. 7]; the Council of Ministers may extend that period, with a total of at most nine years
-[@loi160-2023]. Article 9, as restated, gives all projects under the law the general incentives
-whatever their legal regime, except projects in free zones [@loi160-2023, *Gazette* p. 5].
+[@loi160-2023, read on a reproduction]. Article 9, as restated, gives all projects under the law the general incentives
+whatever their legal regime, except projects in free zones [@loi160-2023, *Gazette* p. 5, read on a reproduction].
 
 *Cash incentive (art. 11 bis, added in 2023).* Projects carrying on an industrial activity chosen by
 decision of the Council of Ministers, and their expansions, receive a cash investment incentive of at
@@ -685,12 +685,12 @@ Central Bank's credit and discount rate; the incentive is not taxable income. Co
 50 % of the financing comes in foreign currency from abroad, and activity starts within six years of
 26 July 2023, a period the Council of Ministers may extend by joint decision. A decision of the
 Council of Ministers sets the sectors and areas, the rate and the duration of each grant, at most ten
-years [@loi160-2023, *Gazette* p. 9-10].
+years [@loi160-2023, *Gazette* p. 9-10, read on a reproduction].
 
 **Free zones (Law No. 72 of 2017, art. 41).** Projects inside free zones, and the profits they
 distribute, are not subject to the tax laws and charges in force in Egypt. They pay instead a
 charge (*Gazette* p. 33) [@loi72-2017]. Neither Law No. 141 of 2019 nor Law No. 160 of 2023 amends
-article 41 [@loi141-2019; @loi160-2023], so the rates below are those of the 2017 text:
+article 41 [@loi141-2019, read on a reproduction; @loi160-2023, read on a reproduction], so the rates below are those of the 2017 text:
 
 | Zone | Project | Charge |
 |:--|:--|--:|
@@ -713,7 +713,7 @@ article 37, "without prejudice to exemptions in the tax law", the rate of the ta
 capital companies in a zone is 10 %, as is that on the operating surplus of the zone authority, on the
 unified tax on the income of natural persons and on income from non-residential land and buildings;
 article 38 sets a unified tax of 5 % on salaries earned in the zone. Article 41 excludes the zone from
-the sales tax, stamp duty and the state-resources development fee (*Gazette* p. 17) [@loi83-2002].
+the sales tax, stamp duty and the state-resources development fee (*Gazette* p. 17) [@loi83-2002, read on a reproduction].
 These rates are those of the 2002 text. Decree-Law No. 27 of 2015 (*Gazette* No. 25 *makarrar* (د),
 23 June 2015, p. 10; in force 24 June 2015) added an article 38 *bis*: articles 37 and 38 no longer
 apply to zones and zone authorities created under the law, to companies set up or renewed to work
@@ -721,23 +721,23 @@ under the zone regime, or to projects and activities licensed under it, from tha
 decree-law added an article 38 *bis* (a) allowing the Council of Ministers to grant non-tax facilities
 and incentives to labour-intensive projects, projects deepening local content, and projects in
 logistics, renewable energy, agriculture and transport. It did not replace articles 37, 38
-or 41 [@dl27-2015].
+or 41 [@dl27-2015, read on a reproduction].
 
 **Tax regime of zone companies since 24 June 2015.** The executive regulation of Law No. 83 of 2002
 (Prime Minister's Decision No. 1625 of 2002, *Gazette* No. 38 *makarrar*, 21 September 2002, in force
 22 September 2002) sets no rate. Its article 8 applies the tax and customs laws to everything the zone
 law does not regulate (*Gazette* p. 5), and articles 18 and 19 leave the tax administration of each zone
 to a special system issued by the zone authority with the Minister of Finance's approval, under a
-supervising committee (*Gazette* p. 7) [@dec1625-2002]. Since article 38 *bis* switches off
+supervising committee (*Gazette* p. 7) [@dec1625-2002, read on a reproduction]. Since article 38 *bis* switches off
 articles 37 and 38 for entities set up or renewed under the regime, the ten per cent rate no longer
 applies to them; articles 37 and 38 remain in the text, and no provision read replaces them
-[@dl27-2015].
+[@dl27-2015, read on a reproduction].
 
 For such companies the tax on profits is therefore that of Law No. 91 of 2005, at the
 general rate of 22.5 % (art. 49, as set by Decree-Law No. 96 of 2015; see
 [August 2015: 22.5 %](#sec-ct-rates-2015)). The investment incentive of article 11 of Law No. 72 of 2017 is not
 excluded for them, since article 9 as restated in 2023 excepts only free-zone projects
-[@loi160-2023]. The Suez Canal Economic Zone Authority and the General Authority for Investment state
+[@loi160-2023, read on a reproduction]. The Suez Canal Economic Zone Authority and the General Authority for Investment state
 the same result for the Suez Canal zone, which they place in sector A (22.5 % rate, with a deduction of 50 % of
 investment costs for seven years); this is the authorities' own statement, not a text read in the
 *Gazette* [@sczone-faq; @gafi-incentives-2026].

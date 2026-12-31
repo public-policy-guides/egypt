@@ -102,9 +102,9 @@ Three of these breaks have a dated legal text:
 - **Pensions, 2019**: Law No. 148 of 2019 (*Gazette* No. 33 مكرر (أ) of 19 August 2019, art. 111)
   requires the Treasury to pay each year to the National Organization for Social Insurance
   160.5 billion EGP, increased by 5.7 % a year (compound rate; 5.9 % from 2020 and 6 % from 2023
-  [@loi25-2020, art. 3; @loi18-2023, art. 14]), for fifty years, in exchange for
+  [@loi25-2020, art. 3, read on a reproduction; @loi18-2023, art. 14, read on a reproduction]), for fifty years, in exchange for
   taking over its debts to the funds and the pensions that were its responsibility
-  [@loi148-2019].
+  [@loi148-2019, read on a reproduction].
 
 : Consumer selling prices of fuels, 2014-2026 (piastres per litre; 100 piastres = 1 EGP; dates day/month/year) {#tbl-carburants}
 
@@ -144,7 +144,7 @@ Ministers (Prime Minister's decision No. 1552 of 2019). (f) Text published by th
 Printing Office, without the issue number of the *Waqā'i'*; the ministry statement of the same
 day prints "17.7" EGP for gasoline 80 [@mop-2025-10]. (g) The press reproduces the corresponding
 decision of the Minister of Petroleum, published in the *Waqā'i'*, with the same prices: No. 139 of
-2022 (February 2022) [@youm7-decp139-2022], No. 339 of 2022 (No. 88, April 2022) [@youm7-decp339-2022],
+2022 (February 2022) [@youm7-decp139-2022, read on a reproduction], No. 339 of 2022 (No. 88, April 2022) [@youm7-decp339-2022],
 No. 581 of 2022 (July 2022) [@amay-decp581-2022], No. 140 of 2023 (No. 50 تابع (أ) of 1/3/2023;
 gasoline 80 only) [@almasdar-decp140-2023]; the official text of these decisions has not been
 consulted. The text published by the Government Printing Office (page archived by the Internet
@@ -178,8 +178,8 @@ consumer of more than 650 kWh pays this price on all their consumption, from the
 (e) The 2021/22 schedule remains in force in 2022/23, then until 31 December 2023
 [@decelec207-2023]. Two ministerial decisions bridge the gap: No. 160 of 2022 (signed 2 August
 2022, *Waqā'i'* No. 168) postpones for six months, to 31 December 2022, the application of the
-schedule of Decision No. 100 of 2020 that was due on 1 July 2022 [@decelec160-2022]; No. 8 of 2023
-extends the postponement for six more months, to 30 June 2023 [@decelec8-2023]. Both texts are read
+schedule of Decision No. 100 of 2020 that was due on 1 July 2022 [@decelec160-2022, read on a reproduction]; No. 8 of 2023
+extends the postponement for six more months, to 30 June 2023 [@decelec8-2023, read on a reproduction]. Both texts are read
 as reproduced by the press from the Gazette supplement; the facsimiles have not been seen.
 
 Since 2019/20, a monthly customer service charge (مقابل خدمة العملاء) has
@@ -493,10 +493,10 @@ Butane cylinders are the main cooking fuel of households not connected to the ga
 price is set by decision of the Prime Minister, on the basis of decree-law No. 163 of 1950 on
 compulsory pricing and Law No. 20 of 1976 on the Egyptian General Petroleum Corporation; the price
 is that of the cylinder "delivered at the distribution depot to the consumer", stamp duty
-included [@pm-dec917-2024, art. 1]. The decisions since 2019 rest on the decision of the Council of
+included [@pm-dec917-2024, art. 1, read on a reproduction]. The decisions since 2019 rest on the decision of the Council of
 Ministers at its session No. 46 of 27 June 2019 "on implementing measures to rationalise the
 subsidy of petroleum products and natural gas", which delegates to the Prime Minister and the
-Minister of Petroleum the necessary measures [@pm-dec917-2024]. Butane is left out of the
+Minister of Petroleum the necessary measures [@pm-dec917-2024, read on a reproduction]. Butane is left out of the
 quarterly automatic pricing mechanism extended in 2019 to the other petroleum products
 (@sec-subventions, "Fuels, 2014-2026"); its price changes by separate decisions, announced on the
 same days as the fuel revisions by the Ministry of Petroleum [@mop-2019-07; @mop-comite-2025-04].
@@ -507,7 +507,7 @@ from 5 July 2019, the commercial cylinder of 25 kg at 130 EGP and bulk gas at 5,
 [@pm-dec1553-2019, art. 1; @mop-2019-07]. **Between 2019 and 2024**, the price moves twice, to 70 EGP
 in 2021 and 75 EGP in 2022 [@masrawy-butane-2025]. Decision No. 917 of 2024 then raises it to
 100 EGP from 22 March 2024, the 25 kg cylinder to 200 EGP and bulk gas to 8,000 EGP per tonne
-[@pm-dec917-2024, arts 1 and 3]. Five revisions follow in less than three years: 150 EGP in
+[@pm-dec917-2024, arts 1 and 3, read on a reproduction]. Five revisions follow in less than three years: 150 EGP in
 September 2024 [@pm-dec3001-2024], 200 EGP on 11 April 2025 [@mop-comite-2025-04], 225 EGP on
 17 October 2025 [@masrawy-butane-2025], 275 EGP on 10 March 2026 [@pm-dec715-2026] and 300 EGP in
 December 2026, according to the press [@elaosboa-gaz-menages-2026; @pm-dec3945-2026]. Over the whole period, the
@@ -524,7 +524,7 @@ domestic cylinder is multiplied by 37.5 in current pounds, from 8 to 300 EGP (@t
 | No. 1553 of 2019 (*Gazette* No. 27 تابع of 4/7/2019) (c) [@pm-dec1553-2019; @mop-2019-07] | 5/7/2019 | 65 | 130 | 5,200 |
 | press (a) [@masrawy-butane-2025] | 2021 | 70 | – | – |
 | No. 1056 of 2022 (*Gazette* No. 11 تابع of 17/3/2022) (d) [@pm-dec1056-2022] | 18/3/2022 | 75 | 150 | 6,000 |
-| No. 917 of 2024 (*Gazette* No. 12 تابع of 21/3/2024) (e) [@pm-dec917-2024] | 22/3/2024 | 100 | 200 | 8,000 |
+| No. 917 of 2024 (*Gazette* No. 12 تابع of 21/3/2024) (e) [@pm-dec917-2024, read on a reproduction] | 22/3/2024 | 100 | 200 | 8,000 |
 | No. 3001 of 2024 (a, h) [@pm-dec3001-2024] | 18/9/2024 | 150 | 300 | 12,000 |
 | committee statement of 11/4/2025 (f) [@mop-comite-2025-04] | 11/4/2025 | 200 | 400 | 16,000 |
 | No. 3752 of 2025 (a, g) [@masrawy-butane-2025; @pm-dec715-2026] | 17/10/2025 | 225 | 450 | – |
@@ -540,7 +540,7 @@ price; it gives 5 EGP for 2012 [@masrawy-butane-2025]. (b) The preamble of decis
 2019 cites Prime Minister's decisions No. 1208 of 2016, No. 1436 of 2017 and No. 1131 of 2018,
 without stating their object [@pm-dec1553-2019]. (c) Text as reproduced by a third-party website; the facsimile of the *Gazette* has not been read; the 2019 prices
 are confirmed by the statement of the Ministry of Petroleum of 5/7/2019. (d) Decision "setting
-the selling prices of butane" cited in the preamble of No. 917 of 2024 [@pm-dec917-2024]; its text
+the selling prices of butane" cited in the preamble of No. 917 of 2024 [@pm-dec917-2024, read on a reproduction]; its text
 is known from the press, which reproduces the *Gazette* [@pm-dec1056-2022]; the facsimile has not
 been read. (e) Read from the facsimile of the *Gazette*. (f) Statement of the Ministry of
 Petroleum; the corresponding decision has not been found. (g) The press describes it as a
@@ -565,7 +565,7 @@ docs/notes/doc-gaz-eau.md, § 4) -->
 ### Drinking water and sewerage, 2016-2018
 
 The drinking water and sewerage tariff is set by decision of the Prime Minister
-[@pm-dec1012-2018]. Before 2018, the press
+[@pm-dec1012-2018, read on a reproduction]. Before 2018, the press
 reports two increases: in January 2016, by the Holding Company (+25 %, lowest bracket 0.30 EGP per
 m³), then in August 2017, by decision of the Council of Ministers, with a lowest bracket at
 0.45 EGP and a sewerage charge of 63 % of the water bill. The newspaper presents these increases as annual
@@ -575,7 +575,7 @@ Prime Minister's decision No. 1012 of 2018 (*Gazette* No. 22 تابع of 31 May 
 "tariff of drinking water and sewerage for the fiscal year 2018/2019", applied from the bill of
 June 2018 on May 2018 consumption. Household consumption is billed by monthly bracket, from
 0.65 EGP per m³ for the first 10 m³ to 3.15 EGP above 40 m³; the sewerage charge of households is
-75 % of the water tariff, that of non-domestic users 98 % [@pm-dec1012-2018, table 1]
+75 % of the water tariff, that of non-domestic users 98 % [@pm-dec1012-2018, table 1, read on a reproduction]
 (@tbl-eau). No later decision changing the household tariff has been identified at the end of 2026.
 
 : Drinking water tariff for households, 2017 and 2018/19 (EGP per m³; monthly consumption brackets in m³) {#tbl-eau .tableau-prose}
@@ -591,7 +591,7 @@ June 2018 on May 2018 consumption. Household consumption is billed by monthly br
 
 (a) As reported in the press [@masrawy-eau-2018]; the decision has not been found in the
 *Gazette*. (b) Prime Minister's decision No. 1012 of 2018, table 1, read from the facsimile of the
-*Gazette* [@pm-dec1012-2018]. (c) The schedule prints these two brackets as "from 0 to 40" and
+*Gazette* [@pm-dec1012-2018, read on a reproduction]. (c) The schedule prints these two brackets as "from 0 to 40" and
 "from 0 to more than 40" m³; whether the price applies to the whole consumption once 30 m³ is
 exceeded, or only to the cubic metres of the bracket, is not settled by the table.
 
@@ -629,25 +629,25 @@ only one of the three that rests on a law; it is also the one whose budget grows
 Law No. 155 of 2002 on export development (قانون تنمية التصدير), published in the *Official
 Gazette* No. 24 مكرر of 18 June 2002 and in force three months later (art. 10), is the legal basis
 of the subsidy; its text is read here on the facsimile of the *Gazette*, pp. 5-9
-[@eg-loi-155-2002]. The law creates an **[Export Development Fund](#g-fonds-developpement-exportations)** (صندوق تنمية الصادرات), a public
+[@eg-loi-155-2002, read on a reproduction]. The law creates an **[Export Development Fund](#g-fonds-developpement-exportations)** (صندوق تنمية الصادرات), a public
 legal person attached to the minister in charge of foreign trade, whose purpose is to increase the
 volume of exports, widen their fields, raise the competitiveness of exported goods and services and
 "reduce the burdens of export operations" (خفض أعباء عمليات التصدير); among its means, the law lists
 "easing the financing burdens of exporters so that they are on an equal footing with competitors in
-world markets" [@eg-loi-155-2002, art. 2]. The fund has its own budget, on the State's fiscal year;
+world markets" [@eg-loi-155-2002, art. 2, read on a reproduction]. The fund has its own budget, on the State's fiscal year;
 its resources include voluntary contributions of exporters, its fees, the proceeds of definitive
 countervailing measures and "the appropriations allocated to it in the general budget of the
 State"; its board decides its spending, with the approval of the Prime Minister, and its statute is
-set by presidential decree [@eg-loi-155-2002, art. 3].
+set by presidential decree [@eg-loi-155-2002, art. 3, read on a reproduction].
 
 The fund replaces an older instrument. Article 8 abolishes the price equalisation fund (صندوق
 موازنة الأسعار) of the General Organisation for Export and Import Control, created by presidential
 decree No. 1770 of 1971, and transfers its rights and obligations to the new fund
-[@eg-loi-155-2002, art. 8]. The same law sets up, at the Ministry of Finance, a central unit for
+[@eg-loi-155-2002, art. 8, read on a reproduction]. The same law sets up, at the Ministry of Finance, a central unit for
 temporary admission and the refund of customs duties (السماح المؤقت ورد الضرائب الجمركية), which
-are tax relief on imported inputs rather than budget spending [@eg-loi-155-2002, art. 4]. The law
+are tax relief on imported inputs rather than budget spending [@eg-loi-155-2002, art. 4, read on a reproduction]. The law
 sets no rate of support: the Minister of Foreign Trade, with the Supreme Council for Exports, lays
-down the rules and procedures of export promotion [@eg-loi-155-2002, art. 1].
+down the rules and procedures of export promotion [@eg-loi-155-2002, art. 1, read on a reproduction].
 
 The budget makes the link between its line and the law. The 2022/23 financial statement describes
 the export promotion subsidy as "what the State bears to support Egyptian exports", part of which
@@ -877,10 +877,10 @@ Activity** (صندوق ضمان ودعم نشاط التمويل العقاري)
 appropriations, funds and assets pass to the new Fund, which takes on their obligations and
 acquires their rights; the land and buildings allocated to social housing for low-income
 households also pass to it "without consideration", as does the land on which dwellings for
-middle-income households stand [@egypte-loi-93-2018-logement-social, art. 2]. The same law
+middle-income households stand [@egypte-loi-93-2018-logement-social, art. 2, read on a reproduction]. The same law
 repeals **decree-law No. 33 of 2014 on social housing** (القرار بقانون رقم 33 لسنة 2014 في شأن
 الإسكان الاجتماعي) and articles 5, 35, 36, 36 bis and 48 bis of the Mortgage Finance Law issued by
-Law No. 148 of 2001 [@egypte-loi-93-2018-logement-social, art. 4].
+Law No. 148 of 2001 [@egypte-loi-93-2018-logement-social, art. 4, read on a reproduction].
 <!-- TODO (juriste) : décret-loi 33/2014 — JO d'origine et texte non lus (création du صندوق تمويل
 الإسكان الاجتماعي à confirmer) ; articles 5, 35, 36, 36 bis, 48 bis de la loi 148/2001 (objet :
 fonds de garantie ?) non lus ; programme « un million de logements » (2014) sans source primaire ;
@@ -891,7 +891,7 @@ antécédents antérieurs à 2001 (logement populaire, période coloniale compri
 Law No. 93 of 2018 "issuing the Law on Social Housing and Mortgage Finance Support" (قانون رقم 93
 لسنة 2018 بإصدار قانون الإسكان الاجتماعي ودعم التمويل العقاري) is promulgated on 11 June 2018 and
 published in the *Official Gazette* No. 23 مكرر (أ) of the same day; it enters into force on the
-day after its publication [@egypte-loi-93-2018-logement-social, arts 1 and 6]. It consists of six
+day after its publication [@egypte-loi-93-2018-logement-social, arts 1 and 6, read on a reproduction]. It consists of six
 promulgating articles and an annexed law of twenty articles. The *Gazette* is available only as a
 facsimile without a text layer, on which the articles cited here are read (promulgating law,
 *Gazette* pp. 35-36; annexed law, pp. 37-52).
@@ -899,8 +899,8 @@ facsimile without a text layer, on which the articles cited here are read (promu
 The Fund is created "to manage the affairs of social housing and mortgage finance support"; it is
 attached to the minister in charge of housing, utilities and urban communities and is a **public
 service authority** (هيئة عامة خدمية) with legal personality [@egypte-loi-93-2018-logement-social,
-art. 1]. The minister issues the implementing decisions "after the approval of the board of the
-Fund" [@egypte-loi-93-2018-logement-social, art. 5]. The annexed law defines the programme as dwellings for low-income households and, for middle-income
+art. 1, read on a reproduction]. The minister issues the implementing decisions "after the approval of the board of the
+Fund" [@egypte-loi-93-2018-logement-social, art. 5, read on a reproduction]. The annexed law defines the programme as dwellings for low-income households and, for middle-income
 households, plots of up to 400 m² and dwellings of up to 120 m² in the new cities, allocated
 directly or by lottery; it limits the benefit to one dwelling per person or family (spouses and
 minor children), requires personal occupation for at least five years and forbids any transfer
@@ -912,7 +912,7 @@ the court orders the dwelling or plot and the support to be returned to the Fund
 (annexed law, arts 17 and 19, *Gazette* pp. 51-52).
 
 Article 15 of the annexed law lists the resources of the Fund [@egypte-loi-93-2018-logement-social,
-annexed law, art. 15 (a)-(e), *Gazette* pp. 49-50]. They include:
+annexed law, art. 15 (a)-(e), *Gazette* pp. 49-50, read on a reproduction]. They include:
 
 - 1 % of the proceeds of sales of land owned by the State and public authorities, other than local
   units and the New Urban Communities Authority;
@@ -934,7 +934,7 @@ the board also sets the selling prices, which may not be lower than the estimate
 or the market price, except in border and remote areas. Article 13 (ج) (p. 45) gives the board the power to set "the value of the support and its rate", as a share of the total
 value of the dwelling, of the mortgage instalment or of the rent, "within limits appropriate to low
 incomes" and up to a ceiling decided by the board [@egypte-loi-93-2018-logement-social, annexed
-law, arts 8 (ز), 8 (ح) and 13 (ج)]. The income ceilings and the scale of the cash support are therefore matters
+law, arts 8 (ز), 8 (ح) and 13 (ج), read on a reproduction]. The income ceilings and the scale of the cash support are therefore matters
 for decisions of the Fund's board, not for the law; they are applied through the booklets of
 conditions (كراسات الشروط) of each call for applications.
 
@@ -947,7 +947,7 @@ Minister of Housing, approved by the Fund's board on 20 June 2021, are read in a
 reproduction: the first sets the financial rules of the Fund (its budget and accounts), the second
 the rules of its procurement contracts, which do not apply to the allocation of land and dwellings
 to the programme's beneficiaries; neither sets eligibility, income ceilings or amounts of support
-[@decision-575-2021-fund-finance; @decision-576-2021-fund-contracts]. A bank's description of the Central Bank initiative, which is
+[@decision-575-2021-fund-finance, read on a reproduction; @decision-576-2021-fund-contracts, read on a reproduction]. A bank's description of the Central Bank initiative, which is
 secondary evidence, confirms the mechanism: the Fund "grants a cash support per dwelling to the
 low-income group (set according to the Fund's announcement of the time)", and sets the maximum
 income and the price of the unit [@hdb-programme-credits-immobiliers].

@@ -26,7 +26,7 @@ it, each read in the *Gazette*: Law No. 3 of 2022 [@loi3-2022], Law No. 177 of 2
 Decision No. 417 of 2025 of the Minister of Finance, which amends the implementing regulations,
 is read on the signed copy published by the Authority [@arr417-2025]. The
 general sales tax law it replaced, Law No. 11 of 1991, has been read only in an official
-compilation of 2009 [@loi11-1991]. Rates in % of the taxable value; specific amounts in current
+compilation of 2009 [@loi11-1991, read on a reproduction]. Rates in % of the taxable value; specific amounts in current
 Egyptian pounds (EGP) or piastres (100 piastres = 1 EGP). Revenue: tables of taxes of the
 [financial statement](#g-expose-financier) (البيان المالي), actual columns, editions 2010/11,
 2014/15, 2015/16, 2017/18 and 2018/19 to 2026/27; billion current EGP, fiscal years from July to June.
@@ -78,7 +78,7 @@ The financial statement gives the revenue of VAT in three parts: the tax on good
 imported; the tax on the goods of the table, local and imported; the tax on services
 (@fig-vat-revenue). The series covers 2008/09 to 2024/25. From
 2008/09 to 2015/16, the tax shown is the general sales tax (ضرائب المبيعات) of Law No. 11 of 1991
-[@loi11-1991], which VAT replaced in September 2016; the financial statement already divides it
+[@loi11-1991, read on a reproduction], which VAT replaced in September 2016; the financial statement already divides it
 into goods, goods of the table and services, under the same headings.
 
 - **VAT is the largest tax**: 36 % of all taxes in 2024/25, after a peak of 42 % in 2017/18 and
@@ -94,12 +94,12 @@ into goods, goods of the table and services, under the same headings.
   in 14.5 billion in 2008/09, 15.6 in 2009/10 and 23.2 in 2010/11. Since 5 May 2008, Law No. 114
   of 2008 (art. 8) had set a fixed amount per packet of 20 cigarettes, the same for local and
   imported ones, from 1.08 EGP (factory price up to 0.65 EGP) to 3.25 EGP (above 4.25 EGP), and
-  fixed amounts per litre on petrol, kerosene and diesel [@loi114-2008]. The 2010/11 budget law (Law No. 73 of 2010, art. 11) replaced the per-packet
+  fixed amounts per litre on petrol, kerosene and diesel [@loi114-2008, read on a reproduction]. The 2010/11 budget law (Law No. 73 of 2010, art. 11) replaced the per-packet
   amounts of the table for cigarettes by 40 % of the retail price plus 1.25 EGP per packet of 20
   (100 % of the value for water-pipe and other tobaccos), from 1 July 2010 [@loi73-2010]; the
   documents read do not split the increase between this change, prices and volumes. Decree-Law
   No. 49 of 2011 raised the rate to 50 % of the retail price, with the same 1.25 EGP per packet,
-  from 22 June 2011 [@decret-loi49-2011].
+  from 22 June 2011 [@decret-loi49-2011, read on a reproduction].
 - **Imports carry the tax on goods**: in 2024/25, 348 billion EGP of VAT on imported goods, 165
   billion on local goods.
 - **Customs duties** bring in 111 billion EGP in 2024/25, 5 % of all taxes, against 9 % in
@@ -124,7 +124,7 @@ plt.show()
 
 *Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2011/12, 2014/15, 2015/16, 2017/18 and
 2018/19 to 2026/27, tables "الضريبة على القيمة المضافة" ("ضرائب المبيعات" up to the 2015/16 edition)
-and "الضرائب والرسوم الجمركية" (actual columns) [@bayan2010; @bayan2011; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019;
+and "الضرائب والرسوم الجمركية" (actual columns) [@bayan2010; @bayan2011, read on a reproduction; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019;
 @bayan2020; @bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2026]; each fiscal year from
 the latest edition that gives it: 2008/09 from the 2010/11 edition (PDF p. 144 and 146), 2010/11
 from the 2014/15 edition (p. 140 and 142), 2009/10 from the 2011/12 edition (copy hosted by
@@ -177,7 +177,7 @@ unregistered sellers deemed registered were repealed in 2020 [@loi206-2020, art.
 exporter remits no tax and deducts the tax on its inputs. Goods in transit carried under customs
 control bear no tax [@loi67-2016, art. 5, p. 10]; since 29 July 2026, neither do the services
 performed on them [@loi149-2026, art. 1], as art. 8 of the regulations has also said since
-November 2026 [@arr639-2026, art. 1]. Exempt goods and services, listed in an
+November 2026 [@arr639-2026, art. 1, read on a reproduction]. Exempt goods and services, listed in an
 annex to the law (57 items in 2016: bread, milk, medicines, education…), bear no tax on their
 sale, and their seller deducts nothing.
 
@@ -319,7 +319,7 @@ Tax Authority's integrated centres and zones must file its refund request electr
 the Authority checks the credit balance or the amounts claimed in every case [@arr190-2025, art. 1]. Decision No. 639 of 2026, in force on [6 November
 2026](#r-vat-2026-reg), brings art. 37 into line: four consecutive periods, or more than three
 months for businesses under Law No. 6 of 2025, on a written or electronic request with its
-supporting documents [@arr639-2026, art. 1]. Every refund request must come with the accountant's
+supporting documents [@arr639-2026, art. 1, read on a reproduction]. Every refund request must come with the accountant's
 certificate, unless the payment of the tax appears in the electronic system (art. 38). In the
 wording that Decision No. 181 of 2022 gave art. 38 from 21 April 2022, the certificate had to be
 signed by an accountant entered in the register of accountants and auditors, and a request without
@@ -456,7 +456,7 @@ to medical devices and allows extensions of up to three years in total [@loi149-
 For production lines bought disassembled or in several shipments, decision
 No. 417 of 2025 starts the year at the last purchase or the last customs clearance (art. 34 bis of
 the regulations) [@arr417-2025]. Decision No. 639 of 2026 rewrites art. 34 bis for the 2026 law,
-and keeps that rule [@arr639-2026, art. 1-2]. The suspension covers medical devices and complete
+and keeps that rule [@arr639-2026, art. 1-2, read on a reproduction]. The suspension covers medical devices and complete
 production lines. The producer gives Customs or the Tax Authority a document from the competent
 technical body showing that the goods are for its licensed industrial production. An importer who
 buys them for resale also gives Customs the producer's registration certificate or tax card, and
@@ -466,7 +466,7 @@ Authority, up to three years in total.
 In every case the producer gives an undertaking,
 certified by a bank, to pay the suspended tax and the additional tax if they become due; that
 requirement dates from Decision No. 249 of 2023, which rewrote the second paragraph of art. 34 bis
-from 18 May 2023 [@arr249-2023]. The
+from 18 May 2023 [@arr249-2023, read on a reproduction]. The
 sales of these goods keep the right to deduct (art. 28 of the regulations, item 6). In the
 wording of art. 4 of the regulations given by the same decision, the 5 % rate covers complete
 production lines, even when they arrive in parts. Parts and spare parts pay the general rate, and
@@ -554,7 +554,7 @@ set by decision of the Minister of Finance in agreement with the Minister of Hea
 [@loi3-2017, art. 2]. Law No. 2 of 2018 on the comprehensive health insurance does not repeal Law
 No. 3 of 2017: it suspends it, with the other laws on the former health insurance, for the
 insured persons of each governorate once the new system applies to them (issuing law, art. 3)
-[@loi2-2018, p. 5]. The levies on tobacco that Law No. 2 of 2018 allocates to the comprehensive
+[@loi2-2018, p. 5, read on a reproduction]. The levies on tobacco that Law No. 2 of 2018 allocates to the comprehensive
 health insurance are described in the chapter on contributions.
 
 <!-- TODO (juriste) : portée de la suspension de 3/2017 (art. 3 de la loi d'émission de 2/2018)
@@ -595,7 +595,7 @@ des prix calendaire disponible. -->
 
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
-| 1991 []{#r-vat-1991} | break | Law No. 11 of 1991 on the general sales tax [@loi11-1991] | General sales tax on goods and on the services of a table (read in a compilation) |
+| 1991 []{#r-vat-1991} | break | Law No. 11 of 1991 on the general sales tax [@loi11-1991, read on a reproduction] | General sales tax on goods and on the services of a table (read in a compilation) |
 | 8 September 2016 []{#r-vat-2016} | break | Law No. 67 of 2016, art. 3, 16, table and exemptions [@loi67-2016] | Sales tax → VAT; 13 % in 2016/17, 14 % from 2017/18; 5 % production machinery; 0 % exports; registration at 500,000 EGP; 57 exempt items |
 | 16 January 2017 []{#r-vat-2017-hi} | adjustment | Law No. 3 of 2017, art. 2 [@loi3-2017] | 40 piastres of the tax on cigarettes (item 1/b/3) earmarked for the Health Insurance Organization |
 | 13 November 2017 []{#r-vat-2017-reg} | adjustment | Decision No. 329 of 2017, art. 16 of the regulations [@arr329-2017] | Return and payment within two months of the end of the tax period (first day of the second month for companies more than 50 % State-owned; April return by 15 June); one or two returns a year for occasional exporters, importers and service providers |
@@ -608,14 +608,14 @@ des prix calendaire disponible. -->
 | 9 March 2021 []{#r-vat-2021-reg} | adjustment | Decisions No. 125 of 2021 and No. 181 of 2022, art. 38 of the regulations [@arr125-2021; @arr181-2022] | Paper invoices no longer count for deduction or refund from 1 January 2022, then 1 July 2022 (exceptions); accountant's certificate required |
 | 27 January 2022 []{#r-vat-2022} | adjustment | Law No. 3 of 2022, art. 6-7, 14, 17, 22, 27, 28 bis, 30-32, 50, 67 bis, table items 3, 4, 9, 13, 15 and II-7, exemptions [@loi3-2022] | Industrial machinery: payment suspended, then exempt; advertising at 14 %; refund of art. 30 rewritten; simplified registration of non-residents and reverse charge; public bodies remit 20 % of the tax; exempt item 52 repealed, item 58 added |
 | 12 January 2023 []{#r-vat-2023-reg} | adjustment | Decision No. 24 of 2023, art. 29, 30, 35-38 of the regulations [@arr24-2023] | Accountant's certificate waived when the payment appears in the electronic system; refund conditions for exports, credit balances, buses and cars, non-residents; refund to foreign visitors (1,500 EGP per invoice) |
-| 18 May 2023 []{#r-vat-2023-reg249} | adjustment | Decision No. 249 of 2023, art. 34 bis of the regulations [@arr249-2023] | Suspension of the tax on machinery: undertaking of the producer certified by a bank |
+| 18 May 2023 []{#r-vat-2023-reg249} | adjustment | Decision No. 249 of 2023, art. 34 bis of the regulations [@arr249-2023, read on a reproduction] | Suspension of the tax on machinery: undertaking of the producer certified by a bank |
 | 5 November 2023 []{#r-vat-2023} | step | Law No. 177 of 2023, table items 1/a/2, 1/b/3, 1/b/4, 1/b/7 and 14 [@loi177-2023] | Cigarettes 50 % + 4.50 (local only) / 7.00 / 7.50 EGP; raw tobacco minimum → 60 EGP/kg; water-pipe tobacco 225 % / 190 %; heated tobacco 1,800 EGP/kg; liquids 4 EGP/ml |
-| 25 March 2025 []{#r-vat-2025-reg93} | adjustment | Decision No. 93 of 2025, art. 55 of the regulations [@arr93-2025] | Price of banderoles doubled: 100 piastres per stamp for alcoholic beverages, 20 piastres for cigarettes and tobacco |
+| 25 March 2025 []{#r-vat-2025-reg93} | adjustment | Decision No. 93 of 2025, art. 55 of the regulations [@arr93-2025, read on a reproduction] | Price of banderoles doubled: 100 piastres per stamp for alcoholic beverages, 20 piastres for cigarettes and tobacco |
 | 21 May 2025 []{#r-vat-2025-reg190} | adjustment | Decision No. 190 of 2025, art. 37 and 59 of the regulations [@arr190-2025] | Electronic refund requests; banderoles extended to heated tobacco, electronic liquid and disposable electronic cigarettes |
 | 18 July 2025 []{#r-vat-2025} | step | Law No. 157 of 2025, table and exemptions [@loi157-2025] | Cigarettes 50 % + 5.00 / 7.50 / 8.00 EGP; alcohol 2,800 / 3,600 / 4,800 EGP/hl; crude oil 10 %; construction (item 9) removed; price limits +12 % a year for three years from 5 Nov. 2025; exempt items 18 and 48 repealed |
 | 24 October 2025 []{#r-vat-2025-reg} | adjustment | Decision No. 417 of 2025, art. 1, 29, 34 bis, 43, 45 bis of the regulations [@arr417-2025] | Deduction of the tax on opening stock; services of a continuing nature listed; alcohol amounts +15 % a year from 1 January 2026, +12 % from 1 January 2029 |
 | 29 July 2026 []{#r-vat-2026} | adjustment | Law No. 149 of 2026, art. 3, 22, 30 [@loi149-2026] | 5 % extended to medical devices; natural gas 20 EGP per 1,000 cubic feet; items 8 (gypsum) and 10 (soaps) removed; refund of a credit balance after four tax periods instead of six |
-| 6 November 2026 []{#r-vat-2026-reg} | adjustment | Decision No. 639 of 2026, art. 4, 8, 28, 34 bis, 37, 59, 78 of the regulations [@arr639-2026] | Regulations aligned with Law No. 149 of 2026: suspension for medical devices and production lines, refund after four periods (three months under Law No. 6 of 2025); rental of premises: tax on 90 % of the rental value; oral nicotine pouches |
+| 6 November 2026 []{#r-vat-2026-reg} | adjustment | Decision No. 639 of 2026, art. 4, 8, 28, 34 bis, 37, 59, 78 of the regulations [@arr639-2026, read on a reproduction] | Regulations aligned with Law No. 149 of 2026: suspension for medical devices and production lines, refund after four periods (three months under Law No. 6 of 2025); rental of premises: tax on 90 % of the rental value; oral nicotine pouches |
 
 : Texts on the value added tax and the general sales tax, 1991-2026 {#tbl-vat-registre}
 
@@ -678,7 +678,7 @@ had added a rule to art. 78 of the regulations: the Ministry of Health notifies 
 of lists, approved by the minister, of the active ingredients used to produce medicines, and the
 Authority grants the exemption accordingly [@arr337-2019]; Decision No. 639 of 2026, which
 rewrote point II and repealed point IV of the same article, left that rule in place [@arr639-2026,
-art. 1 and 4]. Item 57 of 2022 exempted advertisements ordered by public
+art. 1 and 4, read on a reproduction]. Item 57 of 2022 exempted advertisements ordered by public
 authorities or informing the public of laws and regulations, general awareness campaigns and the
 advertisements of government tourism and information services, calls for donations to non-profit
 hospitals and government institutes, notices of forced sales, election advertisements, job
@@ -712,14 +712,14 @@ units, residential or not, without the exception for premises used as the seat o
 ### How the regulations apply the list {#sec-vat-law-regulations}
 
 Decision No. 639 of 2026, in force on 6 November 2026, sets out how the regulations apply the
-2026 wording of item 28 [@arr639-2026, art. 1, art. 78 (II) of the regulations]. The rental of
+2026 wording of item 28 [@arr639-2026, art. 1, art. 78 (II) of the regulations, read on a reproduction]. The rental of
 non-residential premises used both as the seat of the management and of the activity stays exempt,
 whether or not it deals with customers; the rental of premises used only as the separate seat of
 the management of an activity is taxed. For taxed premises that have a commercial character and
 deal with customers, the tax is levied on 90 % of the rental value, under item 28 and under item 15
 of the part of the table that bears the table tax alone. The same decision adds oral nicotine
 pouches to art. 59 of the regulations: those that contain tobacco and nicotine are counted with
-tobacco extracts and essences [@arr639-2026, art. 3]. Art. 59 (3), item IV, lists the goods on which
+tobacco extracts and essences [@arr639-2026, art. 3, read on a reproduction]. Art. 59 (3), item IV, lists the goods on which
 industrial producers and importers must affix tax stamps (banderoles) before they reach the market.
 
 In 2017 the list had two sequences: the tobacco products of item 1 of section I of the table
@@ -727,7 +727,7 @@ In 2017 the list had two sequences: the tobacco products of item 1 of section I 
 item 3 (c, d) of section II [@arr66-2017, art. 59, p. 55]. The 2026 decision adds goods to those already listed in the first and
 third sequences: nicotine pouches for oral use that contain tobacco and nicotine, under the heading of
 tobacco extracts and essences in the first sequence, and nicotine pouches without tobacco in the third
-[@arr639-2026, art. 3]. The third sequence dates from Decision No. 190 of 2025, in force on 21 May
+[@arr639-2026, art. 3, read on a reproduction]. The third sequence dates from Decision No. 190 of 2025, in force on 21 May
 2025, which rewrote item IV: producers and importers must affix banderoles or secured distinctive
 marks; heated tobacco products and electronic liquid join the first sequence; and a third sequence
 covers goods taxed at the general rate, namely disposable electronic cigarettes, which hold the
@@ -736,14 +736,14 @@ electronic liquid and the battery in one body and are thrown away once the liqui
 price of the banderoles in 2017 at 50 piastres per stamp for alcoholic
 beverages and 10 piastres per stamp for cigarettes and tobacco products, local or imported
 [@arr66-2017, art. 55, p. 50]. Decision No. 93 of 2025, in force on 25 March 2025, doubled both
-prices, to 100 piastres and 20 piastres per stamp [@arr93-2025, art. 1-2].
+prices, to 100 piastres and 20 piastres per stamp [@arr93-2025, art. 1-2, read on a reproduction].
 
 The 2017 regulations defined the residential unit of item 28 as any unit that its owner prepares
 for others to live in, and the non-residential unit as any unit prepared for others to carry on a
 commercial, industrial or professional activity; commercial premises under Law No. 11 of 1940 and
 hotel establishments were outside the definition [@arr66-2017, art. 78 (II), p. 66]. The 2026
 wording replaces these definitions with the list of exempt and taxed cases given above. The same
-decision repeals art. 78 (IV) of the regulations [@arr639-2026, art. 4], which in 2017 defined the
+decision repeals art. 78 (IV) of the regulations [@arr639-2026, art. 4, read on a reproduction], which in 2017 defined the
 non-bank financial services of item 36: the non-bank financial instruments supervised by the
 Financial Regulatory Authority under Law No. 10 of 2009, including capital markets, futures
 exchanges, insurance, mortgage finance, financial leasing, factoring, securitisation and microfinance

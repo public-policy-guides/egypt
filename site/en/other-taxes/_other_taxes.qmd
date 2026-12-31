@@ -34,7 +34,7 @@ def tableau(t, dec=1):
 ## Sources and dating
 
 **Stamp duty**: Law No. 111 of 1980 issuing the Stamp Duty Law, read on the facsimile of the
-*Official Gazette* (الجريدة الرسمية) No. 22 *bis* (A) of 31 May 1980, pp. 3-42 [@eg-loi-111-1980];
+*Official Gazette* (الجريدة الرسمية) No. 22 *bis* (A) of 31 May 1980, pp. 3-42 [@eg-loi-111-1980, read on a reproduction];
 its rates are given **as enacted in 1980**. Law No. 3 of 2022, read in the *Gazette* No. 3 *bis*
 (E) of 26 January 2022 [@loi3-2022], for the repeal of the duty on advertising. **State
 resources development duty**: Law No. 147 of 1984, read on the facsimile of the *Gazette* No. 40
@@ -164,7 +164,7 @@ plt.show()
 *Source*: Ministry of Finance, البيان المالي, editions 2010/11, 2011/12, 2012/13, 2014/15, 2015/16,
 2017/18 and 2018/19 to 2026/27, tables "الضرائب على الدخل والأرباح" (stamp duty), "الضرائب الأخرى"
 (buildings, development duty) and "الضرائب والرسوم الجمركية" (customs), actual columns [@bayan2010;
-@bayan2011; @bayan2012; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020;
+@bayan2011, read on a reproduction; @bayan2012; @bayan2014; @bayan2015; @bayan2017; @bayan2018; @bayan2019; @bayan2020;
 @bayan2021; @bayan2022; @bayan2023; @bayan2024; @bayan2025; @bayan2026]; each fiscal year from
 the latest edition that gives it. *How to read*: each line is the revenue of a levy divided by
 total tax revenue of the same fiscal year, both actual (computed values). The year on the axis is
@@ -212,7 +212,7 @@ the Stamp Duty Law. It falls on whoever draws up, signs or benefits from the doc
 operation — the insured, the bank's customer, the advertiser, the employee whose wage is paid by
 the State. Two kinds of duty coexist (art. 1-2 of the code): a *specific* duty (دمغة نوعية), a fixed
 amount per document, and a *proportional* duty (دمغة نسبية), a rate applied to the value of the
-operation [@eg-loi-111-1980, art. 1-2, p. 4].
+operation [@eg-loi-111-1980, art. 1-2, p. 4, read on a reproduction].
 
 ### The law of 1980 and what it replaced {#sec-other-taxes-stamp-1980}
 
@@ -220,7 +220,7 @@ Law No. 111 of 1980, promulgated by President Sadat on 26 May 1980 and published
 a stamp duty code and repeals Law No. 224 of 1951 "establishing a stamp fee", with all its
 amendments (art. 2 of the issuing law); the Minister of Finance issues the implementing decisions
 (art. 3), and the law enters into force the day after its publication (art. 4)
-[@eg-loi-111-1980, art. 1-4, p. 3]. The 1951 law spoke of a stamp "fee" (رسم); the 1980 law
+[@eg-loi-111-1980, art. 1-4, p. 3, read on a reproduction]. The 1951 law spoke of a stamp "fee" (رسم); the 1980 law
 speaks of a "tax" (ضريبة).
 <!-- TODO (juriste) : contenu de la loi 224/1951 (objets, taux) et régime antérieur, époque coloniale comprise (Waqā'i' Miṣriyya) ; ce que 111/1980 reprend et écarte. -->
 <!-- RECHERCHE intro-timbre-111-1980-texte : texte à jour de la loi 111/1980 et taux en vigueur (voir docs/notes/doc-autres-impots.md) -->
@@ -230,7 +230,7 @@ art. 50-51), commercial paper (chapter X, art. 52-53), receipts (chapter XI, art
 operations (chapter XII, art. 57-59), advertising (chapter XIII, art. 60-66), transport (chapter XIV,
 art. 67-70), post (chapter XV, art. 71-73), wagers (chapter XVI, art. 74-78), sums paid by the State
 and the public sector, wages included (chapter XVII, art. 79-82), and securities (chapter XVIII,
-art. 83-84) [@eg-loi-111-1980, pp. 19-34].
+art. 83-84) [@eg-loi-111-1980, pp. 19-34, read on a reproduction].
 
 ### The rates of 1980 {#sec-other-taxes-stamp-rates}
 
@@ -257,7 +257,7 @@ the current schedule.
 
 : Main stamp duty rates of the 1980 code (rates as enacted, later amendments not traced) {#tbl-stamp-1980}
 
-Source: [@eg-loi-111-1980, art. 50, 57, 58, 60 and 83] (*Official Gazette* No. 22 *bis* (A),
+Source: [@eg-loi-111-1980, art. 50, 57, 58, 60 and 83, read on a reproduction] (*Official Gazette* No. 22 *bis* (A),
 31 May 1980, pp. 19-25 and 34). *Note*: 1 pound = 1,000 millièmes; the percentages for advertising
 are computed from the amounts per pound. Art. 64 (p. 26) lists the advertisements exempt from the
 duty of art. 60.
@@ -268,7 +268,7 @@ The **stamp duty on wages** is the chapter that the financial statement shows on
 1980, art. 79 levies it on the sums that the State and public sector entities pay as wages and
 the like, by band of the amount paid: the first 50 pounds are exempt, and the rate rises from 6 ‰
 to 8 ‰ in five bands up to 10,000 pounds (@tbl-stamp-wages-1980) [@eg-loi-111-1980, art. 79,
-p. 32].
+p. 32, read on a reproduction].
 
 | Amount paid<br>(EGP) | Rate in 1980 |
 |:--|:--|
@@ -282,7 +282,7 @@ p. 32].
 
 : Stamp duty on wages paid by the State and the public sector, by band, 1980 (rates as enacted, later amendments not traced) {#tbl-stamp-wages-1980 .tableau-prose}
 
-Source: [@eg-loi-111-1980, art. 79] (*Official Gazette* No. 22 *bis* (A), 31 May 1980, p. 32).
+Source: [@eg-loi-111-1980, art. 79, read on a reproduction] (*Official Gazette* No. 22 *bis* (A), 31 May 1980, p. 32).
 *Note*: the rate of the last band is the one printed in the *Gazette*.
 The rate of the last band, 3 ‰ of the excess over 10,000 pounds, is confirmed by Law No. 224 of 1989
 (see [Rates after 1980](#sec-other-taxes-stamp-current)).
@@ -293,13 +293,13 @@ The rate of the last band, 3 ‰ of the excess over 10,000 pounds, is confirmed 
 The code was first raised across the board. Law No. 104 of 1987 doubled the *specific* duties
 (art. 1), Law No. 224 of 1989 doubled the stamp duties of the code except the items listed in a table
 annexed to it, and Law No. 2 of 1993 added 50 % to the specific duties (art. 1)
-[@loi104-1987, art. 1; @loi224-1989, art. 1; @loi2-1993, art. 1]. The annexed table of 1989 lists the
+[@loi104-1987, art. 1, read on a reproduction; @loi224-1989, art. 1, read on a reproduction; @loi2-1993, art. 1, read on a reproduction]. The annexed table of 1989 lists the
 sums paid by the State, the public sector and cooperatives as wages (art. 79) with the rates
-of 1980 unchanged, and 3 ‰ above 10,000 pounds [@loi224-1989, table, p. 4]. The duty on wages
+of 1980 unchanged, and 3 ‰ above 10,000 pounds [@loi224-1989, table, p. 4, read on a reproduction]. The duty on wages
 thus keeps its 1980 schedule (@tbl-stamp-wages-1980); none of the other amending texts read, from 1980 to 2023, touches art. 79 (@tbl-stamp-other).
 
 Law No. 143 of 2006 then replaced art. 50, 51, 57, 60, 61, 64 and 74 and repealed some thirty
-articles of the code (art. 2), from 1 August 2006 [@loi143-2006, art. 1, 2 and 6]. It is
+articles of the code (art. 2), from 1 August 2006 [@loi143-2006, art. 1, 2 and 6, read on a reproduction]. It is
 followed by amendments to the credit and advertising duties in 2008, 2012 and 2013, and, in 2023, to the
 insurance duty (@tbl-stamp-amendments). The other amending laws read, between 1980 and 2019, leave art. 50, 57, 60 and 79
 unchanged (@tbl-stamp-other).
@@ -317,7 +317,7 @@ unchanged (@tbl-stamp-other).
 
 : Stamp duty on insurance, credit and advertising: rates set by each amending text, 2006-2023 {#tbl-stamp-amendments .tableau-prose}
 
-Source: [@loi143-2006, art. 1 and 6, pp. 4-8; @loi115-2008, art. 1-2; @dl104-2012, art. 1-2; @loi9-2013, art. 1-4, 6; @dl53-2014, art. 6-7; @eg-loi-31-2023, art. 1 and 9].
+Source: [@loi143-2006, art. 1 and 6, pp. 4-8, read on a reproduction; @loi115-2008, art. 1-2, read on a reproduction; @dl104-2012, art. 1-2, read on a reproduction; @loi9-2013, art. 1-4, 6, read on a reproduction; @dl53-2014, art. 6-7; @eg-loi-31-2023, art. 1 and 9, read on a reproduction].
 All are read on scans or page images of the *Gazette* republished by a legal website (reproductions of
 the printed issue, not the Authority's own files). *Note*: Decree 104 of 2012 took effect on 7 December
 2012 (art. 2); Law No. 9 of 2013 (art. 1) moves its date of effect to 30 April 2013, the day after its own
@@ -339,7 +339,7 @@ is not among the points replaced in 2023.
 
 : Other amendments of the Stamp Duty Law, 1980-2019, none affecting insurance, credit, advertising or wages {#tbl-stamp-other .tableau-prose}
 
-Source: [@loi115-1980, art. 1-2; @loi95-1986, art. 1-3; @loi11-1995, art. 1-3; @loi92-1996, art. 1-2; @loi2-1998, art. 1-2; @loi169-1998, art. 1-3; @loi10-2000, art. 1-2; @loi156-2004, art. 6-7; @loi138-2019, art. 1-3].
+Source: [@loi115-1980, art. 1-2, read on a reproduction; @loi95-1986, art. 1-3, read on a reproduction; @loi11-1995, art. 1-3, read on a reproduction; @loi92-1996, art. 1-2, read on a reproduction; @loi2-1998, art. 1-2, read on a reproduction; @loi169-1998, art. 1-3, read on a reproduction; @loi10-2000, art. 1-2, read on a reproduction; @loi156-2004, art. 6-7, read on a reproduction; @loi138-2019, art. 1-3, read on a reproduction].
 All are read on scans of the *Gazette* republished by a legal website (reproductions). Law No. 156 of 2004 also amends the
 Commercial Law (art. 449, 482, 503, 504, 531, 537, 544); these provisions are outside the stamp duty.
 
@@ -358,7 +358,7 @@ In force today, on the texts read:
 
 : Stamp duty rates in force on the texts read, insurance, credit, advertising and wages {#tbl-stamp-current .tableau-prose}
 
-Source: as for @tbl-stamp-amendments and [@loi224-1989, table, p. 4]. *Note*: no consolidated text of
+Source: as for @tbl-stamp-amendments and [@loi224-1989, table, p. 4, read on a reproduction]. *Note*: no consolidated text of
 the code has been read; "in force" means that none of the amending texts read, 1980-2023 (@tbl-stamp-other),
 touches the article after the date given.
 <!-- TODO (juriste) : lire le texte consolidé à jour de la loi 111/1980 (ETA, ou JO) pour confirmer art. 50 point 4, art. 57 et art. 79 : les lois de 1980-2023 lues sur images du JO ou listées dans la liste secondaire ne modifient pas ces articles, mais cette liste est secondaire. Non lus : loi 11/1996 (JO n° 10 bis, 12/3/1996, tolérance sur le mécanisme de retard), loi 173/2020 (renonciation aux pénalités), loi 211/2020 ; arrêtés d'exécution (525/2006 et modifications) ; arrêts de la Cour constitutionnelle (7/9/1996 art. 83 ; 11/5/2003 et 7/3/2010 art. 80 ; 1/7/2007 art. 12). Effet exact du doublement de 1987/1989 et de la majoration de 1993 sur les taux de 1989 à 2006 (art. 50, 57, 60) non tracé article par article. -->
@@ -367,7 +367,7 @@ touches the article after the date given.
 
 Until January 2022, advertising bore stamp duty under art. 60 of the code, with the exemptions of
 art. 64; the rate was 20 % of the price and of the cost of the advertisement since 30 April 2013
-(@tbl-stamp-amendments) [@loi9-2013, art. 2, p. 3]. Law No. 3 of 2022, which amends both the VAT law and the Stamp Duty Law, makes
+(@tbl-stamp-amendments) [@loi9-2013, art. 2, p. 3, read on a reproduction]. Law No. 3 of 2022, which amends both the VAT law and the Stamp Duty Law, makes
 advertising services subject to value added tax at 14 % and repeals art. 60 and 64 of the Stamp
 Duty Law (art. 5); it enters into force the day after its publication of 26 January 2022, that is
 on 27 January 2022 (art. 7) [@loi3-2022, art. 5 and 7, *Gazette* p. 17]. From that date, advertising
@@ -384,12 +384,12 @@ collection of stamp duty follow the unified tax procedures law, which repeals th
 articles of the 1980 code [@loi206-2020, art. 4].
 
 Law No. 31 of 2023, published in the *Gazette* No. 24 (*continued*) of 15 June 2023, amends the
-Stamp Duty Law, Law No. 147 of 1984 and Law No. 24 of 1999 together [@eg-loi-31-2023, p. 23]. Art. 1
+Stamp Duty Law, Law No. 147 of 1984 and Law No. 24 of 1999 together [@eg-loi-31-2023, p. 23, read on a reproduction]. Art. 1
 replaces points 1 to 3 of art. 50 of the Stamp Duty Law: the duty on insurance premiums becomes 1 % for life
 insurance, 2 % for sickness, bodily injury, related civil liability and compulsory insurance, and 11 % for
-transport and other insurance, at least one pound (@tbl-stamp-current) [@eg-loi-31-2023, art. 1, p. 23].
+transport and other insurance, at least one pound (@tbl-stamp-current) [@eg-loi-31-2023, art. 1, p. 23, read on a reproduction].
 The law enters into force the day after its publication, that is on 16 June 2023, except the provisions
-on Law No. 24 of 1999, which apply thirty days later (art. 9) [@eg-loi-31-2023, art. 9, p. 28]. Its
+on Law No. 24 of 1999, which apply thirty days later (art. 9) [@eg-loi-31-2023, art. 9, p. 28, read on a reproduction]. Its
 articles 2 and 3 on the development duty (Law No. 147 of 1984) are set out with the other amendments to that duty
 (@tbl-development-amendments).
 <!-- TODO (juriste) : art. 4-7 de la loi 31/2023 (loi 24/1999 sur les spectacles) à publier. -->
@@ -406,7 +406,7 @@ articles 2 and 3 on the development duty (Law No. 147 of 1984) are set out with 
 | [16 June 2023]{.insecable} | Law No. 31 of 2023, art. 1 | art. 50, points 1-3 replaced | Insurance premiums raised: 2 % (sickness, bodily injury, compulsory), 11 % (transport and other) |
 | [28 July 2026]{.insecable} | Law No. 153 of 2026 | art. 83 *bis* rewritten | 0.5 ‰ on each side, 0.25 ‰ same-day trades |
 
-Source: [@loi76-2017; @loi206-2020; @loi199-2020; @loi3-2022; @eg-loi-31-2023; @loi153-2026];
+Source: [@loi76-2017; @loi206-2020; @loi199-2020; @loi3-2022; @eg-loi-31-2023, read on a reproduction; @loi153-2026];
 the row for 2023 is read on page images of the *Gazette* (reproduction).
 :::
 
@@ -440,7 +440,7 @@ exemptions; in 2008, item (د) exempts every dwelling unit whose annual rental v
 6,000 EGP [@loi196-2008, art. 4, 5, 12 and 18, *Gazette* pp. 7-12]. The other exemptions of art. 18
 cover property of the State used for public purposes, places of worship, cemeteries, expropriated
 buildings and the premises of parties and trade unions, in the wording of the consolidated
-translation of a law firm [@andersen-loi-196-2008-property-tax-2025].
+translation of a law firm [@andersen-loi-196-2008-property-tax-2025, read on a reproduction].
 <!-- TODO (juriste) : régime antérieur à 196/2008 (impôt sur les immeubles bâtis, loi 56/1954 ?) et ce que la loi reprend ; liste des exonérations de l'art. 18 à confirmer au JO (Andersen : source secondaire). -->
 
 ### The 2014 amendment {#sec-other-taxes-property-2014}
@@ -558,19 +558,19 @@ The law of 1984 has been amended more than a dozen times (@tbl-development-amend
 change comes two years later: Law No. 5 of 1986 adds five items (12 to 16) for purchases in free
 markets, auction sales, air tickets, entertainment and seaside chalets, replaces the items on
 passports and vehicles, and repeals Law No. 101 of 1985, which had set a duty on air tickets
-[@loi5-1986, art. 1, 2 and 4]. Later laws rewrite single items: the air-ticket item in 1994 and 2004, the
+[@loi5-1986, art. 1, 2 and 4, read on a reproduction]. Later laws rewrite single items: the air-ticket item in 1994 and 2004, the
 entertainment item in 2004 and 2020, the free-market item in 2020 and 2023, the departure item in
 2004, 2006, 2023 and 2026.
 
 Law No. 90 of 2004 also adds an item 17 on new cars [@loi90-2004, art. 1-3]; Law No. 153 of 2018
 raises the fixed fees (passports, residence, nationality, arms, vehicle licences) and adds an item 20 on mobile lines [@loi153-2018, art. 1-2];
 Law No. 114 of 2008 also rewrites the scale of private-car licences (item 8), which Law No. 153 of 2018 then replaces
-[@loi114-2008, art. 7; @loi153-2018, art. 1]. Law No. 83 of 2020 adds eight items (21 to 28) on sports contracts, pet food, fuel, tobacco, iron, mobile
-phones and business internet bills [@loi83-2020, art. 2]. Law No. 114 of 2008 adds two items, a fee on transport licences (item 18) and a
+[@loi114-2008, art. 7, read on a reproduction; @loi153-2018, art. 1]. Law No. 83 of 2020 adds eight items (21 to 28) on sports contracts, pet food, fuel, tobacco, iron, mobile
+phones and business internet bills [@loi83-2020, art. 2, read on a reproduction]. Law No. 114 of 2008 adds two items, a fee on transport licences (item 18) and a
 fee on quarries (item 19), which in 2026 is turned into a fee on cement produced
-[@loi114-2008, art. 7; @loi148-2026, art. 1]. Law No. 31 of 2023 raises the free-market duty,
+[@loi114-2008, art. 7, read on a reproduction; @loi148-2026, art. 1]. Law No. 31 of 2023 raises the free-market duty,
 sets the departure duty at 100 EGP and adds an item 29 on a list of imported foods and consumer goods
-[@eg-loi-31-2023, art. 2 and 3].
+[@eg-loi-31-2023, art. 2 and 3, read on a reproduction].
 
 | In force | Text, *Official Gazette* | Item of art. 1 | Wording set |
 |:--|:--|:--|:--|
@@ -609,9 +609,9 @@ sets the departure duty at 100 EGP and adds an item 29 on a list of imported foo
 
 : State resources development duty: wording set by each amending text, 1986-2026 {#tbl-development-amendments .tableau-prose}
 
-Source: [@loi5-1986, art. 1-5; @loi25-1994, art. 1-2; @loi4-1997, art. 1-2; @loi90-2004, art. 1-3; @loi161-2004, art. 1-2;
-@loi146-2006, art. 1-2; @loi114-2008, art. 7 (pp. 8-9); @loi153-2018, art. 1-4; @loi83-2020, art. 1-3; @loi15-2023, art. 1-2;
-@eg-loi-31-2023, art. 2-3 and 9; @loi148-2026, art. 1-2]. Laws of 1986 to 2023, except Law No. 90 of 2004, are
+Source: [@loi5-1986, art. 1-5, read on a reproduction; @loi25-1994, art. 1-2, read on a reproduction; @loi4-1997, art. 1-2, read on a reproduction; @loi90-2004, art. 1-3; @loi161-2004, art. 1-2, read on a reproduction;
+@loi146-2006, art. 1-2, read on a reproduction; @loi114-2008, art. 7 (pp. 8-9), read on a reproduction; @loi153-2018, art. 1-4; @loi83-2020, art. 1-3, read on a reproduction; @loi15-2023, art. 1-2;
+@eg-loi-31-2023, art. 2-3 and 9, read on a reproduction; @loi148-2026, art. 1-2]. Laws of 1986 to 2023, except Law No. 90 of 2004, are
 read on scans or page images of the *Gazette* republished by a legal website (reproductions); that of 2026 is the Egyptian Tax
 Authority's copy of the *Gazette* page. Law No. 90 of 2004 is read on the text of the *Gazette* as transcribed
 by the Court of Cassation's legislation database, not on an image. *Note*: Law No. 90 of 2004 is dated 20 May 2004 and published on 22 May; art. 3 puts it in force the day after publication, and item 5 from 1 October 2004. Law No. 231 of 1989 adds to item 1 a third paragraph (profits of the bodies named in art. 111 of Law
