@@ -33,6 +33,9 @@ etapes:
       for some 1.7 million cases; the act that applied it has not been found.
     portee: ajustement
     statut: annonce
+    gap:
+      reason: "introuvable : acte d'application de la décision du Conseil des ministres non trouvé"
+      search: "cabinet.gov.eg (copie Wayback), manshurat.org, presse ; décembre 2026"
     textes:
       - titre: Cabinet decision of 29 May 2017 (implementing act not found)
         cle: cabinet-paquet-social-2017-05
@@ -46,6 +49,9 @@ etapes:
     portee: etape
     rupture_de: decision-2015
     statut: verifie
+    gap:
+      reason: "archive fermée : JO n° 28 تابع localisé au dépôt de l'IDSC, PDF sous authentification ; texte lu seulement sur reproduction (mksegypt)"
+      search: "dspace.id.com.eg (item c580e322), dépôt SIS (sans 2023), manshurat ; 31/12/2026"
     avant: "Takāful 325 EGP; Karāma 350 EGP; three children at most."
     apres: "Takāful 406.25 EGP; Karāma 562.50 EGP (aged 65 or over, disability) and 437.50 EGP (orphans, women without children); supplements 75 (under 6) / 100 / 125 / 175 / 200 EGP (university); two children at most."
     textes:
@@ -62,6 +68,9 @@ etapes:
       An increase of 15 % follows a presidential directive; no published act has been found.
     portee: ajustement
     statut: annonce
+    gap:
+      reason: "introuvable : acte de la directive présidentielle non trouvé"
+      search: "dépôt SIS du JO et des Waqa'i, presse ; décembre 2026"
     textes:
       - titre: Presidential directive (act not found)
         cle: youm7-tk-2023-10
@@ -75,6 +84,9 @@ etapes:
       year to 55 %; no published act has been found.
     portee: ajustement
     statut: annonce
+    gap:
+      reason: "introuvable : acte de la séance n° 276 du Conseil des ministres non trouvé"
+      search: "dépôt SIS en plein texte (5/2024-5/2026), cabinet.gov.eg ; 27/12/2026"
     textes:
       - titre: Council of Ministers, meeting No. 276 of 8 February 2024 (act not found)
         cle: cabinet-cm276-2024-02-08
@@ -87,6 +99,9 @@ etapes:
       components given by the financial statement; no published act has been found.
     portee: ajustement
     statut: annonce
+    gap:
+      reason: "introuvable : aucun acte de la hausse d'avril 2025"
+      search: "dépôt SIS en plein texte (janv.-août 2025 : 540/2015, 2703/2023, « تكافل وكرامه », « الدعم النقدي ») ; 27/12/2026"
     apres: "Takāful 584 or 648 EGP + 94 EGP per child under 6 + 125 / 156 / 219 / 375 EGP per pupil or student; Karāma 884 / 705 / 648 EGP."
     textes:
       - titre: Government decision (act not found)

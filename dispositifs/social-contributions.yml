@@ -30,6 +30,9 @@ etapes:
       by risk, levied on the contribution wage.
     portee: rupture
     statut: verifie
+    gap:
+      reason: "copie officielle introuvable : texte lu seulement sur le fac-similé de manshurat, sans source officielle concordante"
+      search: "dépôt IDSC (JO 33 مكرر (أ) de 2019), dépôt SIS (à partir de 5/2024), nosi.gov.eg ; 31/12/2026"
     avant: "Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980."
     apres: "Old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 %."
     textes:
@@ -44,6 +47,9 @@ etapes:
       1,000 and 7,000 EGP on 1 January 2020, raised by 15 % each 1 January.
     portee: etape
     statut: verifie
+    gap:
+      reason: "archive fermée : JO n° 38 مكرر (ب) du 28/9/2021 localisé au dépôt de l'IDSC, PDF sous authentification"
+      search: "dspace.id.com.eg (items 61c75d94 et ae94d214), dépôt SIS ; 31/12/2026"
     textes:
       - titre: Decree No. 2437 of 2021
         article: art. 53

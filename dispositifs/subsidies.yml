@@ -103,6 +103,9 @@ etapes:
       dated here by its publication (9 December 2026), the day of entry into force not read.
     portee: etape
     statut: annonce
+    gap:
+      reason: "archive fermée : JO n° 49 مكرر (د) du 9/12/2026 localisé au dépôt de l'IDSC (résumé citant 3945/2026), PDF sous authentification"
+      search: "dspace.id.com.eg (item b22aa92b), dépôt SIS (arrêté au 25/5/2026), presse ; 31/12/2026"
     avant: "Domestic 275 EGP; commercial 550 EGP; bulk 22,000 EGP per tonne."
     apres: "Domestic 300 EGP; commercial 600 EGP; bulk 24,000 EGP per tonne."
     textes:
