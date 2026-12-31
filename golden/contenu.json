@@ -266,11 +266,11 @@
    "titres": []
   },
   "en/income-tax/index.html": {
-   "empreinte": "b8ac6b40356698ca8ef45b4bf3f32e25c7af566c",
-   "empreinte_cellules": "5f7b9a8072e0e705fd0d3fdfca47f4edbee89ad0",
+   "empreinte": "f9d16f675d68d5638200c5197d1d7a0198b87d4a",
+   "empreinte_cellules": "7068165cf88af06a3f1a2dd0a09d14fbb03c5d55",
    "empreinte_titres": "4b34a360b329a2937462bcbef8e21ae040878d8b",
    "figures": 1,
-   "mots_prose": 11618,
+   "mots_prose": 11613,
    "n_cellules": 418,
    "titres": [
     "Table of contents",
@@ -567,8 +567,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "8b6ceea26988783784e76cfdee1bd7626cc2c303",
-   "empreinte_cellules": "ea9c641cfd2ded0e1903518dd8af40b773d0ce12",
+   "empreinte": "eec1446964c8c040249caad3d8aada28fb2fe576",
+   "empreinte_cellules": "7102a035a4ad302ee4a5fcfcf544c2d7e266943a",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
