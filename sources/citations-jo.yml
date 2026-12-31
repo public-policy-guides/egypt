@@ -1,0 +1,345 @@
+# Registre des citations au format du socle (ppg-verification, niveau 2), GUI-69, 31/12/2026.
+# Pont depuis le registre des sources (${POLICY_GUIDES_SOURCES}/egypt/sources/registre.yml) : seules les clés des
+# dispositifs du noyau dont l'entrée est « verifie » et dont une copie officielle (JO, ETA, SIS, NOSI, MoSS ; ou
+# fac-similé manshurat gardé par Q404 c) est au corpus. Les clés « reproduction » (Q412 c) n'y sont pas.
+citations:
+- cle: loi91-2005
+  texte_cite: Law No. 91 of 2005 on income tax
+  jo: 'الجريدة الرسمية No. 23 تابع of 9 June 2005. Implementing regulations: decree No. 991 of 2005.'
+  url: https://www.wipo.int/wipolex/en/legislation/details/19870
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-91-2005-ir-ar.pdf
+  sha256: 711e72c424e036c922d1a9eec9c03ee961cf469f6160a8c219637a93cb3b8119
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: dl101-2012
+  texte_cite: Decree-law No. 101 of 2012 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 49 تابع (أ) of 6 December 2012, p. 3-13
+  url: https://manshurat.org/node/8114
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-dl-101-2012-ir-ar.pdf
+  sha256: 8cd78baae35c217804a5cb42a178f832c1e739737fb01028d3e6e7efd53d9d8d
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi11-2013
+  texte_cite: Law No. 11 of 2013 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 20 مكرر of 18 May 2013, p. 2-8
+  url: https://manshurat.org/node/9134
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-loi-11-2013-ir-ar.pdf
+  sha256: d264db8a468e3c65dc5210b03209a28d96ebc22cbfea0667b4252ec244614608
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: dl44-2014
+  texte_cite: Decree-law No. 44 of 2014 imposing a temporary additional income tax
+  jo: الجريدة الرسمية No. 22 مكرر (ج) of 4 June 2014, p. 2.
+  url: https://manshurat.org/node/10316
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-dl-44-2014-impot-additionnel-ar.pdf
+  sha256: 4f5d6465515b606475933dcbcbde0153d7522140044090f636c9dbff043fcc6c
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: dl53-2014
+  texte_cite: Decree-law No. 53 of 2014 amending the Income Tax Law No. 91 of 2005 and the Stamp Duty Law No. 111
+    of 1980
+  jo: الجريدة الرسمية No. 26 مكرر (أ) of 30 June 2014, p. 2-15.
+  url: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.53-2014.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-dl-53-2014-ir-ar.pdf
+  sha256: c1c0603752861e951e5626c30919176fbeb468e5e2be3850d0073352d8f7a8a7
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: dl96-2015
+  texte_cite: Decree-law No. 96 of 2015 amending the Income Tax Law No. 91 of 2005 and Decree-law No. 44 of 2014
+    imposing a temporary additional income tax
+  jo: الجريدة الرسمية No. 34 (تابع) of 20 August 2015, p. 3-6.
+  url: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.96-2015.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-dl-96-2015-ir-ar.pdf
+  sha256: c8550fa19b63bc7b420d19187e915b41b9a9b4053066246f3475544757ff0a06
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi76-2017
+  texte_cite: Law No. 76 of 2017 amending the Income Tax Law and the Stamp Duty Law
+  jo: الجريدة الرسمية No. 24 مكرر (ب) of 19 June 2017, p. 2-5
+  url: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.76-2017.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-loi-76-2017-ir-ar.pdf
+  sha256: e658a0c1670ff8584717e1590f7ffda5c262269bf4b4d794ddfcabd1f4ffb0c4
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi82-2017
+  texte_cite: Law No. 82 of 2017 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 24 مكرر (ج) of 21 June 2017, p. 12-13.
+  url: https://manshurat.org/node/20864
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/manshurat-loi-82-2017-ir-ar.pdf
+  sha256: 904ccd71195e06800b3836474e817d517d870f1336dfebdefddb0af529f983f3
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi97-2018
+  texte_cite: Law No. 97 of 2018 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 25 مكرر of 23 June 2018, p. 5-6.
+  url: https://manshurat.org/node/31519
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/manshurat-loi-97-2018-ir-ar.pdf
+  sha256: d6df6c6c9de7fb50534be9bcabb5d9f134b65d794082303356f2fcf85c367195
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi26-2020
+  texte_cite: Law No. 26 of 2020 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 19 تابع of 7 May 2020, p. 10-12.
+  url: https://manshurat.org/node/66856
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-loi-26-2020-jo19-tabi-2020-05-07-ar.pdf
+  sha256: 9a79b7e8224394c0df71271cbf51990db1919bac539e6eb57e2bc3768647fa40
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi199-2020
+  texte_cite: Law No. 199 of 2020 amending the Stamp Duty Law and the Income Tax Law
+  jo: الجريدة الرسمية No. 39 مكرر (ز) of 30 September 2020, p. 5-11
+  url: https://www.eta.gov.eg/sites/default/files/2024-03/law_no.199-2020.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-loi-199-2020-ir-timbre-ar.pdf
+  sha256: bbd1b07503067f3f77dfc6b3c3cae8990eb6ea1ce944b352b603fe5616e469ea
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi30-2023
+  texte_cite: Law No. 30 of 2023 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 24 تابع of 15 June 2023, p. 6-11, 16-17 and 19-21
+  url: https://eta.gov.eg/sites/default/files/2024-03/law_no.30-2023.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-30-2023-ir-ar.pdf
+  sha256: 12525f18abdfde56736bb115fd8cfe36185c877d0c0177f818e32ebc147945f9
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi175-2023
+  texte_cite: Law No. 175 of 2023 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 43 مكرر (ج) of 30 October 2023, p. 2-3.
+  url: https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-175-lsn-2023
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/manshurat-loi-175-2023-ir-ar.pdf
+  sha256: 3b57384d7bc5cadbc3591fc5430eb2aca9207236b1e7183b85ac372a492b6754
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi7-2024
+  texte_cite: Law No. 7 of 2024 amending the Income Tax Law
+  jo: الجريدة الرسمية No. 7 مكرر (أ) of 21 February 2024, p. 3-4. Read in a reproduction.
+  url: https://manshurat.org/content/tdyl-bd-hkm-qnwn-ldryb-l-ldkhl-blqnwn-rqm-7-lsn-2024
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-loi-7-2024-ir-ar.pdf
+  sha256: 2aaec2ecac90165eb13ca738422c5a18775289b7e19fd861bcb7bed1ccd67cfc
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: nosi-bornes-2022
+  texte_cite: Minimum and maximum contribution wage from 1 January 2022 (notice of the Authority)
+  jo: ''
+  url: https://www.nosi.gov.eg/ar/News/Pages/4-1-2022.aspx
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/nosi/nosi-communique-bornes-salaire-cotisation-2022-ar.html
+  sha256: a5044a87858bddf16a057f0bced17b7917a48581a925a9390420bf379c6ea664
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: nosi-bornes-2024
+  texte_cite: Minimum and maximum contribution wage from 1 January 2024 (notice of the Authority)
+  jo: ''
+  url: https://www.nosi.gov.eg/ar/News/Pages/2023-12-17.aspx
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/nosi/nosi-communique-bornes-salaire-cotisation-2024-ar.html
+  sha256: ef447d5a03c16a601e835582f7cd8a72c5cabef57cd5c4a750372b80f9bf2faa
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: nosi-bornes-2026
+  texte_cite: Minimum and maximum contribution wage from 1 January 2026 (notice of the Authority)
+  jo: ''
+  url: https://www.nosi.gov.eg/ar/News/Pages/2025-11-30.aspx
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/nosi/nosi-communique-bornes-salaire-cotisation-2026-ar.html
+  sha256: 56670d9f5cf2b45fe766f38ddd690b81fa98342b18cd25de490f2cc8af653095
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: dec540-2015
+  texte_cite: Prime Minister's decision No. 540 of 2015 (Takāful and Karāma programme)
+  jo: الجريدة الرسمية No. 10 مكرر (د) of 11 March 2015, p. 8-12
+  url: https://manshurat.org/node/9318
+  fichiers:
+  - dispositifs/takaful-karama.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/qarar-ra-wuzara-540-2015-takaful-karama-manshurat-ar.pdf
+  sha256: a3c3e4202eb48909769980392888b02b0cf839565ff036cdeeff17f3bb542cb6
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi12-2025
+  texte_cite: Law No. 12 of 2025 on social security (الضمان الاجتماعي)
+  jo: الجريدة الرسمية No. 14 (تابع) of 3 April 2025, pp. 2-24 (electronic copy of the National Printing Office,
+    deposited in the digital repository of the State Information Service)
+  url: https://mediadr.sis.gov.eg/xmlui/handle/123456789/94714
+  fichiers:
+  - dispositifs/takaful-karama.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/sis-jo-14-tabi-2025-loi-12-2025-securite-sociale-ar.pdf
+  sha256: 4e620202f47d7d78b087b2874446e4f6fecd921a6524d1aa1bba6a098dbf59e7
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: dec522-2026
+  texte_cite: Decision No. 522 of 2026 of the Minister of Social Solidarity issuing the implementing regulations
+    of the Social Security Law (Law No. 12 of 2025)
+  jo: الوقائع المصرية No. 138 تابع (ب) of 28 June 2026, p. 2-44 (electronic copy, marked as not authoritative for
+    circulation)
+  fichiers:
+  - dispositifs/takaful-karama.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/waqai/waqai-138-tabi-b-2026-06-28-decision-522-2026-reglement-loi-12-2025-ar.pdf
+  sha256: 3ece850fa94da77dfe8f89509014bf96c2f690cc705c252809bc2939d5b61e0c
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi67-2016
+  texte_cite: Law No. 67 of 2016 on value added tax
+  jo: الجريدة الرسمية No. 35 مكرر (ج) of 7 September 2016
+  url: https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.67-2016.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-tva-67-2016-ar.pdf
+  sha256: 33097e10d26d20a3ccb3045a80799e1ca7a0a49027164290fd0d87ec976f3548
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi208-2017
+  texte_cite: Law No. 208 of 2017 amending the value added tax law
+  jo: الجريدة الرسمية No. 47 تابع of 23 November 2017, p. 2-3
+  url: https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.208-2017.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-208-2017-tva-amendement-ar.pdf
+  sha256: c9dccff3a76d3279ad5a83e08e512f8af23ea55ab2527f99ceb634d080d1934a
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi13-2020
+  texte_cite: Law No. 13 of 2020 amending the value added tax law
+  jo: الجريدة الرسمية No. 8 مكرر (ب) of 24 February 2020, p. 2-4
+  url: https://eta.gov.eg/sites/default/files/2024-03/vat-law_no.13-2020.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-13-2020-tva-amendement-ar.pdf
+  sha256: 5932d7c55bffc914cbd1a8c575d2dc9e89881a39864c4e26471c6badf840afa5
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi3-2022
+  texte_cite: Law No. 3 of 2022 amending the value added tax and stamp duty laws
+  jo: الجريدة الرسمية No. 3 مكرر (هـ) of 26 January 2022
+  url: https://manshurat.org/content/tdyl-bd-hkm-qnwny-ldryb-l-lqym-lmdf-wdryb-ldmg-blqnwn-rqm-3-lsn-2022
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/eta-loi-3-2022-tva-timbre-ar.pdf
+  sha256: 4e433beb266c4db2b21936825cb6bbbfce1152cdb76f6c0c07b0ee5a39f4411a
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi177-2023
+  texte_cite: Law No. 177 of 2023 amending the value added tax law
+  jo: الجريدة الرسمية No. 44 مكرر (أ) of 4 November 2023, p. 2-5
+  url: https://www.eta.gov.eg/sites/default/files/2024-03/vat-law_no.177-2023.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-177-2023-tva-amendement-ar.pdf
+  sha256: 044568b20b041980b87f256b407cfbef9f3e5f97f285b854775f42e250430b8a
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi157-2025
+  texte_cite: Law No. 157 of 2025 amending the value added tax law
+  jo: الجريدة الرسمية No. 29 تابع of 17 July 2025
+  url: https://eta.gov.eg/sites/default/files/2025-07/vat-law_no.157.of_.2025.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-157-2025-tva-amendement-ar.pdf
+  sha256: da36befca09b5f3405bafd1b9b0cd0fefb60a02b1be46ae6fc55e1181b1e786b
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: loi149-2026
+  texte_cite: Law No. 149 of 2026 amending the value added tax law
+  jo: الجريدة الرسمية No. 30 مكرر (أ) of 28 July 2026
+  url: https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/jo-loi-149-2026-ar.pdf
+  sha256: 30730fb8d96ac63d5460e59343f0e1118b78401f1cec4533bf212fea09611f8f
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).
+- cle: pm-dec715-2026
+  texte_cite: قرار رئيس مجلس الوزراء رقم 715 لسنة 2026
+  jo: الجريدة الرسمية، العدد 10 مكرر (ب)، 10 مارس 2026، ص 2-3
+  url: https://mediadr.sis.gov.eg/xmlui/bitstream/handle/123456789/122921/OG10_20260310_5099.pdf?sequence=2&isAllowed=y
+  fichiers:
+  - dispositifs/subsidies.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/sis-jo-10-mukarrar-b-2026-03-10-decret-pm-715-2026-butane-ar.pdf
+  sha256: 116d3bd7f0e015be757d88fffd6c08fffdf762e958041f7abd8fcd519ef87bbf
+  verifie_le: '2026-12-31'
+  note: Pont depuis le registre des sources (entrée verifie, copie conservée au corpus) ; texte lu à l'image lors
+    de la rédaction (2026-12).

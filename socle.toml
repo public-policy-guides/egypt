@@ -44,3 +44,15 @@ depot = "../../openfisca-egypt"
 [gazette]
 # Catalogue du Journal officiel (TXT-10 lot 5, granularité document) lu par ppg-mcp (gazette_*).
 catalogue = "${POLICY_GUIDES_SOURCES}/egypt/corpus/official-gazettes/gazette.sqlite"
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, Q439 a : retraites dedans,
+# transferts en nature dehors) : impôts directs sur les ménages, cotisations (retraites comprises), transferts monétaires, TVA,
+# subventions indirectes. Hors noyau : budget, impôt sur les sociétés, autres impôts (foncier, timbre, etc.).
+[redistribution_core]
+chapters = [
+  "income-tax/_income_tax.qmd",
+  "social-contributions/_social_contributions.qmd",
+  "cash-transfers/_cash_transfers.qmd",
+  "vat/_vat.qmd",
+  "subsidies/_subsidies.qmd",
+]
