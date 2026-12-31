@@ -19,13 +19,18 @@
 - [x] Q442 b : `gap` sur 8 étapes (Takāful 2017, 2023, 10/2023, 2024, 2025 ; cotisations 2020, 2021 ; butane 12/2026),
       egypt#154. Noyau au niveau 3 : IR, TVA, transferts, subventions. Cotisations au niveau 1 : première étape
       (loi 2/2018) sans copie officielle.
-- [ ] Copies officielles restantes : loi 2/2018 (uhia.gov.eg, cc.gov.eg via Wayback, alamiria), 148/2019 ; une copie
-      trouvée retire la lacune (`gap`) et la mention « read on a reproduction ».
+- [x] Q417 a, 2e lot (31/12) : lois 2/2018 et 148/2019 verifie (éditions du ministère des Finances, même scan que
+      manshurat ; 148/2019 suivie de l'erratum du JO n° 48 du 28/11/2019, formulations seulement) ;
+      policy-guides-sources-egypt#40, egypt#157. Lacune loi-2020 levée ; cotisations 2/2 prouvées, 1 lacune sur 3
+      (2437/2021) : niveau 1 maintenu (Q444 b).
+- [ ] Lacunes restantes, sans copie officielle hors IDSC : 2437/2021 (piste : API NOSILibrary de nosi.gov.eg, « serveur
+      occupé » le 31/12 ; mof.gov.eg posts/regulations), 3945/2026, 2703/2023 ; hausses Takāful 2017, 10/2023, 2024,
+      2025 : seuls des communiqués du Conseil des ministres (séances 75 et 276, Wayback), pas les actes. Lever 2437/2021
+      remonterait les cotisations (0/3) ; 3945/2026, les subventions (0/2) ; les transferts exigent 3 lacunes de moins.
 - [x] Q445 b (auteur, 31/12) : pas de compte IDSC ; 2437/2021, 2703/2023, 3945/2026 restent en lacune, signalés au
       bandeau (copie ailleurs : Wayback, ministères, à chaque passe Q417 a).
-- [ ] Q444 b (attendre la consigne core) : lacunes plafonnées au quart des étapes datées, sinon niveau 1 « trop de
-      lacunes » ; transferts (3 + 5) redescendront. Puis monter ppg-core, `ppg-verification --write`, et remplacer des
-      lacunes par des preuves (Q417 a : Wayback, ministères).
+- [x] Q444 b (egypt#156, ppg-core 4df77fc) : transferts 5/8, cotisations 2/3, subventions 1/2 → niveau 1 « trop de
+      lacunes » ; IR et TVA au niveau 3.
 - [ ] Écart à trancher (juriste) : Banque mondiale, ICR SSSNP 2024, PDF p. 88 donne pour 2015 les compléments
       Takāful 60 (0-6 ans) / 80 / 100 / 140 et Karāma 450 ; la page (décision 540, art. 1) donne 60 / 80 / 100 et
       Karāma 350. Relire l'art. 1 de 540/2015 et l'éventuelle révision avant 2023.

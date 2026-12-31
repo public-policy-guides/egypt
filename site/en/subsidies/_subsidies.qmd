@@ -104,7 +104,7 @@ Three of these breaks have a dated legal text:
   160.5 billion EGP, increased by 5.7 % a year (compound rate; 5.9 % from 2020 and 6 % from 2023
   [@loi25-2020, art. 3, read on a reproduction; @loi18-2023, art. 14, read on a reproduction]), for fifty years, in exchange for
   taking over its debts to the funds and the pensions that were its responsibility
-  [@loi148-2019, read on a reproduction].
+  [@loi148-2019].
 
 : Consumer selling prices of fuels, 2014-2026 (piastres per litre; 100 piastres = 1 EGP; dates day/month/year) {#tbl-carburants}
 

@@ -1,5 +1,6 @@
 # Q412 c (2026-12-31) : clés de référence citées avec la mention « read on a reproduction »
 # 2026-12-31 (Q417 a) : dl51-2011 retirée (verifie, ministère des Finances) ; loi114-2008 gardée pour ses art. 7-8, son art. 12 est verifie (Cour de cassation).
+# 2026-12-31 (Q417 a, 2e lot) : loi2-2018 et loi148-2019 retirées (verifie, éditions du ministère des Finances).
 alsolta-tk-2023-08
 andersen-loi-196-2008-property-tax-2025
 arr249-2023
@@ -41,7 +42,6 @@ loi14-1939-jo
 loi141-2019
 loi143-2006
 loi146-2006
-loi148-2019
 loi155-1950-jo
 loi156-2004
 loi157-1981-jo
@@ -57,7 +57,6 @@ loi187-1993-jo
 loi19-1942-jo
 loi2-1993
 loi2-1998
-loi2-2018
 loi224-1989
 loi231-1989
 loi25-1994

@@ -410,11 +410,11 @@
    "titres": []
   },
   "en/social-contributions/index.html": {
-   "empreinte": "c20a58e0ac8931849e1803b989de2ea492801ad7",
-   "empreinte_cellules": "61ec90f7fc8f859526fc8582ea0f3d04ec77c1fe",
+   "empreinte": "faa01e271a2e9b03469e41d146189d1d01be55eb",
+   "empreinte_cellules": "90b0f7b475ed4d4e6d42260f0dac56b1111e9c75",
    "empreinte_titres": "81502894c28d19cb745aedcea7e94062f0910dc4",
    "figures": 0,
-   "mots_prose": 14647,
+   "mots_prose": 14419,
    "n_cellules": 826,
    "titres": [
     "Table of contents",
@@ -481,7 +481,7 @@
    "empreinte_cellules": "c69f994ce3b10c847efe5138f9ecd6e18d93fb60",
    "empreinte_titres": "0fcc1300db5ad3814a062a9111b4f30eb2261452",
    "figures": 1,
-   "mots_prose": 11860,
+   "mots_prose": 11856,
    "n_cellules": 1073,
    "titres": [
     "Table of contents",
@@ -545,7 +545,7 @@
    "empreinte_cellules": "928947e4a5219dfbaf1dc1f224005bb74252d558",
    "empreinte_titres": "7615667c502d94276fbf7437b7da464a4e4806f2",
    "figures": 1,
-   "mots_prose": 9878,
+   "mots_prose": 9874,
    "n_cellules": 343,
    "titres": [
     "Table of contents",
@@ -567,8 +567,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "f5e2d42ea537f45b2e34ebca1c02e4599ee04591",
-   "empreinte_cellules": "f96a5f251602ee92111fe473462d78fcaeb03a4a",
+   "empreinte": "5a8c1dfe78d06e54212f3ef7a34916f28dde72ab",
+   "empreinte_cellules": "af9d76954f498069a8e176a6f32817b4a55aeeab",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
