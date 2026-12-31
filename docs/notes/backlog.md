@@ -27,6 +27,8 @@
       occupé » le 31/12 ; mof.gov.eg posts/regulations), 3945/2026, 2703/2023 ; hausses Takāful 2017, 10/2023, 2024,
       2025 : seuls des communiqués du Conseil des ministres (séances 75 et 276, Wayback), pas les actes. Lever 2437/2021
       remonterait les cotisations (0/3) ; 3945/2026, les subventions (0/2) ; les transferts exigent 3 lacunes de moins.
+      Hausses Takāful : suspendues à Q446 (ouverte 31/12, reco b) ; avec a, les communiqués du Conseil des ministres
+      (copie conservée, sha256) prouveraient les étapes ; avec b, chercher l'exposé financier du MoF au Parlement.
 - [x] Q445 b (auteur, 31/12) : pas de compte IDSC ; 2437/2021, 2703/2023, 3945/2026 restent en lacune, signalés au
       bandeau (copie ailleurs : Wayback, ministères, à chaque passe Q417 a).
 - [x] Q444 b (egypt#156, ppg-core 4df77fc) : transferts 5/8, cotisations 2/3, subventions 1/2 → niveau 1 « trop de
