@@ -8,11 +8,17 @@
 - [x] Plans `docs/notes/<volume>-plan.yml` des 5 chapitres du noyau ; dispositifs `vat.yml` (7 étapes, 2016-2026) et
       `subsidies.yml` (prix administrés : pain 2024, butane 2019-2026 ; 7 étapes, une seule `verifie`, 715/2026).
       ppg-verification : 42 dispositions datées, 0 prouvée.
-- [ ] Preuve des dispositions (k > 0) : le guide n'a pas de registre des citations au format du socle
-      (`sources/citations-jo.yml` ou `[mcp] citations`, entrées `verifie` + `sha256`) ; le registre du dépôt de
-      sources est d'un autre format. Pont ou semis (`ppg-verification --seed-citations`) à décider avec core.
-- [ ] Q438 a : encadré « avant AAAA, non vérifié » pour l'historique antérieur à la première étape prouvée :
-      attendre la consigne de core pour le marquage.
+- [x] Preuve des dispositions (2026-12-31) : `sources/citations-jo.yml`, pont de 28 clés depuis le registre des
+      sources (entrées verifie, copie officielle au corpus, sha256). Prouvées : IR 15/17, TVA 7/7 (niveau 2),
+      transferts 3/8, subventions 1/2, cotisations 0/3. Restes : clés « reproduction » (loi114-2008, dl51-2011,
+      loi2-2018, loi148-2019, dec2703-2023) ; dec2437-2021 sans copie au corpus.
+- [x] Q438 a : `before_series` sur les 5 étapes de subventions antérieures à 715/2026 (seul dispositif concerné).
+- [x] Q435 b : un `source_checks` par chapitre du noyau (Banque mondiale ×4, FMI ×1) → niveau 3 « chiffre concordant ».
+- [ ] Écart à trancher (juriste) : Banque mondiale, ICR SSSNP 2024, PDF p. 88 donne pour 2015 les compléments
+      Takāful 60 (0-6 ans) / 80 / 100 / 140 et Karāma 450 ; la page (décision 540, art. 1) donne 60 / 80 / 100 et
+      Karāma 350. Relire l'art. 1 de 540/2015 et l'éventuelle révision avant 2023.
+- [ ] Dispositifs : étapes `verifie` dont le seul texte cité est en « reproduction » (IR 2008, 2011 ; cotisations
+      2018, 2020 ; Takāful 2023) : statut à revoir selon Q412 c.
 
 ## Journal officiel en MCP (TXT-10 lot 5, 2026-12-28)
 
