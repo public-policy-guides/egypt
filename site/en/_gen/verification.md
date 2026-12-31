@@ -3,10 +3,10 @@
 | Volume | Chapter | Status |
 |---|---|---|
 | The actual State budget | [The actual State budget](budget/_budget.html) | *In preparation* — first draft |
-| Cash transfers: Takāful and Karāma | [Cash transfers: Takāful and Karāma](cash-transfers/_cash_transfers.html) | first draft |
+| Cash transfers: Takāful and Karāma | [Cash transfers: Takāful and Karāma](cash-transfers/_cash_transfers.html) | first draft — 0/8 dated provisions proven by a kept text |
 | Corporate income tax | [Corporate income tax](corporate-tax/_corporate_tax.html) | *In preparation* — first draft |
-| Personal income tax | [Personal income tax](income-tax/_income_tax.html) | first draft |
+| Personal income tax | [Personal income tax](income-tax/_income_tax.html) | first draft — 0/17 dated provisions proven by a kept text |
 | Other taxes | [Other taxes](other-taxes/_other_taxes.html) | *In preparation* — first draft |
-| Social contributions | [Social contributions](social-contributions/_social_contributions.html) | first draft |
-| Subsidies, grants and social benefits | [Subsidies, grants and social benefits](subsidies/_subsidies.html) | first draft |
-| Value added tax | [Value added tax](vat/_vat.html) | first draft |
+| Social contributions | [Social contributions](social-contributions/_social_contributions.html) | first draft — 0/3 dated provisions proven by a kept text |
+| Subsidies, grants and social benefits | [Subsidies, grants and social benefits](subsidies/_subsidies.html) | first draft — 0/7 dated provisions proven by a kept text |
+| Value added tax | [Value added tax](vat/_vat.html) | first draft — 0/7 dated provisions proven by a kept text |
