@@ -367,3 +367,27 @@ citations:
   verifie_le: '2026-12-31'
   note: Édition du ministère des Finances (page budget 2011/12), art. 12 lu sur image p. 6 ; concorde avec le fac-similé
     du JO (manshurat), Q404 c / Q417 a.
+- cle: loi2-2018
+  texte_cite: Law No. 2 of 2018 on comprehensive health insurance (art. 40, tables 1-2)
+  jo: الجريدة الرسمية No. 2 تابع (ب) of 11 January 2018
+  url: https://media.mof.gov.eg/mof-prd/qanwn_rqm_2_lsnt_2018_70d0e2f0b4.pdf
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/mof/mof-jo-loi-2-2018-assurance-sante-ar.pdf
+  sha256: 37060887be40c3716cdee02e9c352990a7437a639786237b2b33b11f6a99dfad
+  verifie_le: '2026-12-31'
+  note: Fac-similé du JO, édition du ministère des Finances (même scan que manshurat, Q404 c / Q417 a) ; tableaux 1-2
+    (JO p. 46-47) relus sur image.
+- cle: loi148-2019
+  texte_cite: Law No. 148 of 2019 on social insurance and pensions
+  jo: الجريدة الرسمية No. 33 مكرر (أ) of 19 August 2019 ; erratum No. 48 of 28 November 2019, p. 20-22
+  url: https://media.mof.gov.eg/mof-prd/2076_aad99154bd.pdf
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/mof/mof-jo-loi-148-2019-assurance-sociale-ar.pdf
+  sha256: 9bfe795f344cffc8de82d1beaf0813f3e93db42d53082d961b3e25e00a519dad
+  verifie_le: '2026-12-31'
+  note: Fac-similé du JO suivi de l'erratum, édition du ministère des Finances (même scan que manshurat, Q404 c / Q417
+    a) ; l'erratum ne corrige que des formulations, aucune sur les taux des art. 19, 36, 46, 86.
