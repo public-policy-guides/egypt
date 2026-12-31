@@ -12,10 +12,10 @@ import series_eg as s
 ::: {.callout-note appearance="simple"}
 ## Sources and dating
 
-Social Insurance and Pensions Law No. 148 of 2019 [@loi148-2019] and its implementing regulations
+Social Insurance and Pensions Law No. 148 of 2019 [@loi148-2019, read on a reproduction] and its implementing regulations
 (Prime Minister's decree No. 2437 of 2021) [@dec2437-2021]; Comprehensive Health Insurance Law
-No. 2 of 2018 [@loi2-2018]; health insurance of students and young children: Law No. 99 of 1992
-[@loi99-1992], Decree-law No. 86 of 2012 [@dl86-2012] and Law No. 3 of 2017 [@loi3-2017]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
+No. 2 of 2018 [@loi2-2018, read on a reproduction]; health insurance of students and young children: Law No. 99 of 1992
+[@loi99-1992, read on a reproduction], Decree-law No. 86 of 2012 [@dl86-2012] and Law No. 3 of 2017 [@loi3-2017]; all read in the *Official Gazette* (الجريدة الرسمية). Contribution
 wage limits after 2020: annual notices of the National Organization for Social Insurance
 [@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Yearly increases of pensions: decisions
 of the President of the Republic, read in the *Gazette*, in images of it reproduced by the press or in
@@ -117,7 +117,7 @@ the contribution wage.
 
 : Social insurance contribution rates for employees, from 1 January 2020 {#tbl-sc-rates}
 
-Source: Law No. 148 of 2019 [@loi148-2019]; implementing regulations, art. 57-60
+Source: Law No. 148 of 2019 [@loi148-2019, read on a reproduction]; implementing regulations, art. 57-60
 [@dec2437-2021]. The work injury rate for cash benefits rises from 0.5 % up to 1 % according to
 the degree of risk of the activity of the firm. The implementing regulations repeat this rule
 but publish no scale of risk classes (art. 60). The rate is halved for the State administration,
@@ -143,7 +143,7 @@ of the wage above the maximum, counted only up to the maximum itself, "at the to
 contributions due for old age, disability and death" (art. 39); the implementing regulations set it
 at 10 %, paid by the insured person alone (art. 59 and 133). Employers and self-employed persons may
 join if they contribute on the highest income of the schedule (regulations, art. 132). The
-contributions go to a personal account (law, art. 38) [@loi148-2019, *Gazette* p. 36;
+contributions go to a personal account (law, art. 38) [@loi148-2019, *Gazette* p. 36, read on a reproduction;
 @dec2437-2021].
 
 <!-- TODO (juriste) : barème des classes de risque des accidents du travail (le règlement 2437/2021
@@ -154,14 +154,14 @@ d'un point (« كل سبع سنوات اعتبارا من 2020/1/1 », soit le 1
 
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
-| 31 July 1992 []{#r-sc-1992} | break | Law No. 99 of 1992, art. 1-3, 8 and 13 [@loi99-1992] | Health insurance of students: 4 EGP a year (10 % of fees, up to 50 EGP, in private schools), Treasury 12 EGP |
+| 31 July 1992 []{#r-sc-1992} | break | Law No. 99 of 1992, art. 1-3, 8 and 13 [@loi99-1992, read on a reproduction] | Health insurance of students: 4 EGP a year (10 % of fees, up to 50 EGP, in private schools), Treasury 12 EGP |
 | 3 September 2012 []{#r-sc-2012} | step | Decree-law No. 86 of 2012, art. 1, 3 and 11 [@dl86-2012] | Health insurance of children below school age: guardian 8 EGP a year, Treasury 12 EGP |
 | 16 January 2017 []{#r-sc-2017} | adjustment | Law No. 3 of 2017, art. 1 [@loi3-2017] | Students and young children: 12 EGP a year, Treasury 15 EGP |
-| July 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, issuing law art. 3 and 5, art. 40 and tables 1-5 [@loi2-2018] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
-| 20 August 2019 []{#r-sc-2019} | step | Law No. 148 of 2019, art. 111-114 [@loi148-2019] | Annual payment of the Treasury: 160.5 billion EGP, +5.7 % a year for fifty years |
-| 8 May 2020 []{#r-sc-2020-annuity} | adjustment | Law No. 25 of 2020, art. 3 [@loi25-2020] | Yearly increase of the payment of the Treasury: 5.7 % → 5.9 % |
-| 1 April 2023 []{#r-sc-2023-annuity} | adjustment | Law No. 18 of 2023, art. 14 [@loi18-2023] | Yearly increase of the payment of the Treasury: 5.9 % → 6 % |
-| 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
+| July 2018 []{#r-sc-2018} | break | Law No. 2 of 2018, issuing law art. 3 and 5, art. 40 and tables 1-5 [@loi2-2018, read on a reproduction] | Comprehensive health insurance: contributions of 1 % (employee), 4 % (employer), 5 % (self-employed), 2 % (pensioners); 0.25 % of turnover |
+| 20 August 2019 []{#r-sc-2019} | step | Law No. 148 of 2019, art. 111-114 [@loi148-2019, read on a reproduction] | Annual payment of the Treasury: 160.5 billion EGP, +5.7 % a year for fifty years |
+| 8 May 2020 []{#r-sc-2020-annuity} | adjustment | Law No. 25 of 2020, art. 3 [@loi25-2020, read on a reproduction] | Yearly increase of the payment of the Treasury: 5.7 % → 5.9 % |
+| 1 April 2023 []{#r-sc-2023-annuity} | adjustment | Law No. 18 of 2023, art. 14 [@loi18-2023, read on a reproduction] | Yearly increase of the payment of the Treasury: 5.9 % → 6 % |
+| 1 January 2020 []{#r-sc-2020} | break | Law No. 148 of 2019, art. 19, 36, 46, 70, 86 [@loi148-2019, read on a reproduction] | Former laws → old age 12 % + 9 %, gratuity 1 % + 1 %, work injury, sickness, unemployment 1 % |
 | 26 February 2020 []{#r-sc-2020-uhi} | adjustment | Law No. 151 of 2019, issuing law art. 5 [@loi151-2019] | Comprehensive health insurance: purchases of medicines and supplies by the Unified Procurement Authority |
 | 28 September 2021 []{#r-sc-2021} | step | Decree No. 2437 of 2021, art. 53 [@dec2437-2021] | Contribution wage between 1,000 and 7,000 EGP on 1 January 2020, +15 % a year |
 | 2021-2026 []{#r-sc-limits} | adjustment | Notices of the Authority [@nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026] | Limits raised each 1 January (@tbl-sc-limits) |
@@ -177,12 +177,12 @@ d'un point (« كل سبع سنوات اعتبارا من 2020/1/1 », soit le 1
 Art. 111 of Law No. 148 of 2019, in force the day after its publication, obliges the State
 Treasury to pay the National Organization for Social Insurance 160.5 billion EGP a year, increased
 by 5.7 % a year compounded, for fifty years. Law No. 25 of 2020 raised this rate to 5.9 % from
-8 May 2020 [@loi25-2020, art. 3], and Law No. 18 of 2023 to 6 % from 1 April 2023, the only
-article of Law No. 148 of 2019 that it amends [@loi18-2023, art. 14, *Gazette* p. 15]. Law No. 8 of 2024 amends the rule for reviewing this
+8 May 2020 [@loi25-2020, art. 3, read on a reproduction], and Law No. 18 of 2023 to 6 % from 1 April 2023, the only
+article of Law No. 148 of 2019 that it amends [@loi18-2023, art. 14, *Gazette* p. 15, read on a reproduction]. Law No. 8 of 2024 amends the rule for reviewing this
 payment (art. 112): the adequacy of the payment is reviewed every fifteen years instead of every
 twenty. In 2019, art. 112 provided for a single review after thirty years; Law No. 172 of 2023,
 which also grants pensioners an exceptional grant of 300 EGP a month, replaced it by a review every
-twenty years (art. 6) [@loi172-2023]. The contributions are unchanged.
+twenty years (art. 6) [@loi172-2023, read on a reproduction]. The contributions are unchanged.
 
 The budget does not pay this annuity in a single line. Each year, the
 [financial statement](#g-expose-financier) (البيان المالي) attached to the draft budget states the
@@ -248,7 +248,7 @@ wages, a supplementary pension. Since [1 January 2020](#r-sc-ben-2020), one form
 these pensions for every category of insured person: employees, employers and the self-employed,
 Egyptians working abroad and irregular workers (art. 2). The law also provides cash benefits for
 work injury, sickness and maternity and unemployment, financed by the contributions of
-@tbl-sc-rates (art. 45-62, 70-84 and 85-93) [@loi148-2019]; they are set out after the
+@tbl-sc-rates (art. 45-62, 70-84 and 85-93) [@loi148-2019, read on a reproduction]; they are set out after the
 pensions (@sec-sc-cash-benefits). This section sets out who is entitled
 to a pension and when, how the pension is computed between a floor and a ceiling, how it is
 increased each year, how it is shared among [survivors](#g-pension-survivants), and the other cash benefits paid on
@@ -261,17 +261,17 @@ The law replaces four laws — Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 
 It does not start the careers of 2020 from zero: periods of contribution before 1 January 2020
 are settled with the same age coefficient as later periods, on settlement wage defined for
 those earlier periods by art. 156, and within the same ceiling of 80 % (art. 24, para. 2)
-[@loi148-2019, *Gazette* p. 26]. Art. 156 settles the basic wage and the variable wage of those
+[@loi148-2019, *Gazette* p. 26, read on a reproduction]. Art. 156 settles the basic wage and the variable wage of those
 periods separately, under the former law, and raises the settlement wage by the average rate of
 inflation for each year from 1 January 2020 until the pension falls due [@loi148-2019,
-*Gazette* p. 88].
+*Gazette* p. 88, read on a reproduction].
 
 <!-- TODO (juriste) : règles de pension des lois 79/1975, 108/1976, 50/1978 et 112/1980 (âge,
 durée, taux d'annuité, minimum) à documenter pour l'antécédent (art. 156 relu sur le fac-similé). -->
 
 ### Entitlement to an old-age pension
 
-The law defines the [*statutory old age*](#g-age-vieillesse) (سن الشيخوخة) by category of insured person (art. 1) [@loi148-2019, *Gazette* p. 6]:
+The law defines the [*statutory old age*](#g-age-vieillesse) (سن الشيخوخة) by category of insured person (art. 1) [@loi148-2019, *Gazette* p. 6, read on a reproduction]:
 
 - 60 for employees (first category of art. 2) and for Egyptians working abroad (third category);
 - 65 for employers, the self-employed and members of the liberal professions (second category) and
@@ -281,14 +281,14 @@ These ages are not
 meant to last. Art. 41 provides that the Prime Minister, on the proposal of the
 minister in charge of social insurance, shall issue a decision unifying the statutory age
 "gradually" so that it is 65 as from [1 July 2040](#r-sc-ben-2040) [@loi148-2019, art. 41,
-*Gazette* p. 37]. The law itself sets no year-by-year timetable for the move from 60 to 65: it
+*Gazette* p. 37, read on a reproduction]. The law itself sets no year-by-year timetable for the move from 60 to 65: it
 gives only the end date and leaves the steps to that decision, which is not identified here.
 <!-- RECHERCHE F1-age-65 : décision du Premier ministre prise en application de l'art. 41 de la loi 148/2019 (calendrier 60 → 65 ans) (voir docs/notes/introuvables.md) -->
 
 The age may be lowered for insured persons in arduous or hazardous work, by a decision of the Prime
 Minister on the proposal of the head of the Authority; the decision must set the age for each type of
 work, raise the rates on which the pension is computed to the extent that compensates for the
-lower age, and raise the contributions of the employer (art. 21, end) [@loi148-2019, *Gazette* p. 25].
+lower age, and raise the contributions of the employer (art. 21, end) [@loi148-2019, *Gazette* p. 25, read on a reproduction].
 
 <!-- TODO (juriste) : calendrier annuel du relèvement de 60 à 65 ans (décision du Premier
 ministre, art. 41) : recherche web du 2026-12-23 sans résultat (la presse ne fait que citer
@@ -304,14 +304,14 @@ Reaching that age is not enough. To draw a pension at the statutory age, the ins
 have at least 120 months of effective contribution, a threshold raised to 180 months five years
 after the law came into force, that is from [1 January 2025](#r-sc-ben-2025) (art. 21, point 1).
 The same thresholds apply when an insured person who left work more than a year earlier becomes
-totally disabled or dies (art. 21, point 5) [@loi148-2019, *Gazette* p. 23]. An insured person
+totally disabled or dies (art. 21, point 5) [@loi148-2019, *Gazette* p. 23, read on a reproduction]. An insured person
 who dies or becomes totally disabled while in work, or within a year of leaving it, is entitled
 to a pension after three consecutive months of contribution, or six months that are not
 consecutive, save for exceptions listed by the law (art. 21, points 2 to 4) [@loi148-2019,
-*Gazette* p. 24].
+*Gazette* p. 24, read on a reproduction].
 
 The law also opens an *early exit* before the statutory age (art. 21, point 6). The insured person
-must stop working and meet four conditions together [@loi148-2019, *Gazette* p. 24]:
+must stop working and meet four conditions together [@loi148-2019, *Gazette* p. 24, read on a reproduction]:
 
 a. the rights acquired give a pension of at least 50 % of the last settlement wage, and at least
    the minimum pension of art. 24;
@@ -322,17 +322,17 @@ d. the insured person is no longer subject to old-age insurance.
 
 The pension is due from the first day of the month of
 the event that opens the right; on early exit, from the month of the application (art. 25)
-[@loi148-2019, *Gazette* p. 27]. An insured person may also ask to *purchase* whole years of earlier
+[@loi148-2019, *Gazette* p. 27, read on a reproduction]. An insured person may also ask to *purchase* whole years of earlier
 service that fall after the age at which he became subject to the law, precede his last period of
 contribution and are not covered by social insurance; the cost is set by table No. 3 and is paid
 either in one payment within a year of the request and before the end of service, or by instalments
 under table No. 4, the person being insured only once the first instalment is paid (art. 20)
-[@loi148-2019, *Gazette* p. 22].
+[@loi148-2019, *Gazette* p. 22, read on a reproduction].
 
 Under the notes to table No. 4, the monthly instalment is the total
 of the instalments due divided by the number of whole months between the start of payment and the
 date the insured person reaches *the age of sixty*; a fraction of a year counts as a whole year, and
-the instalment is rounded to the nearest pound [@loi148-2019, *Gazette* p. 151]. The notes make no
+the instalment is rounded to the nearest pound [@loi148-2019, *Gazette* p. 151, read on a reproduction]. The notes make no
 separate rule for insured persons whose statutory age is above sixty. The implementing
 regulations add that the request can never be withdrawn and that, in counting age, a fraction of a
 year counts as a whole year (art. 87); that the instalments stop when the person no longer earns a
@@ -344,7 +344,7 @@ in the length of contribution but not in the average wage on which the pension i
 the same insurance builds a new period of contribution that stands on its own and gives rights of its
 own; the minimum pension may not be obtained a second time for that period, and old-age, disability
 and death insurance no longer applies once the insured person is past the statutory age (art. 44)
-[@loi148-2019, *Gazette* p. 38].
+[@loi148-2019, *Gazette* p. 38, read on a reproduction].
 
 The percentages of table No. 3 apply to the average monthly wage on which contributions were paid under the law,
 up to the end of the month before the request, and to each year bought: the model request form annexed to the
@@ -367,7 +367,7 @@ is 60, 387 % at the same age for a statutory age of 65 (@tbl-sc-purchase-cost).
 : Cost of purchasing a period of contribution, by age at the request and statutory age, in % of the average monthly wage, extract of table No. 3 of Law No. 148 of 2019 {#tbl-sc-purchase-cost}
 
 Source: Law No. 148 of 2019, table No. 3 (تكلفة طلب حساب مدة إضافية ضمن مدة الاشتراك فى تأمين الشيخوخة والعجز
-والوفاة) [@loi148-2019, *Gazette* pp. 143-144]. The table gives every age from 40 to one year below the statutory
+والوفاة) [@loi148-2019, *Gazette* pp. 143-144, read on a reproduction]. The table gives every age from 40 to one year below the statutory
 age; "–" marks a case that does not arise. Notes: a fraction of a year counts as a whole year; the amounts are set
 on the age at the date of the request and the average monthly wage on which contributions were paid up to the end
 of the month before the request; the cost is rounded to the nearest pound.
@@ -376,7 +376,7 @@ Table No. 4, which governs payment by instalments, has six sub-tables, one for e
 and gives for each age at the date of instalment a percentage for a repayment period of five, ten or fifteen years
 (@tbl-sc-purchase-instalments). It does not state the amount to which the percentage applies; its notes only say
 that the monthly instalment is the total of the instalments due divided by the number of whole months to the age
-of sixty, as quoted above [@loi148-2019, *Gazette* pp. 145-151].
+of sixty, as quoted above [@loi148-2019, *Gazette* pp. 145-151, read on a reproduction].
 
 | Age at the date of instalment | 60: 5 years | 60: 10 years | 60: 15 years | 65: 5 years | 65: 10 years | 65: 15 years |
 |:------------------|----:|----:|----:|----:|----:|----:|
@@ -390,7 +390,7 @@ of sixty, as quoted above [@loi148-2019, *Gazette* pp. 145-151].
 : Instalments for purchasing a period of contribution, by statutory age (60 or 65), age at the date of instalment and repayment period, in %, extract of table No. 4 of Law No. 148 of 2019 {#tbl-sc-purchase-instalments}
 
 Source: Law No. 148 of 2019, table No. 4 (تحديد الأقساط الشهرية التى تقتطع من الأجر فى حالة اختيار المؤمن عليه
-أداء المبالغ المستحقة عليه بالتقسيط), sub-tables 1 and 6 [@loi148-2019, *Gazette* pp. 145 and 150]. Sub-tables 2 to
+أداء المبالغ المستحقة عليه بالتقسيط), sub-tables 1 and 6 [@loi148-2019, *Gazette* pp. 145 and 150, read on a reproduction]. Sub-tables 2 to
 5 (statutory ages 61 to 64) lie between the two columns shown; each sub-table runs from age 40 to one year below
 the statutory age.
 
@@ -401,7 +401,7 @@ par la loi : ne pas publier d'exemple calculé. -->
 An insured person who leaves insurance without a right to a pension receives a single
 [*lump-sum compensation*](#g-indemnite-forfaitaire) (تعويض الدفعة الواحدة) of 15 % of the annual settlement wage (the
 monthly settlement wage times twelve) for each year of contribution (art. 26) [@loi148-2019,
-*Gazette* p. 27]. The payment is made in eight cases: a foreigner leaving the country for good, or
+*Gazette* p. 27, read on a reproduction]. The payment is made in eight cases: a foreigner leaving the country for good, or
 working abroad permanently, or joining the diplomatic mission or consulate of his country; emigration;
 a final prison sentence that covers the time remaining to the statutory age; a permanent partial
 disability arising in prison that prevents work; entry into monastic orders; total disability; death;
@@ -410,7 +410,7 @@ Treasury-bill rate from the end of contribution to the month before the event. O
 shared among the survivors entitled to a pension in proportion to their shares, paid whole to the only
 one, or to the legal heirs if there is none. The condition that activity has ended does not apply to
 employers and the self-employed in the cases of monastic orders, total disability, death and
-age (art. 26) [@loi148-2019, *Gazette* pp. 27-28].
+age (art. 26) [@loi148-2019, *Gazette* pp. 27-28, read on a reproduction].
 
 ### Computing the pension
 
@@ -420,12 +420,12 @@ contributions were paid, without the first month unless it is complete and with 
 service ended, raised by the average rate of inflation over the period from the start of insurance to the
 date the right arises, for each full year of effective contribution,
 provided that the average does not exceed the maximum contribution wage after the rise
-[@loi148-2019, art. 22, *Gazette* p. 25].
+[@loi148-2019, art. 22, *Gazette* p. 25, read on a reproduction].
 
 For each year of contribution from
 1 January 2020, the law settles the pension "at the rate of one part of the coefficient
 corresponding to the age of the insured person" set by table No. 5 annexed to the law, up to 80 %
-of the settlement wage or income (art. 24, para. 1) [@loi148-2019, *Gazette* p. 26]. The
+of the settlement wage or income (art. 24, para. 1) [@loi148-2019, *Gazette* p. 26, read on a reproduction]. The
 coefficient depends on two ages: the age at which the pension falls due and the statutory age of
 the insured person (@tbl-sc-coefficient). When the two coincide, it is 45.0 for a statutory
 age of 60 as for one of 65; it is higher when the pension falls due earlier. The implementing
@@ -446,7 +446,7 @@ gives 1/45 of the settlement wage, about 2.2 % (our computation).
 
 : Coefficient for computing the pension by age, extract of table No. 5 of Law No. 148 of 2019 {#tbl-sc-coefficient}
 
-Source: Law No. 148 of 2019, table No. 5 (معامل حساب المعاش) [@loi148-2019, *Gazette* p. 152].
+Source: Law No. 148 of 2019, table No. 5 (معامل حساب المعاش) [@loi148-2019, *Gazette* p. 152, read on a reproduction].
 The table crosses every age from 50 or less to 65 with every statutory age from 60 to 65; "–" marks
 a case that does not arise. Age is
 counted in whole years, fractions being dropped (note 1 of the table). A pension due on
@@ -459,12 +459,12 @@ la grille complète. -->
 
 The law bounds the result on both sides. All the pensions of one person together may not exceed
 80 % of the highest settlement wage, nor 80 % of the maximum contribution wage on the date of
-entitlement (art. 24, para. 3 and 5) [@loi148-2019, *Gazette* pp. 26-27]. Below, a pension due on
+entitlement (art. 24, para. 3 and 5) [@loi148-2019, *Gazette* pp. 26-27, read on a reproduction]. Below, a pension due on
 death or total disability in work (cases 2 to 4 of art. 21) that falls short of 65 % of the
 highest settlement wage is raised to 65 % (art. 24, para. 4). Every pension due under points 1
 to 5 of art. 21 is at least the *minimum pension* (الحد الأدنى للمعاش), 65 % of the minimum
 contribution wage on the date of entitlement (art. 24, last paragraph) [@loi148-2019, *Gazette*
-p. 27]. Both bounds therefore move with the limits of the contribution wage (@sec-sc-wage), which
+p. 27, read on a reproduction]. Both bounds therefore move with the limits of the contribution wage (@sec-sc-wage), which
 rise by 15 % a year from 2020 to 2026 (@tbl-sc-pension-bounds).
 
 ```{python}
@@ -474,7 +474,7 @@ t = s.bornes_pension()
 Markdown(t.to_markdown(disable_numparse=True, colalign=('center',) + ('right',) * 4))
 ```
 
-Source: Law No. 148 of 2019, art. 24 [@loi148-2019]; limits of the contribution wage of
+Source: Law No. 148 of 2019, art. 24 [@loi148-2019, read on a reproduction]; limits of the contribution wage of
 @tbl-sc-limits [@dec2437-2021; @nosi-bornes-2022; @nosi-bornes-2024; @nosi-bornes-2026]. Minimum
 pension: 65 % of the floor of the contribution wage; maximum pension: 80 % of its ceiling, both
 on 1 January of the year; amounts computed, not observed; EGP of 2025 as in @tbl-sc-limits. A
@@ -491,13 +491,13 @@ exceed the same proportion of the maximum monthly contribution wage on 30 June. 
 base of later increases; the fund bears it for the part of the pension it owes, the Treasury for
 the rest; after the increase, no pension falls below the minimum of art. 24 on the date of the
 decision, a floor that does not apply to pensions for partial work-injury disability that did not
-end the service [@loi148-2019, art. 35, *Gazette* pp. 34-35]. The same article adds a *[disability
+end the service [@loi148-2019, art. 35, *Gazette* pp. 34-35, read on a reproduction]. The same article adds a *[disability
 allowance](#g-allocation-invalidite)* (إعانة العجز) of 20 % of the pension, increases included, for the holder of a pension for
 total permanent disability, or a child unable to earn a living, whom the universal health insurance
 authority finds in need of permanent help; it stops if he takes up work, when the need ends, or at
-death [@loi148-2019, *Gazette* p. 35]. As promulgated, art. 35 entrusted the rate of the increase
+death [@loi148-2019, *Gazette* p. 35, read on a reproduction]. As promulgated, art. 35 entrusted the rate of the increase
 to the president of the Authority's board, on the reports of an experts' committee
-[@loi148-2019, *Gazette* p. 35].
+[@loi148-2019, *Gazette* p. 35, read on a reproduction].
 
 Law No. 25 of 2020, in force since 8 May 2020, rewrote its
 first two paragraphs (art. 2). The pensions due on 30 June are increased from 1 July by a rate
@@ -507,7 +507,7 @@ set by a decision of the President of the Republic, on the proposal of the minis
 social insurance in coordination with the Minister of Finance and the president of the Authority.
 The same law defines the inflation rate as the relative change, over a year, of the national
 consumer price index published by CAPMAS, measured in April of each year
-[@loi25-2020, art. 2, *Gazette* p. 8].
+[@loi25-2020, art. 2, *Gazette* p. 8, read on a reproduction].
 
 Each year since 2020, a decision of the President of the Republic thus sets the increase
 (@tbl-sc-increases). It applies to pensions under Law No. 148 of 2019 and to the exceptional
@@ -516,7 +516,7 @@ it, excluding the disability allowance. The decisions of 2022, 2023 and 2024 als
 increase in pounds. In 2023 and 2024, the increase is 15 % or the amount that brings the pension, allowances
 and increases up to the minimum pension of art. 24, whichever is greater, but not less than
 170 EGP (2023) or 195 EGP (2024), and not more than 15 % of the maximum monthly contribution wage
-[@president-decision-187-2023, art. 1; @president-decision-183-2024, art. 1].
+[@president-decision-187-2023, art. 1, read on a reproduction; @president-decision-183-2024, art. 1, read on a reproduction].
 
 **Between [July 2020](#r-sc-inc-2020) and [July 2026](#r-sc-inc-2026)**, the increase is 14 % in
 2020 and 13 % in 2021 and 2022, then 15 %, the ceiling of art. 35, in each year from 2023 to
@@ -525,12 +525,12 @@ and increases up to the minimum pension of art. 24, whichever is greater, but no
 from [1 March 2024](#r-sc-inc-2024); the increases of
 [2025](#r-sc-inc-2025) and 2026 return to 1 July. The decision of 2023, signed on 9 May 2023 and
 thus after the date from which it applies, refers to Law No. 166 of 2022, which grants pensioners
-an exceptional grant, and to Law No. 18 of 2023 [@president-decision-187-2023]. The decision of 2024,
-signed on 25 May 2024, refers to Law No. 9 of 2024 [@president-decision-183-2024]. Neither law
+an exceptional grant, and to Law No. 18 of 2023 [@president-decision-187-2023, read on a reproduction]. The decision of 2024,
+signed on 25 May 2024, refers to Law No. 9 of 2024 [@president-decision-183-2024, read on a reproduction]. Neither law
 sets the rate. Each advances the date of the yearly increase by derogation from art. 35, to
 1 April 2023 and 1 March 2024, with the same rules and at the cost of the Social Insurance Fund,
 and leaves the rate and the floor to the decision of the President [@loi18-2023, art. 12,
-*Gazette* p. 14; @loi9-2024, art. 7].
+*Gazette* p. 14, read on a reproduction; @loi9-2024, art. 7, read on a reproduction].
 
 The Authority announces the yearly cost of each increase, which it bears: 38.4 billion EGP for
 that of 2022, which reaches 10.7 million pensioners and beneficiaries, plus 11.4 billion for paying
@@ -567,15 +567,15 @@ the Authority, not by the State budget, so it is not set against State expenditu
 Source and reading of each line: 2020, 2021, 2023 and 2025, decisions read in the *Gazette* (No. 26 bis (a) of
 28 June 2020; No. 24 bis (a) of 22 June 2021; No. 18 bis (c) of 10 May 2023, which also sets a floor of
 170 EGP; No. 25 bis (d) of 24 June 2025, in the electronic copy of the National Printing Office)
-[@president-decision-371-2020; @president-decision-260-2021; @president-decision-187-2023;
+[@president-decision-371-2020, read on a reproduction; @president-decision-260-2021, read on a reproduction; @president-decision-187-2023, read on a reproduction;
 @president-decision-325-2025]: the increase is the rate of the year, or the top-up to the minimum
 pension of article 24 if larger, and at most the rate of the year times the maximum monthly
 contribution wage on 30 June; 2026, decision read in images of the *Gazette* No. 25 bis (b) of
 24 June 2026 reproduced by the press, with the same rule [@president-decision-271-2026]; 2022, decision read in the *Gazette* (No. 14 bis (e) of 11 April 2022), which also sets a floor of
-120 EGP [@president-decision-139-2022], bounds as announced by the Authority on 21 March 2022
+120 EGP [@president-decision-139-2022, read on a reproduction], bounds as announced by the Authority on 21 March 2022
 [@nosi-pension-increase-2022];
 2024, decision read in a retyped reproduction of its full text, not in the *Gazette*
-[@president-decision-183-2024].
+[@president-decision-183-2024, read on a reproduction].
 
 Maximum increase: 2022 and 2026 as
 published by the Authority [@nosi-pension-increase-2026]; 2020, 2021 and 2025
@@ -595,7 +595,7 @@ When an insured person or a pensioner dies, the pension passes to the survivors,
 the insured person had reached the statutory age (@tbl-sc-coefficient, note 2) and within the
 same minimum and ceiling (art. 24). Art. 98 shares it among them following table No. 7 annexed to
 the law: the share of each group depends on which other groups survive (@tbl-sc-survivors)
-[@loi148-2019, *Gazette* p. 60].
+[@loi148-2019, *Gazette* p. 60, read on a reproduction].
 
 | Case | Survivors | Widow or widower | Children | Parents | Brothers and sisters |
 |:-:|:--|:-:|:-:|:-:|:-:|
@@ -614,18 +614,18 @@ the law: the share of each group depends on which other groups survive (@tbl-sc-
 
 : Shares of the pension among survivors, Law No. 148 of 2019, table No. 7 {#tbl-sc-survivors}
 
-Source: Law No. 148 of 2019, art. 98 and table No. 7 [@loi148-2019, *Gazette* p. 154], read on
+Source: Law No. 148 of 2019, art. 98 and table No. 7 [@loi148-2019, *Gazette* p. 154, read on a reproduction], read on
 the image of the *Gazette*. Shares of the pension of the deceased; a share given to a group
 (children, parents, brothers and sisters) is divided equally among its members.
 
 The law defines who counts as a survivor. A widow is entitled if the marriage is documented or
 established by a final court judgment; a widower must not be married to another woman, and the
 regulation sets the cases where other proof of marriage is accepted (art. 99) [@loi148-2019,
-*Gazette* p. 60]. A daughter is entitled while she is unmarried. A son is entitled until 21, or
+*Gazette* p. 60, read on a reproduction]. A daughter is entitled while she is unmarried. A son is entitled until 21, or
 beyond if unable to earn a living; a student until 26, at a level up to the first university degree
 and without work; a son holding a final diploma and without work until 26 (university degree) or 24
 (other diplomas) (art. 100). Brothers and sisters must prove that the deceased supported them, the
-test being repeated at each change in the pension (art. 101) [@loi148-2019, *Gazette* p. 61].
+test being repeated at each change in the pension (art. 101) [@loi148-2019, *Gazette* p. 61, read on a reproduction].
 
 A survivor who meets the conditions for several pensions from the Authority and the Treasury receives
 only one, in this order of priority: the pension due on his own account, then as spouse, as parent,
@@ -634,12 +634,12 @@ paid only for the difference, which follows the later changes of each pension (a
 income at least equal to it, the difference being paid when the income is lower and readjusted each
 January ("net income" is defined by the regulations), or practises a
 regulated profession, commercial or not, for more than five years, continuous or not; it resumes the month
-after the work or the profession ends (art. 103) [@loi148-2019, *Gazette* pp. 61-62]. The
+after the work or the profession ends (art. 103) [@loi148-2019, *Gazette* pp. 61-62, read on a reproduction]. The
 rule against cumulation gives way to six exceptions (art. 104): several pensions may be added up to
 the minimum pension of art. 24, the lower one being topped up in the order of art. 102; a pension and an
 income, up to that minimum; and, without limit, a widow's or widower's pension from the spouse with the
 survivor's own pension as an insured person or with his income, children's pensions from both parents,
-and the pensions due on the same person [@loi148-2019, *Gazette* p. 63].
+and the pensions due on the same person [@loi148-2019, *Gazette* p. 63, read on a reproduction].
 
 A survivor's pension stops from
 the month after his death, the marriage of a widow, widower, daughter or sister, a son's or brother's
@@ -648,14 +648,14 @@ reached, or a final diploma until 26 or 24 as above, in each case until he start
 that comes first), or the right to another pension, subject to arts 102 and 104.
 A son or brother whose pension stops for a reason other than death or a higher-priority pension, and
 a daughter or sister who marries, receives once only a grant equal to one year of pension, at least
-500 EGP (art. 105) [@loi148-2019, *Gazette* pp. 63-64]. When a survivor's pension is suspended or
+500 EGP (art. 105) [@loi148-2019, *Gazette* pp. 63-64, read on a reproduction]. When a survivor's pension is suspended or
 stops, his share passes to the other survivors of his group, failing whom to the other groups, within
 the maximum share set for each case by table No. 7; it is shared again if the cause of suspension
 ends. If the parents' pension stops in case 2 of the table, what remains of their share after the
 return to the spouse goes to brothers and sisters who qualify, up to one quarter (art. 106)
-[@loi148-2019, *Gazette* pp. 64-65]. The pension is shared again from the month after a daughter or
+[@loi148-2019, *Gazette* pp. 64-65, read on a reproduction]. The pension is shared again from the month after a daughter or
 sister is divorced or widowed, or a son or brother becomes unable to earn a living (art. 107)
-[@loi148-2019, *Gazette* p. 65].
+[@loi148-2019, *Gazette* p. 65, read on a reproduction].
 
 <!-- TODO (juriste) : règlement d'exécution (preuve du mariage art. 99, preuve de l'entretien art. 101,
 procédure de l'art. 102 et de la prime de l'art. 105) : non lu. -->
@@ -666,35 +666,35 @@ On death, the law adds payments to the pension. *Funeral expenses* (نفقات �
 months of pension; they are paid within three days to the widow or widower, failing whom to the
 eldest child, failing whom to whoever proves to have paid them (art. 32). A *death grant* equal to
 the wage or pension of the month of death and of the two following months is paid by the employer
-or the paying fund (art. 33) [@loi148-2019, *Gazette* p. 33]. When an insured person goes missing,
+or the paying fund (art. 33) [@loi148-2019, *Gazette* p. 33, read on a reproduction]. When an insured person goes missing,
 the family receives from the month of disappearance an allowance equal to the pension that would
 be due on death; after four years, the date of disappearance counts as the end of service
-(art. 34) [@loi148-2019, *Gazette* p. 34]. When service ends by death or by total or partial
+(art. 34) [@loi148-2019, *Gazette* p. 34, read on a reproduction]. When service ends by death or by total or partial
 disability that gives a right to a pension, and on death or total disability caused by a work injury
 after service has ended, an additional compensation of a percentage of the annual wage, decreasing with the age at the date of death (art. 31 and table No. 6:
 267 % up to age 25, 200 % at 35, 100 % at 50, 33 % at 60, 25 % up to 62 and 20 % above; fractions of a
-year count as a full year) [@loi148-2019, *Gazette* pp. 32 and 153], is raised by 50 % when the event is a work injury and doubled when the deceased leaves no survivor
-[@loi148-2019, *Gazette* pp. 32-33].
+year count as a full year) [@loi148-2019, *Gazette* pp. 32 and 153, read on a reproduction], is raised by 50 % when the event is a work injury and doubled when the deceased leaves no survivor
+[@loi148-2019, *Gazette* pp. 32-33, read on a reproduction].
 
 The *end-of-service gratuity* (نظام المكافأة) covers employees: the contributions of 1 % of the
 employee and 1 % of the employer (@tbl-sc-rates) go to a personal account, credited with its
 return, whose balance is paid when a pension falls due or a lump-sum compensation is paid
-(art. 36-37) [@loi148-2019, *Gazette* pp. 35-36]. The
+(art. 36-37) [@loi148-2019, *Gazette* pp. 35-36, read on a reproduction]. The
 [*supplementary pension*](#g-pension-complementaire), open to wages above the maximum contribution
 wage (@sec-sc-rates), is also built on a personal account: the part of the wage above the
 maximum, counted up to the maximum itself, is credited with the contributions; on entitlement,
 the balance is divided by a life annuity factor, set by an experts' committee and fixed by a decision
 of the president of the Authority with the board's approval, revised every five years, to give the
-pension, which is added to the main pension and shares in its yearly increases (art. 38-40) [@loi148-2019, *Gazette* pp. 36-37].
+pension, which is added to the main pension and shares in its yearly increases (art. 38-40) [@loi148-2019, *Gazette* pp. 36-37, read on a reproduction].
 
 For the periods before 2020, the gratuity is one month of wage for each year of contribution, on the
 basic wage of art. 156; for periods under the gratuity scheme of art. 34 of Law No. 79 of 1975, it is
 paid on that basis on reaching pension age or on death, and in the other cases it is computed by table
-No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89].
+No. 4 of Law No. 79 of 1975, on the age at 1 January 2020 (art. 157) [@loi148-2019, *Gazette* pp. 88-89, read on a reproduction].
 That table, "amounts due for counting a past period in the period of contribution", gives for each age an amount
 in pounds for each year of service counted in the insurance and for each pound of monthly wage: 2.100 EGP up to
 age 38, rising every year to 3.015 EGP at 59 and 3.126 EGP at 60 and over; a fraction of a year counts as a whole
-year (@tbl-sc-1975-table4) [@loi79-1975, *Gazette* p. 846].
+year (@tbl-sc-1975-table4) [@loi79-1975, *Gazette* p. 846, read on a reproduction].
 
 | Age | Up to 38 | 40 | 45 | 50 | 55 | 59 | 60 and over |
 |:----|----:|----:|----:|----:|----:|----:|----:|
@@ -703,7 +703,7 @@ year (@tbl-sc-1975-table4) [@loi79-1975, *Gazette* p. 846].
 : Amount for each year of service and each pound of monthly wage, by age, extract of table No. 4 of Law No. 79 of 1975 (1975 text) {#tbl-sc-1975-table4}
 
 Source: Law No. 79 of 1975, table No. 4 (تحديد المبالغ المستحقة لحساب المدة السابقة ضمن مدة الاشتراك)
-[@loi79-1975, *Gazette* p. 846]. The table gives every age from 38 to 60. Values as printed in 1975: the notes on
+[@loi79-1975, *Gazette* p. 846, read on a reproduction]. The table gives every age from 38 to 60. Values as printed in 1975: the notes on
 the share of the amount due in particular cases were later replaced, and a later change of the amounts themselves
 has not been checked.
 
@@ -713,7 +713,7 @@ reproduction, texte des notes nouvelles non trouvé) ; modification ultérieure 
 
 Old-age, disability and death
 pensions due under the law are increased by an amount equal to the difference between 450 EGP and
-33 % of the whole pension at the date it falls due (art. 163) [@loi148-2019, *Gazette* p. 90].
+33 % of the whole pension at the date it falls due (art. 163) [@loi148-2019, *Gazette* p. 90, read on a reproduction].
 The implementing regulations add the rules of payment: the 33 % are computed on the whole pension
 without the disability allowance of art. 35 and the grant of Decision of the President No. 458 of
 1998; the increase is due only once, when the pension is first settled; it is not due on a partial
@@ -737,7 +737,7 @@ Authority, grants pensioners reduced fares on rail and on state-owned urban publ
 entry to clubs, museums, cinemas and theatres owned by the state, reduced stays in the treatment homes of the state administration and
 trips organised by the state at home and abroad, and priorities on EgyptAir and in the facilities of
 Nasser Social Bank and other banks; the reduction never exceeds 75 % of the official price (art. 97) [@loi148-2019, *Gazette*
-pp. 58-60].
+pp. 58-60, read on a reproduction].
 
 <!-- TODO (juriste) : facteur de rente viagère de l'art. 40 (valeurs) : décision de l'Autorité 3227/2023,
 Waqa'i n° 218 du 2/10/2023 selon la presse (fascicule non lu). -->
@@ -746,16 +746,16 @@ Waqa'i n° 218 du 2/10/2023 selon la presse (fascicule non lu). -->
 
 | Effect | Scope | Text and articles | Before → after |
 |:-------|:------|:------------------|:---------------|
-| 1 January 2020 []{#r-sc-ben-2020} | break | Law No. 148 of 2019, art. 21-41 and 98-103, tables 5 and 7 [@loi148-2019] | Pension rules of Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980 → one formula: age coefficient for each year, ceiling 80 %, minimum 65 % of the minimum contribution wage; 120 months for an old-age pension |
-| 1 July 2020 []{#r-sc-inc-2020} | adjustment | Decision of the President No. 371 of 2020, art. 1 [@president-decision-371-2020] | Pensions +14 %, within the bounds of @tbl-sc-increases |
-| 1 July 2021 []{#r-sc-inc-2021} | adjustment | Decision of the President No. 260 of 2021, art. 1 [@president-decision-260-2021] | Pensions +13 %, within the bounds of @tbl-sc-increases |
-| 1 April 2022 []{#r-sc-inc-2022} | adjustment | Decision of the President No. 139 of 2022, art. 1 [@president-decision-139-2022] | Pensions +13 %, within the bounds of @tbl-sc-increases |
-| 1 April 2023 []{#r-sc-inc-2023} | adjustment | Decision of the President No. 187 of 2023, art. 1 [@president-decision-187-2023] | Pensions +15 %, within the bounds of @tbl-sc-increases |
-| 1 March 2024 []{#r-sc-inc-2024} | adjustment | Decision of the President No. 183 of 2024, art. 1 [@president-decision-183-2024] | Pensions +15 %, within the bounds of @tbl-sc-increases |
-| 1 January 2025 []{#r-sc-ben-2025} | step | Law No. 148 of 2019, art. 21, points 1, 5 and 6 [@loi148-2019] | Old-age pension: 120 → 180 months of contribution; early exit: 240 → 300 months |
+| 1 January 2020 []{#r-sc-ben-2020} | break | Law No. 148 of 2019, art. 21-41 and 98-103, tables 5 and 7 [@loi148-2019, read on a reproduction] | Pension rules of Laws No. 79 of 1975, 108 of 1976, 50 of 1978 and 112 of 1980 → one formula: age coefficient for each year, ceiling 80 %, minimum 65 % of the minimum contribution wage; 120 months for an old-age pension |
+| 1 July 2020 []{#r-sc-inc-2020} | adjustment | Decision of the President No. 371 of 2020, art. 1 [@president-decision-371-2020, read on a reproduction] | Pensions +14 %, within the bounds of @tbl-sc-increases |
+| 1 July 2021 []{#r-sc-inc-2021} | adjustment | Decision of the President No. 260 of 2021, art. 1 [@president-decision-260-2021, read on a reproduction] | Pensions +13 %, within the bounds of @tbl-sc-increases |
+| 1 April 2022 []{#r-sc-inc-2022} | adjustment | Decision of the President No. 139 of 2022, art. 1 [@president-decision-139-2022, read on a reproduction] | Pensions +13 %, within the bounds of @tbl-sc-increases |
+| 1 April 2023 []{#r-sc-inc-2023} | adjustment | Decision of the President No. 187 of 2023, art. 1 [@president-decision-187-2023, read on a reproduction] | Pensions +15 %, within the bounds of @tbl-sc-increases |
+| 1 March 2024 []{#r-sc-inc-2024} | adjustment | Decision of the President No. 183 of 2024, art. 1 [@president-decision-183-2024, read on a reproduction] | Pensions +15 %, within the bounds of @tbl-sc-increases |
+| 1 January 2025 []{#r-sc-ben-2025} | step | Law No. 148 of 2019, art. 21, points 1, 5 and 6 [@loi148-2019, read on a reproduction] | Old-age pension: 120 → 180 months of contribution; early exit: 240 → 300 months |
 | 1 July 2025 []{#r-sc-inc-2025} | adjustment | Decision of the President No. 325 of 2025, art. 1 [@president-decision-325-2025] | Pensions +15 %, within the bounds of @tbl-sc-increases |
 | 1 July 2026 []{#r-sc-inc-2026} | adjustment | Decision of the President No. 271 of 2026, art. 1 [@president-decision-271-2026; @nosi-pension-increase-2026] | Pensions +15 %, within the bounds of @tbl-sc-increases |
-| 1 July 2040 []{#r-sc-ben-2040} | step | Law No. 148 of 2019, art. 41 [@loi148-2019] | Statutory age of 60 → unified at 65, gradually, by decision of the Prime Minister |
+| 1 July 2040 []{#r-sc-ben-2040} | step | Law No. 148 of 2019, art. 41 [@loi148-2019, read on a reproduction] | Statutory age of 60 → unified at 65, gradually, by decision of the Prime Minister |
 
 : Benefits of Law No. 148 of 2019, texts date by date, 2020-2040 {#tbl-sc-benefits-registre}
 
@@ -774,20 +774,20 @@ the [settlement wage](#g-salaire-liquidation) of art. 22, increased, where the d
 year until the insured person reaches the age of 60, in fact or by deeming, each increase counting in
 the pension on which the next is computed (art. 51); a permanent partial disability of 35 % or more gives
 the same share of that pension (art. 52); below 35 %, a single payment of four years of that
-share (art. 53) [@loi148-2019, *Gazette* pp. 41-42]. A *work injury* (art. 2, item 15) is an
+share (art. 53) [@loi148-2019, *Gazette* pp. 41-42, read on a reproduction]. A *work injury* (art. 2, item 15) is an
 occupational disease listed in table No. 1, an accident that occurs during or because of the work, or
 an accident on the way to or from work, provided the journey is not interrupted or diverted
-[@loi148-2019, *Gazette* p. 7]. The cover reaches the employees of the first category of art. 2 and also private-sector
+[@loi148-2019, *Gazette* p. 7, read on a reproduction]. The cover reaches the employees of the first category of art. 2 and also private-sector
 workers under 18, apprentices and industrial pupils, students in summer employment, persons doing
 public service and persons employed after retirement age, who are not covered for old age,
-disability and death (art. 45) [@loi148-2019, *Gazette* p. 39].
+disability and death (art. 45) [@loi148-2019, *Gazette* p. 39, read on a reproduction].
 
 After an earlier injury, if the
 disability left by all injuries together stays below 35 %, the new injury alone is compensated; at
 35 % or more, the pension is computed on all injuries together, less any lump sum already paid and
 never below the earlier pension (art. 56); the partial disability is rated by table No. 2 or, failing that,
 by the loss of earning capacity shown in the medical certificate (art. 55) [@loi148-2019, *Gazette*
-pp. 42-43]. Where the disability ends the employment because the employer has no other work for the insured
+pp. 42-43, read on a reproduction]. Where the disability ends the employment because the employer has no other work for the insured
 person, the pension is raised as in the last paragraph of art. 51 (art. 52). An insured person who draws no
 wage (the groups of items 1 to 4 of art. 45) receives for death or total disability at least the [minimum
 pension](#g-pension-minimale) of art. 24 and not less than the fixed minimum of art. 163; the rules for partial disability apply
@@ -810,7 +810,7 @@ allow a longer period on medical grounds (art. 58); the pension is adjusted from
 with a single payment under art. 53 if the disability falls below 35 % (art. 59); it is stopped if
 the insured person does not attend a requested examination, unless the Authority accepts his reasons
 (art. 60) [@loi148-2019, *Gazette*
-pp. 44-45].
+pp. 44-45, read on a reproduction].
 
 ### Occupational diseases and degrees of disability {#sec-sc-disability-tables}
 
@@ -819,7 +819,7 @@ each disease by a code, its causative agent and the kinds of work that expose to
 two parts: diseases caused by agents arising from the work (chemical, physical and biological agents), then
 diseases by function and organ of the body (respiratory system, skin and mucous membranes, musculoskeletal
 disorders, mental and behavioural disorders, others); it has no separate part for occupational cancers
-(@tbl-sc-occupational-diseases) [@loi148-2019, table No. 1, *Gazette* pp. 94-119].
+(@tbl-sc-occupational-diseases) [@loi148-2019, table No. 1, *Gazette* pp. 94-119, read on a reproduction].
 
 | Part | Group | Entries | Examples |
 |:--|:--|--:|:--|
@@ -834,7 +834,7 @@ disorders, mental and behavioural disorders, others); it has no separate part fo
 
 : Occupational diseases by group, Law No. 148 of 2019, table No. 1 {#tbl-sc-occupational-diseases .tableau-prose}
 
-Source: Law No. 148 of 2019, table No. 1 (أمراض المهنة) [@loi148-2019, *Gazette* pp. 94-119]; count of the coded
+Source: Law No. 148 of 2019, table No. 1 (أمراض المهنة) [@loi148-2019, *Gazette* pp. 94-119, read on a reproduction]; count of the coded
 entries and summary of their titles. The third column of the table, the kinds of work exposed, is not summarised.
 
 <!-- Tableau 1 transcrit (codes et intitulés, sans la colonne des métiers) par deux lectures, écarts tranchés sur
@@ -846,7 +846,7 @@ Table No. 2, "assessment of
 the degree of disability", has three parts: organic losses (about 340 lines, from amputations of the limbs,
 fingers and toes to injuries of the head, the senses, the trunk and the internal organs, some with a separate
 rate for the right and the left side, some with a range), loss of sight, and loss of hearing; it is read with
-notes on how to rate the cases it does not name [@loi148-2019, table No. 2, *Gazette* pp. 120-142]. A few
+notes on how to rate the cases it does not name [@loi148-2019, table No. 2, *Gazette* pp. 120-142, read on a reproduction]. A few
 values of table No. 2:
 
 | Loss | Degree of disability |
@@ -860,7 +860,7 @@ values of table No. 2:
 
 : Degree of disability for some organic losses, Law No. 148 of 2019, table No. 2 {#tbl-sc-disability .tableau-prose}
 
-Source: Law No. 148 of 2019, table No. 2 [@loi148-2019, *Gazette* p. 120]. These are
+Source: Law No. 148 of 2019, table No. 2 [@loi148-2019, *Gazette* p. 120, read on a reproduction]. These are
 selected lines, not the whole table.
 
 The notes to the first part set the general rules: the rates assume a healed stump without complications,
@@ -868,7 +868,7 @@ and are raised for those that remain; for a left-handed person, injuries of the 
 those of the right; an organ that has wholly and permanently lost its function counts as lost, and a partial loss
 of function is rated in proportion; and, except in the cases of art. 52, point 3, the loss of part of an organ
 listed in the table is rated within the rate for the loss of that organ and may never exceed it [@loi148-2019,
-*Gazette* p. 139]. Loss of sight is rated eye by eye from the visual acuity (@tbl-sc-sight).
+*Gazette* p. 139, read on a reproduction]. Loss of sight is rated eye by eye from the visual acuity (@tbl-sc-sight).
 
 | Visual acuity | 6/6 | 6/9 | 6/12 | 6/18 | 6/24 | 6/36 | 6/60 | 5/60 | 4/60 | 3/60 | 2/60 | 1/60 |
 |:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
@@ -878,17 +878,17 @@ listed in the table is rated within the rate for the loss of that organ and may 
 
 : Degree of disability for loss of sight in one eye, Law No. 148 of 2019, table No. 2, second part {#tbl-sc-sight}
 
-Source: Law No. 148 of 2019, table No. 2, second part (فقد الإبصار) [@loi148-2019, *Gazette* p. 140].
+Source: Law No. 148 of 2019, table No. 2, second part (فقد الإبصار) [@loi148-2019, *Gazette* p. 140, read on a reproduction].
 The disability is the difference between the rates for the sight before and after the injury where a record of
 the earlier sight exists, the eye being presumed sound (6/6) otherwise; the loss of sight of a single remaining
-eye counts as total disability [@loi148-2019, *Gazette* pp. 140-141].
+eye counts as total disability [@loi148-2019, *Gazette* pp. 140-141, read on a reproduction].
 
 For hearing, an ear is sound up to a loss of 15 decibels; each decibel lost beyond 15 counts for 1.5 % of loss
 of hearing in that ear; an average loss of 85 decibels in both ears is a total loss, rated at 55 % disability;
 when the two ears are unequally hit, the loss for both is the loss of the better ear times five plus the loss of
 the worse ear, divided by six; without a record of earlier hearing, half a decibel is added for each year of age
 above 45. In every case the disability must have become stable, and the rate is rounded to the nearest whole
-percentage point [@loi148-2019, table No. 2, third part, *Gazette* pp. 141-142].
+percentage point [@loi148-2019, table No. 2, third part, *Gazette* pp. 141-142, read on a reproduction].
 
 <!-- Tableau 2 transcrit le 27/12/2026 (deux lectures identiques valeur à valeur, 336 lignes chiffrées + 12 lignes
 vue) : séries egypte-loi-148-2019-tableau2.csv et -tableau2-vue.csv du dépôt de sources. Partie 3 (ouïe) lue une
@@ -910,7 +910,7 @@ apply to the groups of items 1 and 2 of art. 2 or to pensioners (art. 73); the c
 disease it equals the contribution wage until the insured person recovers, is stable enough to resume
 work, or is found totally disabled (art. 76); maternity leave is paid
 at 75 % of the wage, after at least ten months of contribution (art. 77) [@loi148-2019,
-*Gazette* pp. 50-52].
+*Gazette* pp. 50-52, read on a reproduction].
 
 ### Unemployment {#sec-sc-unemployment}
 
@@ -921,7 +921,7 @@ of art. 2: workers of public-sector and public-business-sector units and their a
 (item 5) are outside it, as are employers and the self-employed. Workers in casual or temporary work
 are excluded, notably contracting workers, itinerant day-labour gangs (*tarahil*), seasonal workers
 and those in loading and unloading, road transport, farming and fishing; the insured person must not
-be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54].
+be over 60 (art. 85) [@loi148-2019, *Gazette* pp. 7-8 and 54, read on a reproduction].
 
 Unemployment insurance is financed by 1 % of
 wages paid by the employer (art. 86); it requires a year of contribution, of which the six months
@@ -945,7 +945,7 @@ payment stops, and resumes when the cause ceases, if he fails to report to the e
 refuses the training it orders; it is also suspended during military service, and where he earns a
 wage or draws a pension below the allowance only the difference is paid (art. 92). When the cause of the end of service is disputed, 40 % of
 the last wage is paid for four weeks while the labour office gives its opinion, and sums wrongly paid
-are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58].
+are recovered (art. 93) [@loi148-2019, *Gazette* pp. 54-58, read on a reproduction].
 
 ## Pensions paid and the accounts of the Authority {#sec-sc-nosi-accounts}
 
@@ -1095,7 +1095,7 @@ of 2012 (women heads of household), Law No. 86 of 2012 (children below school ag
 of 2014 (farmers and agricultural workers), Law No. 3 of 2017 and Presidential Decree No. 1209 of
 1964 (Health Insurance Organization), together with any provision of the Social Insurance Law
 (Law No. 79 of 1975) or of any other law that conflicts with the new law (issuing law, art. 3)
-[@loi2-2018, p. 4-5].
+[@loi2-2018, p. 4-5, read on a reproduction].
 
 | Phase | Governorates |
 |:------|:-------------|
@@ -1144,7 +1144,7 @@ deduction [@loi155-2026, art. 1, *Gazette* p. 2].
 
 : Contributions to the comprehensive health insurance, Law No. 2 of 2018 {#tbl-sc-uhi}
 
-Source: Law No. 2 of 2018, art. 40 and tables 1-2 [@loi2-2018].
+Source: Law No. 2 of 2018, art. 40 and tables 1-2 [@loi2-2018, read on a reproduction].
 
 The insured person also pays a share of the cost of some services, a
 [*co-payment*](#g-ticket-moderateur) (table 3): 100 EGP for a home
@@ -1173,12 +1173,12 @@ disabilities unable to earn a living and without income; residents of disaster a
 and persons whose income does not meet their basic needs, judged on income, minimum contribution
 wage, property, electricity or telephone consumption and private school fees. The State bears the
 cost of the system for them, and the criteria are reviewed every two years
-[@pm-decree-4586-2023, art. 1-2, *Gazette* p. 3-5]. The decree replaces decree No. 1948 of 2019
+[@pm-decree-4586-2023, art. 1-2, *Gazette* p. 3-5, read on a reproduction]. The decree replaces decree No. 1948 of 2019
 (art. 6); it does not set the rate of 5 %.
 
 Besides contributions, investment returns, the payments of the Treasury, fees for other services,
 grants, loans and donations, art. 40 allocates to the system a list of levies ("other sources"),
-as enacted in 2018 [@loi2-2018, art. 40, *Gazette* p. 35-36]:
+as enacted in 2018 [@loi2-2018, art. 40, *Gazette* p. 35-36, read on a reproduction]:
 
 - 75 piastres on each packet of cigarettes sold on the local market, locally made or imported,
   raised by 25 piastres every three years up to 1.50 EGP; 10 % of the value of each unit sold of
@@ -1202,7 +1202,7 @@ makes it deductible ([Personal income tax, provisions outside the schedule amend
 it, together with the reference to collection rules set by the regulations [@loi155-2026, art. 2,
 *Gazette* p. 2]. The 2018 *Gazette* prints the rate of that contribution as "0.0025 %", next to
 the words "two and a half per thousand", which give the 0.25 % used here [@loi2-2018, art. 40,
-*Gazette* p. 35].
+*Gazette* p. 35, read on a reproduction].
 
 The other amendment of Law No. 2 of 2018 found so far does not touch its financing. Law No. 151 of
 2019, which set up the Unified Procurement Authority and the Egyptian Drug Authority, rewrote the
@@ -1229,13 +1229,13 @@ insurance laws. Both are run by the Health Insurance Organization (الهيئة 
 and Law No. 2 of 2018 suspends both, governorate by governorate (@sec-sc-uhi).
 
 Law No. 99 of 1992, published in the *Gazette* of 30 July 1992 and in force the next day, creates a
-health insurance for students (art. 1 and 13) [@loi99-1992]. It covers in particular children in
+health insurance for students (art. 1 and 13) [@loi99-1992, read on a reproduction]. It covers in particular children in
 kindergartens, students in basic education, general and technical secondary education,
 five-year technical schools, experimental secondary schools for future teachers, private schools
 and al-Azhar institutes. A decision of the Prime Minister may add other groups of students and set
 their contributions, at up to twice the amounts of the law. The law was to apply gradually, to the
 groups and bodies named by the Minister of Health, within five years at most; then the insurance
-became compulsory for all students (art. 2) [@loi99-1992, *Gazette* p. 3-4].
+became compulsory for all students (art. 2) [@loi99-1992, *Gazette* p. 3-4, read on a reproduction].
 
 Decree-law No. 86 of 2012, published in the *Gazette* of 2 September 2012 and in force the next day,
 extends compulsory insurance to all newborns and children below the age of basic education who do
@@ -1248,7 +1248,7 @@ Both schemes are financed by flat annual contributions, paid by the student or t
 by a payment of the Treasury for each child (@tbl-sc-students). In 1992 the student paid 4 EGP a
 year; in fee-paying private kindergartens and schools, the contribution was 10 % of the annual
 school fees, up to 50 EGP. The Treasury paid 12 EGP for each student of state schools and
-kindergartens and of subsidised private schools (art. 3, a-b) [@loi99-1992, *Gazette* p. 4]. Law
+kindergartens and of subsidised private schools (art. 3, a-b) [@loi99-1992, *Gazette* p. 4, read on a reproduction]. Law
 No. 3 of 2017, in force on 16 January 2017, replaces these rules: every student covered pays
 12 EGP a year, whatever the school, and the Treasury pays 15 EGP for each of them; for young
 children, the guardian pays 12 EGP instead of 8 and the Treasury 15 EGP instead of 12 [@loi3-2017,
@@ -1261,7 +1261,7 @@ art. 1, *Gazette* p. 4-5].
 
 : Annual contributions to the health insurance of students and of children below school age, EGP per child {#tbl-sc-students}
 
-Source: Law No. 99 of 1992, art. 3 [@loi99-1992]; Decree-law No. 86 of 2012, art. 3 [@dl86-2012];
+Source: Law No. 99 of 1992, art. 3 [@loi99-1992, read on a reproduction]; Decree-law No. 86 of 2012, art. 3 [@dl86-2012];
 Law No. 3 of 2017, art. 1 [@loi3-2017].
 
 The 1992 law adds other resources for students: a third of the price of medicines dispensed outside
@@ -1269,7 +1269,7 @@ hospital, paid by the student, save for chronic diseases defined by the Minister
 of 3 to 5 EGP for each home visit, according to the place of residence; grants and donations; and
 a health insurance duty of 10 piastres on every 20 cigarettes sold on the local market, local or
 foreign, collected under rules set by the Minister of Finance in agreement with the Minister of
-Health (art. 3, c-f) [@loi99-1992, *Gazette* p. 4-5]. Those rules are in Minister of Finance
+Health (art. 3, c-f) [@loi99-1992, *Gazette* p. 4-5, read on a reproduction]. Those rules are in Minister of Finance
 decision No. 290 of 1992; a decision of 23 February 2015 (No. 120) amending them was withdrawn the
 next day [@arr125-2015, p. 2]. A share of the value added tax on cigarettes has been earmarked for the Health
 Insurance Organization since 2017 ([Value added tax, the table: tobacco and other goods](../vat/index.html#sec-vat-table)).
@@ -1279,7 +1279,7 @@ created by the Social Insurance Law (Law No. 79 of 1975), in a special account o
 Insurance Organization whose financial position is reviewed each year. Under the 1992 law, the
 Treasury covers any deficit that the reserves cannot meet, and a decision of the Prime Minister
 may raise or lower the contributions in the light of that review (art. 8) [@loi99-1992, *Gazette*
-p. 7]; Law No. 3 of 2017 gives the Prime Minister the same power for young children [@loi3-2017,
+p. 7, read on a reproduction]; Law No. 3 of 2017 gives the Prime Minister the same power for young children [@loi3-2017,
 art. 1, *Gazette* p. 5]. The contributions are exempt from all taxes and fees (Law No. 99 of 1992,
 art. 12; Decree-law No. 86 of 2012, art. 8).
 

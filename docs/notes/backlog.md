@@ -23,10 +23,12 @@
       de la Cour de cassation (cc.gov.eg, via Wayback ; identifiants à trouver texte par texte), SIS (JO depuis mai 2024,
       Waqa'i), ETA (pages « lois » IR et TVA déjà dépouillées). L'ETA ne publie que des versions consolidées de 79/1975
       (tableau 4 aux valeurs modifiées depuis 1975, à dater) et de 8/1997 (art. 16-19 abrogés) : non concordantes.
-- [ ] Pages : la consigne « une valeur n'entre dans une page que si elle est `verifie` » vise désormais 84 entrées
-      `reproduction` dont les valeurs sont publiées (impôt sur le revenu 1939-2000, timbre, développement, assurances
-      sociales, pensions, investissement) ; choix à faire : mention « lu sur reproduction » (déjà faite pour une
-      partie) ou retrait. Signalé à roadmap le 2026-12-30.
+- [x] Pages, Q412 c (2026-12-31, tranchée par l'auteur) : mention « read on a reproduction » ajoutée à 286 citations
+      (8 chapitres) des textes dont toutes les entrées du registre sont en `reproduction` ; citations déjà assorties
+      d'une mention laissées telles quelles ; glossaire (définitions, sans valeurs) non touché. Clés visées :
+      `docs/notes/q412c-cles-reproduction.txt`. Quand une entrée passe `verifie`, retirer la mention de ses citations.
+- [ ] Rattrapage Q412 c / Q404 c : passer en `verifie` les reproductions par une transcription de la Cour de cassation
+      (cc.gov.eg) ou une autre source officielle concordante, nommée dans la note ; puis retirer les mentions.
 - [x] Autres hébergeurs tiers (Q389 b / Q404 c, 2026-12-31, consigne roadmap, policy-guides-sources-egypt#38 ; note
       `docs/notes/q389b-autres-hebergeurs-2026-12-31.md` du dépôt de sources) : 8 entrées `verifie` sur copie de tiers
       revues ; gardées : arrêtés MF 125/2021 et 190/2025 (copies du ministère des Finances ajoutées au corpus), décret-loi
