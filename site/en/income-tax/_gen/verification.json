@@ -1,10 +1,10 @@
 {
  "_income_tax.qmd": {
   "banner": "**Verification status**: first draft, 1 figure matching an official source (World Bank). [How this guide is verified](../verification.html)",
-  "level": 3
+  "level": 1
  },
  "index.qmd": {
   "banner": "**Verification status**: first draft, 1 figure matching an official source (World Bank). [How this guide is verified](../verification.html)",
-  "level": 3
+  "level": 1
  }
 }
