@@ -167,16 +167,17 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "b22047355ae20a810070275e72c580487ab8a4f6",
+   "empreinte": "ae3e5c31f196b0f56c0a710cdc27f6b0e403550d",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "9d5da61fae3736fafe5020de1e3cdd656cd810cf",
+   "empreinte_titres": "cfdd81a2b22fc31a566f659008c7e9c7910e5b44",
    "figures": 0,
-   "mots_prose": 282,
+   "mots_prose": 502,
    "n_cellules": 0,
    "titres": [
     "Contribute",
     "How to contribute",
     "Texts looked for",
+    "Administered prices of subsidised goods",
     "Cash transfers Takāful and Karāma"
    ]
   },
@@ -566,8 +567,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "f196c53f37c8a6074f403b917b84a4135d6fc136",
-   "empreinte_cellules": "d830ddac02b651b766c540b41bfd570c03c3e0ee",
+   "empreinte": "3b63e3c361599a3b30b12cec9e97f1351d8cb8ba",
+   "empreinte_cellules": "1a164c94dc658aaf79fa9a38342eb869dd12b901",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
