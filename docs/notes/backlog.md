@@ -3,6 +3,17 @@
 Ébauche créée le 2026-12-08 (session sources-mena, 18e). Les TODO de chaque page
 (`<!-- TODO … -->`) sont repris ici.
 
+## Noyau et niveau 2 (GUI-69, consigne core du 31/12/2026)
+
+- [x] Plans `docs/notes/<volume>-plan.yml` des 5 chapitres du noyau ; dispositifs `vat.yml` (7 étapes, 2016-2026) et
+      `subsidies.yml` (prix administrés : pain 2024, butane 2019-2026 ; 7 étapes, une seule `verifie`, 715/2026).
+      ppg-verification : 42 dispositions datées, 0 prouvée.
+- [ ] Preuve des dispositions (k > 0) : le guide n'a pas de registre des citations au format du socle
+      (`sources/citations-jo.yml` ou `[mcp] citations`, entrées `verifie` + `sha256`) ; le registre du dépôt de
+      sources est d'un autre format. Pont ou semis (`ppg-verification --seed-citations`) à décider avec core.
+- [ ] Q438 a : encadré « avant AAAA, non vérifié » pour l'historique antérieur à la première étape prouvée :
+      attendre la consigne de core pour le marquage.
+
 ## Journal officiel en MCP (TXT-10 lot 5, 2026-12-28)
 
 - [x] 128/2008 (2026-12-28) : loi de budget 2008/09, art. 9 (et non art. 2) p. 8 du JO n° 25 تابع (أ) du 19/6/2008 ;
