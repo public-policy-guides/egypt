@@ -97,7 +97,7 @@
    "empreinte_cellules": "c04ed7548f2daaec2d616a906c57e44b5c7dd429",
    "empreinte_titres": "3e6123d56d8109daeb47a6a0d04ecbaf30eed470",
    "figures": 0,
-   "mots_prose": 3279,
+   "mots_prose": 3311,
    "n_cellules": 999,
    "titres": [
     "Table of contents",
@@ -140,11 +140,11 @@
    ]
   },
   "en/cash-transfers/index.html": {
-   "empreinte": "7d8e7248ed021f846c27bfcab2834ef6e15da0cc",
-   "empreinte_cellules": "bfff6b4b58d035a3d96fa78ee3fac435e6f4db97",
+   "empreinte": "cb45935563a50a924fd52db1ef6520eab54e731b",
+   "empreinte_cellules": "c5b33cc3aa978e568c0de04b0db7bd8c4f5eb0ed",
    "empreinte_titres": "294247662f1cdd853c2a9a75552bb42f76fcc7ac",
    "figures": 0,
-   "mots_prose": 8971,
+   "mots_prose": 9116,
    "n_cellules": 371,
    "titres": [
     "Table of contents",
@@ -213,7 +213,7 @@
    "empreinte_cellules": "013bf40bfa45495606175b4bb56b1f75ea4f17e2",
    "empreinte_titres": "74512acb1e98e74fb6088f5a975d2d7f5911c817",
    "figures": 1,
-   "mots_prose": 9068,
+   "mots_prose": 9190,
    "n_cellules": 486,
    "titres": [
     "Table of contents",
@@ -265,11 +265,11 @@
    "titres": []
   },
   "en/income-tax/index.html": {
-   "empreinte": "f9d16f675d68d5638200c5197d1d7a0198b87d4a",
-   "empreinte_cellules": "7068165cf88af06a3f1a2dd0a09d14fbb03c5d55",
+   "empreinte": "b8ac6b40356698ca8ef45b4bf3f32e25c7af566c",
+   "empreinte_cellules": "5f7b9a8072e0e705fd0d3fdfca47f4edbee89ad0",
    "empreinte_titres": "4b34a360b329a2937462bcbef8e21ae040878d8b",
    "figures": 1,
-   "mots_prose": 11600,
+   "mots_prose": 11624,
    "n_cellules": 418,
    "titres": [
     "Table of contents",
@@ -345,7 +345,7 @@
    "empreinte_cellules": "ab311c6050b48c67e90ab56d01c62fe4e4e11bb5",
    "empreinte_titres": "fd2632396338ff7125053aac86c712732b857f3a",
    "figures": 1,
-   "mots_prose": 6705,
+   "mots_prose": 6895,
    "n_cellules": 885,
    "titres": [
     "Table of contents",
@@ -409,11 +409,11 @@
    "titres": []
   },
   "en/social-contributions/index.html": {
-   "empreinte": "c35a28126dfb01d049374488571299fe3a4a9f79",
-   "empreinte_cellules": "474327c8b7257e88e5284d14900f910192bcbd7f",
+   "empreinte": "c20a58e0ac8931849e1803b989de2ea492801ad7",
+   "empreinte_cellules": "61ec90f7fc8f859526fc8582ea0f3d04ec77c1fe",
    "empreinte_titres": "81502894c28d19cb745aedcea7e94062f0910dc4",
    "figures": 0,
-   "mots_prose": 14267,
+   "mots_prose": 14646,
    "n_cellules": 826,
    "titres": [
     "Table of contents",
@@ -476,11 +476,11 @@
    "titres": []
   },
   "en/subsidies/index.html": {
-   "empreinte": "1b8026612747244a8aabd4d3fcd95c05cfc1f6c3",
-   "empreinte_cellules": "bf58d06d869fb59e9bb5c06eac50667c98fe1811",
+   "empreinte": "ab8e16b5f496f1502ad8b0f44686140fe37cb395",
+   "empreinte_cellules": "d7590f87e1426a474e3f82d4fed43731fdfca115",
    "empreinte_titres": "0fcc1300db5ad3814a062a9111b4f30eb2261452",
    "figures": 1,
-   "mots_prose": 11747,
+   "mots_prose": 11860,
    "n_cellules": 1055,
    "titres": [
     "Table of contents",
@@ -540,11 +540,11 @@
    "titres": []
   },
   "en/vat/index.html": {
-   "empreinte": "31f471d240ecdf911434e17dee87437d746397d9",
-   "empreinte_cellules": "baf9674178fffed45cdcf58212c589ec9b94fb77",
+   "empreinte": "db883cae8ce228b46aec5dc553f428a13dc720b2",
+   "empreinte_cellules": "928947e4a5219dfbaf1dc1f224005bb74252d558",
    "empreinte_titres": "7615667c502d94276fbf7437b7da464a4e4806f2",
    "figures": 1,
-   "mots_prose": 9812,
+   "mots_prose": 9877,
    "n_cellules": 343,
    "titres": [
     "Table of contents",
