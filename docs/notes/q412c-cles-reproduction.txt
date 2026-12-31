@@ -1,4 +1,5 @@
 # Q412 c (2026-12-31) : clés de référence citées avec la mention « read on a reproduction »
+# 2026-12-31 (Q417 a) : dl51-2011 retirée (verifie, ministère des Finances) ; loi114-2008 gardée pour ses art. 7-8, son art. 12 est verifie (Cour de cassation).
 alsolta-tk-2023-08
 andersen-loi-196-2008-property-tax-2025
 arr249-2023
@@ -16,7 +17,6 @@ decision-576-2021-fund-contracts
 decret-loi49-2011
 dl104-2012
 dl27-2015
-dl51-2011
 eg-loi-111-1980
 eg-loi-155-2002
 eg-loi-31-2023
