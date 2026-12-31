@@ -27,8 +27,20 @@
       `reproduction` dont les valeurs sont publiées (impôt sur le revenu 1939-2000, timbre, développement, assurances
       sociales, pensions, investissement) ; choix à faire : mention « lu sur reproduction » (déjà faite pour une
       partie) ou retrait. Signalé à roadmap le 2026-12-30.
-- [ ] Autres hébergeurs tiers (Q389 b) : pièces `verifie` venues d'elwatannews, almasdar, michaelnabil, lai, dostor
-      (ex. comptes définitifs 2020/21, 2023/24, 2024/25 ; décret-loi 117/2014) à revoir selon la même règle.
+- [x] Autres hébergeurs tiers (Q389 b / Q404 c, 2026-12-31, consigne roadmap, policy-guides-sources-egypt#38 ; note
+      `docs/notes/q389b-autres-hebergeurs-2026-12-31.md` du dépôt de sources) : 8 entrées `verifie` sur copie de tiers
+      revues ; gardées : arrêtés MF 125/2021 et 190/2025 (copies du ministère des Finances ajoutées au corpus), décret-loi
+      117/2014 (concordance rta.gov.eg), décision PR 271/2026 (concordance NOSI), loi 91/2005 (preuve : fac-similé ETA,
+      WIPO Lex écarté) ; en `reproduction` : arrêtés MF 93/2025 et 639/2026, actes Takaful et Karama 2015-2025.
+      Registre 119/14/63/104/1 → 116/14/63/107/1. Pages inchangées (Q412) : TVA (93/2025, 639/2026) et Takaful et
+      Karama publient des valeurs désormais en `reproduction`.
+- [ ] Suite Q389 b : entrées composites `verifie` du pilier finances (« détail réalisé du chapitre 4 », budgets) dont
+      certaines années reposent sur un JO reproduit par la presse (comptes définitifs 2020/21 elwatannews, 2023/24 et
+      2024/25 almasdar) ou une transcription (loi de budget 91/2023, mksegypt) : scinder par année puis chercher la
+      concordance (rapport financier mensuel du ministère des Finances), sinon `reproduction`.
+- [ ] Suite Q389 b : 23 entrées déjà en `reproduction` hors manshurat (lois 12/2025, 172/2023 sur alamiria.com — site
+      de l'Imprimerie nationale, à qualifier —, 10/2018, 93/2018, 155/2002 ; décisions Électricité, Logement, MF
+      126/2006 et 137/2016…) : rattrapage par une source officielle (liste dans la note du dépôt de sources).
 
 ## Lisibilité (GUI-30, 2026-12-28)
 
