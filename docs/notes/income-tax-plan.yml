@@ -1,0 +1,9 @@
+# Rattachement du dispositif income-tax à son chapitre (règle Q395 a ; consigne core 31/12/2026, GUI-69) : lu par
+# ppg-verification (dispositions datées du chapitre). Aucun bloc engendré (pas de sections).
+dispositif: dispositifs/income-tax.yml
+qmd: site/en/income-tax/_income_tax.qmd
+chapitre:
+  titre: "Personal income tax"
+  prefixe: income-tax
+sections: []
+base_legislative: false

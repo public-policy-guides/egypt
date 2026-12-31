@@ -1,0 +1,9 @@
+# Rattachement du dispositif takaful-karama à son chapitre (règle Q395 a ; consigne core 31/12/2026, GUI-69) : lu par
+# ppg-verification (dispositions datées du chapitre). Aucun bloc engendré (pas de sections).
+dispositif: dispositifs/takaful-karama.yml
+qmd: site/en/cash-transfers/_cash_transfers.qmd
+chapitre:
+  titre: "Cash transfers: Takāful and Karāma"
+  prefixe: takaful-karama
+sections: []
+base_legislative: false
