@@ -23,8 +23,9 @@
       manshurat ; 148/2019 suivie de l'erratum du JO n° 48 du 28/11/2019, formulations seulement) ;
       policy-guides-sources-egypt#40, egypt#157. Lacune loi-2020 levée ; cotisations 2/2 prouvées, 1 lacune sur 3
       (2437/2021) : niveau 1 maintenu (Q444 b).
-- [ ] Lacunes restantes, sans copie officielle hors IDSC : 2437/2021 (piste : API NOSILibrary de nosi.gov.eg, « serveur
-      occupé » le 31/12 ; mof.gov.eg posts/regulations), 3945/2026, 2703/2023 ; hausses Takāful 2017, 10/2023, 2024,
+- [ ] Lacunes restantes, sans copie officielle hors IDSC : 2437/2021 (API SharePoint de nosi.gov.eg ouverte le
+      01/01/2027, liste « NOSI مكتبة » : 168 pièces, aucune après 2018 hors une circulaire de 2022, pas de 2437 ; reste
+      mof.gov.eg posts/regulations), 3945/2026, 2703/2023 ; hausses Takāful 2017, 10/2023, 2024,
       2025 : seuls des communiqués du Conseil des ministres (séances 75 et 276, Wayback), pas les actes. Lever 2437/2021
       remonterait les cotisations (0/3) ; 3945/2026, les subventions (0/2) ; les transferts exigent 3 lacunes de moins.
       Hausses Takāful : FAIT le 01/01/2027 (Q446 b, Q447 a) : 2017, 10/2023, 3/2024, 4/2025 prouvées par les bayan
