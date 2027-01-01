@@ -391,3 +391,40 @@ citations:
   verifie_le: '2026-12-31'
   note: Fac-similé du JO suivi de l'erratum, édition du ministère des Finances (même scan que manshurat, Q404 c / Q417
     a) ; l'erratum ne corrige que des formulations, aucune sur les taux des art. 19, 36, 46, 86.
+- cle: bayan2018
+  texte_cite: Ministry of Finance, Financial statement on the draft State budget 2018/19 (البيان المالي)
+  url: https://budget.gov.eg/wp-content/uploads/2023/09/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A-2018-2019.pdf
+  fichiers:
+  - dispositifs/takaful-karama.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/mof/mof-bayan-maly-2018-19-ar.pdf
+  sha256: 8c584cb9d3d5f93cd04e754966f6b7904871aefb79fd3fd4a7cc87f65b61c658
+  page_constatee: PDF p. 34 (printed p. 30)
+  verifie_le: '2027-01-01'
+  note: Exposé financier présenté au Parlement avec le projet de budget, site budgétaire du ministère des Finances
+    (Q446 b, Q447 a) ; hausse d'environ 100 EGP par mois et par ménage en 2017/18 relue (couche texte).
+- cle: bayan2024
+  texte_cite: Ministry of Finance, Financial statement on the draft State budget 2024/25 (البيان المالي)
+  url: https://media.mof.gov.eg/mof-prd/albyan_almala_en_mshrwe_almwaznt_aleamt_lldwlt_lleam_almaly_2024_2025_37cedfc366.pdf
+  fichiers:
+  - dispositifs/takaful-karama.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/mof/mof-bayan-maly-2024-25-ar.pdf
+  sha256: 7886a6f0652aebb28534b496e53ab289fec5ef3095d0c0f746f73ae2fdfeaf85
+  page_constatee: PDF p. 26-27 (printed p. 22-23)
+  verifie_le: '2027-01-01'
+  note: Exposé financier présenté au Parlement avec le projet de budget (Q446 b, Q447 a) ; mesures d'octobre 2023
+    (hausse donnée à 25 %, environ 40 % depuis avril 2023) et de mars 2024 (15 %, 5,5 Md EGP, 55 % sur un an)
+    relues (couche texte).
+- cle: bayan2025
+  texte_cite: Ministry of Finance, Financial statement on the draft State budget 2025/26 (البيان المالي)
+  url: https://media.mof.gov.eg/mof-prd/albyan_almala_en_mshrwe_almwaznt_aleamt_lldwlt_lleam_almaly_2025_2026_82d2d4572a.pdf
+  fichiers:
+  - dispositifs/takaful-karama.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/egypt/corpus/mof/mof-bayan-maly-2025-26-projet-ar.pdf
+  sha256: f0733f45942ba8c5b84ed272cf9a5c3db2dc6a2b1595507cc22c7f16f7451094
+  page_constatee: PDF p. 107 (printed p. 102)
+  verifie_le: '2027-01-01'
+  note: Exposé financier présenté au Parlement avec le projet de budget (Q446 b) ; barème par composantes « à partir
+    d'avril 2025 » relu (couche texte).
