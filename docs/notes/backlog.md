@@ -32,6 +32,8 @@
       maly 2018/19 (p. 34), 2024/25 (p. 26-27), 2025/26 (p. 107) ; citations-jo.yml +3, registre (sources-egypt#41).
       Transferts 7/7, 1 lacune (2703/2023) : niveau 3. Écart à suivre : octobre 2023 donné à 25 % par le bayan 2024/25
       (15 % presse et Conseil des ministres ; environ 40 % depuis avril 2023 dans les deux).
+      egypt#160 : golden à recapturer APRÈS core#508 (faux « (modified since) » en CI sur les chapitres au niveau 3 ;
+      consigne roadmap 01/01) : monter ppg-core, rerun, vérifier l'artefact sans « modified since », ppg-golden capture.
 - [x] Q445 b (auteur, 31/12) : pas de compte IDSC ; 2437/2021, 2703/2023, 3945/2026 restent en lacune, signalés au
       bandeau (copie ailleurs : Wayback, ministères, à chaque passe Q417 a).
 - [x] Q444 b (egypt#156, ppg-core 4df77fc) : transferts 5/8, cotisations 2/3, subventions 1/2 → niveau 1 « trop de
