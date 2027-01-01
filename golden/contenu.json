@@ -140,11 +140,11 @@
    ]
   },
   "en/cash-transfers/index.html": {
-   "empreinte": "cb45935563a50a924fd52db1ef6520eab54e731b",
-   "empreinte_cellules": "c5b33cc3aa978e568c0de04b0db7bd8c4f5eb0ed",
+   "empreinte": "31528428b9d8259f2f00a2a7d9d63eeed3fe1003",
+   "empreinte_cellules": "ef2e305704b7dc1948fcb643bfbe3093617fc651",
    "empreinte_titres": "294247662f1cdd853c2a9a75552bb42f76fcc7ac",
    "figures": 0,
-   "mots_prose": 9117,
+   "mots_prose": 9269,
    "n_cellules": 371,
    "titres": [
     "Table of contents",
@@ -167,18 +167,17 @@
    ]
   },
   "en/contribute.html": {
-   "empreinte": "ae3e5c31f196b0f56c0a710cdc27f6b0e403550d",
+   "empreinte": "d7e7d3c07990277a72f84242f47b930fc404b343",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "cfdd81a2b22fc31a566f659008c7e9c7910e5b44",
+   "empreinte_titres": "6c89600b4f753998fef97a1ed99c7a568765cd81",
    "figures": 0,
-   "mots_prose": 502,
+   "mots_prose": 327,
    "n_cellules": 0,
    "titres": [
     "Contribute",
     "How to contribute",
     "Texts looked for",
-    "Administered prices of subsidised goods",
-    "Cash transfers Takāful and Karāma"
+    "Administered prices of subsidised goods"
    ]
   },
   "en/corporate-tax/_corporate_tax.html": {
@@ -567,8 +566,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "5a8c1dfe78d06e54212f3ef7a34916f28dde72ab",
-   "empreinte_cellules": "af9d76954f498069a8e176a6f32817b4a55aeeab",
+   "empreinte": "455b04676380aeabe245cd6476a91d9f0da60144",
+   "empreinte_cellules": "02b32b09fd2c108605857d4e5af3f5d2ac92e1ab",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,

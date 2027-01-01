@@ -2,6 +2,9 @@
 # inscrits dans la loi n° 12 de 2025 sur la sécurité sociale. Chapitre site/en/cash-transfers/_cash_transfers.qmd.
 # Faits repris de la page seule (registre replié « Takāful and Karāma: texts and amounts, 2015-2026 », ancres
 # #r-tk-*). GUI-60 (2026-12-27) : lignée pour les figures et blocs du socle ; la page n'en tire encore aucun bloc.
+# Q446 b et Q447 a (31/12/2026) : les hausses sans acte publié (2017, 10/2023, 3/2024, 4/2025) sont prouvées par
+# l'exposé financier (البيان المالي) présenté au Parlement avec le projet de budget ; les communiqués restent cités
+# pour la date, sans valeur de preuve.
 # Pas de paramètres chiffrés : les montants d'octobre 2023 et de mars 2024 ne sont pas établis (rapport de la
 # Banque mondiale et presse divergent, aucun acte lu), une courbe en escalier serait fausse entre 2023 et 2025.
 
@@ -30,13 +33,15 @@ etapes:
     date_effet: "2017-05-29"
     nature: >
       The Cabinet raises the pension paid under Takāful and Karāma by 100 EGP at most, about 30 %,
-      for some 1.7 million cases; the act that applied it has not been found.
+      for some 1.7 million cases; the act that applied it has not been found. The financial
+      statement of 2018/19 confirms an increase of about 100 EGP per month per household in
+      2017/18 (date of effect from the Cabinet's release, Q447 a).
     portee: ajustement
-    statut: annonce
-    gap:
-      reason: "introuvable : acte d'application de la décision du Conseil des ministres non trouvé"
-      search: "cabinet.gov.eg (copie Wayback), manshurat.org, presse ; décembre 2026"
+    statut: verifie
     textes:
+      - titre: Financial statement on the draft State budget 2018/19, presented to Parliament
+        article: PDF p. 34 (printed p. 30)
+        cle: bayan2018
       - titre: Cabinet decision of 29 May 2017 (implementing act not found)
         cle: cabinet-paquet-social-2017-05
 
@@ -66,12 +71,14 @@ etapes:
     date_effet: "2023-10-01"
     nature: >
       An increase of 15 % follows a presidential directive; no published act has been found.
+      The financial statement of 2024/25 lists it among the measures approved in October 2023,
+      with a cumulative increase of about 40 % since April 2023, but gives its rate as 25 %.
     portee: ajustement
-    statut: annonce
-    gap:
-      reason: "introuvable : acte de la directive présidentielle non trouvé"
-      search: "dépôt SIS du JO et des Waqa'i, presse ; décembre 2026"
+    statut: verifie
     textes:
+      - titre: Financial statement on the draft State budget 2024/25, presented to Parliament
+        article: PDF p. 26 (printed p. 22)
+        cle: bayan2024
       - titre: Presidential directive (act not found)
         cle: youm7-tk-2023-10
 
@@ -81,13 +88,15 @@ etapes:
     nature: >
       An increase of 15 %, approved by the Council of Ministers at its meeting No. 276 of
       8 February 2024 within the urgent social protection package, brings the increase over one
-      year to 55 %; no published act has been found.
+      year to 55 %; no published act has been found. The financial statement of 2024/25 gives the
+      same rate, cost (5.5 billion EGP) and cumulative increase among the measures approved in
+      March 2024.
     portee: ajustement
-    statut: annonce
-    gap:
-      reason: "introuvable : acte de la séance n° 276 du Conseil des ministres non trouvé"
-      search: "dépôt SIS en plein texte (5/2024-5/2026), cabinet.gov.eg ; 27/12/2026"
+    statut: verifie
     textes:
+      - titre: Financial statement on the draft State budget 2024/25, presented to Parliament
+        article: PDF p. 27 (printed p. 23)
+        cle: bayan2024
       - titre: Council of Ministers, meeting No. 276 of 8 February 2024 (act not found)
         cle: cabinet-cm276-2024-02-08
 
@@ -96,17 +105,16 @@ etapes:
     date_effet: "2025-04-01"
     nature: >
       An increase of 25 %, announced by the Minister of Finance as permanent, with a schedule by
-      components given by the financial statement; no published act has been found.
+      components given by the financial statement of 2025/26 (in force from April 2025); no
+      published act has been found.
     portee: ajustement
-    statut: annonce
-    gap:
-      reason: "introuvable : aucun acte de la hausse d'avril 2025"
-      search: "dépôt SIS en plein texte (janv.-août 2025 : 540/2015, 2703/2023, « تكافل وكرامه », « الدعم النقدي ») ; 27/12/2026"
+    statut: verifie
     apres: "Takāful 584 or 648 EGP + 94 EGP per child under 6 + 125 / 156 / 219 / 375 EGP per pupil or student; Karāma 884 / 705 / 648 EGP."
     textes:
       - titre: Government decision (act not found)
         cle: amay-tk-2025-04
-      - titre: Financial statement 2025/26
+      - titre: Financial statement on the draft State budget 2025/26, presented to Parliament
+        article: PDF p. 107 (printed p. 102)
         cle: bayan2025
 
   - id: loi-2025

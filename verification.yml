@@ -36,7 +36,7 @@ chapters:
       issuer: World Bank
       copy: ${POLICY_GUIDES_SOURCES}/egypt/corpus/worldbank/bm-sssnp-icr-2024-en.pdf
       sha256: 2a09beec9b6638e42a979c5bdce2fccaa0d06a248823f0b86c974e18df7030c3
-      date: '2026-12-31'
+      date: '2027-01-01'
       anchor: tbl-montants
   vat/_vat.qmd:
     source_checks:
